@@ -1,6 +1,6 @@
 # Prospective evaluation candidates, version 2
 
-200 news claims (100 Supported / 100 Refuted), a fixed nested set of 60 for semantic review (30 per class), and 30 separate fictional boundary cases. **Two-human semantic annotation and adjudication remain pending. No formal news inference has run.**
+200 news claims (100 Supported / 100 Refuted), a fixed nested set of 60 for semantic review (30 per class), and 30 separate fictional boundary cases. **The six-arm news run completed on 2026-11-29.** Its private approved bundle has byte-identical dataset/input/boundary files to this directory. The 60-case reference was agent-prefilled, separately reviewed and edited by two people, then jointly confirmed after unification; it is not independent annotation from scratch. Completed personal review files remain private, so the public templates below intentionally remain blank. Prediction-to-reference semantic alignment and integration of the separately frozen boundary run are still pending. See the [news results and publication limits](../../reports/NEXT_EVALUATION_NEWS_RESULTS.md).
 
 Source: AVeriTeC (Schlichtkrull, Guo and Vlachos, 2023), train revision `7c62d1ec8df3fb560d6efe2b85fa191135636f81`, CC BY-NC 4.0. See the [source and license notice](../improvement/NOTICE.md). Upstream claim text and whole-claim labels are retained; project IDs, subsets and filtered QA projections are added. The full upstream file stays outside the repository. Boundary fixtures are project-authored, not independent human news gold.
 

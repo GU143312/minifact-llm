@@ -1,0 +1,345 @@
+{
+  "checked_at": "2026-11-29T21:48:30.705595+08:00",
+  "scope": "Independent recount of immutable saved predictions; no inference, tuning, semantic annotation or source changes.",
+  "run_sha256": "b2faaa55825640a81d7748a169eceed93c54bf9c645a09315f30f547b4e4409c",
+  "run_file_sha256": "b2faaa55825640a81d7748a169eceed93c54bf9c645a09315f30f547b4e4409c",
+  "freeze_sha256": "6f7c5ca47fe335a32c6ec9a71bb744ad3071e76969b5ce64076d8bea01256adb",
+  "frozen_source_files_verified": 32,
+  "news_samples": 200,
+  "gold_counts": {
+    "REFUTED": 100,
+    "SUPPORTED": 100
+  },
+  "started_at_utc": "2026-11-29T10:28:06.022846+00:00",
+  "completed_at_utc": "2026-11-29T12:59:03.808776+00:00",
+  "wall_elapsed_seconds": 9057.78593,
+  "arms": {
+    "A": {
+      "correct_samples": 131,
+      "accuracy": 0.655,
+      "false_negative_rate": 0.43,
+      "missed_error_rate_including_abstentions": 0.43,
+      "false_positive_rate": 0.26,
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 74,
+          "REFUTED": 26,
+          "NOT_ENOUGH_INFO": 0,
+          "INVALID": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 43,
+          "REFUTED": 57,
+          "NOT_ENOUGH_INFO": 0,
+          "INVALID": 0
+        }
+      },
+      "latency_observed_seconds": {
+        "mean": 1.5844201085012173,
+        "median": 0.4658618500106968,
+        "maximum": 175.163167300052
+      },
+      "latency_scope": "Single sequential local run; includes host scheduling delays; not an isolated speed benchmark."
+    },
+    "B": {
+      "correct_samples": 47,
+      "accuracy": 0.235,
+      "false_negative_rate": 0.0,
+      "missed_error_rate_including_abstentions": 0.59,
+      "false_positive_rate": 0.19,
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 6,
+          "REFUTED": 19,
+          "NOT_ENOUGH_INFO": 75,
+          "INVALID": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 0,
+          "REFUTED": 41,
+          "NOT_ENOUGH_INFO": 59,
+          "INVALID": 0
+        }
+      },
+      "latency_observed_seconds": {
+        "mean": 3.97895119050052,
+        "median": 0.44377295003505424,
+        "maximum": 583.4170760000125
+      },
+      "latency_scope": "Single sequential local run; includes host scheduling delays; not an isolated speed benchmark."
+    },
+    "C": {
+      "correct_samples": 35,
+      "accuracy": 0.175,
+      "false_negative_rate": 0.0,
+      "missed_error_rate_including_abstentions": 0.69,
+      "false_positive_rate": 0.21,
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 4,
+          "REFUTED": 21,
+          "NOT_ENOUGH_INFO": 75,
+          "INVALID": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 0,
+          "REFUTED": 31,
+          "NOT_ENOUGH_INFO": 69,
+          "INVALID": 0
+        }
+      },
+      "latency_observed_seconds": {
+        "mean": 0.826330022001639,
+        "median": 0.44789850001689047,
+        "maximum": 52.40881959989201
+      },
+      "latency_scope": "Single sequential local run; includes host scheduling delays; not an isolated speed benchmark."
+    },
+    "D": {
+      "correct_samples": 144,
+      "accuracy": 0.72,
+      "false_negative_rate": 0.12,
+      "missed_error_rate_including_abstentions": 0.31,
+      "false_positive_rate": 0.13,
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 75,
+          "REFUTED": 13,
+          "NOT_ENOUGH_INFO": 12,
+          "INVALID": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 12,
+          "REFUTED": 69,
+          "NOT_ENOUGH_INFO": 19,
+          "INVALID": 0
+        }
+      },
+      "latency_observed_seconds": {
+        "mean": 0.8427086854976369,
+        "median": 0.4868642999790609,
+        "maximum": 24.89445549994707
+      },
+      "latency_scope": "Single sequential local run; includes host scheduling delays; not an isolated speed benchmark."
+    },
+    "E": {
+      "correct_samples": 118,
+      "accuracy": 0.59,
+      "false_negative_rate": 0.02,
+      "missed_error_rate_including_abstentions": 0.16,
+      "false_positive_rate": 0.25,
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 34,
+          "REFUTED": 25,
+          "NOT_ENOUGH_INFO": 41,
+          "INVALID": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 2,
+          "REFUTED": 84,
+          "NOT_ENOUGH_INFO": 14,
+          "INVALID": 0
+        }
+      },
+      "latency_observed_seconds": {
+        "mean": 17.428480188003743,
+        "median": 8.960856949910522,
+        "maximum": 840.3496127000544
+      },
+      "latency_scope": "Single sequential local run; includes host scheduling delays; not an isolated speed benchmark.",
+      "extraction": {
+        "accepted_quotes": 210,
+        "exact_quotes": 210,
+        "samples_without_accepted_claim": 44,
+        "top_level_error_reasons": {
+          "invalid_json": 34,
+          "expected_nonempty_object_array": 1
+        },
+        "rejected_item_reasons": {
+          "no_literal_match": 10
+        },
+        "feedback_text_counts": {
+          "NO_ISSUE": 200
+        },
+        "round_count_distribution": {
+          "1": 200
+        },
+        "feedback_transitions": 0
+      },
+      "without_accepted_claim_outcomes": {
+        "NOT_ENOUGH_INFO": 14,
+        "REFUTED": 20,
+        "SUPPORTED": 10
+      }
+    },
+    "F": {
+      "correct_samples": 118,
+      "accuracy": 0.59,
+      "false_negative_rate": 0.02,
+      "missed_error_rate_including_abstentions": 0.16,
+      "false_positive_rate": 0.25,
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 34,
+          "REFUTED": 25,
+          "NOT_ENOUGH_INFO": 41,
+          "INVALID": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 2,
+          "REFUTED": 84,
+          "NOT_ENOUGH_INFO": 14,
+          "INVALID": 0
+        }
+      },
+      "latency_observed_seconds": {
+        "mean": 16.385214920999132,
+        "median": 8.998657399963122,
+        "maximum": 596.6867604000727
+      },
+      "latency_scope": "Single sequential local run; includes host scheduling delays; not an isolated speed benchmark.",
+      "extraction": {
+        "accepted_quotes": 210,
+        "exact_quotes": 210,
+        "samples_without_accepted_claim": 44,
+        "top_level_error_reasons": {
+          "invalid_json": 34,
+          "expected_nonempty_object_array": 1
+        },
+        "rejected_item_reasons": {
+          "no_literal_match": 10
+        },
+        "feedback_text_counts": {
+          "NO_ISSUE": 200
+        },
+        "round_count_distribution": {
+          "1": 200
+        },
+        "feedback_transitions": 0
+      },
+      "without_accepted_claim_outcomes": {
+        "NOT_ENOUGH_INFO": 14,
+        "REFUTED": 20,
+        "SUPPORTED": 10
+      }
+    }
+  },
+  "F_minus_D_paired": {
+    "both_incorrect": 38,
+    "dual_only_correct": 18,
+    "both_correct": 100,
+    "baseline_only_correct": 44
+  },
+  "F_minus_D_transitions": [
+    {
+      "gold": "REFUTED",
+      "D": "NOT_ENOUGH_INFO",
+      "F": "NOT_ENOUGH_INFO",
+      "count": 11
+    },
+    {
+      "gold": "REFUTED",
+      "D": "NOT_ENOUGH_INFO",
+      "F": "REFUTED",
+      "count": 8
+    },
+    {
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "F": "NOT_ENOUGH_INFO",
+      "count": 2
+    },
+    {
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "F": "REFUTED",
+      "count": 67
+    },
+    {
+      "gold": "REFUTED",
+      "D": "SUPPORTED",
+      "F": "NOT_ENOUGH_INFO",
+      "count": 1
+    },
+    {
+      "gold": "REFUTED",
+      "D": "SUPPORTED",
+      "F": "REFUTED",
+      "count": 9
+    },
+    {
+      "gold": "REFUTED",
+      "D": "SUPPORTED",
+      "F": "SUPPORTED",
+      "count": 2
+    },
+    {
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "F": "NOT_ENOUGH_INFO",
+      "count": 11
+    },
+    {
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "F": "SUPPORTED",
+      "count": 1
+    },
+    {
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "F": "NOT_ENOUGH_INFO",
+      "count": 1
+    },
+    {
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "F": "REFUTED",
+      "count": 12
+    },
+    {
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "F": "NOT_ENOUGH_INFO",
+      "count": 29
+    },
+    {
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "F": "REFUTED",
+      "count": 13
+    },
+    {
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "F": "SUPPORTED",
+      "count": 33
+    }
+  ],
+  "E_and_F_all_generation_traces_identical": true,
+  "boundary_diagnostic_only": {
+    "news_bundle": "work/next_eval_news_20261129/bundle",
+    "old_boundary_bundle": "data/next_eval_v2",
+    "same_bundle_identifier": false,
+    "files": {
+      "boundary_inputs.json": {
+        "old_sha256": "d83bb2d5e447684fb6dad6545f13c68f53fff6720d1a4efad819046f831af25f",
+        "approved_copy_sha256": "d83bb2d5e447684fb6dad6545f13c68f53fff6720d1a4efad819046f831af25f",
+        "bytes_equal": true
+      },
+      "boundary.json": {
+        "old_sha256": "023243968df82bdc3271811fc574e5f2f2cd83cf941db88a23da4bffa264f58f",
+        "approved_copy_sha256": "023243968df82bdc3271811fc574e5f2f2cd83cf941db88a23da4bffa264f58f",
+        "bytes_equal": true
+      }
+    }
+  },
+  "semantic_alignment": {
+    "reference_gold_completed": true,
+    "prediction_alignment_rows": 120,
+    "prediction_alignment_pending": 120,
+    "semantic_scores": null
+  },
+  "passed": true
+}
