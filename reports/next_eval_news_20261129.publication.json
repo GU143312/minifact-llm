@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "artifact_type": "public_provenance_projection_not_an_executable_freeze",
+  "published_at": "2026-11-29T23:58:49.076440+08:00",
+  "source_commit": "42fd1801a038d4c8cee5ead4ef5d292ac967cf91",
+  "run_sha256": "b2faaa55825640a81d7748a169eceed93c54bf9c645a09315f30f547b4e4409c",
+  "raw_run_file_sha256": "b2faaa55825640a81d7748a169eceed93c54bf9c645a09315f30f547b4e4409c",
+  "raw_run_bytes": 43881238,
+  "freeze_sha256": "6f7c5ca47fe335a32c6ec9a71bb744ad3071e76969b5ce64076d8bea01256adb",
+  "gold_sha256": "ea364f3cb6ccd00056b20581ee91b7ae4604299bcadf7cb67d968299ae5164a1",
+  "freeze_created_at_utc": "2026-11-29T10:26:58.246467+00:00",
+  "run_created_at_utc": "2026-11-29T10:28:06.022846+00:00",
+  "run_completed_at_utc": "2026-11-29T12:59:03.808776+00:00",
+  "protocol": {
+    "version": "minifact-next-evaluation-v1",
+    "seed": 42,
+    "news_count": 200,
+    "per_class": 100,
+    "semantic_count": 60,
+    "boundary_count": 30,
+    "primary_comparison": [
+      "D",
+      "F"
+    ],
+    "bootstrap_repetitions": 10000,
+    "arms": {
+      "A": "frozen_closed_book_threshold",
+      "B": "text_direct",
+      "C": "context_direct",
+      "D": "context_qa_direct",
+      "E": "context_qa_one_round",
+      "F": "context_qa_up_to_two_rounds"
+    },
+    "caps": {
+      "decision": 16,
+      "extract": 256,
+      "feedback": 64
+    },
+    "upgrade": {
+      "accuracy": 0.8,
+      "accuracy_gain": 0.05,
+      "strict_fnr": 0.1,
+      "missed_error_rate": 0.15,
+      "fpr": 0.25,
+      "risk_increase": 0.02,
+      "fact_recall": 0.9,
+      "atomicity": 0.95,
+      "faithfulness": 0.95,
+      "qualifier_retention": 0.95,
+      "accepted_span_precision": 1.0
+    },
+    "semantic_matching": "Human alignment; distinct reference facts count once; omitted facts remain in recall denominator.",
+    "uncertainty": "Scores are not truth probabilities. Development quantiles only; never fit on news test outcomes.",
+    "information": "No model receives IDs, gold, curator justification, URL strings or reviewer annotations."
+  },
+  "model": {
+    "schema_version": 1,
+    "model_id": "Qwen/Qwen2.5-3B-Instruct",
+    "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "dtype": "float16",
+    "attention_implementation": "eager",
+    "seed": 42,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "use_cache": true
+  },
+  "runtime": {
+    "python": "3.11.9",
+    "os": "Windows",
+    "packages": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "accelerate": "1.15.0",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.8.0"
+    },
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "actual_execution": {
+    "actual_dtype": "torch.float16",
+    "actual_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "attention_implementation": "eager",
+    "device_map": {
+      "model.embed_tokens": "0",
+      "lm_head": "0",
+      "model.layers.0": "0",
+      "model.layers.1": "0",
+      "model.layers.2": "0",
+      "model.layers.3": "0",
+      "model.layers.4": "0",
+      "model.layers.5": "0",
+      "model.layers.6": "0",
+      "model.layers.7": "0",
+      "model.layers.8": "0",
+      "model.layers.9": "0",
+      "model.layers.10": "0",
+      "model.layers.11": "0",
+      "model.layers.12": "0",
+      "model.layers.13": "0",
+      "model.layers.14": "0",
+      "model.layers.15": "0",
+      "model.layers.16": "0",
+      "model.layers.17": "0",
+      "model.layers.18": "0",
+      "model.layers.19": "0",
+      "model.layers.20": "0",
+      "model.layers.21": "0",
+      "model.layers.22": "0",
+      "model.layers.23": "0",
+      "model.layers.24": "0",
+      "model.layers.25": "0",
+      "model.layers.26": "0",
+      "model.layers.27": "0",
+      "model.layers.28": "0",
+      "model.layers.29": "cpu",
+      "model.layers.30": "cpu",
+      "model.layers.31": "cpu",
+      "model.layers.32": "cpu",
+      "model.layers.33": "cpu",
+      "model.layers.34": "cpu",
+      "model.layers.35": "cpu",
+      "model.norm": "cpu",
+      "model.rotary_emb": "cpu"
+    }
+  },
+  "frozen_source_files_sha256": {
+    "next_eval/__init__.py": "98321db4d72a001cd9189508b8c528e782522aa9a6af4af9dda54cc11ed2d133",
+    "next_eval/annotations.py": "b933b8f9d45213078af6946e12515bd8897005b55df15cdab1ab2630ba825b13",
+    "next_eval/backend.py": "81303f40f4669cca923436333e19e006beea69bd7bb986ccbbc1cdb704719910",
+    "next_eval/common.py": "d0e68ebc2fbbc364628b8de0dfe673166c1d07780369da4aaa6314d69b9d6783",
+    "next_eval/data.py": "14abcf322053e18f1d5d80abbd842d2fdf5892dcc78ac9105e29c332fdf12e36",
+    "next_eval/metrics.py": "11b724427de34f688be94ba75a5da7ba83ba8426aeff4946afde6df2e722a3d2",
+    "next_eval/report.py": "56200cc8c9daf28c42fbea4436ed95aac2b6648e3a9cf1f41c351227c23a3774",
+    "next_eval/runner.py": "a2e41ad9b8bc80d7ea9c95d25405be87814c22a3fde718783dd069908db7de5e",
+    "scripts/next_eval.py": "1380ba0decfe65880846a8ce9ee278154454762b8507b55effed84b09867c64c",
+    "config.json": "b43d214a6a9c075c283f25945214f760264bbc11755aac88b6d6cbda399e9574",
+    "minifact.py": "bd0a2245bcc3b3521e3dfa16eb8588c14f00be861cfcf31f85ca2a6b9c4d58bd",
+    "accuracy_backend.py": "0dad84ad4697fa5443b7b94a6985ecf5a30cbd80ab57fcf5bb260647498ce60c",
+    "accuracy_claims.py": "fe6d0f13444e85da78e5a7db7859a27bf716f87a1d305721a2e84f36d03a817c",
+    "accuracy_calibration.py": "b2df3e2c12319b5f75e584a5f78fd84d14338c410ff7e232eff72e23d271d8ac",
+    "phase2_backend.py": "1db836f108116f19f68a914ac88695bcf5612c65154ccfc64d40aa02644bb091",
+    "phase2_pipeline.py": "1208cc9693434ff2c6d23d7c32818c1b87369fcf1812113d4d50bae9797cf701",
+    "phase3_experiment.py": "8d4bc8e49413e7115a86b42b02888883d130d142c94fee1a6b485e31e6012f7f",
+    "phase3_metrics.py": "80724a5bc70d28edbf3412ff10af76c1590d45f1ac904df7d71fbb7ce63ba166",
+    "scripts/check_accuracy.py": "0f8aa8ac9b9c4b0f2ccaf9114bf72abba1effeaa4a8eeb102b8a6a2234436e05",
+    "scripts/check_calibrated_accuracy.py": "8ecffd73f7b8a7b769055e4ff9c66ea7768bb84ad8f43a2df2560f5a7fc5a768",
+    "scripts/run_accuracy_calibration.py": "c8c37e3a92383e5798e690ad29e414d95514b5bfffd405ac21e13120c59be50e",
+    "scripts/build_improvement_data.py": "890caf33be3d3aaaaa5314321f44547be3ecfb3e4c4ab65428b9d13b539f6c5f",
+    "scripts/curate_phase1.py": "89f5c2cce502f0e33278209777f0f7d368e6ed68ba84a573c2471828bde46c24",
+    "scripts/audit_accuracy.py": "b69fadf7a225cd231c9bc4bfd0283baf20e9e4ed74a55cb139b66660e4bb04ba",
+    "scripts/audit_phase2_run.py": "61162c32cf591fa5bd5f6dad99bd6d73b63902cde46e2f0843e254c4fc9fafee",
+    "scripts/run_phase2.py": "4f935d2f32c03dbc2e8a5bbed22de091b6403e30413ecff1d129c52a8ebf469d",
+    "scripts/run_accuracy.py": "beba65056eb4db7dae06a939e4e0a0892f7ac65dbab949c7fc9132b5e0f589dc",
+    "scripts/summarize_accuracy.py": "c4678d927fb9102e2fa172a4ebd94704c9d853d95257c149c63dd8a26175d9e3",
+    "scripts/run_phase3.py": "8292c8ec8340d2545f20a43cff3102d6529e8bfc5acb61f98ef733388ce99ffa",
+    "scripts/evaluate_phase3.py": "9084397afed1b2dd8a37185c64a8c13ea82f74e01e5508141ccc8af54b3da5da",
+    "scripts/audit_accuracy_calibration.py": "48b9ad4859420e9c8af42ad86cbc65d994e300bee3911b9c7ea44283bd22b778",
+    "docs/next_evaluation.schema.json": "c361837dc547d7407f096f6658967c0e7c863249785c1df6382bcc001e43d8c4"
+  },
+  "public_data_files_sha256": {
+    "data/next_eval_v2/dataset.json": "ea364f3cb6ccd00056b20581ee91b7ae4604299bcadf7cb67d968299ae5164a1",
+    "data/next_eval_v2/inputs.json": "0e0e4d082912ac6b9491196584b47a7d729c311790c31fc2256e16fac09d2c4d",
+    "data/next_eval_v2/boundary.json": "023243968df82bdc3271811fc574e5f2f2cd83cf941db88a23da4bffa264f58f",
+    "data/next_eval_v2/boundary_inputs.json": "d83bb2d5e447684fb6dad6545f13c68f53fff6720d1a4efad819046f831af25f"
+  },
+  "public_data_byte_identical_to_run_bundle": true,
+  "calibration_sha256": "1b852c26587ec728dd1a0bcbf85500f7a2480f4166e163baedb82a6d443628b9",
+  "threshold": -9.106303319749713,
+  "selective_thresholds": {
+    "A": {
+      "1.0": 0.0,
+      "0.9": 0.7970754233756452,
+      "0.8": 1.7628928190242732
+    },
+    "B": {
+      "1.0": -0.5898699164390564,
+      "0.9": -0.5898699164390564,
+      "0.8": -0.5761274099349976
+    },
+    "C": {
+      "1.0": -0.6948016285896301,
+      "0.9": -0.6948016285896301,
+      "0.8": -0.6039547324180603
+    },
+    "D": {
+      "1.0": -0.7177225351333618,
+      "0.9": -0.5541160106658936,
+      "0.8": -0.3673357367515564
+    },
+    "E": {
+      "1.0": -0.6866580247879028,
+      "0.9": -0.2662753462791443,
+      "0.8": -0.13534267246723175
+    },
+    "F": {
+      "1.0": -0.6866580247879028,
+      "0.9": -0.2662753462791443,
+      "0.8": -0.13534267246723175
+    }
+  },
+  "reference_annotation": {
+    "method": "agent_prefilled_separately_human_reviewed_and_edited_then_agent_unified_and_confirmed_by_both",
+    "independent_from_scratch": false,
+    "counts": {
+      "samples": 60,
+      "facts": 81,
+      "qualifiers": 154
+    },
+    "confirmed_before_news_freeze": true,
+    "completed_at_utc": "2026-11-29T10:17:43.552874+00:00",
+    "original_review_files_sha256": {
+      "event_review.json": "28b71c9fd5635ca089c41a83d2aeb3dd28a6e2e0fc8b688dbc8b8434b3ab6c8c",
+      "reviewer_a.json": "d376dcd546a0782efe66d91ac3e89b546b9c9a5cf06670b9b355f7adb8802269",
+      "reviewer_b.json": "0cfed2e83bd1e7a411f4e67660c490caeb3fec8a15008fbae9c7d5cac74394ac",
+      "adjudication.json": "6ea0df8fd140b166a422db343b4822bff83cc4226cba6192c484ab706d0a42ec"
+    },
+    "private_review_contents_published": false,
+    "legacy_human_field_does_not_capture_prefill": true
+  },
+  "semantic_alignment": {
+    "pending_rows": 120,
+    "semantics": null
+  },
+  "recovery": {
+    "original_pipeline_phase": "preliminary_metrics",
+    "original_pipeline_state": "failed",
+    "reason": "Boundary run must belong to the same bundle",
+    "recovered_news_only_metrics": true,
+    "boundary_included": false,
+    "raw_run_or_freeze_modified": false
+  },
+  "acceptance": {
+    "evaluation_complete": false,
+    "upgrade_default_method": false,
+    "checks": {
+      "accuracy_at_least_80": false,
+      "gain_at_least_5pp": false,
+      "paired_lower_bound_positive": false,
+      "strict_fnr_at_most_10": true,
+      "missed_at_most_15": false,
+      "fpr_at_most_25": true,
+      "missed_risk_increase_at_most_2pp": true,
+      "fpr_increase_at_most_2pp": false,
+      "accepted_spans_exact": true,
+      "fact_recall": null,
+      "atomicity": null,
+      "faithfulness": null,
+      "qualifier_retention": null
+    },
+    "pending": [
+      "human_semantic_alignment",
+      "audited_boundary_run"
+    ],
+    "interpretation": "Research delivery may pass despite no improvement. Gates are sample-level engineering targets, not population risk guarantees."
+  },
+  "reproducibility_scope": {
+    "published": "Per-case labels, scores, counts, aggregate metrics, plots, audit records and provenance hashes.",
+    "not_published": "Raw generation/token traces, executable private freeze, completed personal review/confirmation records.",
+    "limits": "Public ledger supports metric recount and replotting; full raw-run replay and human identity authentication cannot be reproduced from this publication alone."
+  },
+  "artifacts_sha256": {
+    "reports/next_eval_news_20261129.audit.json": "de70943190f053c78308e8c6f1cb1aa034205d6a12e6f087d8388dceb23f1e05",
+    "reports/next_eval_news_20261129.independent_check.json": "8c332ea1003ccab08ffab70ddf44f6b8d4c464f94a8b2c924d06b879969a4738",
+    "reports/next_eval_news_20261129.metrics.json": "dac83abb69be50edb5395e0815eda315610b83bb3f34f9aa10d9cbd57757bdd0",
+    "reports/next_eval_news_report_20261129/chart_data.json": "89c23c8ddb02e676a9db98c239c9822683a9b48c7ebbe4ac009497859a082955",
+    "reports/next_eval_news_report_20261129/confusions.png": "096ecef64bf13798dcf4cae55757bd5441e592b71ac840a1c6689e64d5da46e1",
+    "reports/next_eval_news_report_20261129/confusions.svg": "087738b57078cb20491af2cc713c49794ee91887601a7ec0e4e4cfe78027fd8f",
+    "reports/next_eval_news_report_20261129/cost_accuracy.png": "9fc16402ac2a08537909f76965999dccb35d36b5ce3243ecfbfe0c9ee949e69d",
+    "reports/next_eval_news_report_20261129/cost_accuracy.svg": "ba7e49bf3c07abce61485d1ebde80d97360de967fea39de3ab65169cc5efd2ea",
+    "reports/next_eval_news_report_20261129/outcomes.png": "ff87d77cda997c7274724876d49c213d0cd3a14063a31d4b85771d25a2d30a63",
+    "reports/next_eval_news_report_20261129/outcomes.svg": "b11f3c6b4d9bd0304d5d7b173989123f4ec5ce42f20159b3f00aac2c1ca562e4",
+    "reports/next_eval_news_report_20261129/REPORT.md": "6480925fcd02dbaf3c826d654f02e54e7aa145e89d701f776fca30d8d6e741de",
+    "reports/NEXT_EVALUATION_NEWS_RESULTS.md": "0379dd13aecb6e42ca12e0ba95bec161bb9d7bdfc92d8df01ee634185d796ed8"
+  }
+}
