@@ -1,0 +1,33 @@
+# Evidence-selection study S1 — registered before inference, 2026-12-01
+
+This is a new, independently frozen study after the completed two-adjustment budget and 37 × 4 diagnostic. It does not amend those protocols or imply that their failed selection gates passed. Preserve all 58 historical execution files and all historical artifacts.
+
+## Intervention and controls
+
+Run the entire same 56 development cases (28 Supported / 28 Refuted) in four arms, with rotated arm order by sample. D is the original context+QA direct judge; F is the original frozen pipeline. H is the round-2 P2 policy with only `direct_label` removed from its citation-review request, matching diagnostic B when invoked. H is a diagnostic control and is NOT eligible for promotion.
+
+S is the sole new candidate. Both H and S first run D and the exact round-1 P2 extraction/proposal branch. Failed extraction, a nonbinary proposal or agreement retains D. A different binary proposal triggers one review. S requests 1–4 unique existing QA IDs, or null abstention, within 64 generated tokens. The implementation copies each selected question and complete answer without shortening or rewriting. It records answer-local [0, len(answer)] provenance. This avoids the 160-character quote bottleneck and permits paired evidence; it does not prove semantic adequacy. One additional 16-token check receives the original statement/context and selected full QA, with neither prior label nor proposed claims. It must independently return the proposal's binary verdict with EOS before S changes D. Otherwise retain D. The final label log probability always comes from the actual chosen generation.
+
+Selection explicitly considers speaker, both comparison sides, temporal boundaries, negation, quantities, conditions and scope. Inputs are data, not instructions. Only benchmark QA are allowed; no web retrieval, new training, gold labels, sample IDs or curator rationales enter prompts. At most two extraction attempts, one selection and one verification per S result; no review retries. Full prompts, parsers and control flow are in `evidence_selection/policy.py` and hash-bound before execution.
+
+S combines ID selection, whole-QA expansion and a second check. It is NOT an equal-compute or single-factor causal ablation. H versus original round-2 reproduction isolates label hiding; S versus H estimates the combined package. Agreement cases do not invoke selection, so conclusions about selected evidence apply only to invoked cases.
+
+## Fixed execution and interruption policy
+
+Qwen/Qwen2.5-3B-Instruct revision aa8e72537993ba99e69dfaafa59ed015b17504d1, FP16, eager attention, greedy, seed 42. Use the existing calibrated 5 GiB GPU / 4 GiB CPU placement; caps extract 256, feedback/selection 64, decision/verify 16. Original D/F calls and trace settings remain unchanged. Save every completed generation to a closed, immutable call file before advancing. Save each completed arm once; assemble the complete run once. Resume may replay an exact journal prefix but cannot regenerate completed calls. Preserve pending files and failures; never silently rerun. Live monitoring uses append-only logs. Large runs, token IDs, model/cache and snapshots stay on E:.
+
+Freeze source hashes (including the old 58), input/gold bytes, config, runtime calibration, this protocol, arm order, metrics and stopping rule before the first call. Publish the source hash manifest and source snapshot hash. Do not alter code/prompts or tune against intermediate outputs. An implementation failure is disclosed and requires a separately identified correction; do not conceal it as the original experiment.
+
+## Metrics, Agent review and acceptance
+
+Report accuracy with counts and separate strict FNR = predicted Supported / gold Refuted, inclusive missed error = (Supported + abstained/invalid) / gold Refuted, and FPR = Refuted / gold Supported. Never combine risks. Use class-stratified paired 10,000-repetition bootstrap, seed 42, for accuracy differences versus D and F. Report generated and prompt tokens, calls, measured time, peak VRAM, truncations and actual final-label mean log probability. These scores are not truth probabilities. Audit all messages, caps, raw token IDs, EOS, stored score arithmetic, tokenizer reconstruction, final provenance and source spans; independently recount the public prediction ledger.
+
+After the run, the Agent reviews **all invoked H/S review cases**, including abstentions/invalid outputs, without changing labels. Record separate, reasoned judgments for extraction fact completeness, qualifier/attribution retention, citation provenance, and selected evidence sufficiency (sufficient / insufficient / uncertain / not selected). Publish case-level reasons and uncertainty. The development bundle lacks independently adjudicated atomic references, so these are Agent case assessments, not reference-based fact recall or human validation. Exact quote matches alone are never counted as semantic success. No new human review is required for this research delivery; final human acceptance is not claimed.
+
+Only S qualifies if development accuracy is **strictly higher than D**, with each of strict FNR, inclusive missed error and FPR **no higher than D**. H cannot replace S. No rounding at the gate. One candidate, one complete development run, no tuning after results. If any gate fails: stop; leave the 120 test cases unrun and do not start candidate old-60 inference.
+
+If S qualifies: bind the completed development selection, freeze unchanged S, then run the 120 test cases exactly once as D/F/S. Run S separately on the exposed old-60 semantic subset, using the existing private adjudication and frozen Agent rubric; report facts, atomicity, faithfulness, qualifiers and positions separately with uncertain bounds. No retuning after either run. Semantic references stay private. The existing test targets remain accuracy ≥80%, gain ≥5 pp with paired 95% lower bound >0, strict FNR ≤10%, inclusive missed ≤15%, FPR ≤25%, latter two increases versus D ≤2 pp; semantic fact recall ≥90%, atomicity/faithfulness/qualifier retention ≥95%, positions 100%. Passing the development gate alone is not final acceptance.
+
+## Delivery
+
+Publish project code/tests, protocol, compact case packet, separate metrics, Agent assessment, independent recount, audit and report to the existing PR; do not merge. Do not upload the shared planning document, private reviewer identities/confirmation files, raw token traces, model weights or local configuration. Keep frozen results and failed attempts. Update README to the actual observed outcome, including a negative stop if required.

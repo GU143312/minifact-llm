@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "reviewer_type": "agent",
+  "cases": 7,
+  "dimensions": {
+    "H": {
+      "fact_completeness": {
+        "complete": 7
+      },
+      "qualifier_attribution_retention": {
+        "retained": 7
+      },
+      "evidence_sufficiency": {
+        "insufficient": 1,
+        "not_selected": 5,
+        "sufficient": 1
+      }
+    },
+    "S": {
+      "fact_completeness": {
+        "complete": 7
+      },
+      "qualifier_attribution_retention": {
+        "retained": 7
+      },
+      "evidence_sufficiency": {
+        "not_selected": 2,
+        "uncertain": 1,
+        "insufficient": 2,
+        "sufficient": 2
+      }
+    }
+  },
+  "provenance": {
+    "H_claim_exact": 7,
+    "H_accepted_evidence_spans": 2,
+    "S_claim_exact": 7,
+    "S_accepted_evidence_spans": 9
+  },
+  "limits": "Case assessments on invoked development reviews, not independently referenced fact recall, human review or full-56 semantic rates."
+}

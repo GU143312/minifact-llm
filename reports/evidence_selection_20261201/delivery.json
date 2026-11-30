@@ -1,0 +1,81 @@
+{
+  "updated_at_utc": "2026-11-30T20:54:31.648330+00:00",
+  "status": "development_study_complete_candidate_rejected",
+  "branch": "codex/pipeline-repair-20261130",
+  "source_head_before_commit": "ef3166863b654da1b35a1be3a47b9d068ab2ef28",
+  "pull_request": "https://github.com/GU143312/minifact-llm/pull/3",
+  "merge_authorized": false,
+  "model_training_or_revision_change": false,
+  "registered_candidates": 1,
+  "selected_candidate": null,
+  "test_120_inference_started": false,
+  "candidate_old_60_inference_started": false,
+  "stop_guard_checks": [
+    {
+      "stage": "test",
+      "blocked": true,
+      "message": "No qualified S: keep test sealed",
+      "freeze_created": false
+    },
+    {
+      "stage": "semantic",
+      "blocked": true,
+      "message": "No qualified S: keep test sealed",
+      "freeze_created": false
+    }
+  ],
+  "fixed_source_files": 65,
+  "preserved_old_source_files": 58,
+  "historical_public_artifacts_verified": 53,
+  "completed_arm_results": 224,
+  "completed_generations": 661,
+  "accepted_selected_full_qa_spans": 9,
+  "inference_interruptions": 0,
+  "truncated_model_generations": 1,
+  "agent_scope": "7 invoked cases / 14 arm assessments; single Agent with explicit uncertainty, not human or independent-model review.",
+  "postprocessing_failures_and_corrections": [
+    {
+      "action": "Display review packet in console",
+      "error": "UnicodeEncodeError from Windows GBK on Sinhala text",
+      "correction": "Set PYTHONIOENCODING=utf-8; re-read affected cases; source/output files unchanged."
+    },
+    {
+      "action": "Record Agent review with ignored helper, then publish",
+      "error": "Helper lacked repository import path (ModuleNotFoundError); dependent report correctly stopped on absent review file.",
+      "correction": "Added repository root to the ignored helper import path; generated and validated complete review before publishing. No frozen source or inference output changed."
+    }
+  ],
+  "large_artifact_storage": "E:/MiniFact-LLM-runtime/experiments/evidence_selection_20261201",
+  "raw_run_sha256": "245dcb827a83787c5d80c94b2ff089b6eb266177ff2ad700e7a4fbef080a4d73",
+  "freeze_sha256": "efd3ab36761818a619e122948ca33846806ec58a5ff0358ac0e743ee6e883e24",
+  "source_snapshot_sha256": "6f14a55bb3633cc8d97a28688bb3a6b7109a688fa5363fb1a14a17f124192550",
+  "checks": [
+    {
+      "command": "python scripts/evidence_selection.py audit --run <runtime>/dev.run.json --freeze <runtime>/dev.freeze.json --cache-dir <cache> --output <runtime>/dev.audit.json",
+      "result": "Passed: 661 tokenizer replays, 393 decision traces, 224 arm results; 1 missing EOS retained."
+    },
+    {
+      "command": "python scripts/evidence_selection.py evaluate ...; python scripts/evidence_selection.py select ...",
+      "result": "S accuracy/FNR/inclusive-missed gates pass; FPR gate fails; selected_arm null."
+    },
+    {
+      "command": "python scripts/report_evidence_selection.py prepare --runtime <runtime> --output reports/evidence_selection_20261201",
+      "result": "7-case packet and independent public-ledger recount passed."
+    },
+    {
+      "command": "python scripts/report_evidence_selection.py publish --runtime <runtime> --output reports/evidence_selection_20261201",
+      "result": "Agent schema, separate counts and literal provenance checks passed after helper correction."
+    },
+    {
+      "command": "python scripts/verify_evidence_delivery.py --runtime <runtime> --history <experiments> --output reports/evidence_selection_20261201/verification.json",
+      "result": "D/F each 56 exact; H 7 exact; H/S 56 proposal branches exact; 661 journal calls match; historical hashes and snapshot CRC/hash checks pass."
+    }
+  ],
+  "remaining_quality_limits": [
+    "No candidate upgrade; no held-out accuracy result.",
+    "All 7 review proposals were FALSE.",
+    "Agent temporal/attribution uncertainty does not change inherited labels.",
+    "Exact literal provenance is not semantic sufficiency or atomicity."
+  ],
+  "next_research_direction": "Consider a separately registered label-hidden-only candidate and stricter attribution/scope abstention; no additional candidate or test inference authorized by this record."
+}
