@@ -1,0 +1,14 @@
+{
+  "created_at_utc": "2026-11-29T19:30:36.289987+00:00",
+  "failure": "PermissionError WinError 5 during checkpoint atomic replace",
+  "cause_limit": "Transient Windows file access denial; live checkpoint monitoring is a possible cause, not conclusively established.",
+  "old_checkpoint_sha256": "29e7d7766297b3a12c0a74b6935ba23859215efe13930adbedbed75076497d62",
+  "unswapped_checkpoint_sha256": "b91e492fc71ba7b51a52668501735d0b1476bfea7d5a5c4b5638a8e53280cfc9",
+  "preserved_completed_arm_results": 50,
+  "recovered_completed_arm_results": 51,
+  "prefix_tokenizer_audit_passed": true,
+  "model_or_prompt_changes": false,
+  "recomputed_completed_arm_results": 0,
+  "mitigation": "Monitor append-only inference logs; avoid reading live checkpoint JSON.",
+  "original_failure_log_sha256": "1ee53a31bc86e15ad3e6970ca26436ed7b341e9befccf68ad620261946ff6b79"
+}

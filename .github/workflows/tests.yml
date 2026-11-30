@@ -23,3 +23,4 @@ jobs:
       - run: python scripts/build_improvement_data.py --check
       - run: python scripts/next_eval.py check --bundle data/next_eval_v1
       - run: python scripts/next_eval.py check --bundle data/next_eval_v2
+      - run: python scripts/pipeline_adjustments.py check-data --bundle data/pipeline_repair_v1
