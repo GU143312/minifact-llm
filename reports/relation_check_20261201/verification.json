@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-01T11:34:00.015059+00:00",
+  "cases": 120,
+  "arms": 360,
+  "generations": 600,
+  "counts": {
+    "D": {
+      "generation_calls": 120,
+      "prompt_tokens": 40526,
+      "generated_tokens_including_eos": 240,
+      "truncated_calls": 0,
+      "correct": 87,
+      "binary": 101,
+      "fn": 5,
+      "missed": 10,
+      "fp": 9
+    },
+    "C": {
+      "generation_calls": 240,
+      "prompt_tokens": 86212,
+      "generated_tokens_including_eos": 3984,
+      "truncated_calls": 0,
+      "correct": 87,
+      "binary": 101,
+      "fn": 5,
+      "missed": 10,
+      "fp": 9
+    },
+    "R": {
+      "generation_calls": 240,
+      "prompt_tokens": 102309,
+      "generated_tokens_including_eos": 3934,
+      "truncated_calls": 0,
+      "correct": 86,
+      "binary": 100,
+      "fn": 5,
+      "missed": 11,
+      "fp": 9
+    }
+  },
+  "corrected_ids": [],
+  "harmed_ids": [
+    "MFR-1004"
+  ],
+  "guard_binary_ids": [],
+  "baseline_reproduction_mismatch_ids": [],
+  "maximum_D_label_logprob_delta": 0.0,
+  "fallback_calls": 239,
+  "fallback_D_token_mismatches": [],
+  "independent_gate_passed": false,
+  "historical_sources_unchanged": 69,
+  "historical_published_artifacts_unchanged": 100,
+  "registration_sha256": "f5ce2a2843e77b570fa02cfccfccce00011903d8c248dcd44cf27082ca0a8fb1",
+  "run_sha256": "a042790e0bfb303dab6aa1f6a44bbf9ce7962ab3f8c9e0a94c45237ced5037f6",
+  "metrics_sha256": "e24853fb3a676b4ea78c197f685e3fea1262c35c76b45b511af451d82637b658"
+}
