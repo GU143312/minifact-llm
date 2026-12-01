@@ -1,0 +1,150 @@
+{
+  "completed_at_utc": "2026-12-01T10:25:16.165394+00:00",
+  "first_pass_sha256": "ece0e798db3d21e0148b98ecbc4950059af02bb9c7df71c9b8bead997f2ac2db",
+  "final_review_sha256": "08b4960fecfd823c3afa2a6045c2706db39224ad94462a872b3b5af8d40bcc20",
+  "cases_checked": 120,
+  "independent_reviewer": false,
+  "changes": [
+    {
+      "audit_id": "EA009",
+      "before": {
+        "audit_id": "EA009",
+        "input_sha256": "7b35cf81eb0ccdd48bd01ac0838ed33d9363d47b2d74481300c00aaf5b4d7150",
+        "relation": "ambiguous",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "qualifier_checks": {
+          "entity": "aligned",
+          "time": "uncertain",
+          "quantity_unit": "aligned",
+          "negation": "not_applicable",
+          "scope": "uncertain",
+          "attribution": "not_applicable"
+        },
+        "issue_tags": [
+          "conflicting_qa",
+          "rounding"
+        ],
+        "reason": "E1 给出 2015/2016 都为 78.7，E2 却称三年连续下降；舍入可能掩盖下降，也可能是表述矛盾。E3 支持所列因素，但不能消除连续性的不确定。"
+      },
+      "after": {
+        "audit_id": "EA009",
+        "input_sha256": "7b35cf81eb0ccdd48bd01ac0838ed33d9363d47b2d74481300c00aaf5b4d7150",
+        "relation": "ambiguous",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "qualifier_checks": {
+          "entity": "aligned",
+          "time": "uncertain",
+          "quantity_unit": "uncertain",
+          "negation": "not_applicable",
+          "scope": "uncertain",
+          "attribution": "not_applicable"
+        },
+        "issue_tags": [
+          "conflicting_qa",
+          "rounding"
+        ],
+        "reason": "E1 给出 2015/2016 都为 78.7，E2 却称三年连续下降；舍入可能掩盖下降，也可能是表述矛盾。E3 支持所列因素，但不能消除连续性的不确定。"
+      },
+      "reason": "在揭示结果前复查时间/事件同一性，以及维度编码是否与逐条理由一致。"
+    },
+    {
+      "audit_id": "EA023",
+      "before": {
+        "audit_id": "EA023",
+        "input_sha256": "aa15aec9d529d7928c89f6e3e9e1c92c82e415fa4430333669fb848d4caf820d",
+        "relation": "contradicts",
+        "evidence_ids": [
+          "E1"
+        ],
+        "qualifier_checks": {
+          "entity": "aligned",
+          "time": "uncertain",
+          "quantity_unit": "not_applicable",
+          "negation": "not_applicable",
+          "scope": "mismatch",
+          "attribution": "not_applicable"
+        },
+        "issue_tags": [
+          "purpose_contradiction"
+        ],
+        "reason": "针对同一蒙特利尔事件，军方说明是演习装备返运且与疫情无关，反驳为疫情维持秩序的目的。说明发布日期晚于主张日期，时间维度另标不确定。"
+      },
+      "after": {
+        "audit_id": "EA023",
+        "input_sha256": "aa15aec9d529d7928c89f6e3e9e1c92c82e415fa4430333669fb848d4caf820d",
+        "relation": "ambiguous",
+        "evidence_ids": [
+          "E1"
+        ],
+        "qualifier_checks": {
+          "entity": "aligned",
+          "time": "uncertain",
+          "quantity_unit": "not_applicable",
+          "negation": "not_applicable",
+          "scope": "uncertain",
+          "attribution": "not_applicable"
+        },
+        "issue_tags": [
+          "event_date_alignment"
+        ],
+        "reason": "军方三月 23 日解释装备返运且与疫情无关，但主张日期是三月 1 日；QA 未建立两者必为同一部署事件。不能只因较晚的返运有另一目的就断定较早主张的事件不存在。"
+      },
+      "reason": "在揭示结果前复查时间/事件同一性，以及维度编码是否与逐条理由一致。"
+    },
+    {
+      "audit_id": "EA070",
+      "before": {
+        "audit_id": "EA070",
+        "input_sha256": "6fca6c86dd7f4c4dfd442331937aeaed28055a802ed53bd91de248dd55ae9909",
+        "relation": "contradicts",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "qualifier_checks": {
+          "entity": "aligned",
+          "time": "aligned",
+          "quantity_unit": "aligned",
+          "negation": "not_applicable",
+          "scope": "aligned",
+          "attribution": "not_applicable"
+        },
+        "issue_tags": [
+          "count_contradiction"
+        ],
+        "reason": "同一人口事项给出的近期估计是 1.2 million，明显不同于 2 million；这是相对给定估计的反证，不声称已独立核对人口普查。"
+      },
+      "after": {
+        "audit_id": "EA070",
+        "input_sha256": "6fca6c86dd7f4c4dfd442331937aeaed28055a802ed53bd91de248dd55ae9909",
+        "relation": "contradicts",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ],
+        "qualifier_checks": {
+          "entity": "aligned",
+          "time": "aligned",
+          "quantity_unit": "mismatch",
+          "negation": "not_applicable",
+          "scope": "aligned",
+          "attribution": "not_applicable"
+        },
+        "issue_tags": [
+          "count_contradiction"
+        ],
+        "reason": "同一人口事项给出的近期估计是 1.2 million，明显不同于 2 million；这是相对给定估计的反证，不声称已独立核对人口普查。"
+      },
+      "reason": "在揭示结果前复查时间/事件同一性，以及维度编码是否与逐条理由一致。"
+    }
+  ],
+  "outcome_join_not_yet_performed": true
+}

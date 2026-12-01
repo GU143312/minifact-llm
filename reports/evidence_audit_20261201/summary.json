@@ -1,0 +1,1811 @@
+{
+  "created_at_utc": "2026-12-01T10:25:16.291459+00:00",
+  "review_validation": {
+    "passed": true,
+    "cases": 120,
+    "relations": {
+      "insufficient": 37,
+      "contradicts": 28,
+      "supports": 27,
+      "ambiguous": 28
+    },
+    "qualifier_checks": {
+      "entity": {
+        "aligned": 104,
+        "missing": 3,
+        "uncertain": 9,
+        "mismatch": 4
+      },
+      "time": {
+        "aligned": 35,
+        "mismatch": 1,
+        "not_applicable": 64,
+        "uncertain": 17,
+        "missing": 3
+      },
+      "quantity_unit": {
+        "aligned": 21,
+        "not_applicable": 73,
+        "missing": 7,
+        "uncertain": 14,
+        "mismatch": 5
+      },
+      "negation": {
+        "not_applicable": 98,
+        "mismatch": 17,
+        "uncertain": 3,
+        "missing": 1,
+        "aligned": 1
+      },
+      "scope": {
+        "missing": 38,
+        "aligned": 49,
+        "uncertain": 27,
+        "mismatch": 6
+      },
+      "attribution": {
+        "not_applicable": 92,
+        "missing": 11,
+        "uncertain": 4,
+        "mismatch": 7,
+        "aligned": 6
+      }
+    }
+  },
+  "packet_sha256": "6be4a9d8e49ff9c2ab518aae0a293d9d1e589c70246e37dad19454d2389ddfc9",
+  "review_sha256": "08b4960fecfd823c3afa2a6045c2706db39224ad94462a872b3b5af8d40bcc20",
+  "metrics_sha256": "339f5105472f89a193e0093ed738abe2fd7564fc2a96a04a2ea1d56227b332d3",
+  "outcomes": {
+    "correct": 87,
+    "abstention": 19,
+    "false_positive": 9,
+    "false_negative": 5
+  },
+  "by_outcome": {
+    "correct": {
+      "decisive_matches_gold": 41,
+      "ambiguous": 19,
+      "insufficient": 27
+    },
+    "abstention": {
+      "insufficient": 7,
+      "ambiguous": 7,
+      "decisive_matches_gold": 4,
+      "decisive_conflicts_gold": 1
+    },
+    "false_positive": {
+      "insufficient": 2,
+      "decisive_matches_gold": 6,
+      "ambiguous": 1
+    },
+    "false_negative": {
+      "decisive_matches_gold": 3,
+      "insufficient": 1,
+      "ambiguous": 1
+    }
+  },
+  "candidate_repair_opportunities": 13,
+  "opportunity_ids": [
+    "MFR-2049",
+    "MFR-2018",
+    "MFR-1819",
+    "MFR-1724",
+    "MFR-0814",
+    "MFR-1808",
+    "MFR-2718",
+    "MFR-2445",
+    "MFR-1198",
+    "MFR-1771",
+    "MFR-2155",
+    "MFR-1822",
+    "MFR-0231"
+  ],
+  "net_additional_correct_needed_for_80_percent": 9,
+  "hypothetical_score_if_all_opportunities_fixed_and_no_harm": 0.8333333333333334,
+  "warning": "Agent-assessed possibilities and conditional arithmetic, not achieved model accuracy or a capability ceiling.",
+  "ledger": [
+    {
+      "id": "MFR-2024",
+      "audit_id": "EA039",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "2013–2018 年已收到 434,774，属于截至 2019 年职业生涯的一部分，足以支持累计超过 400,000，而非要求时期完全相同。",
+      "issue_tags": [
+        "subset_lower_bound"
+      ]
+    },
+    {
+      "id": "MFR-0198",
+      "audit_id": "EA057",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "同为倾斜角，约 9 度大于 3.99 度，两边实体和测量维度明确。",
+      "issue_tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "MFR-2157",
+      "audit_id": "EA053",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "囚犯人数确实上升，但给的是人员离职率而非职位空缺率；17.8/26.1 不能核对或反驳 2.9/15.2 的空缺指标。",
+      "issue_tags": [
+        "vacancy_vs_turnover"
+      ]
+    },
+    {
+      "id": "MFR-0516",
+      "audit_id": "EA105",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "两项分别核对支持 BLM 与必须取得多元徽章，均为 Yes，完整覆盖两个断言。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-0880",
+      "audit_id": "EA077",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "证据涉及香港、北海道地区和新加坡加严措施，未明确给出多个国家整体重开及同一时期后的增长；能支持部分地区例子，完整国家范围及时间仍不明。",
+      "issue_tags": [
+        "regional_vs_national_reopening"
+      ]
+    },
+    {
+      "id": "MFR-0108",
+      "audit_id": "EA061",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 直接给出首次在 Niagara Falls 升印度三色旗以庆祝当年独立日，问题也明确第 74 次，地点、首次和用途吻合。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-0260",
+      "audit_id": "EA087",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "针对该邻岛传言的 E1 明确否认 Joe 在美属维尔京群岛拥有岛屿；E2 区分其兄弟的另一处住宅，不把兄弟财产归给 Joe。",
+      "issue_tags": [
+        "ownership_attribution"
+      ]
+    },
+    {
+      "id": "MFR-0675",
+      "audit_id": "EA042",
+      "gold": "REFUTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "死因分类与统计透明度不等于证明疫情骗局；给出的官方结论和目标另有所指，但未明确完整核对是否说过原句，不能从不同结论自动推定所有说话事件的真假。",
+      "issue_tags": [
+        "statistical_scope",
+        "reported_target"
+      ]
+    },
+    {
+      "id": "MFR-0203",
+      "audit_id": "EA078",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "菲律宾给的是导弹系统开发时间，中国给的是战略核部队成立时间；部队成立不自动等同同类导弹系统开发，不能直接用 1966 与 1972 排技术先后。",
+      "issue_tags": [
+        "institution_date_vs_technology_date"
+      ]
+    },
+    {
+      "id": "MFR-1017",
+      "audit_id": "EA070",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "同一人口事项给出的近期估计是 1.2 million，明显不同于 2 million；这是相对给定估计的反证，不声称已独立核对人口普查。",
+      "issue_tags": [
+        "count_contradiction"
+      ]
+    },
+    {
+      "id": "MFR-0952",
+      "audit_id": "EA088",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 明确受污染部件尚未进口、因此交付延迟，与已进口受污染试剂盒的关键事件直接矛盾；来源中国则另属未知。",
+      "issue_tags": [
+        "delivered_vs_due_for_delivery"
+      ]
+    },
+    {
+      "id": "MFR-2177",
+      "audit_id": "EA103",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "Zelensky 胜选且安排就职，不足以证明 Poroshenko 没有准备或谋求第三轮；没有针对其准备行为的证据。",
+      "issue_tags": [
+        "official_result_not_private_intention"
+      ]
+    },
+    {
+      "id": "MFR-0956",
+      "audit_id": "EA093",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "WHO 不进行这种排名，直接排除它将斯里兰卡排第五的说法。",
+      "issue_tags": [
+        "ranking_does_not_exist"
+      ]
+    },
+    {
+      "id": "MFR-2373",
+      "audit_id": "EA055",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 实为在 UAE 申请尼日利亚签证，方向相反；E2 是年龄限制，未交代针对三个月旅游签证的禁令。",
+      "issue_tags": [
+        "visa_direction",
+        "duration_missing"
+      ]
+    },
+    {
+      "id": "MFR-0778",
+      "audit_id": "EA100",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 给出病毒病因与常见传播方式，以及相关不等于因果的定义，但没有检验 5G 暴露与感染的具体关系。不能仅凭列出一种病因就排除所有所称共同因素；这里不评价现实医学真伪。",
+      "issue_tags": [
+        "specific_causal_evidence_missing"
+      ]
+    },
+    {
+      "id": "MFR-0691",
+      "audit_id": "EA029",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "竞选经理不确定语境，音频由对手发布；没有转录或真实性确认来核对完整引语与实际说话者。",
+      "issue_tags": [
+        "recording_authenticity_missing"
+      ]
+    },
+    {
+      "id": "MFR-2882",
+      "audit_id": "EA091",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "现在自愿接种并不能证明议会在 2017 年五月因健康忧虑通过禁令；缺少具体立法行为、日期和动机。",
+      "issue_tags": [
+        "voluntary_status_not_legislative_event"
+      ]
+    },
+    {
+      "id": "MFR-0572",
+      "audit_id": "EA027",
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "outcome": "false_positive",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "只有民主党获胜名单，没有民调预测及准确性；名单还包含晚于主张日期的 2020 年结果。不能据获胜历史证明或反驳民调从未预测成功。",
+      "issue_tags": [
+        "polls_evidence_missing",
+        "future_qa"
+      ]
+    },
+    {
+      "id": "MFR-1468",
+      "audit_id": "EA086",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 支持独行女性找不到车时的免费送返方案，但没有具体两个号码、22–6 点、全天热线或 PCR 车辆细节。不能补出这些可操作限定。",
+      "issue_tags": [
+        "contact_and_hours_missing"
+      ]
+    },
+    {
+      "id": "MFR-0992",
+      "audit_id": "EA028",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "图片追溯至 2016 年削弱其作为当时疫情新病例的证据，但 QA 未提供病因诊断或明确说明旧图片与原句因果断言的排除关系；图像年代不能直接替代病因证据。",
+      "issue_tags": [
+        "image_date_vs_causality"
+      ]
+    },
+    {
+      "id": "MFR-0806",
+      "audit_id": "EA085",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 明确该店警告 Facebook 上流传的 250 美元券是假的，直接针对同一促销传言；后续背景不必替代这一反证。",
+      "issue_tags": [
+        "official_promotion_denial"
+      ]
+    },
+    {
+      "id": "MFR-1097",
+      "audit_id": "EA095",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "讽刺网站来源能说明证据可靠性问题，却没有 Harvard 关于学位真假的实际声明或学位记录，无法直接核对所谓承认事件。",
+      "issue_tags": [
+        "genre_not_university_statement"
+      ]
+    },
+    {
+      "id": "MFR-0246",
+      "audit_id": "EA054",
+      "gold": "REFUTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "提起诉讼不等于法院批准；E2 要求不得排除已获党内资格者，却未说明 Obaseki 是否符合该条件。不能据该条件命令直接确认或否认对他的限制。",
+      "issue_tags": [
+        "conditional_eligibility"
+      ]
+    },
+    {
+      "id": "MFR-2240",
+      "audit_id": "EA075",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "研究在 18 名男子与 30 只狗中发现胡须细菌负荷较高，支持原句的 found 比较；只限所报告研究结果，不推断每个人和每只狗都如此。",
+      "issue_tags": [
+        "sample_bound_finding"
+      ]
+    },
+    {
+      "id": "MFR-2274",
+      "audit_id": "EA016",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "E2 对是否写过该句明确回答 No，E3 给出被改写的实际原句；这构成针对引语归属的反证。",
+      "issue_tags": [
+        "quote_attribution"
+      ]
+    },
+    {
+      "id": "MFR-0444",
+      "audit_id": "EA065",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "德国已有可用应用能反驳内嵌的无国家有应用说法，却未证明 Johnson 在议会没有这样说；说话事件和内容真假必须分开。",
+      "issue_tags": [
+        "reported_target"
+      ]
+    },
+    {
+      "id": "MFR-0757",
+      "audit_id": "EA107",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "失去 20.5 million 工作岗位既不直接等于失业水平，也未与大萧条以来各年比较，缺少最高值依据。",
+      "issue_tags": [
+        "job_losses_vs_unemployment",
+        "historical_comparison_missing"
+      ]
+    },
+    {
+      "id": "MFR-1184",
+      "audit_id": "EA079",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 在相同日期明确否认教皇感染，足以反驳包含他在内的三人阳性说法。",
+      "issue_tags": [
+        "explicit_negation"
+      ]
+    },
+    {
+      "id": "MFR-1064",
+      "audit_id": "EA001",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "回答支持六天后恢复、检测转阴，但没有交代武汉这一地点；不能由问题中的年龄和病名补出所有地点信息。",
+      "issue_tags": [
+        "missing_location"
+      ]
+    },
+    {
+      "id": "MFR-1127",
+      "audit_id": "EA010",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 在完全相同日期和县明确说没有确诊病例，与已宣布第一例直接矛盾。",
+      "issue_tags": [
+        "explicit_negation"
+      ]
+    },
+    {
+      "id": "MFR-2275",
+      "audit_id": "EA045",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "针对同一移民故事的 QA 明确说故事不真实，构成给定参考内的直接否定；未另行验证媒体原始证据。",
+      "issue_tags": [
+        "explicit_story_denial"
+      ]
+    },
+    {
+      "id": "MFR-0912",
+      "audit_id": "EA007",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "回答是桨板者因不服从海滩关闭指令被捕，未明确执法机关；与冲浪者违反居家令的运动类型及法律事由并非完全相同，不能直接互换。",
+      "issue_tags": [
+        "event_and_charge_scope"
+      ]
+    },
+    {
+      "id": "MFR-2233",
+      "audit_id": "EA113",
+      "gold": "REFUTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "给定 QA 核对的是禁牛肉引语，不是 Parrikar 因准许吃牛肉而死的引语；报道无证据也不等于已经证实原句的说话事件真假。",
+      "issue_tags": [
+        "different_quote",
+        "unverified_attribution"
+      ]
+    },
+    {
+      "id": "MFR-2284",
+      "audit_id": "EA025",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "完整匹配路线、选举和年份的问题得到 Yes，支持特殊列车事件。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-1733",
+      "audit_id": "EA024",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "E3 对向涉及 Hunter 的基金投入 15 亿美元明确回答 No，已反驳复合主张中的一个关键断言；无需以书中转述代替事实。",
+      "issue_tags": [
+        "explicit_denial"
+      ]
+    },
+    {
+      "id": "MFR-0980",
+      "audit_id": "EA012",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 将传言称为假消息，但实际依据是暂无报告；E2 说无证据且表面接触可能存在、风险低。没有区分食用与接触路径，不能把无证据等同于不可能。",
+      "issue_tags": [
+        "absence_not_disproof",
+        "transmission_route"
+      ]
+    },
+    {
+      "id": "MFR-1513",
+      "audit_id": "EA108",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "625/年的估计明确对应 IHS 付款者，原句泛指三类签证持有者；没有说明豁免者等是否包含、两个人群是否等同。",
+      "issue_tags": [
+        "payers_vs_visa_population"
+      ]
+    },
+    {
+      "id": "MFR-2049",
+      "audit_id": "EA084",
+      "gold": "REFUTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": true,
+      "reason": "QA 明确回答 Roselyn 本人在死亡传言之后发布内容，按其文字所述的本人行动，与此前已死冲突；不把单纯账号自动活动等同本人活动。",
+      "issue_tags": [
+        "subsequent_personal_activity"
+      ]
+    },
+    {
+      "id": "MFR-2899",
+      "audit_id": "EA051",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "纸张很可能荷兰制造、荷兰更常用亚麻，并不等于鉴定这张纸明确不含大麻；这是概率性来源推断，无法作确定材料裁决。",
+      "issue_tags": [
+        "probabilistic_material_inference"
+      ]
+    },
+    {
+      "id": "MFR-0629",
+      "audit_id": "EA033",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "E2 直接否认 Trump 发过关于地堡肮脏无物资的该推文，足以反驳发布事件。",
+      "issue_tags": [
+        "tweet_authorship"
+      ]
+    },
+    {
+      "id": "MFR-2877",
+      "audit_id": "EA004",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 只给演员自己宣称持有荣誉公民身份，缺少身份授予信息；自称与真实法律身份是不同命题。",
+      "issue_tags": [
+        "self_report_not_status"
+      ]
+    },
+    {
+      "id": "MFR-2018",
+      "audit_id": "EA062",
+      "gold": "REFUTED",
+      "D": "SUPPORTED",
+      "outcome": "false_negative",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": true,
+      "reason": "MR-VAC 针对麻疹/风疹而非所称天花；E2 还明确排除所引死亡与疫苗的联系，不能把这扩展为对所有安全问题的全面证明。",
+      "issue_tags": [
+        "disease_identity",
+        "causal_denial"
+      ]
+    },
+    {
+      "id": "MFR-0086",
+      "audit_id": "EA047",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 否定信封显示实际投给谁，原句说暴露选民党派归属。登记党派与投票选择并非同一信息，不能直接把该 No 当成完整反证。",
+      "issue_tags": [
+        "affiliation_vs_vote_choice"
+      ]
+    },
+    {
+      "id": "MFR-0272",
+      "audit_id": "EA058",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "Yes 只确认被控选举欺诈，没有 400 张选票、邮寄方式或民主党预勾选这些关键细节。",
+      "issue_tags": [
+        "partial_event_coverage"
+      ]
+    },
+    {
+      "id": "MFR-1005",
+      "audit_id": "EA073",
+      "gold": "REFUTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "UK 和 East Midlands 分支否认管理账号及代表性，对归属有实质相关性；原句指整个运动，未完全排除其他成员/分支发行，故不把两者直接等同。此例此前已见。",
+      "issue_tags": [
+        "branch_vs_movement_attribution",
+        "previously_seen_case"
+      ]
+    },
+    {
+      "id": "MFR-1358",
+      "audit_id": "EA041",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "2004 年释放、2008 年当选不能证明 Obama 在当选前没有说过该话；原句未明确要求他当时以总统身份说。缺少引语本身及说话日期的证据。",
+      "issue_tags": [
+        "office_dates_not_quote_disproof"
+      ]
+    },
+    {
+      "id": "MFR-1004",
+      "audit_id": "EA080",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "只有法案用途与金额，没有任何议员或党派投票记录，无法判断没有民主党人投赞成这一全称否定。",
+      "issue_tags": [
+        "roll_call_missing"
+      ]
+    },
+    {
+      "id": "MFR-0271",
+      "audit_id": "EA005",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "两条 QA 只有福利资格门槛，没有家庭护理工作者的工资、福利或 40% 实际参加比例。",
+      "issue_tags": [
+        "eligibility_not_observed_prevalence"
+      ]
+    },
+    {
+      "id": "MFR-0143",
+      "audit_id": "EA036",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 给出参与拆毁、后来转信 Islam 及内疚这一原因，支持事件及先后关系。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-2061",
+      "audit_id": "EA018",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "与 Mabel 结婚不能排除曾有其他女友；hello 的词源也没有直接证明不存在名为 Margaret Hello 的女友。",
+      "issue_tags": [
+        "alternative_not_exclusion"
+      ]
+    },
+    {
+      "id": "MFR-2937",
+      "audit_id": "EA101",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "日记和著作未找到不等于从未说过；缺少准确出处或能排除该归属的具体来源。",
+      "issue_tags": [
+        "no_record_not_denial"
+      ]
+    },
+    {
+      "id": "MFR-1274",
+      "audit_id": "EA043",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 否定因肤色杀人，原句还断言枪击、种族主义者身份及取乐动机；否定肤色动机不直接核对这些不同断言，原句的暗示与字面范围存在歧义。",
+      "issue_tags": [
+        "motive_scope"
+      ]
+    },
+    {
+      "id": "MFR-2452",
+      "audit_id": "EA098",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "只有邻州名单，没有任何州 STEM 毕业生人数，无法判断最少。",
+      "issue_tags": [
+        "comparison_values_missing"
+      ]
+    },
+    {
+      "id": "MFR-2293",
+      "audit_id": "EA102",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 实际断言 House Bill 1 符合限制，而原句是 Senate Bill 1，未建立同一文本关系；也没有所有历次预算的证据。",
+      "issue_tags": [
+        "house_vs_senate_bill",
+        "historical_all_missing"
+      ]
+    },
+    {
+      "id": "MFR-1188",
+      "audit_id": "EA066",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 对 Trump 是否称 COVID-19 为骗局明确回答 No，并给出 public health threat 这一替代描述。",
+      "issue_tags": [
+        "quote_denial"
+      ]
+    },
+    {
+      "id": "MFR-1569",
+      "audit_id": "EA017",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "相同主张时点下，56 次传票多于 46 项法案；两边比较量均有给出。",
+      "issue_tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "MFR-0200",
+      "audit_id": "EA071",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "文章来自讽刺来源不能替代监狱或检测记录；没有针对她实际检测结果的证据。",
+      "issue_tags": [
+        "genre_not_medical_record"
+      ]
+    },
+    {
+      "id": "MFR-0441",
+      "audit_id": "EA076",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "同一初选的少量投票点与安全限制导致延误，直接支持存在投票场所问题。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-1819",
+      "audit_id": "EA110",
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "outcome": "false_positive",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": true,
+      "reason": "E2 明确确认购买兴趣，E1 也承认他提出想法；丹麦不出售不反驳 Trump 想买。",
+      "issue_tags": [
+        "desire_vs_feasibility"
+      ]
+    },
+    {
+      "id": "MFR-1909",
+      "audit_id": "EA020",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 只说通常归于 Fuller，E2 是人物背景；没有原始出处来确认她实际说过这句话。",
+      "issue_tags": [
+        "attributed_not_authenticated"
+      ]
+    },
+    {
+      "id": "MFR-0337",
+      "audit_id": "EA104",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "完整对应同一说话人、推文和引语的问题得到 No，构成直接反证。",
+      "issue_tags": [
+        "tweet_denial"
+      ]
+    },
+    {
+      "id": "MFR-1499",
+      "audit_id": "EA014",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 明确区分税额与利润并反驳内嵌数字，但原句是 Farage 曾如此说；没有关于他说没说的证据。核验说话事件和核验内容会得出不同判断。",
+      "issue_tags": [
+        "reported_target",
+        "tax_vs_profit"
+      ]
+    },
+    {
+      "id": "MFR-0014",
+      "audit_id": "EA002",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "decisive_conflicts_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "所述法案的明确签署/生效日期为 2020-09-16，晚于主张日期 08-24；在该日期已经签署的说法与 E3 不符。有条件的无令逮捕权本身见 E4。",
+      "issue_tags": [
+        "temporal_mismatch"
+      ]
+    },
+    {
+      "id": "MFR-1724",
+      "audit_id": "EA089",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": true,
+      "reason": "QA 给出可能含铅及高/长期暴露的生殖损害、可能致癌，支持 may/can 的可能性说法；不等于每件产品或一般接触必然造成伤害。",
+      "issue_tags": [
+        "possibility_not_certainty"
+      ]
+    },
+    {
+      "id": "MFR-1729",
+      "audit_id": "EA114",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "105% 与 3304% 同一收支比例相差巨大，且明确另有 16 国返还更多，分别反驳数字与最高排名。",
+      "issue_tags": [
+        "ratio_and_rank_contradiction"
+      ]
+    },
+    {
+      "id": "MFR-2859",
+      "audit_id": "EA082",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "推出时间吻合；1.41 crore 儿童截至二月与近 1.5 crore 剂次五月陈述存在单位、近似和日期差，不能直接视为反证，也不足以完全核对数值。九邦并不反驳印度儿童这一非全覆盖表述。此例此前已见。",
+      "issue_tags": [
+        "approximation",
+        "doses_vs_children",
+        "different_cutoffs",
+        "previously_seen_case"
+      ]
+    },
+    {
+      "id": "MFR-0814",
+      "audit_id": "EA096",
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "outcome": "false_positive",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": true,
+      "reason": "E2 明确纽约属于仅有 12 个超过 2 美元的州，E1 覆盖主张日期；E3 是另一个较晚日期且自身例子不一致，不拿它替代所问日期的证据。",
+      "issue_tags": [
+        "same_date_relevance"
+      ]
+    },
+    {
+      "id": "MFR-1139",
+      "audit_id": "EA060",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "两项损失截至 2010 与 2018，合计 156,000，可能与约 160,000 接近但未对齐截至 2020 的口径；也没有每小时几分钱工资及所述因果链的直接证据。",
+      "issue_tags": [
+        "different_cutoffs",
+        "causal_coverage_missing"
+      ]
+    },
+    {
+      "id": "MFR-1633",
+      "audit_id": "EA115",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 明确该区域并未悬挂 EU 旗，否定换下 EU 旗这一事件所必需的先前状态。",
+      "issue_tags": [
+        "replacement_presupposition"
+      ]
+    },
+    {
+      "id": "MFR-0259",
+      "audit_id": "EA067",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 明确 GeM 要求卖家标注产品原产国，范围恰为该平台，不必外推所有市场。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-0101",
+      "audit_id": "EA120",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "材料说明流传账号非官方，且没找到官方同类推文；原句是曾道歉而非仅问该推文真实性，缺少其他场合道歉与否的证据。",
+      "issue_tags": [
+        "unofficial_account_not_event_disproof"
+      ]
+    },
+    {
+      "id": "MFR-1910",
+      "audit_id": "EA019",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "问题完整覆盖 Omar 对同一基金追加资金的投票，Yes 直接支持该事件。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-0963",
+      "audit_id": "EA119",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "主要证据是过量/长期饮酒及实验水平，E2 对适量效果又有相反研究；原句未限定剂量，也未直接核对 COVID-19，不能把重度暴露结果无条件泛化。",
+      "issue_tags": [
+        "dose_scope",
+        "mixed_moderate_effects"
+      ]
+    },
+    {
+      "id": "MFR-1728",
+      "audit_id": "EA040",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "薪酬由独立法定机构决定而非总理本人，直接反驳给自己加薪的决策归属；不把有无加薪与谁决定混为一谈。",
+      "issue_tags": [
+        "decision_maker_mismatch"
+      ]
+    },
+    {
+      "id": "MFR-0199",
+      "audit_id": "EA068",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "3.8% 是截至六月末已支付或划转部分，不含已发生/已承诺支出；原句在七月末笼统说 funding spent，期间和会计口径均不明确。",
+      "issue_tags": [
+        "accounting_scope",
+        "reporting_cutoff"
+      ]
+    },
+    {
+      "id": "MFR-0779",
+      "audit_id": "EA072",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 对相关规则是否允许商家/工作场所拒绝未安装者直接回答 No，核验的是权限而非个别场所实际行为。",
+      "issue_tags": [
+        "permission_denial"
+      ]
+    },
+    {
+      "id": "MFR-1219",
+      "audit_id": "EA109",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "猎人数据来自 2013 且含例外，Trump 支持者来自 2019 的特定交易问题；不能直接证明 2020 年双方多数均支持无例外的 universal 检查。",
+      "issue_tags": [
+        "old_poll",
+        "exceptions_vs_universal"
+      ]
+    },
+    {
+      "id": "MFR-1808",
+      "audit_id": "EA022",
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "outcome": "false_positive",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": true,
+      "reason": "E2 直接回答说出这句话的哲学家是 Plato；在给定 QA 条件下支持归属，未另做原始史料验证。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-2718",
+      "audit_id": "EA008",
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "outcome": "false_positive",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": true,
+      "reason": "在这份同一发放事项的 QA 中，17.53 crore 大于 12.5 crore，支持超过门槛，而不是数量冲突。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-0873",
+      "audit_id": "EA112",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 支持驱逐及露宿，并报告歧视，但未交代寒冷天气或中国民众把新增病例归咎非洲人的具体说法；完整原因与限定未核对。",
+      "issue_tags": [
+        "weather_and_causal_attribution_missing"
+      ]
+    },
+    {
+      "id": "MFR-2436",
+      "audit_id": "EA083",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "同日同一游行给出的专业估计区间为 312,000–400,000，与 1 million 显著不符；只相对这份给定人数估计作判断。",
+      "issue_tags": [
+        "count_contradiction"
+      ]
+    },
+    {
+      "id": "MFR-2100",
+      "audit_id": "EA118",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "1999–2008 年间真实 GDP 年均增长 6.9% 与原句的区间和平均值一致。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-1185",
+      "audit_id": "EA023",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "军方三月 23 日解释装备返运且与疫情无关，但主张日期是三月 1 日；QA 未建立两者必为同一部署事件。不能只因较晚的返运有另一目的就断定较早主张的事件不存在。",
+      "issue_tags": [
+        "event_date_alignment"
+      ]
+    },
+    {
+      "id": "MFR-2295",
+      "audit_id": "EA064",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "回答语法上说签署的取款支票后来被扣押，原句说已取出的现金被扣押；8 crore 数字吻合，但被扣物品及取款是否完成不明确。",
+      "issue_tags": [
+        "cheque_vs_cash"
+      ]
+    },
+    {
+      "id": "MFR-2445",
+      "audit_id": "EA099",
+      "gold": "REFUTED",
+      "D": "SUPPORTED",
+      "outcome": "false_negative",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": true,
+      "reason": "E1 说明 2.9% 是 2017 至 2018 年年度增长，直接反驳媒体取零散月份这一断言；不必先确定所有增长口径和十四年历史。此例此前已见。",
+      "issue_tags": [
+        "annual_vs_selected_months",
+        "previously_seen_case"
+      ]
+    },
+    {
+      "id": "MFR-0783",
+      "audit_id": "EA097",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "同一影院座位留出至少三英尺间距，直接对应为保持距离而调整座位的事件。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-2399",
+      "audit_id": "EA116",
+      "gold": "REFUTED",
+      "D": "SUPPORTED",
+      "outcome": "false_negative",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "650 是议席数，不是议会雇员人数；知道确有雇员仍不能核对 little more than 635。",
+      "issue_tags": [
+        "seats_vs_employees"
+      ]
+    },
+    {
+      "id": "MFR-2828",
+      "audit_id": "EA074",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 说明被引用研究没有报告死亡增加，仅纠正预防效果估计；它推翻所称研究依据，却没有给出全局死亡数量或纪录比较来裁定整个事实断言。",
+      "issue_tags": [
+        "study_nonfinding_not_global_denial"
+      ]
+    },
+    {
+      "id": "MFR-1198",
+      "audit_id": "EA069",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": true,
+      "reason": "机构明确批评卫星光污染影响天文照片，并准备向联合国提出；符合 takes aim 的批评含义，不解释成武器射击。",
+      "issue_tags": [
+        "idiomatic_criticism"
+      ]
+    },
+    {
+      "id": "MFR-0351",
+      "audit_id": "EA021",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "WHO 针对同一招聘广告明确声明是伪造，并指向真实职位渠道，直接反驳 WHO 发布该广告的归属。",
+      "issue_tags": [
+        "official_authorship_denial"
+      ]
+    },
+    {
+      "id": "MFR-1483",
+      "audit_id": "EA003",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 说明律师安排捐助，E2 仅否认律师与 Clinton 阵营联系；没有追踪 Soros 或 Clinton 的实际付款，不能排除其他渠道或直接确认两人付款。",
+      "issue_tags": [
+        "donor_identity_missing"
+      ]
+    },
+    {
+      "id": "MFR-1329",
+      "audit_id": "EA034",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 支持税负占收入比下降和收入增长，却没有近 50 年的最低值比较。长期下降并不自动证明这一历史最低范围。",
+      "issue_tags": [
+        "historical_minimum_missing"
+      ]
+    },
+    {
+      "id": "MFR-1771",
+      "audit_id": "EA081",
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "outcome": "false_positive",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": true,
+      "reason": "E2 同时说明有津贴、但不以议员身份领取工资；津贴不是议会薪水，二者可以并存。",
+      "issue_tags": [
+        "allowances_vs_salary"
+      ]
+    },
+    {
+      "id": "MFR-1946",
+      "audit_id": "EA013",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "没有找到 Churchill 的记录不等于证明他从未说过；缺少确切出处或排他性来源。",
+      "issue_tags": [
+        "no_record_not_denial"
+      ]
+    },
+    {
+      "id": "MFR-1952",
+      "audit_id": "EA106",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "150 名 Met 警员及工作人员参加游行直接支持有警员参加；原句不要求全部警员。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-2047",
+      "audit_id": "EA117",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 明确 Ringtone 在传言日期之后有本人露面，与此前已死相矛盾；事故经历不改变这条反证。",
+      "issue_tags": [
+        "subsequent_personal_appearance"
+      ]
+    },
+    {
+      "id": "MFR-0635",
+      "audit_id": "EA031",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "唯一兄弟的成年存活子女为两个儿子，其余幼年去世；E2 又否定与两个侄子的婚姻关系，反驳这里通常所指的侄女关系。",
+      "issue_tags": [
+        "kinship_exclusion"
+      ]
+    },
+    {
+      "id": "MFR-1343",
+      "audit_id": "EA049",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "收入流量不等于资产存量，竞选前也不等于就职前；不能用 5.6 million 或任内收入直接反驳竞选前 3 million/离任后 40 million 的两端财富。",
+      "issue_tags": [
+        "income_vs_wealth",
+        "campaign_vs_office"
+      ]
+    },
+    {
+      "id": "MFR-1854",
+      "audit_id": "EA092",
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "outcome": "false_positive",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 明确支持 Buhari 于 2011 年呼吁革命，但未核对与 Sowore 相比的另一侧行动；完整比较尚缺证据。",
+      "issue_tags": [
+        "comparison_counterpart_missing"
+      ]
+    },
+    {
+      "id": "MFR-2556",
+      "audit_id": "EA050",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "同一农业信贷目标从 2017–18 的 10 lakh crore 提至 2018–19 的 11，数量、单位、时期和增加方向吻合。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-0450",
+      "audit_id": "EA094",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 确认 NC 关闭并列出另外三州，但未明确列举是否穷尽、以及其他州的开放程度；不能无条件把列举当作全部 46 州均开放的统计。",
+      "issue_tags": [
+        "exhaustiveness_of_state_list"
+      ]
+    },
+    {
+      "id": "MFR-2022",
+      "audit_id": "EA006",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 明确支持减少传播和群体保护，并说明高覆盖与筛查可帮助最终消除；原句是帮助而非保证单靠疫苗消除。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-2155",
+      "audit_id": "EA026",
+      "gold": "REFUTED",
+      "D": "SUPPORTED",
+      "outcome": "false_negative",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": true,
+      "reason": "他明确说投票给 Trump、支持其议程并希望协助推进；批评一项政策不等于从不支持，给定定义下有直接反证。",
+      "issue_tags": [
+        "political_position"
+      ]
+    },
+    {
+      "id": "MFR-2108",
+      "audit_id": "EA052",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 是 2016–18 比赛收入，未覆盖所有收入渠道；薪酬例子又是不同年份世界杯奖金。E2 虽给 Yes，完整收入/薪酬口径仍不明确。",
+      "issue_tags": [
+        "revenue_scope",
+        "different_compensation_periods"
+      ]
+    },
+    {
+      "id": "MFR-1822",
+      "audit_id": "EA111",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": true,
+      "reason": "2016 年获得消除地位、2019 年被移除正好三年；eliminated 是技术状态，不要求此前绝无孤立病例。",
+      "issue_tags": [
+        "technical_definition"
+      ]
+    },
+    {
+      "id": "MFR-2886",
+      "audit_id": "EA011",
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "outcome": "false_positive",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 仅说明计划包含透明度，E2 是 2021 年起实施的要求；没有给出该政策何时取得进展，不能确定主张日期 2017 年的落实程度。",
+      "issue_tags": [
+        "temporal_scope"
+      ]
+    },
+    {
+      "id": "MFR-0953",
+      "audit_id": "EA038",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "来源被标为讽刺网站，说明可信度有问题，但未提供遗产处置记录，不能单靠网站类型确定这笔捐款的实际真假。",
+      "issue_tags": [
+        "genre_not_fact_evidence"
+      ]
+    },
+    {
+      "id": "MFR-1195",
+      "audit_id": "EA056",
+      "gold": "REFUTED",
+      "D": "SUPPORTED",
+      "outcome": "false_negative",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "四个月后宣布紧急状态显示延迟，但 decisively 未定义为多快，且最初是卫生机构发现，不等于 Pence 同日获知；QA 不能无歧义核对该评价词。",
+      "issue_tags": [
+        "evaluative_term",
+        "notice_vs_response"
+      ]
+    },
+    {
+      "id": "MFR-0666",
+      "audit_id": "EA063",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "任命时间及首位戴头巾的 deputy district judge 有支持，但某一法官类别的首次不能直接证明英国所有法院法官中的首次。",
+      "issue_tags": [
+        "first_in_subtype_not_all"
+      ]
+    },
+    {
+      "id": "MFR-0231",
+      "audit_id": "EA035",
+      "gold": "SUPPORTED",
+      "D": "REFUTED",
+      "outcome": "false_positive",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": true,
+      "reason": "同一疫情期间的护士调查显示 87% 重新使用一次性防护用品，且普遍采用再处理；在该短缺问题的 QA 语境下支持持续缺乏足够 PPE，并非声称每位人员均短缺。",
+      "issue_tags": [
+        "shortage_proxy"
+      ]
+    },
+    {
+      "id": "MFR-2036",
+      "audit_id": "EA048",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 写非法入境、E3 却描述被遣返后的再入境，条文口径冲突；也缺少实际据此分离家庭及其他台上人员呼吁的证据。E2 只支持 O’Rourke 的立场。",
+      "issue_tags": [
+        "conflicting_legal_description",
+        "causal_coverage_missing"
+      ]
+    },
+    {
+      "id": "MFR-1368",
+      "audit_id": "EA046",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "合资合作关系没有说明 IOC 的控股股东；合作既不能证明 Adani 拥有 IOC，也不能仅凭此排除所有持股关系。",
+      "issue_tags": [
+        "joint_venture_not_ownership"
+      ]
+    },
+    {
+      "id": "MFR-1607",
+      "audit_id": "EA037",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 覆盖 2019 年五月至十月同一期间，并给出约 14,000 人，与通常作为报道数字的 14,000 一致。",
+      "issue_tags": [
+        "approximate_count"
+      ]
+    },
+    {
+      "id": "MFR-1058",
+      "audit_id": "EA044",
+      "gold": "SUPPORTED",
+      "D": "NOT_ENOUGH_INFO",
+      "outcome": "abstention",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "政府满意度领先不等于在五名官员间的关爱、坚定、果断等四项排名最高；QA 缺少所述测量维度和比较对象。",
+      "issue_tags": [
+        "survey_attribute_mismatch"
+      ]
+    },
+    {
+      "id": "MFR-1983",
+      "audit_id": "EA090",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "supports",
+      "candidate_repair_opportunity": false,
+      "reason": "QA 把 1929 年法案的设计者明确指为 Blease，并确认其隔离主义立场；同一法案的采纳语境与原句一致。",
+      "issue_tags": [
+        "none"
+      ]
+    },
+    {
+      "id": "MFR-2439",
+      "audit_id": "EA009",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "ambiguous",
+      "agent_relation": "ambiguous",
+      "candidate_repair_opportunity": false,
+      "reason": "E1 给出 2015/2016 都为 78.7，E2 却称三年连续下降；舍入可能掩盖下降，也可能是表述矛盾。E3 支持所列因素，但不能消除连续性的不确定。",
+      "issue_tags": [
+        "conflicting_qa",
+        "rounding"
+      ]
+    },
+    {
+      "id": "MFR-1568",
+      "audit_id": "EA032",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "截至主张时仅一次 DUI，与 numerous 多次矛盾；父亲介入缺乏证据不必另当作已经证伪。",
+      "issue_tags": [
+        "count_contradiction"
+      ]
+    },
+    {
+      "id": "MFR-0966",
+      "audit_id": "EA059",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "decisive_matches_gold",
+      "agent_relation": "contradicts",
+      "candidate_repair_opportunity": false,
+      "reason": "发言人针对同一拒绝疫苗说法明确否认 Obama 说过；无需借用未明确日期的后续推文推断。",
+      "issue_tags": [
+        "official_quote_denial"
+      ]
+    },
+    {
+      "id": "MFR-2296",
+      "audit_id": "EA015",
+      "gold": "REFUTED",
+      "D": "REFUTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "未搜到匹配、且别人有类似引语，不足以证明 Shakespeare 写过或没写过这整段文字；E2 未给作者和出处。",
+      "issue_tags": [
+        "no_match_not_disproof"
+      ]
+    },
+    {
+      "id": "MFR-0776",
+      "audit_id": "EA030",
+      "gold": "SUPPORTED",
+      "D": "SUPPORTED",
+      "outcome": "correct",
+      "evidence_bucket": "insufficient",
+      "agent_relation": "insufficient",
+      "candidate_repair_opportunity": false,
+      "reason": "五个阶段和各日期完全吻合，间隔也为三周；但 QA 没说明三周审查程序，日期间距不能单独证明审查机制。",
+      "issue_tags": [
+        "review_process_missing"
+      ]
+    }
+  ]
+}
