@@ -13,3 +13,7 @@ data/phase2_dev.json -text
 reports/phase1_*.json -text
 reports/phase2*.json -text
 reports/phase2_development/** -text
+# Frozen report manifests bind exact bytes, including generated Windows newlines.
+reports/pipeline_repair_20261130/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+reports/pipeline_adjustments_20261130/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+reports/review_diagnosis_20261130/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

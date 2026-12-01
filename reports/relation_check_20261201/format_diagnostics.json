@@ -1,0 +1,54 @@
+{
+  "mode": "post_run_descriptive_format_diagnosis",
+  "new_model_calls": 0,
+  "cards_repaired_or_rescored": false,
+  "counts": {
+    "C": {
+      "counts": {
+        "cards": 120,
+        "accepted_by_frozen_parser": 0,
+        "without_eos": 0,
+        "json_objects": 118,
+        "nonempty_all_string_id_list": 117,
+        "nonempty_all_integer_id_list": 0,
+        "empty_id_list": 1,
+        "invalid_six_character_check_shape": 48,
+        "not_json": 2
+      },
+      "first_two_examples_in_frozen_order": [
+        {
+          "id": "MFR-2024",
+          "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"entityXMtimenXquantityXM\"\n}"
+        },
+        {
+          "id": "MFR-0198",
+          "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMtimenXquantityU\"\n}"
+        }
+      ]
+    },
+    "R": {
+      "counts": {
+        "cards": 120,
+        "accepted_by_frozen_parser": 1,
+        "without_eos": 0,
+        "json_objects": 119,
+        "nonempty_all_string_id_list": 118,
+        "nonempty_all_integer_id_list": 0,
+        "empty_id_list": 1,
+        "invalid_six_character_check_shape": 52,
+        "not_json": 1
+      },
+      "first_two_examples_in_frozen_order": [
+        {
+          "id": "MFR-2024",
+          "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXMNU\"\n}"
+        },
+        {
+          "id": "MFR-0198",
+          "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"attr/entityXMnAXU\"\n}"
+        }
+      ]
+    }
+  },
+  "limits": "Violations overlap. These are format counts, not semantic accuracy or a counterfactual gain."
+}

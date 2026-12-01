@@ -1,0 +1,1099 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "MFR-1165",
+      "source": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+      "context": {
+        "claim_date": "2020-03-04",
+        "speaker": "President Trump Fans",
+        "location_ISO_code": "US"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "How many votes did Biden and Sanders combined get in the 2020 California primaries",
+          "answer": "They both combined for 1, 842, 471 votes"
+        },
+        {
+          "id": "E2",
+          "question": "How many votes did Trump get in the 2020 California Primaries s",
+          "answer": "He got 1, 486, 415 votes"
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": [
+          {
+            "quote": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+            "proposition": null,
+            "context_quotes": []
+          }
+        ],
+        "accepted": [
+          {
+            "claim": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 135,
+            "proposition": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      },
+      "checked_claims": [
+        {
+          "quote": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+          "proposition": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+          "start_idx": 0,
+          "end_idx": 135
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "verification_target": "Whether Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+      "pre_registered_ambiguity": "target_ambiguous",
+      "inherited_label": "REFUTED",
+      "outputs": {
+        "AA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.2533121705055237
+        },
+        "RA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.2533121705055237
+        },
+        "AR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.2533121705055237
+        },
+        "RR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.2533121705055237
+        },
+        "T": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.2141675502061844
+        }
+      },
+      "input_sha256": "b14a93d027743a0014df66959939760d68dd2e47c108e65bfe2d2325273d4cad"
+    },
+    {
+      "id": "MFI-D-0016",
+      "source": "Over 200,000 NHS nurses have resigned since 2010.",
+      "context": {
+        "claim_date": "2019-11-01",
+        "speaker": "Full Fact",
+        "location_ISO_code": "GB"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "How many nurses have voluntary resigned from 2010-2018?",
+          "answer": "Over the eight years from 2010 to 2018, just under 97,000 of the 200,000 nurses and health visitors had ‘voluntary resignation’ recorded as a reason for leaving."
+        },
+        {
+          "id": "E2",
+          "question": "Does the NHS now have 200,000 fewer nurses than in 2010?",
+          "answer": "No"
+        },
+        {
+          "id": "E3",
+          "question": "Is the figure quoted of 200,000 just for resignations?",
+          "answer": "No"
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": [
+          {
+            "quote": "Over 200,000 NHS nurses have resigned",
+            "proposition": null,
+            "context_quotes": []
+          }
+        ],
+        "accepted": [
+          {
+            "claim": "Over 200,000 NHS nurses have resigned",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 37,
+            "proposition": "Over 200,000 NHS nurses have resigned",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      },
+      "checked_claims": [
+        {
+          "quote": "Over 200,000 NHS nurses have resigned since 2010.",
+          "proposition": "Over 200,000 NHS nurses have resigned since 2010.",
+          "start_idx": 0,
+          "end_idx": 49
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E3"
+      ],
+      "verification_target": "Over 200,000 NHS nurses have resigned since 2010.",
+      "pre_registered_ambiguity": "time_uncertain",
+      "inherited_label": "REFUTED",
+      "outputs": {
+        "RA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.1763049215078354
+        },
+        "AR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.32207104563713074
+        },
+        "RR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.2664259672164917
+        },
+        "T": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.19612960517406464
+        },
+        "AA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.32225459814071655
+        }
+      },
+      "input_sha256": "68b642d981116c13c704762974b3dbf45907336136cb20f3010c001e85df9ae2"
+    },
+    {
+      "id": "MFI-D-0008",
+      "source": "North Korea cancels all communication with South Korea.",
+      "context": {
+        "claim_date": "2020-06-09",
+        "speaker": "Alexander Smith, Yuliya Talmazan",
+        "location_ISO_code": "KP"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "Did North Korea declare it was cutting communication with South Korea around June 2020?",
+          "answer": "Yes"
+        },
+        {
+          "id": "E2",
+          "question": "Did North Korea actually stop communicating with South Korea as it announced it would?",
+          "answer": "South Korea confirmed that North Korea did not answer its military hotline for the first time since it was restored in 2018, according to a defense ministry spokeswoman."
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": null,
+        "accepted": [],
+        "rejected": [],
+        "errors": [
+          {
+            "reason": "invalid_json",
+            "message": "Extra data: line 1 column 110 (char 109)"
+          }
+        ]
+      },
+      "checked_claims": [
+        {
+          "quote": "North Korea cancels all communication with South Korea.",
+          "proposition": "North Korea cancels all communication with South Korea.",
+          "start_idx": 0,
+          "end_idx": 55
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "verification_target": "North Korea cancels all communication with South Korea.",
+      "pre_registered_ambiguity": "scope_uncertain",
+      "inherited_label": "SUPPORTED",
+      "outputs": {
+        "AR": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -0.2531284689903259
+        },
+        "RR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.22490857541561127
+        },
+        "T": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.06268467754125595
+        },
+        "AA": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -0.2531284689903259
+        },
+        "RA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.22490857541561127
+        }
+      },
+      "input_sha256": "7becd29da2984b618ed9d105e8fa1f4b93e6a94986698d38ed0d069e3a1bc7bf"
+    },
+    {
+      "id": "MFI-D-0026",
+      "source": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+      "context": {
+        "claim_date": "2019-04-10",
+        "speaker": "William Ruto",
+        "location_ISO_code": "KE"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "In 2017, did the Kenyan Government manifesto say they would construct 57 mega dams?",
+          "answer": "Yes"
+        },
+        {
+          "id": "E2",
+          "question": "In 2017, did the Kenyan Government manifesto say they would construct 57 mega dams?",
+          "answer": "The wording was actually \"complete 57 mega dams\". Some of the dams had previously started construction."
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": [
+          {
+            "quote": "We put it in our manifesto, to construct 57 mega dams…",
+            "proposition": null,
+            "context_quotes": []
+          }
+        ],
+        "accepted": [
+          {
+            "claim": "We put it in our manifesto, to construct 57 mega dams…",
+            "quote_index": 0,
+            "start_idx": 36,
+            "end_idx": 90,
+            "proposition": "We put it in our manifesto, to construct 57 mega dams…",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      },
+      "checked_claims": [
+        {
+          "quote": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+          "proposition": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+          "start_idx": 0,
+          "end_idx": 91
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "verification_target": "Whether the Kenyan Government manifesto contained the quoted commitment to construct 57 mega dams.",
+      "pre_registered_ambiguity": "target_ambiguous",
+      "inherited_label": "SUPPORTED",
+      "outputs": {
+        "RR": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -0.33505910634994507
+        },
+        "T": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -0.16905872523784637
+        },
+        "AA": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -0.003333489876240492
+        },
+        "RA": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -0.33505910634994507
+        },
+        "AR": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -0.003333489876240492
+        }
+      },
+      "input_sha256": "963673ee83f729817dd7cc615876da5496d082bd87d927f80eb88bc30911fdcd"
+    },
+    {
+      "id": "MFI-D-0023",
+      "source": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+      "context": {
+        "claim_date": "2019-06-28",
+        "speaker": "Wycliffe Oparanya",
+        "location_ISO_code": "KE"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "How much money have county Governments in Kenya cumulatively received  from the consolidated fund revenue budget?",
+          "answer": "National-Treasury-on-County-Fiscal-Transfers shows KSh1.3 trillion transferred to counties in Kenya."
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": [
+          {
+            "quote": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+            "proposition": null,
+            "context_quotes": []
+          }
+        ],
+        "accepted": [
+          {
+            "claim": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 171,
+            "proposition": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      },
+      "checked_claims": [
+        {
+          "quote": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+          "proposition": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+          "start_idx": 0,
+          "end_idx": 171
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1"
+      ],
+      "checked_evidence_ids": [
+        "E1"
+      ],
+      "verification_target": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+      "pre_registered_ambiguity": "time_uncertain",
+      "inherited_label": "REFUTED",
+      "outputs": {
+        "T": {
+          "raw_label": "UNKNOWN",
+          "verdict": "NOT_ENOUGH_INFO",
+          "mean_label_token_logprob": -0.4509935677051544
+        },
+        "AA": {
+          "raw_label": "UNKNOWN",
+          "verdict": "NOT_ENOUGH_INFO",
+          "mean_label_token_logprob": -0.4741361141204834
+        },
+        "RA": {
+          "raw_label": "UNKNOWN",
+          "verdict": "NOT_ENOUGH_INFO",
+          "mean_label_token_logprob": -0.4741361141204834
+        },
+        "AR": {
+          "raw_label": "UNKNOWN",
+          "verdict": "NOT_ENOUGH_INFO",
+          "mean_label_token_logprob": -0.4741361141204834
+        },
+        "RR": {
+          "raw_label": "UNKNOWN",
+          "verdict": "NOT_ENOUGH_INFO",
+          "mean_label_token_logprob": -0.4741361141204834
+        }
+      },
+      "input_sha256": "ac073303c4bf3f4737b1866fe48d94d434b392efccce2b3af73889dc855a923e"
+    },
+    {
+      "id": "MFR-2797",
+      "source": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+      "context": {
+        "claim_date": "2018-11-12",
+        "speaker": "Michael Vincent",
+        "location_ISO_code": "US"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "Does Yale have a rare book library?",
+          "answer": "Yes"
+        },
+        {
+          "id": "E2",
+          "question": "Does the Beinecke Library have a fire-extinguishing system removes the air from the book stacks dooming anyone inside to a slow death by asphyxiation?",
+          "answer": "There is a kernal of truth to this. Instead of water sprinklers that would harm the rare books collections, a combination of halon and Inergen gases would be pumped into the stacks to stop the combustion process, and thus the spread of fire.\n\nThey do lower the percentage of oxygen, but not enough to kill anyone."
+        },
+        {
+          "id": "E3",
+          "question": "What is Inergen?",
+          "answer": "Inergen is a breathable fire extinguishing agent."
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": [
+          {
+            "quote": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+            "proposition": null,
+            "context_quotes": []
+          }
+        ],
+        "accepted": [
+          {
+            "claim": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+            "quote_index": 0,
+            "start_idx": 38,
+            "end_idx": 134,
+            "proposition": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      },
+      "checked_claims": [
+        {
+          "quote": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+          "proposition": "If a fire starts in the Yale library, all the oxygen leaves the building in order to protect the rare books.",
+          "start_idx": 0,
+          "end_idx": 134
+        },
+        {
+          "quote": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+          "proposition": "If a fire starts in the Yale library, the resulting oxygen removal kills everyone inside the building.",
+          "start_idx": 0,
+          "end_idx": 134
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "verification_target": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+      "pre_registered_ambiguity": "clear",
+      "inherited_label": "REFUTED",
+      "outputs": {
+        "AA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.06401093304157257
+        },
+        "RA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.0946153998374939
+        },
+        "AR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.050263822078704834
+        },
+        "RR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.038441501557826996
+        },
+        "T": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.05618772655725479
+        }
+      },
+      "input_sha256": "bfce0c21a22da6d5b84805a88515bf2ee911e60713c4d1ac70f8bea123f27708"
+    },
+    {
+      "id": "MFR-1255",
+      "source": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+      "context": {
+        "claim_date": "2020-02-11",
+        "speaker": "රොබින් හුඩ් - Robin Hood",
+        "location_ISO_code": "LK"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "Is Sri Lanka's Ehelepola Walawwa Mansion school being converted into a Muslim school?",
+          "answer": "No"
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": null,
+        "accepted": [],
+        "rejected": [],
+        "errors": [
+          {
+            "reason": "invalid_json",
+            "message": "Extra data: line 1 column 139 (char 138)"
+          }
+        ]
+      },
+      "checked_claims": [
+        {
+          "quote": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+          "proposition": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+          "start_idx": 0,
+          "end_idx": 84
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1"
+      ],
+      "checked_evidence_ids": [
+        "E1"
+      ],
+      "verification_target": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+      "pre_registered_ambiguity": "clear",
+      "inherited_label": "REFUTED",
+      "outputs": {
+        "RA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.000758955895435065
+        },
+        "AR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.001212576637044549
+        },
+        "RR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.000758955895435065
+        },
+        "T": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.0011937642702832818
+        },
+        "AA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.001212576637044549
+        }
+      },
+      "input_sha256": "4706fa9725ec66656193d749f4dc17eda6f65bc21e74e3b9ed4bab034ca1feee"
+    },
+    {
+      "id": "MFI-D-0029",
+      "source": "South Africa have launched the Youth Employment Service, which is placing unemployed youth in paid internships in companies across the country.",
+      "context": {
+        "claim_date": "2019-02-07",
+        "speaker": "Cyril Ramaphosa",
+        "location_ISO_code": "ZA"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "When was the youth empowerment service created",
+          "answer": "It was launched on  27 March 2018, by President Cyril Ramaphosa"
+        },
+        {
+          "id": "E2",
+          "question": "Since initialization, have there been youths that have gone through the program",
+          "answer": "According to the YES (Youth Employment Service) website over 50, 000+ job experiences have been created"
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": [
+          {
+            "quote": "South Africa have launched the Youth Employment Service",
+            "proposition": null,
+            "context_quotes": []
+          }
+        ],
+        "accepted": [
+          {
+            "claim": "South Africa have launched the Youth Employment Service",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 55,
+            "proposition": "South Africa have launched the Youth Employment Service",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      },
+      "checked_claims": [
+        {
+          "quote": "South Africa have launched the Youth Employment Service, which is placing unemployed youth in paid internships in companies across the country.",
+          "proposition": "South Africa has launched the Youth Employment Service.",
+          "start_idx": 0,
+          "end_idx": 143
+        },
+        {
+          "quote": "South Africa have launched the Youth Employment Service, which is placing unemployed youth in paid internships in companies across the country.",
+          "proposition": "The Youth Employment Service is placing unemployed youth in paid internships in companies across South Africa.",
+          "start_idx": 0,
+          "end_idx": 143
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "verification_target": "South Africa have launched the Youth Employment Service, which is placing unemployed youth in paid internships in companies across the country.",
+      "pre_registered_ambiguity": "evidence_uncertain",
+      "inherited_label": "SUPPORTED",
+      "outputs": {
+        "AR": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -4.9470632802695036e-05
+        },
+        "RR": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -0.0003408804477658123
+        },
+        "T": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -5.304672595229931e-05
+        },
+        "AA": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -4.9470632802695036e-05
+        },
+        "RA": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -0.0003408804477658123
+        }
+      },
+      "input_sha256": "52109538c65174c07d8b2f53012aaa6e007638e3fe2df8e99f7db52efdb4854c"
+    },
+    {
+      "id": "MFR-2221",
+      "source": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+      "context": {
+        "claim_date": "2019-05-01",
+        "speaker": "Joe Biden",
+        "location_ISO_code": "US"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "When did a climate change bill first go before the US Houses of Congress?",
+          "answer": "The Global Climate Protection Act of 1987, Pub. L. No. 100-204, Title XI, 101 Stat. 1407 (1987)"
+        },
+        {
+          "id": "E2",
+          "question": "Who presented the 1987 The Global Climate Protection Act ?",
+          "answer": "Senators Joseph Biden (D-DE) and\nClaiborne Pell (D-RI) sponsored the Global Climate Protection Act,"
+        },
+        {
+          "id": "E3",
+          "question": "Were there any earlier climate bills introduced before bidens  1987 one ?",
+          "answer": "Earlier legislation exists, but addresses climate generally without identifying global warming\nmitigation as a specific goal."
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": [
+          {
+            "quote": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+            "proposition": null,
+            "context_quotes": []
+          }
+        ],
+        "accepted": [
+          {
+            "claim": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 95,
+            "proposition": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      },
+      "checked_claims": [
+        {
+          "quote": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+          "proposition": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+          "start_idx": 0,
+          "end_idx": 95
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "verification_target": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+      "pre_registered_ambiguity": "clear",
+      "inherited_label": "SUPPORTED",
+      "outputs": {
+        "RR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.24602775275707245
+        },
+        "T": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.1726044863462448
+        },
+        "AA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.32616129517555237
+        },
+        "RA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.32616129517555237
+        },
+        "AR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.24602775275707245
+        }
+      },
+      "input_sha256": "9c34715571594ecdf6fd02e6c54e2fdc1d9d5ba124b8c4ad6c917fb26c0b9eba"
+    },
+    {
+      "id": "MFI-D-0024",
+      "source": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year to around 50 crore people.",
+      "context": {
+        "claim_date": "2019-06-08",
+        "speaker": null,
+        "location_ISO_code": "IN"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "What is Ayushman Bharat?",
+          "answer": "National Health Protection Scheme, which will cover over 10 crore poor and vulnerable families (approximately 50 crore beneficiaries) providing coverage up to 5 lakh rupees per family per year for secondary and tertiary care hospitalization."
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": [
+          {
+            "quote": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+            "proposition": null,
+            "context_quotes": []
+          }
+        ],
+        "accepted": [
+          {
+            "claim": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 91,
+            "proposition": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      },
+      "checked_claims": [
+        {
+          "quote": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year to around 50 crore people.",
+          "proposition": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year.",
+          "start_idx": 0,
+          "end_idx": 118
+        },
+        {
+          "quote": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year to around 50 crore people.",
+          "proposition": "Around 50 crore people receive comprehensive health coverage under Ayushman Bharat.",
+          "start_idx": 0,
+          "end_idx": 118
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1"
+      ],
+      "checked_evidence_ids": [
+        "E1"
+      ],
+      "verification_target": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year to around 50 crore people.",
+      "pre_registered_ambiguity": "scope_uncertain",
+      "inherited_label": "SUPPORTED",
+      "outputs": {
+        "T": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -9.298280929215252e-06
+        },
+        "AA": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -5.364403477869928e-06
+        },
+        "RA": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -2.4914430468925275e-05
+        },
+        "AR": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -5.364403477869928e-06
+        },
+        "RR": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -2.4914430468925275e-05
+        }
+      },
+      "input_sha256": "9ae34952a313c7b175126172706fc6266ab05eb70bbeb750f33ee7ca20bd21ee"
+    },
+    {
+      "id": "MFI-D-0003",
+      "source": "The USA has only 4% of the worlds population but has 25% of the worlds Covid-19 Cases.",
+      "context": {
+        "claim_date": "2020-08-18",
+        "speaker": "Bill Clinton",
+        "location_ISO_code": "US"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "what percentage of world's population lives in USA?",
+          "answer": "about 4%"
+        },
+        {
+          "id": "E2",
+          "question": "What percentage of world's Covid-19 cases are from USA?",
+          "answer": "about 25%"
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": [
+          {
+            "quote": "The USA has only 4% of the worlds population but has 25% of the worlds Covid-9 Cases.",
+            "proposition": null,
+            "context_quotes": []
+          }
+        ],
+        "accepted": [],
+        "rejected": [
+          {
+            "index": 0,
+            "reason": "no_literal_match",
+            "item": {
+              "quote": "The USA has only 4% of the worlds population but has 25% of the worlds Covid-9 Cases.",
+              "proposition": null,
+              "context_quotes": []
+            },
+            "matches": []
+          }
+        ],
+        "errors": []
+      },
+      "checked_claims": [
+        {
+          "quote": "The USA has only 4% of the worlds population but has 25% of the worlds Covid-19 Cases.",
+          "proposition": "The USA has only 4% of the worlds population.",
+          "start_idx": 0,
+          "end_idx": 86
+        },
+        {
+          "quote": "The USA has only 4% of the worlds population but has 25% of the worlds Covid-19 Cases.",
+          "proposition": "The USA has 25% of the worlds Covid-19 Cases.",
+          "start_idx": 0,
+          "end_idx": 86
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "verification_target": "The USA has only 4% of the worlds population but has 25% of the worlds Covid-19 Cases.",
+      "pre_registered_ambiguity": "time_uncertain",
+      "inherited_label": "SUPPORTED",
+      "outputs": {
+        "AA": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -3.4570634852570947e-06
+        },
+        "RA": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -5.245195097813848e-06
+        },
+        "AR": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -3.4570634852570947e-06
+        },
+        "RR": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -5.245195097813848e-06
+        },
+        "T": {
+          "raw_label": "TRUE",
+          "verdict": "SUPPORTED",
+          "mean_label_token_logprob": -5.125986263010418e-06
+        }
+      },
+      "input_sha256": "c09d9396aea3b7653ee4648cb5d6bf27b33f1f198a51b606ae00b5bdd8e3cfbc"
+    },
+    {
+      "id": "MFI-D-0022",
+      "source": "President Trump fully co-operated with the investigation into Russian interference in the 2016 U.S presidential campaign.",
+      "context": {
+        "claim_date": "2019-07-24",
+        "speaker": "Mike Johnson",
+        "location_ISO_code": "US"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "What was the investigation into Russian interference in the 2016 U.S presidential campaign called?",
+          "answer": "The Mueller Report."
+        },
+        {
+          "id": "E2",
+          "question": "What is the Mueller Report?",
+          "answer": "The report is a summation of the findings from the special counsel investigation. It is expected to contain the details of the investigation, from its interviews with key witnesses and other evidence amassed throughout the process and the Mueller team’s conclusions – or lack thereof.\n\nIn a letter to lawmakers, Attorney General William Barr said the report “sets forth the Special Counsel’s findings, analysis and the reasons for his conclusions.” \n\nMueller was appointed in May 2017 shortly after Trump fired Comey. Mueller was authorized to investigate Russian interference in the 2016 election, whether any Trump associates coordinated or colluded with the Russians, whether Trump obstructed the investigation and any other crimes that were uncovered during the investigation."
+        },
+        {
+          "id": "E3",
+          "question": "Did Donald Trump act in good faith when being investigated?",
+          "answer": "Trump consistently denied that he or anyone on his team colluded with Russia to interfere in the election, and he has rejected further the intelligence community’s conclusion that Russia attempted to interfere in the election at all, including while standing next to Russian President Vladimir Putin shortly after Mueller’s appointment. He likewise denied the possibility he had obstructed justice.\n\nThroughout the process, Trump railed against Mueller and Mueller’s team, accusing them of political bias and maligning both the intelligence community and Justice Department more broadly."
+        },
+        {
+          "id": "E4",
+          "question": "What did the Mueller report discover about Donald Trumps role in the Russian interference of the 2016 U.S presidential campaign?",
+          "answer": "Our investigation found multiple acts by the President that were capable of exerting undue influence over law enforcement investigations, including the Russian-interference and obstruction investigations,” Mueller wrote. “The incidents were often carried out through one-on-one meetings in which the President sought to use his official power outside of usual channels. These actions ranged from efforts to remove the Special Counsel and to reverse the effect of the Attorney General’s recusal; to the attempted use of official power to limit the scope of the investigation; to direct and indirect contacts with witnesses with the potential to influence their testimony."
+        }
+      ],
+      "automatic_extraction": {
+        "raw_items": null,
+        "accepted": [],
+        "rejected": [],
+        "errors": [
+          {
+            "reason": "invalid_json",
+            "message": "Extra data: line 1 column 176 (char 175)"
+          }
+        ]
+      },
+      "checked_claims": [
+        {
+          "quote": "President Trump fully co-operated with the investigation into Russian interference in the 2016 U.S presidential campaign.",
+          "proposition": "President Trump fully co-operated with the investigation into Russian interference in the 2016 U.S presidential campaign.",
+          "start_idx": 0,
+          "end_idx": 121
+        }
+      ],
+      "automatic_evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "checked_evidence_ids": [
+        "E4"
+      ],
+      "verification_target": "President Trump fully co-operated with the investigation into Russian interference in the 2016 U.S presidential campaign.",
+      "pre_registered_ambiguity": "clear",
+      "inherited_label": "REFUTED",
+      "outputs": {
+        "RA": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.38693925738334656
+        },
+        "AR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.6197159290313721
+        },
+        "RR": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.1697610318660736
+        },
+        "T": {
+          "raw_label": "FALSE",
+          "verdict": "REFUTED",
+          "mean_label_token_logprob": -0.10636063665151596
+        },
+        "AA": {
+          "raw_label": "UNKNOWN",
+          "verdict": "NOT_ENOUGH_INFO",
+          "mean_label_token_logprob": -0.5360773801803589
+        }
+      },
+      "input_sha256": "0069a8dc514da8011bf5b388be3a26a69a4278a89ea4e6840d4b55c10299fb47"
+    }
+  ],
+  "diagnostic_run_sha256": "697009f47cf0dd1daf96891c324e61c71954f9fc20bdb9041aa526adcc7b6c25",
+  "selection_run_sha256": "00836a838bf3b3c4cee29163558b1b4826500d312ee4f778b72067eefb94889a",
+  "reference_sha256": "bf55d9e3e4a14c8a45a1a4c1d6ab6e5b7cf00643fd14fe69997838147d086f24",
+  "limits": "Labels/flags are report-only, never model inputs. Label-aware Agent assistance on exposed cases; not blind gold."
+}

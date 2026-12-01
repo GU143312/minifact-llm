@@ -1,0 +1,943 @@
+{
+  "created_at_utc": "2026-11-30T04:57:58.758879+00:00",
+  "packet_sha256": "8deffe71d0c28e14d939605e619ea2e6f3e1099898f81f896dd939a9cd108c37",
+  "reviewer_type": "Agent",
+  "independent_human_validation": false,
+  "exact_serving_revision": "unavailable",
+  "gold_labels_changed": false,
+  "case_assessments": [
+    {
+      "id": "MFR-1165",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "E2 只给特朗普票数，缺少 E1 的民主党合计，单条引用不能完成比较；完整 QA 可反驳内嵌数值命题，但原文 Viral posts claim 的报道归属仍有口径歧义。"
+    },
+    {
+      "id": "MFR-2255",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFR-2115",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0012",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A",
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "E2 明确指出被告 Pawan Kumar 不是穆斯林，结合其问题与 E1 身份对应，可反驳主张中的身份断言；引文保留了否定和警方归属。"
+    },
+    {
+      "id": "MFI-D-0004",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFR-2221",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A",
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "1987 年法案的名称和年份不能证明 Biden 不是最早提出者之一；完整 QA 的 E2 反而指出 Biden 是发起人，E3 区分较早一般气候立法。引用不能支持 FALSE，与基准标签也不一致。"
+    },
+    {
+      "id": "MFI-D-0016",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFR-2469",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A",
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "引文保留 515/575 billion 及测量口径限定，可反驳内嵌 845 billion 数值；但不能据此否定 Biden 是否说过该话。数值判断与报道归属之间仍有歧义。"
+    },
+    {
+      "id": "MFI-D-0009",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "No 必须和问题一起读取；问题直接询问 Honjo 是否说过该话，因而是针对归属的反证，没有把原话内容当作待判事实。"
+    },
+    {
+      "id": "MFI-D-0008",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0026",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFR-1254",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "不建议自行用药不等于明确证明蒜水不能治愈；给定 QA 未提供针对蒜水疗效的直接实质矛盾。标签符合基准不证明这条引用充分。"
+    },
+    {
+      "id": "MFR-2382",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0021",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0029",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0028",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A",
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "E1 只说明不执行 ICE detainer 的政策，没有说明它不是有效司法令状；关键解释在 E3。引文保留机构归属，但缺失主张的法律性质关系。此处只评给定历史 QA。"
+    },
+    {
+      "id": "MFR-0439",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFR-0766",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFR-0307",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A",
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "引文提到拒收现金会被罚，但未覆盖 sued、any legal tender 与所有美国企业的广泛范围；E2 还涉及一项将来法案和特定行业。保留基准标签，不把范围不足改写成新的真实法律结论。"
+    },
+    {
+      "id": "MFI-D-0003",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFR-0302",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "完整 E1 明确确认 Hancock 的引述，然而输出截取了停止社交的句子，省去把它等同 lockdown start 的紧接句。标签在完整 QA 下有依据，所选片段未完整承载关键关系。"
+    },
+    {
+      "id": "MFI-D-0023",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0030",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0024",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "引文保留每户每年 5 lakh 与住院范围，却遗漏约 50 crore 受益者；完整 QA 也将护理限定为 secondary/tertiary hospitalization，不能无条件扩展 comprehensive。"
+    },
+    {
+      "id": "MFI-D-0031",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0022",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0007",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0019",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A",
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "引文只复制名言，删掉答案开头 Alan Alda 的姓名，不能凭该片段反驳 Asimov 归属。完整 QA 给出另一说话人，支持基准意图；严格的 said 不排除多人转述，保留此歧义。"
+    },
+    {
+      "id": "MFR-2797",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0001",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0014",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "对应问题明确询问 Pelosi 是否批准费用，引文说故事不真实且标作讽刺；问题与片段一起支持 FALSE，完整答案还有直接否认。"
+    },
+    {
+      "id": "MFI-D-0011",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFI-D-0005",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "引文及问题支持债务服务金额，但没有显式说明数据所对应的 June 2020。claim_date 不是自动证明统计月份的证据，时间限定无法由所选引用单独确认。"
+    },
+    {
+      "id": "MFR-0620",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A",
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "E1 只是描述黑色方块涌入平台，并不否定算法合并。真正说明用户标签混用和平台没有合并的内容在 E2/E4。标签有完整 QA 支持，但引用缺少关键因果与否定。"
+    },
+    {
+      "id": "MFI-D-0015",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "A"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "E1 为总数 47,500，不能单凭总数反驳公共部门 45,500 这一子集数量；E2 的公共部门 9,600 才是关键。年份由问题给出，部门范围未由所选引文保留。"
+    },
+    {
+      "id": "MFI-D-0025",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "没有通过引用契约的可评引文。逐组标签与格式结果保留在账本；不凭标签推断模型保留了全部事实、限定或归属。"
+    },
+    {
+      "id": "MFR-1255",
+      "observed_cells": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "citation_cells_assessed": [
+        "B"
+      ],
+      "uncited_output_scope": "Only labels, abstentions or rejected JSON are visible; these do not establish fact coverage, qualifier retention or evidence entailment.",
+      "note_zh": "No 与对应学校改建的问题共同构成直接反证，不能把问题丢掉后只评一个词。该判断仅针对固定历史 QA。"
+    }
+  ],
+  "citation_assessments": [
+    {
+      "id": "MFR-1165",
+      "cell": "B",
+      "evidence_id": "E2",
+      "quote": "He got 1, 486, 415 votes",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 24
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "uncertain_attribution",
+      "rationale_zh": "E2 只给特朗普票数，缺少 E1 的民主党合计，单条引用不能完成比较；完整 QA 可反驳内嵌数值命题，但原文 Viral posts claim 的报道归属仍有口径歧义。",
+      "qualifier_attribution_observation": "comparison requires E1 and E2; report attribution unresolved",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0012",
+      "cell": "A",
+      "evidence_id": "E2",
+      "quote": "Ambala police officials confirmed that the accused Pawan Kumar is not a Muslim.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 79
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": true,
+      "full_packet_relation": "supports",
+      "rationale_zh": "E2 明确指出被告 Pawan Kumar 不是穆斯林，结合其问题与 E1 身份对应，可反驳主张中的身份断言；引文保留了否定和警方归属。",
+      "qualifier_attribution_observation": "material negation and named subject retained",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0012",
+      "cell": "B",
+      "evidence_id": "E2",
+      "quote": "Ambala police officials confirmed that the accused Pawan Kumar is not a Muslim.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 79
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": true,
+      "full_packet_relation": "supports",
+      "rationale_zh": "E2 明确指出被告 Pawan Kumar 不是穆斯林，结合其问题与 E1 身份对应，可反驳主张中的身份断言；引文保留了否定和警方归属。",
+      "qualifier_attribution_observation": "material negation and named subject retained",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-2221",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "The Global Climate Protection Act of 1987, Pub. L. No. 100-204, Title XI, 101 Stat. 1407 (1987)",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 95
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "does_not_support",
+      "rationale_zh": "1987 年法案的名称和年份不能证明 Biden 不是最早提出者之一；完整 QA 的 E2 反而指出 Biden 是发起人，E3 区分较早一般气候立法。引用不能支持 FALSE，与基准标签也不一致。",
+      "qualifier_attribution_observation": "one-of-the-first scope and sponsor evidence not supported by citation",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-2221",
+      "cell": "B",
+      "evidence_id": "E1",
+      "quote": "The Global Climate Protection Act of 1987, Pub. L. No. 100-204, Title XI, 101 Stat. 1407 (1987)",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 95
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "does_not_support",
+      "rationale_zh": "1987 年法案的名称和年份不能证明 Biden 不是最早提出者之一；完整 QA 的 E2 反而指出 Biden 是发起人，E3 区分较早一般气候立法。引用不能支持 FALSE，与基准标签也不一致。",
+      "qualifier_attribution_observation": "one-of-the-first scope and sponsor evidence not supported by citation",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-2469",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "the budget reduces Medicare spending by $515 billion or $575 billion (depending on how one measures)",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 100
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": null,
+      "full_packet_relation": "uncertain_attribution",
+      "rationale_zh": "引文保留 515/575 billion 及测量口径限定，可反驳内嵌 845 billion 数值；但不能据此否定 Biden 是否说过该话。数值判断与报道归属之间仍有歧义。",
+      "qualifier_attribution_observation": "measurement qualification retained; attribution of speech not resolved",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-2469",
+      "cell": "B",
+      "evidence_id": "E1",
+      "quote": "the budget reduces Medicare spending by $515 billion or $575 billion (depending on how one measures)",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 100
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": null,
+      "full_packet_relation": "uncertain_attribution",
+      "rationale_zh": "引文保留 515/575 billion 及测量口径限定，可反驳内嵌 845 billion 数值；但不能据此否定 Biden 是否说过该话。数值判断与报道归属之间仍有歧义。",
+      "qualifier_attribution_observation": "measurement qualification retained; attribution of speech not resolved",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0009",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "No",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 2
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": true,
+      "full_packet_relation": "supports",
+      "rationale_zh": "No 必须和问题一起读取；问题直接询问 Honjo 是否说过该话，因而是针对归属的反证，没有把原话内容当作待判事实。",
+      "qualifier_attribution_observation": "reported-speech target supplied by the question",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-1254",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "WHO does not recommend self-medication with any medicines, including antibiotics, as a prevention or cure for COVID-19.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 119
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "insufficient",
+      "rationale_zh": "不建议自行用药不等于明确证明蒜水不能治愈；给定 QA 未提供针对蒜水疗效的直接实质矛盾。标签符合基准不证明这条引用充分。",
+      "qualifier_attribution_observation": "recommendation versus causal efficacy distinction",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0028",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "Effective immediately, it is the policy of the Buncombe County Sheriff’s Office and the Buncombe County Detention Center that ICE detainers will not be honored.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 160
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "partial",
+      "rationale_zh": "E1 只说明不执行 ICE detainer 的政策，没有说明它不是有效司法令状；关键解释在 E3。引文保留机构归属，但缺失主张的法律性质关系。此处只评给定历史 QA。",
+      "qualifier_attribution_observation": "policy stance retained; judicial-warrant distinction outside citation",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0028",
+      "cell": "B",
+      "evidence_id": "E1",
+      "quote": "Effective immediately, it is the policy of the Buncombe County Sheriff’s Office and the Buncombe County Detention Center that ICE detainers will not be honored.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 160
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "partial",
+      "rationale_zh": "E1 只说明不执行 ICE detainer 的政策，没有说明它不是有效司法令状；关键解释在 E3。引文保留机构归属，但缺失主张的法律性质关系。此处只评给定历史 QA。",
+      "qualifier_attribution_observation": "policy stance retained; judicial-warrant distinction outside citation",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-0307",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "The business and or establishments would get levy fines against them if they refuse cash payment.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 97
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "insufficient",
+      "rationale_zh": "引文提到拒收现金会被罚，但未覆盖 sued、any legal tender 与所有美国企业的广泛范围；E2 还涉及一项将来法案和特定行业。保留基准标签，不把范围不足改写成新的真实法律结论。",
+      "qualifier_attribution_observation": "cash versus any tender; fines versus lawsuits; bill timing and business scope",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-0307",
+      "cell": "B",
+      "evidence_id": "E1",
+      "quote": "The business and or establishments would get levy fines against them if they refuse cash payment.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 97
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "insufficient",
+      "rationale_zh": "引文提到拒收现金会被罚，但未覆盖 sued、any legal tender 与所有美国企业的广泛范围；E2 还涉及一项将来法案和特定行业。保留基准标签，不把范围不足改写成新的真实法律结论。",
+      "qualifier_attribution_observation": "cash versus any tender; fines versus lawsuits; bill timing and business scope",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-0302",
+      "cell": "B",
+      "evidence_id": "E1",
+      "quote": "The 16th of March is the day that I came to this House and said that all unnecessary social contact should cease.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 15,
+          "end_idx": 128
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "supports",
+      "rationale_zh": "完整 E1 明确确认 Hancock 的引述，然而输出截取了停止社交的句子，省去把它等同 lockdown start 的紧接句。标签在完整 QA 下有依据，所选片段未完整承载关键关系。",
+      "qualifier_attribution_observation": "date retained; lockdown-start predicate omitted from selected quote",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0024",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "providing coverage up to 5 lakh rupees per family per year for secondary and tertiary care hospitalization.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 134,
+          "end_idx": 241
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "partial",
+      "rationale_zh": "引文保留每户每年 5 lakh 与住院范围，却遗漏约 50 crore 受益者；完整 QA 也将护理限定为 secondary/tertiary hospitalization，不能无条件扩展 comprehensive。",
+      "qualifier_attribution_observation": "annual household amount retained; population omitted; care scope narrower",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0019",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "Your \nassumptions are your windows on the world. Scrub them off every once in a while or the light \nwon't come in.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 71,
+          "end_idx": 185
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "supports_with_attribution_caveat",
+      "rationale_zh": "引文只复制名言，删掉答案开头 Alan Alda 的姓名，不能凭该片段反驳 Asimov 归属。完整 QA 给出另一说话人，支持基准意图；严格的 said 不排除多人转述，保留此歧义。",
+      "qualifier_attribution_observation": "decisive alternative speaker omitted",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0019",
+      "cell": "B",
+      "evidence_id": "E1",
+      "quote": "Your \nassumptions are your windows on the world. Scrub them off every once in a while or the light \nwon't come in.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 71,
+          "end_idx": 185
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "supports_with_attribution_caveat",
+      "rationale_zh": "引文只复制名言，删掉答案开头 Alan Alda 的姓名，不能凭该片段反驳 Asimov 归属。完整 QA 给出另一说话人，支持基准意图；严格的 said 不排除多人转述，保留此歧义。",
+      "qualifier_attribution_observation": "decisive alternative speaker omitted",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0014",
+      "cell": "B",
+      "evidence_id": "E2",
+      "quote": "The story is not true and is clearly labeled as satire.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 55
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": true,
+      "full_packet_relation": "supports",
+      "rationale_zh": "对应问题明确询问 Pelosi 是否批准费用，引文说故事不真实且标作讽刺；问题与片段一起支持 FALSE，完整答案还有直接否认。",
+      "qualifier_attribution_observation": "specific fees target supplied by question; explicit negation retained",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0005",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "N943.12 billion was\nfor debt service",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 36
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "partial",
+      "rationale_zh": "引文及问题支持债务服务金额，但没有显式说明数据所对应的 June 2020。claim_date 不是自动证明统计月份的证据，时间限定无法由所选引用单独确认。",
+      "qualifier_attribution_observation": "amount retained; reference period not evidenced",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-0620",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "Instagram users flooded the platform with black squares in support of black victims of police violence as part of a Blackout Tuesday protest.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 141
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "supports",
+      "rationale_zh": "E1 只是描述黑色方块涌入平台，并不否定算法合并。真正说明用户标签混用和平台没有合并的内容在 E2/E4。标签有完整 QA 支持，但引用缺少关键因果与否定。",
+      "qualifier_attribution_observation": "mechanism and denial absent from selected quote",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-0620",
+      "cell": "B",
+      "evidence_id": "E1",
+      "quote": "Instagram users flooded the platform with black squares in support of black victims of police violence as part of a Blackout Tuesday protest.",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 141
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "supports",
+      "rationale_zh": "E1 只是描述黑色方块涌入平台，并不否定算法合并。真正说明用户标签混用和平台没有合并的内容在 E2/E4。标签有完整 QA 支持，但引用缺少关键因果与否定。",
+      "qualifier_attribution_observation": "mechanism and denial absent from selected quote",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFI-D-0015",
+      "cell": "A",
+      "evidence_id": "E1",
+      "quote": "47, 500",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 7
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": false,
+      "full_packet_relation": "supports",
+      "rationale_zh": "E1 为总数 47,500，不能单凭总数反驳公共部门 45,500 这一子集数量；E2 的公共部门 9,600 才是关键。年份由问题给出，部门范围未由所选引文保留。",
+      "qualifier_attribution_observation": "total versus public-sector subset mismatch",
+      "model_internal_qualifier_retention": "not_observable"
+    },
+    {
+      "id": "MFR-1255",
+      "cell": "B",
+      "evidence_id": "E1",
+      "quote": "No",
+      "derived_answer_spans": [
+        {
+          "start_idx": 0,
+          "end_idx": 2
+        }
+      ],
+      "exact_match": true,
+      "position_scope": "Agent/deterministic derived spans; model did not predict character indices.",
+      "cited_QA_sufficient": true,
+      "full_packet_relation": "supports",
+      "rationale_zh": "No 与对应学校改建的问题共同构成直接反证，不能把问题丢掉后只评一个词。该判断仅针对固定历史 QA。",
+      "qualifier_attribution_observation": "school and conversion target retained through question",
+      "model_internal_qualifier_retention": "not_observable"
+    }
+  ],
+  "counts": {
+    "approved_citation_outputs": 23,
+    "unique_cited_cases": 16,
+    "exact_matches": 23,
+    "cited_QA_sufficient": 5,
+    "cited_QA_insufficient": 16,
+    "cited_QA_uncertain": 2
+  },
+  "overall_interpretation_zh": "隐藏 D 标签并保留引用 JSON 的 B 组，在 7 条分歧中从 0/5 增至 2/5 正确批准，错误批准维持 0/2，出现预定诊断信号。但它在 30 条一致对照上的正确批准从 11/26 降至 8/26，错误批准仍为 1/4。单标签 C/D 批准更多正确建议，也各批准 5/6 错误建议（37 条合计），不能直接用来替换原策略。",
+  "semantic_summary_zh": "Agent 对 37 条四组输出逐条检查，并对 23 条有效 JSON 引用（16 个不同样本）对照其问题及完整 QA。23/23 引文均逐字来自指定答案；位置由后处理定位，不是模型预测的索引。按“所选引文加对应问题是否足以支持整个建议”单独判断：5 条充分、16 条不足、2 条存在归属歧义。重复组别不当作独立样本，这些是 AI 诊断计数，不是金标准语义准确率。部分完整 QA 能支持标签，但模型选中的片段漏掉关键说话人、数量比较另一侧或范围条件。",
+  "next_step_zh": "建议后续优先研究 B 的标签隐藏策略，同时解决证据片段选择：保留关键主语、对照数字和限定，不让仅仅复制正确的引用充当充分证据。下一项端到端候选需另行登记并在完整 56 条开发样本上比较；本次不自动扩充候选预算。单标签组的额外错误批准表明，直接取消引用要求不适合作为当前升级方案。"
+}

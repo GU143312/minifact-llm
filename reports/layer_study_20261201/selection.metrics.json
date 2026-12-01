@@ -1,0 +1,183 @@
+{
+  "stage": "selection",
+  "audit": {
+    "passed": true,
+    "stage": "selection",
+    "samples": 12,
+    "counts": {
+      "generation_calls": 12,
+      "generations_without_eos": 0,
+      "arm_results": 12
+    },
+    "tokenizer_replayed": false,
+    "run_sha256": "00836a838bf3b3c4cee29163558b1b4826500d312ee4f778b72067eefb94889a",
+    "freeze_sha256": "e937df6d90f3b13c20069cad5275899d737abb3ee2baff8ec0dd463567705808",
+    "limits": "Stored-score arithmetic, control flow and tokenizer reconstruction; no fresh model-logit forward or human semantic validation."
+  },
+  "ledger": [
+    {
+      "id": "MFR-1165",
+      "valid": true,
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "MFI-D-0016",
+      "valid": true,
+      "evidence_ids": [
+        "E1"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "id": "MFI-D-0008",
+      "valid": true,
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "MFI-D-0026",
+      "valid": true,
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "MFI-D-0023",
+      "valid": true,
+      "evidence_ids": [
+        "E1"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "MFR-2797",
+      "valid": true,
+      "evidence_ids": [
+        "E2"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "id": "MFR-1255",
+      "valid": true,
+      "evidence_ids": [
+        "E1"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "MFI-D-0029",
+      "valid": true,
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "MFR-2221",
+      "valid": true,
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "id": "MFI-D-0024",
+      "valid": true,
+      "evidence_ids": [
+        "E1"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "MFI-D-0003",
+      "valid": true,
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "MFI-D-0022",
+      "valid": true,
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "error": null,
+      "reference_ids": [
+        "E4"
+      ]
+    }
+  ],
+  "valid": 12,
+  "empty": 0,
+  "exact_reference_id_sets": 8,
+  "system": {
+    "generation_calls": 12,
+    "prompt_tokens": 3801,
+    "generated_tokens_including_eos": 129,
+    "truncated_calls": 0,
+    "total_elapsed_seconds": 32.48658000014257,
+    "mean_elapsed_seconds": 2.7072150000118804,
+    "p95_elapsed_seconds": 4.663771299994551,
+    "peak_cuda_allocated_bytes": 5254565376,
+    "accepted_span_precision": null,
+    "cost_scope": "Observed execution excluding model loading and checkpoint I/O; two teacher-forced forwards differ from a generate call."
+  },
+  "warning": "ID agreement is not semantic sufficiency; reference is label-aware Agent curation."
+}

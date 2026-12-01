@@ -1,0 +1,224 @@
+{
+  "boundary_audit_passed": true,
+  "boundary_samples": 30,
+  "old_news_sha256": "b2faaa55825640a81d7748a169eceed93c54bf9c645a09315f30f547b4e4409c",
+  "acceptance": {
+    "evaluation_complete": false,
+    "upgrade_default_method": false,
+    "checks": {
+      "accuracy_at_least_80": false,
+      "gain_at_least_5pp": false,
+      "paired_lower_bound_positive": false,
+      "strict_fnr_at_most_10": true,
+      "missed_at_most_15": false,
+      "fpr_at_most_25": true,
+      "missed_risk_increase_at_most_2pp": true,
+      "fpr_increase_at_most_2pp": false,
+      "accepted_spans_exact": true,
+      "fact_recall": null,
+      "atomicity": null,
+      "faithfulness": null,
+      "qualifier_retention": null
+    },
+    "pending": [
+      "human_semantic_alignment"
+    ],
+    "interpretation": "Research delivery may pass despite no improvement. Gates are sample-level engineering targets, not population risk guarantees."
+  },
+  "boundary": {
+    "D": {
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "NOT_ENOUGH_INFO": 7,
+          "SUPPORTED": 4,
+          "REFUTED": 1
+        },
+        "REFUTED": {
+          "REFUTED": 10,
+          "NOT_ENOUGH_INFO": 2
+        },
+        "NOT_ENOUGH_INFO": {
+          "NOT_ENOUGH_INFO": 6
+        }
+      },
+      "families": {
+        "repeat": {
+          "correct": 3,
+          "total": 5
+        },
+        "shared_subject": {
+          "correct": 3,
+          "total": 5
+        },
+        "pronoun": {
+          "correct": 5,
+          "total": 5
+        },
+        "negation": {
+          "correct": 5,
+          "total": 5
+        },
+        "time": {
+          "correct": 1,
+          "total": 5
+        },
+        "quantity_causality": {
+          "correct": 3,
+          "total": 5
+        }
+      },
+      "correct": 20,
+      "total": 30,
+      "insufficient_evidence_correct": 6,
+      "insufficient_evidence_total": 6,
+      "cost_and_extraction": {
+        "generation_calls": 30,
+        "prompt_tokens": 7347,
+        "generated_tokens_including_eos": 60,
+        "truncated_calls": 0,
+        "total_elapsed_seconds": 34.38379839994013,
+        "mean_elapsed_seconds": 1.1461266133313377,
+        "p95_elapsed_seconds": 1.6733748000115156,
+        "peak_cuda_allocated_bytes": 5201738240,
+        "accepted_span_precision": null,
+        "cost_scope": "Observed execution excluding model loading and checkpoint I/O; two teacher-forced forwards differ from a generate call."
+      }
+    },
+    "E": {
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "NOT_ENOUGH_INFO": 9,
+          "SUPPORTED": 2,
+          "REFUTED": 1
+        },
+        "REFUTED": {
+          "REFUTED": 10,
+          "NOT_ENOUGH_INFO": 2
+        },
+        "NOT_ENOUGH_INFO": {
+          "REFUTED": 1,
+          "NOT_ENOUGH_INFO": 5
+        }
+      },
+      "families": {
+        "repeat": {
+          "correct": 2,
+          "total": 5
+        },
+        "shared_subject": {
+          "correct": 3,
+          "total": 5
+        },
+        "pronoun": {
+          "correct": 4,
+          "total": 5
+        },
+        "negation": {
+          "correct": 4,
+          "total": 5
+        },
+        "time": {
+          "correct": 1,
+          "total": 5
+        },
+        "quantity_causality": {
+          "correct": 3,
+          "total": 5
+        }
+      },
+      "correct": 17,
+      "total": 30,
+      "insufficient_evidence_correct": 5,
+      "insufficient_evidence_total": 6,
+      "cost_and_extraction": {
+        "generation_calls": 105,
+        "prompt_tokens": 36704,
+        "generated_tokens_including_eos": 1338,
+        "truncated_calls": 0,
+        "extraction_samples": 30,
+        "samples_without_accepted_claim": 18,
+        "top_level_extraction_errors": 13,
+        "rejected_items": 5,
+        "ambiguous_items": 5,
+        "feedback_transitions": 0,
+        "accepted_quotes": 15,
+        "exact_quotes": 15,
+        "total_elapsed_seconds": 627.3767984992592,
+        "mean_elapsed_seconds": 20.912559949975307,
+        "p95_elapsed_seconds": 36.948807499953546,
+        "peak_cuda_allocated_bytes": 5247747584,
+        "accepted_span_precision": 1.0,
+        "cost_scope": "Observed execution excluding model loading and checkpoint I/O; two teacher-forced forwards differ from a generate call."
+      }
+    },
+    "F": {
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "NOT_ENOUGH_INFO": 9,
+          "SUPPORTED": 2,
+          "REFUTED": 1
+        },
+        "REFUTED": {
+          "REFUTED": 10,
+          "NOT_ENOUGH_INFO": 2
+        },
+        "NOT_ENOUGH_INFO": {
+          "REFUTED": 1,
+          "NOT_ENOUGH_INFO": 5
+        }
+      },
+      "families": {
+        "repeat": {
+          "correct": 2,
+          "total": 5
+        },
+        "shared_subject": {
+          "correct": 3,
+          "total": 5
+        },
+        "pronoun": {
+          "correct": 4,
+          "total": 5
+        },
+        "negation": {
+          "correct": 4,
+          "total": 5
+        },
+        "time": {
+          "correct": 1,
+          "total": 5
+        },
+        "quantity_causality": {
+          "correct": 3,
+          "total": 5
+        }
+      },
+      "correct": 17,
+      "total": 30,
+      "insufficient_evidence_correct": 5,
+      "insufficient_evidence_total": 6,
+      "cost_and_extraction": {
+        "generation_calls": 105,
+        "prompt_tokens": 36704,
+        "generated_tokens_including_eos": 1338,
+        "truncated_calls": 0,
+        "extraction_samples": 30,
+        "samples_without_accepted_claim": 18,
+        "top_level_extraction_errors": 13,
+        "rejected_items": 5,
+        "ambiguous_items": 5,
+        "feedback_transitions": 0,
+        "accepted_quotes": 15,
+        "exact_quotes": 15,
+        "total_elapsed_seconds": 656.0675828001695,
+        "mean_elapsed_seconds": 21.868919426672317,
+        "p95_elapsed_seconds": 36.22843899996951,
+        "peak_cuda_allocated_bytes": 5247747584,
+        "accepted_span_precision": 1.0,
+        "cost_scope": "Observed execution excluding model loading and checkpoint I/O; two teacher-forced forwards differ from a generate call."
+      }
+    }
+  },
+  "semantic_metrics": null,
+  "note": "Same original private bundle; source/gold unchanged. No new human semantic sign-off."
+}

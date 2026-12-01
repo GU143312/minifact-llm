@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "selection_namespace": "minifact-pipeline-repair-v1",
+  "source_sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+  "screening_sha256": "aeaecb4da1414d252d82148977f1817d6d2b57f7340db6774130ce83947657a5",
+  "history_sha256": {
+    "data/phase3/dataset.json": "8387c0ae6fb95fd0549c52ff890024fe8c7b50da4222c734ac242cd9fbd950d4",
+    "data/improvement/dev_dataset.json": "897e5c743275601382e9bc44812cf24171f6c2d10fd86e9d50f3c3034ee820d1",
+    "data/improvement/holdout_dataset.json": "4a8eb765c6522b6319e7ee82d086f5da7d7bc74b1aa724cb97f0a87b5052e4b9",
+    "data/next_eval_v1/dataset.json": "76d66498fca85c34eefe82cc218250b0b4a03e5cb8ab6b8fd89aaa5cbad8761f",
+    "data/next_eval_v2/dataset.json": "ea364f3cb6ccd00056b20581ee91b7ae4604299bcadf7cb67d968299ae5164a1"
+  },
+  "artifacts_sha256": {
+    "agent_screening.json": "aeaecb4da1414d252d82148977f1817d6d2b57f7340db6774130ce83947657a5",
+    "dev.dataset.json": "0c37d1b2c332d910b8741afcb4d31a84f8b69f4c8927f905c0ebed61bd40b0f5",
+    "dev.inputs.json": "070a40adb9ded5db61a3e87aa79545ece087084f7d4b7823d208c11e26ad253c",
+    "test.dataset.json": "e907d86787df64161bf14dce19c606cf58e2dfa6c0cc9aadf1d672e9e28dbd8c",
+    "test.inputs.json": "23ad9d774cdf35fa13dadf55fd7cf7dcfcc5a296fd6e3e4896b1c9587ad27da1"
+  },
+  "dev_samples": 56,
+  "test_samples": 120,
+  "fresh_dev_samples": 24,
+  "test_access_policy": "Curation only until development selection is frozen. No result-driven resampling.",
+  "limitations": "Agent semantic screening aided by top-three lexical neighbors. Does not guarantee absence of all event overlap or pretraining contamination. Candidate content was exposed for curation, not evaluated or tuned on. No human event review and no new truth adjudication. Evidence filtering remains the inherited deterministic projection."
+}

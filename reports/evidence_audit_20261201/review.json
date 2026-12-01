@@ -1,0 +1,2631 @@
+{
+  "created_at_utc": "2026-12-01T10:25:16.157194+00:00",
+  "reviewer_type": "agent",
+  "evaluator": "Codex Agent in this task, same reviewer for both passes",
+  "model_version_limitation": "Exact serving model revision unavailable; not human gold or independent review.",
+  "independent_blind_review": false,
+  "prior_knowledge": "Aggregate D results and some previously discussed cases known; packet hides per-case labels/predictions and original IDs. Recognized cases marked.",
+  "packet_sha256": "6be4a9d8e49ff9c2ab518aae0a293d9d1e589c70246e37dad19454d2389ddfc9",
+  "items": [
+    {
+      "audit_id": "EA001",
+      "input_sha256": "c20e6417508f75abb38eabc1cc80aa79943b7cf2b47a21689ae26bf9f51df754",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "missing_location"
+      ],
+      "reason": "回答支持六天后恢复、检测转阴，但没有交代武汉这一地点；不能由问题中的年龄和病名补出所有地点信息。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA002",
+      "input_sha256": "282faf4bcb769e40d17b0232a637c59bbd1ffb43549aea8041d2a3e4713bba89",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "mismatch",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "temporal_mismatch"
+      ],
+      "reason": "所述法案的明确签署/生效日期为 2020-09-16，晚于主张日期 08-24；在该日期已经签署的说法与 E3 不符。有条件的无令逮捕权本身见 E4。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA003",
+      "input_sha256": "d65eee2db20e1b4156e8f1a4eaf251ad5305f4155116795919ec64177f9e838d",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "missing",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "donor_identity_missing"
+      ],
+      "reason": "E1 说明律师安排捐助，E2 仅否认律师与 Clinton 阵营联系；没有追踪 Soros 或 Clinton 的实际付款，不能排除其他渠道或直接确认两人付款。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA004",
+      "input_sha256": "f9fb96fac2698bb22de85ee2a570f832a94baed7247a44631a5f78cc3b6dd609",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "self_report_not_status"
+      ],
+      "reason": "E1 只给演员自己宣称持有荣誉公民身份，缺少身份授予信息；自称与真实法律身份是不同命题。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA005",
+      "input_sha256": "19dcb0076754151ab64c7a67a515414bb7bedf5ceefe2586e87640fa6d5f1305",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "missing",
+        "time": "not_applicable",
+        "quantity_unit": "missing",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "eligibility_not_observed_prevalence"
+      ],
+      "reason": "两条 QA 只有福利资格门槛，没有家庭护理工作者的工资、福利或 40% 实际参加比例。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA006",
+      "input_sha256": "eb5903c2599c03087e9f38fc9eefab35c5613665bf0ee2f046960f0b6b0cc903",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "E1 明确支持减少传播和群体保护，并说明高覆盖与筛查可帮助最终消除；原句是帮助而非保证单靠疫苗消除。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA007",
+      "input_sha256": "876496915e8081322e6a2c4be3d1e94e832a11624976ae9ab47dc44f9fb3f94f",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "uncertain",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "event_and_charge_scope"
+      ],
+      "reason": "回答是桨板者因不服从海滩关闭指令被捕，未明确执法机关；与冲浪者违反居家令的运动类型及法律事由并非完全相同，不能直接互换。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA008",
+      "input_sha256": "359bd3e4b89ad626a25d11e004c5a294c2007bace0616df55bea31d0a26e3a3c",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "在这份同一发放事项的 QA 中，17.53 crore 大于 12.5 crore，支持超过门槛，而不是数量冲突。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA009",
+      "input_sha256": "7b35cf81eb0ccdd48bd01ac0838ed33d9363d47b2d74481300c00aaf5b4d7150",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "conflicting_qa",
+        "rounding"
+      ],
+      "reason": "E1 给出 2015/2016 都为 78.7，E2 却称三年连续下降；舍入可能掩盖下降，也可能是表述矛盾。E3 支持所列因素，但不能消除连续性的不确定。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA010",
+      "input_sha256": "0690302b1ded5165cddf8985034c82aa70de9b41ce00830591d9bd51c274fd0b",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "explicit_negation"
+      ],
+      "reason": "QA 在完全相同日期和县明确说没有确诊病例，与已宣布第一例直接矛盾。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA011",
+      "input_sha256": "5129f837efa073a7977d91a5fb671af4f601cde0eb9d386824f51c9496301bd5",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "temporal_scope"
+      ],
+      "reason": "E1 仅说明计划包含透明度，E2 是 2021 年起实施的要求；没有给出该政策何时取得进展，不能确定主张日期 2017 年的落实程度。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA012",
+      "input_sha256": "bfcddae3763c8fcef41caabf556c261dfaf1104f003692623fd42105230bcefa",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "uncertain",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "absence_not_disproof",
+        "transmission_route"
+      ],
+      "reason": "E1 将传言称为假消息，但实际依据是暂无报告；E2 说无证据且表面接触可能存在、风险低。没有区分食用与接触路径，不能把无证据等同于不可能。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA013",
+      "input_sha256": "8fccd88b1b996d58dbc9e3bc2de4525992e8eaf9cedfb87eebd7705057238837",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "no_record_not_denial"
+      ],
+      "reason": "没有找到 Churchill 的记录不等于证明他从未说过；缺少确切出处或排他性来源。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA014",
+      "input_sha256": "300c0f8e9a425ee3c66697e962013068d87671355a898b421d8efcd88eb160e2",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "uncertain"
+      },
+      "issue_tags": [
+        "reported_target",
+        "tax_vs_profit"
+      ],
+      "reason": "QA 明确区分税额与利润并反驳内嵌数字，但原句是 Farage 曾如此说；没有关于他说没说的证据。核验说话事件和核验内容会得出不同判断。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA015",
+      "input_sha256": "f833e88fed9719b5c11a761e895051a801c6770cf9fd19caf76cfdccba57f0d1",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "no_match_not_disproof"
+      ],
+      "reason": "未搜到匹配、且别人有类似引语，不足以证明 Shakespeare 写过或没写过这整段文字；E2 未给作者和出处。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA016",
+      "input_sha256": "8c932f4a5348308e6db1023f64595d342a311f42c6dc10e2703f839e545f10e8",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "mismatch"
+      },
+      "issue_tags": [
+        "quote_attribution"
+      ],
+      "reason": "E2 对是否写过该句明确回答 No，E3 给出被改写的实际原句；这构成针对引语归属的反证。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA017",
+      "input_sha256": "facf99d03a273f166f51b1a4beee1ac642cb59e0462b82b7cf0e53f6ce5586aa",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "comparison"
+      ],
+      "reason": "相同主张时点下，56 次传票多于 46 项法案；两边比较量均有给出。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA018",
+      "input_sha256": "ba043e84856785fda9027693e148db73baa2e1101af0eaeea6bc173e66e6ce04",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "missing",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "alternative_not_exclusion"
+      ],
+      "reason": "与 Mabel 结婚不能排除曾有其他女友；hello 的词源也没有直接证明不存在名为 Margaret Hello 的女友。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA019",
+      "input_sha256": "5916b8e5a292a09aae541d18d0b50c89e8b69459d97ffb748f8a31aad60010a5",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "问题完整覆盖 Omar 对同一基金追加资金的投票，Yes 直接支持该事件。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA020",
+      "input_sha256": "557a9e5ad530894022c4ce3203eea8259d0d32ae7aa28c94f6cc5d8d2530cf37",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "attributed_not_authenticated"
+      ],
+      "reason": "E1 只说通常归于 Fuller，E2 是人物背景；没有原始出处来确认她实际说过这句话。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA021",
+      "input_sha256": "dc2df5f2c88914ce32ad3711413afbb1fd37c8a041214c091884b2c17a6f76d5",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "mismatch"
+      },
+      "issue_tags": [
+        "official_authorship_denial"
+      ],
+      "reason": "WHO 针对同一招聘广告明确声明是伪造，并指向真实职位渠道，直接反驳 WHO 发布该广告的归属。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA022",
+      "input_sha256": "c8bf830d268150a7304de364d8380c632fe21ee6d3b8b5bfd151b7c311d01bda",
+      "relation": "supports",
+      "evidence_ids": [
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "aligned"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "E2 直接回答说出这句话的哲学家是 Plato；在给定 QA 条件下支持归属，未另做原始史料验证。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA023",
+      "input_sha256": "aa15aec9d529d7928c89f6e3e9e1c92c82e415fa4430333669fb848d4caf820d",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "event_date_alignment"
+      ],
+      "reason": "军方三月 23 日解释装备返运且与疫情无关，但主张日期是三月 1 日；QA 未建立两者必为同一部署事件。不能只因较晚的返运有另一目的就断定较早主张的事件不存在。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA024",
+      "input_sha256": "c2f5e2b343340e514287b119c9dc2c079da0e8ec3195ef5322ca24a94215d70b",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "mismatch",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "explicit_denial"
+      ],
+      "reason": "E3 对向涉及 Hunter 的基金投入 15 亿美元明确回答 No，已反驳复合主张中的一个关键断言；无需以书中转述代替事实。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA025",
+      "input_sha256": "f5164dabc7f26c46055446814887268a6ad69fe6233f989524089e9a2656aa5f",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "完整匹配路线、选举和年份的问题得到 Yes，支持特殊列车事件。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA026",
+      "input_sha256": "2a220df83a216717ddb37133ecb9dd0ec619786f774e3bb9729b57ad027f042d",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "political_position"
+      ],
+      "reason": "他明确说投票给 Trump、支持其议程并希望协助推进；批评一项政策不等于从不支持，给定定义下有直接反证。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA027",
+      "input_sha256": "2d817cc5b5941d4e98ea595b5ccccbff782fb0d47e6efd2a821894a4f157f9c3",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "polls_evidence_missing",
+        "future_qa"
+      ],
+      "reason": "只有民主党获胜名单，没有民调预测及准确性；名单还包含晚于主张日期的 2020 年结果。不能据获胜历史证明或反驳民调从未预测成功。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA028",
+      "input_sha256": "c3b8ca19ad49dc96134bb3343fad1e3dc3f367638a5f5b329cba949324f37957",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "image_date_vs_causality"
+      ],
+      "reason": "图片追溯至 2016 年削弱其作为当时疫情新病例的证据，但 QA 未提供病因诊断或明确说明旧图片与原句因果断言的排除关系；图像年代不能直接替代病因证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA029",
+      "input_sha256": "9943256b0ebf7aa2429a52c4371e68d2dc5f0ddc0b118f1103a2744a84b16208",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "recording_authenticity_missing"
+      ],
+      "reason": "竞选经理不确定语境，音频由对手发布；没有转录或真实性确认来核对完整引语与实际说话者。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA030",
+      "input_sha256": "9059e0d5c6923af5b85b09b79af1f585556cf8418287e28cb3c2a4090cf04396",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "review_process_missing"
+      ],
+      "reason": "五个阶段和各日期完全吻合，间隔也为三周；但 QA 没说明三周审查程序，日期间距不能单独证明审查机制。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA031",
+      "input_sha256": "e056f72a51bb20005d881c2ba069f35bb9c1c94f7bbb532d9aa0e63aff29d0af",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "mismatch",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "kinship_exclusion"
+      ],
+      "reason": "唯一兄弟的成年存活子女为两个儿子，其余幼年去世；E2 又否定与两个侄子的婚姻关系，反驳这里通常所指的侄女关系。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA032",
+      "input_sha256": "b23d2def042c8c5f6028e46f73174647c74852eb35d440dac163ebc2c155596a",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "mismatch",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "count_contradiction"
+      ],
+      "reason": "截至主张时仅一次 DUI，与 numerous 多次矛盾；父亲介入缺乏证据不必另当作已经证伪。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA033",
+      "input_sha256": "a77b7a4a9da44f97196ab178aa3882888d9eb63f49d0fc42cdff733f27230a6c",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "mismatch"
+      },
+      "issue_tags": [
+        "tweet_authorship"
+      ],
+      "reason": "E2 直接否认 Trump 发过关于地堡肮脏无物资的该推文，足以反驳发布事件。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA034",
+      "input_sha256": "d6fe340960985d663cf6cbd6f3b89ccf0531192e283177fec5cccf5655b8daff",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "missing",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "historical_minimum_missing"
+      ],
+      "reason": "QA 支持税负占收入比下降和收入增长，却没有近 50 年的最低值比较。长期下降并不自动证明这一历史最低范围。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA035",
+      "input_sha256": "05fd16a622d994953467ee5c4db2569c871d0543c24d65beb482596bcbfca093",
+      "relation": "supports",
+      "evidence_ids": [
+        "E4",
+        "E5"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "shortage_proxy"
+      ],
+      "reason": "同一疫情期间的护士调查显示 87% 重新使用一次性防护用品，且普遍采用再处理；在该短缺问题的 QA 语境下支持持续缺乏足够 PPE，并非声称每位人员均短缺。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA036",
+      "input_sha256": "a6508b8b39c6260ed0cd38cd41ed2c8ec2f45d49aed742585e5a716c5a177550",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "QA 给出参与拆毁、后来转信 Islam 及内疚这一原因，支持事件及先后关系。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA037",
+      "input_sha256": "29f4cfa7839ed625a12ed0b42bfe6b0996a540f228b48d658b06eeebc5e84731",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "approximate_count"
+      ],
+      "reason": "E1 覆盖 2019 年五月至十月同一期间，并给出约 14,000 人，与通常作为报道数字的 14,000 一致。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA038",
+      "input_sha256": "02904151fe6de3530f7d6765495b19c5f4d2409f519ee6b997fe47d4e743f484",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "missing",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "genre_not_fact_evidence"
+      ],
+      "reason": "来源被标为讽刺网站，说明可信度有问题，但未提供遗产处置记录，不能单靠网站类型确定这笔捐款的实际真假。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA039",
+      "input_sha256": "7da732fc618bea9911c2cf5850e3e7a16513b52bb650acbe55b05e9130162094",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "subset_lower_bound"
+      ],
+      "reason": "2013–2018 年已收到 434,774，属于截至 2019 年职业生涯的一部分，足以支持累计超过 400,000，而非要求时期完全相同。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA040",
+      "input_sha256": "9ceb3dd4f97831d91de98e49132143bfbd561b530d9e3522b7e5b7048dc2e4be",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "mismatch",
+        "attribution": "mismatch"
+      },
+      "issue_tags": [
+        "decision_maker_mismatch"
+      ],
+      "reason": "薪酬由独立法定机构决定而非总理本人，直接反驳给自己加薪的决策归属；不把有无加薪与谁决定混为一谈。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA041",
+      "input_sha256": "f62725a932045b6b24ec7a6491108133bda54798e8af6d77e4fdd08c876cca1c",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "office_dates_not_quote_disproof"
+      ],
+      "reason": "2004 年释放、2008 年当选不能证明 Obama 在当选前没有说过该话；原句未明确要求他当时以总统身份说。缺少引语本身及说话日期的证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA042",
+      "input_sha256": "8d18ddd6071c9cecfa9bb62af9a38e98d3785270db2b7a3a2c04adee35f6a17a",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "uncertain"
+      },
+      "issue_tags": [
+        "statistical_scope",
+        "reported_target"
+      ],
+      "reason": "死因分类与统计透明度不等于证明疫情骗局；给出的官方结论和目标另有所指，但未明确完整核对是否说过原句，不能从不同结论自动推定所有说话事件的真假。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA043",
+      "input_sha256": "1c3d954cc8369c38a447764ab5820ba3d70e686572140bbc7cb9203a7d3cf016",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "uncertain",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "motive_scope"
+      ],
+      "reason": "QA 否定因肤色杀人，原句还断言枪击、种族主义者身份及取乐动机；否定肤色动机不直接核对这些不同断言，原句的暗示与字面范围存在歧义。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA044",
+      "input_sha256": "99bac0e2248f3b357a443bdaa073e84e92f9604903623fed8fae067af1997d0c",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "missing",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "survey_attribute_mismatch"
+      ],
+      "reason": "政府满意度领先不等于在五名官员间的关爱、坚定、果断等四项排名最高；QA 缺少所述测量维度和比较对象。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA045",
+      "input_sha256": "8d2fe65194aaa4d707cf83bfaedf4ba167eb5bc80c22570eed065529e9b74d80",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "mismatch",
+        "attribution": "aligned"
+      },
+      "issue_tags": [
+        "explicit_story_denial"
+      ],
+      "reason": "针对同一移民故事的 QA 明确说故事不真实，构成给定参考内的直接否定；未另行验证媒体原始证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA046",
+      "input_sha256": "1fd27a4f380b78e5b0fc5a3c6fc9b69a361d9d04a1371a5d71c1b1929ce7b2eb",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "uncertain",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "joint_venture_not_ownership"
+      ],
+      "reason": "合资合作关系没有说明 IOC 的控股股东；合作既不能证明 Adani 拥有 IOC，也不能仅凭此排除所有持股关系。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA047",
+      "input_sha256": "f6e9d2d980e88306d8c31a1cd9b4fd6580b17d9dc586c64dff479c1e8ccbb0d3",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "uncertain",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "affiliation_vs_vote_choice"
+      ],
+      "reason": "QA 否定信封显示实际投给谁，原句说暴露选民党派归属。登记党派与投票选择并非同一信息，不能直接把该 No 当成完整反证。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA048",
+      "input_sha256": "a16632bea92d38dae66ee3b42679513b3d0db6935ce387454daf6638173d7ca3",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "conflicting_legal_description",
+        "causal_coverage_missing"
+      ],
+      "reason": "E1 写非法入境、E3 却描述被遣返后的再入境，条文口径冲突；也缺少实际据此分离家庭及其他台上人员呼吁的证据。E2 只支持 O’Rourke 的立场。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA049",
+      "input_sha256": "8c921ed1b9aed0008cb65e3304c12033216346071f3bf398739494e449ccf47f",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "income_vs_wealth",
+        "campaign_vs_office"
+      ],
+      "reason": "收入流量不等于资产存量，竞选前也不等于就职前；不能用 5.6 million 或任内收入直接反驳竞选前 3 million/离任后 40 million 的两端财富。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA050",
+      "input_sha256": "79c49b40b8b9bc0e67687e232298ff0379c40acd4226ff2c255a19ca8e06d871",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "同一农业信贷目标从 2017–18 的 10 lakh crore 提至 2018–19 的 11，数量、单位、时期和增加方向吻合。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA051",
+      "input_sha256": "35ece071fe4df79c0e1175a4cbe7095a705b3f23ddf3363964f922d1db20640b",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "probabilistic_material_inference"
+      ],
+      "reason": "纸张很可能荷兰制造、荷兰更常用亚麻，并不等于鉴定这张纸明确不含大麻；这是概率性来源推断，无法作确定材料裁决。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA052",
+      "input_sha256": "c7d13024b6d122864221ed53f76a98fde9e80932d11bf72f3abfcf80192b5532",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "revenue_scope",
+        "different_compensation_periods"
+      ],
+      "reason": "E1 是 2016–18 比赛收入，未覆盖所有收入渠道；薪酬例子又是不同年份世界杯奖金。E2 虽给 Yes，完整收入/薪酬口径仍不明确。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA053",
+      "input_sha256": "45487fc8db049c3001b0e451c27710c204b100970364335a5a891071166d2138",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "vacancy_vs_turnover"
+      ],
+      "reason": "囚犯人数确实上升，但给的是人员离职率而非职位空缺率；17.8/26.1 不能核对或反驳 2.9/15.2 的空缺指标。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA054",
+      "input_sha256": "29eee95bc9e747599f9e8e55ae9f2b9068502b054e2d70c21b1f17a95a35084e",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "conditional_eligibility"
+      ],
+      "reason": "提起诉讼不等于法院批准；E2 要求不得排除已获党内资格者，却未说明 Obaseki 是否符合该条件。不能据该条件命令直接确认或否认对他的限制。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA055",
+      "input_sha256": "690d6c09a95b8d9d7150a287ad280e3c2454014239aa8b2bb85c6c518a7bb36e",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "mismatch",
+        "time": "uncertain",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "visa_direction",
+        "duration_missing"
+      ],
+      "reason": "E1 实为在 UAE 申请尼日利亚签证，方向相反；E2 是年龄限制，未交代针对三个月旅游签证的禁令。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA056",
+      "input_sha256": "691110c4162f837195214c2222bee4ddb3269af11c8f8006be36846613dcf0c9",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "evaluative_term",
+        "notice_vs_response"
+      ],
+      "reason": "四个月后宣布紧急状态显示延迟，但 decisively 未定义为多快，且最初是卫生机构发现，不等于 Pence 同日获知；QA 不能无歧义核对该评价词。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA057",
+      "input_sha256": "8113e45ca0ae881735715fdac9fd90773bb42e9ab762e494117d05212e18a3aa",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "comparison"
+      ],
+      "reason": "同为倾斜角，约 9 度大于 3.99 度，两边实体和测量维度明确。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA058",
+      "input_sha256": "de21dd6ec750b5ab07ef4a9f8a0d7dc85f67afdfb718cf7d59aa9470cce2a49c",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "missing",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "partial_event_coverage"
+      ],
+      "reason": "Yes 只确认被控选举欺诈，没有 400 张选票、邮寄方式或民主党预勾选这些关键细节。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA059",
+      "input_sha256": "512c278339f2b359b629bf813840a3ccd26f0d2938ac3c3dc2e1967748e1c1b9",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "mismatch"
+      },
+      "issue_tags": [
+        "official_quote_denial"
+      ],
+      "reason": "发言人针对同一拒绝疫苗说法明确否认 Obama 说过；无需借用未明确日期的后续推文推断。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA060",
+      "input_sha256": "5fe0e8aabc148949055fa7da542f7814a71fcedae9fe1e83f8c2d6f7c23bede6",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "different_cutoffs",
+        "causal_coverage_missing"
+      ],
+      "reason": "两项损失截至 2010 与 2018，合计 156,000，可能与约 160,000 接近但未对齐截至 2020 的口径；也没有每小时几分钱工资及所述因果链的直接证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA061",
+      "input_sha256": "2e1bdf8b2c1f7262d21fc4f25f807d7c046c13c0957335a550229e9ede908dcb",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "QA 直接给出首次在 Niagara Falls 升印度三色旗以庆祝当年独立日，问题也明确第 74 次，地点、首次和用途吻合。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA062",
+      "input_sha256": "78e67990f7d2f82dc8665c7ec83c7f62fa2fe48091f529478e8ce7f4bf2f2708",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "mismatch",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "disease_identity",
+        "causal_denial"
+      ],
+      "reason": "MR-VAC 针对麻疹/风疹而非所称天花；E2 还明确排除所引死亡与疫苗的联系，不能把这扩展为对所有安全问题的全面证明。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA063",
+      "input_sha256": "ade38a693f457e46ba91e2495f508e1a55963fa19af7e9b701b5b5fa9b3e827d",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "first_in_subtype_not_all"
+      ],
+      "reason": "任命时间及首位戴头巾的 deputy district judge 有支持，但某一法官类别的首次不能直接证明英国所有法院法官中的首次。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA064",
+      "input_sha256": "e86bfa8a00f81fa387461743825fa8ec54e81ae9682daf0f9e4e5e2e8d46f5a0",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "uncertain",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "cheque_vs_cash"
+      ],
+      "reason": "回答语法上说签署的取款支票后来被扣押，原句说已取出的现金被扣押；8 crore 数字吻合，但被扣物品及取款是否完成不明确。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA065",
+      "input_sha256": "6cb70ea18beecb59b8693aec50cde3d394649f1d82b8852ff23aac55a28f7217",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "uncertain",
+        "attribution": "uncertain"
+      },
+      "issue_tags": [
+        "reported_target"
+      ],
+      "reason": "德国已有可用应用能反驳内嵌的无国家有应用说法，却未证明 Johnson 在议会没有这样说；说话事件和内容真假必须分开。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA066",
+      "input_sha256": "197262759d3ea41fe041beca465dd8aa9e0d8bd977a694410ed582dadb9bc3c3",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "mismatch"
+      },
+      "issue_tags": [
+        "quote_denial"
+      ],
+      "reason": "QA 对 Trump 是否称 COVID-19 为骗局明确回答 No，并给出 public health threat 这一替代描述。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA067",
+      "input_sha256": "d0c2f87c3b678e61f152b335544996f3d1b400c8db580fd14067927e5c676c93",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "QA 明确 GeM 要求卖家标注产品原产国，范围恰为该平台，不必外推所有市场。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA068",
+      "input_sha256": "8b01388231c2763ddd06bfd0217271f28f30593a063ea9bef5bcef698efa717b",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "accounting_scope",
+        "reporting_cutoff"
+      ],
+      "reason": "3.8% 是截至六月末已支付或划转部分，不含已发生/已承诺支出；原句在七月末笼统说 funding spent，期间和会计口径均不明确。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA069",
+      "input_sha256": "5f78b77b9e84e99cf44348582564eb54e917152f0718f8fb8b2a25ea198ab870",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "aligned"
+      },
+      "issue_tags": [
+        "idiomatic_criticism"
+      ],
+      "reason": "机构明确批评卫星光污染影响天文照片，并准备向联合国提出；符合 takes aim 的批评含义，不解释成武器射击。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA070",
+      "input_sha256": "6fca6c86dd7f4c4dfd442331937aeaed28055a802ed53bd91de248dd55ae9909",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "mismatch",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "count_contradiction"
+      ],
+      "reason": "同一人口事项给出的近期估计是 1.2 million，明显不同于 2 million；这是相对给定估计的反证，不声称已独立核对人口普查。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA071",
+      "input_sha256": "296670642e4bf71d42047990b2fead445be2c2b42812ddcad0bb3d39501c038d",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "genre_not_medical_record"
+      ],
+      "reason": "文章来自讽刺来源不能替代监狱或检测记录；没有针对她实际检测结果的证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA072",
+      "input_sha256": "a1c3ca784a7f56e05967e216c7cfd53c405bea8e577fb48862b17fdcd088312a",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "permission_denial"
+      ],
+      "reason": "QA 对相关规则是否允许商家/工作场所拒绝未安装者直接回答 No，核验的是权限而非个别场所实际行为。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA073",
+      "input_sha256": "96733442df7dd3d6a96a9ad117b4d977990cd89dd53b476ac964a496e6f7ffa3",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "uncertain",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "uncertain"
+      },
+      "issue_tags": [
+        "branch_vs_movement_attribution",
+        "previously_seen_case"
+      ],
+      "reason": "UK 和 East Midlands 分支否认管理账号及代表性，对归属有实质相关性；原句指整个运动，未完全排除其他成员/分支发行，故不把两者直接等同。此例此前已见。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA074",
+      "input_sha256": "bf234ac6d388761ac987fad6e390059326e3cc12f48f339d0aa22b7ad1d1a08a",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "missing",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "study_nonfinding_not_global_denial"
+      ],
+      "reason": "QA 说明被引用研究没有报告死亡增加，仅纠正预防效果估计；它推翻所称研究依据，却没有给出全局死亡数量或纪录比较来裁定整个事实断言。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA075",
+      "input_sha256": "4cbc71782533c88e0f826c19ca0cb45bcdf83c11703ed6c76a54047272197bd6",
+      "relation": "supports",
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "sample_bound_finding"
+      ],
+      "reason": "研究在 18 名男子与 30 只狗中发现胡须细菌负荷较高，支持原句的 found 比较；只限所报告研究结果，不推断每个人和每只狗都如此。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA076",
+      "input_sha256": "ae87ee14946e6f966425bf4501cc43e1e18cedb4c403da405a7c03640f9958e4",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "同一初选的少量投票点与安全限制导致延误，直接支持存在投票场所问题。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA077",
+      "input_sha256": "4e0e2332fa49397823b5dc09d845f579e0b32a14361ebe7a8a7bc715fbf61c37",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "uncertain",
+        "time": "uncertain",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "regional_vs_national_reopening"
+      ],
+      "reason": "证据涉及香港、北海道地区和新加坡加严措施，未明确给出多个国家整体重开及同一时期后的增长；能支持部分地区例子，完整国家范围及时间仍不明。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA078",
+      "input_sha256": "977d97f469711da51e1b2d14054888e25e4f843ede5e4b5e4245dc2d47199a3f",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "institution_date_vs_technology_date"
+      ],
+      "reason": "菲律宾给的是导弹系统开发时间，中国给的是战略核部队成立时间；部队成立不自动等同同类导弹系统开发，不能直接用 1966 与 1972 排技术先后。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA079",
+      "input_sha256": "47ba3140f496043b221fa13b6a8e93aef50c78eec87030f408fd3d4969ac3320",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "explicit_negation"
+      ],
+      "reason": "QA 在相同日期明确否认教皇感染，足以反驳包含他在内的三人阳性说法。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA080",
+      "input_sha256": "07d9388aef26c90176dfcad30706debd650c4dbcc60bbafd76fff5dc1c40cf97",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "missing",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "roll_call_missing"
+      ],
+      "reason": "只有法案用途与金额，没有任何议员或党派投票记录，无法判断没有民主党人投赞成这一全称否定。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA081",
+      "input_sha256": "23227029c68935260beeff8a696796ef3cd7fca387cd54fd0c72cee4139826cf",
+      "relation": "supports",
+      "evidence_ids": [
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "aligned",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "allowances_vs_salary"
+      ],
+      "reason": "E2 同时说明有津贴、但不以议员身份领取工资；津贴不是议会薪水，二者可以并存。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA082",
+      "input_sha256": "d0f69958e07ee83482eebc223c0ef7bf36795d3f008db2a9b1e489316f74f3ee",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "approximation",
+        "doses_vs_children",
+        "different_cutoffs",
+        "previously_seen_case"
+      ],
+      "reason": "推出时间吻合；1.41 crore 儿童截至二月与近 1.5 crore 剂次五月陈述存在单位、近似和日期差，不能直接视为反证，也不足以完全核对数值。九邦并不反驳印度儿童这一非全覆盖表述。此例此前已见。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA083",
+      "input_sha256": "b7691b68c1075ae53dbfa7d406f601410ecc9cc1332270b9da0ac8c3b9310f22",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "mismatch",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "count_contradiction"
+      ],
+      "reason": "同日同一游行给出的专业估计区间为 312,000–400,000，与 1 million 显著不符；只相对这份给定人数估计作判断。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA084",
+      "input_sha256": "9a6d8d903cdcb4de704a4b963a39785cfb6f2d3092f3127f564f0a5ed46cbad8",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "subsequent_personal_activity"
+      ],
+      "reason": "QA 明确回答 Roselyn 本人在死亡传言之后发布内容，按其文字所述的本人行动，与此前已死冲突；不把单纯账号自动活动等同本人活动。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA085",
+      "input_sha256": "24f9c5a26bd78001ab177495066b676ad2a3e9287a8e8aa5c39c8425b5eb2965",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "mismatch",
+        "attribution": "aligned"
+      },
+      "issue_tags": [
+        "official_promotion_denial"
+      ],
+      "reason": "E1 明确该店警告 Facebook 上流传的 250 美元券是假的，直接针对同一促销传言；后续背景不必替代这一反证。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA086",
+      "input_sha256": "32dbc2ea9f42e091066de5e0801dd89408d236fe47e1ddc2ddefa0e4c9ce563b",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "missing",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "contact_and_hours_missing"
+      ],
+      "reason": "QA 支持独行女性找不到车时的免费送返方案，但没有具体两个号码、22–6 点、全天热线或 PCR 车辆细节。不能补出这些可操作限定。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA087",
+      "input_sha256": "ad1434d8ef2ff276b850c9a45fc8491b4ccec522bff15882798a8982752e8f04",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "mismatch",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "ownership_attribution"
+      ],
+      "reason": "针对该邻岛传言的 E1 明确否认 Joe 在美属维尔京群岛拥有岛屿；E2 区分其兄弟的另一处住宅，不把兄弟财产归给 Joe。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA088",
+      "input_sha256": "66963ed105ee105e77c4caebb9f4bf0ba2dd6f535bae34f92da543ec52b921ed",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "delivered_vs_due_for_delivery"
+      ],
+      "reason": "E1 明确受污染部件尚未进口、因此交付延迟，与已进口受污染试剂盒的关键事件直接矛盾；来源中国则另属未知。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA089",
+      "input_sha256": "cb64250545aa0e4cf43fa39f6943b41c7ed5a59836e70ffd48147824ffc40159",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "possibility_not_certainty"
+      ],
+      "reason": "QA 给出可能含铅及高/长期暴露的生殖损害、可能致癌，支持 may/can 的可能性说法；不等于每件产品或一般接触必然造成伤害。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA090",
+      "input_sha256": "a8945a5269caaf392a63890c069a5f88fe9d2366ea67d0f0bbf7f361a66df8ba",
+      "relation": "supports",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "aligned"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "QA 把 1929 年法案的设计者明确指为 Blease，并确认其隔离主义立场；同一法案的采纳语境与原句一致。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA091",
+      "input_sha256": "c91184865085ba2d6d5a138fdef4208a595de546afd4ab484c0769e539dc2cf2",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "missing",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "voluntary_status_not_legislative_event"
+      ],
+      "reason": "现在自愿接种并不能证明议会在 2017 年五月因健康忧虑通过禁令；缺少具体立法行为、日期和动机。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA092",
+      "input_sha256": "611d2825e79762869be76245dc1afcc971a11cea0d3913792571eb0170cb14a9",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "comparison_counterpart_missing"
+      ],
+      "reason": "QA 明确支持 Buhari 于 2011 年呼吁革命，但未核对与 Sowore 相比的另一侧行动；完整比较尚缺证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA093",
+      "input_sha256": "335652b13cb3866eff90ebc6ae6ddea24333cb9eb4f65d03b02762318c20ef17",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "mismatch",
+        "attribution": "aligned"
+      },
+      "issue_tags": [
+        "ranking_does_not_exist"
+      ],
+      "reason": "WHO 不进行这种排名，直接排除它将斯里兰卡排第五的说法。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA094",
+      "input_sha256": "444901109abb3918d837ab80136f9848841ecd25e13002b2846c83feb58b2f24",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "exhaustiveness_of_state_list"
+      ],
+      "reason": "QA 确认 NC 关闭并列出另外三州，但未明确列举是否穷尽、以及其他州的开放程度；不能无条件把列举当作全部 46 州均开放的统计。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA095",
+      "input_sha256": "3a7c26665df915d60d416ceb5c02b64f83b96a96cb91374d3342d0f0ed14c501",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "genre_not_university_statement"
+      ],
+      "reason": "讽刺网站来源能说明证据可靠性问题，却没有 Harvard 关于学位真假的实际声明或学位记录，无法直接核对所谓承认事件。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA096",
+      "input_sha256": "a31c080a2579fe6898238df0f7076288cd8c938b0d6c403fdde2658119370549",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "same_date_relevance"
+      ],
+      "reason": "E2 明确纽约属于仅有 12 个超过 2 美元的州，E1 覆盖主张日期；E3 是另一个较晚日期且自身例子不一致，不拿它替代所问日期的证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA097",
+      "input_sha256": "1be9bbb42bd79b7a226af572485a5abf8643faa5b06ecef9ec6085da01b0debc",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "同一影院座位留出至少三英尺间距，直接对应为保持距离而调整座位的事件。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA098",
+      "input_sha256": "cf7425f036b626e1dc13802352c92778a5b850889a56a70b6f0ead3ca113c041",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "missing",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "comparison_values_missing"
+      ],
+      "reason": "只有邻州名单，没有任何州 STEM 毕业生人数，无法判断最少。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA099",
+      "input_sha256": "e0e3a73c15a83b251a23095111e4c603b1163d77817300663ab108f5282cf037",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "mismatch",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "annual_vs_selected_months",
+        "previously_seen_case"
+      ],
+      "reason": "E1 说明 2.9% 是 2017 至 2018 年年度增长，直接反驳媒体取零散月份这一断言；不必先确定所有增长口径和十四年历史。此例此前已见。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA100",
+      "input_sha256": "86e014d24a104a0f05c9b82a9e02bfd000608667fd693f231ddf0e6113c088b1",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "specific_causal_evidence_missing"
+      ],
+      "reason": "QA 给出病毒病因与常见传播方式，以及相关不等于因果的定义，但没有检验 5G 暴露与感染的具体关系。不能仅凭列出一种病因就排除所有所称共同因素；这里不评价现实医学真伪。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA101",
+      "input_sha256": "311f513bdb1a5e256ec965e40a68d8d61fb70dacda8c5d9953c498fb8757382a",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "no_record_not_denial"
+      ],
+      "reason": "日记和著作未找到不等于从未说过；缺少准确出处或能排除该归属的具体来源。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA102",
+      "input_sha256": "b2ff4b24e17ccf1377d034028db029a6688b69c7f4cca27d1a66580d69133ec0",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "uncertain",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "house_vs_senate_bill",
+        "historical_all_missing"
+      ],
+      "reason": "QA 实际断言 House Bill 1 符合限制，而原句是 Senate Bill 1，未建立同一文本关系；也没有所有历次预算的证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA103",
+      "input_sha256": "1da1ad5fce55b6b448e59443695e6ba1401dccd4b445dec46d78e60d7c98499c",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "official_result_not_private_intention"
+      ],
+      "reason": "Zelensky 胜选且安排就职，不足以证明 Poroshenko 没有准备或谋求第三轮；没有针对其准备行为的证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA104",
+      "input_sha256": "6e101496ed91d315c96bdebcbcf3661d82b23ddd710e28b74eefb10c3627cb4a",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "mismatch"
+      },
+      "issue_tags": [
+        "tweet_denial"
+      ],
+      "reason": "完整对应同一说话人、推文和引语的问题得到 No，构成直接反证。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA105",
+      "input_sha256": "510482d39e9672f77e5e0ea5c0a9f5217164b2908f0d8c55035c1c3c5336e6eb",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "两项分别核对支持 BLM 与必须取得多元徽章，均为 Yes，完整覆盖两个断言。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA106",
+      "input_sha256": "149591d30248738c1a007b31421f1a4af64e9d52b6ea5b61d309c21dbfd40b69",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "150 名 Met 警员及工作人员参加游行直接支持有警员参加；原句不要求全部警员。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA107",
+      "input_sha256": "7515f757dbe3f3e2bbbfd5e29726e5534165b17312679d74bacb6c1c3e7cf26c",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "missing",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "job_losses_vs_unemployment",
+        "historical_comparison_missing"
+      ],
+      "reason": "失去 20.5 million 工作岗位既不直接等于失业水平，也未与大萧条以来各年比较，缺少最高值依据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA108",
+      "input_sha256": "8fe29dc7ef7d180c9671dc0628d3dea07dcdb0f7641ebdc0ebe3064c3a02b1b2",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "uncertain",
+        "time": "not_applicable",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "payers_vs_visa_population"
+      ],
+      "reason": "625/年的估计明确对应 IHS 付款者，原句泛指三类签证持有者；没有说明豁免者等是否包含、两个人群是否等同。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA109",
+      "input_sha256": "c27080dc7e4b67caa6ad8edf32f4812217bb0384b29e77fde03d12b120bc411b",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "uncertain",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "old_poll",
+        "exceptions_vs_universal"
+      ],
+      "reason": "猎人数据来自 2013 且含例外，Trump 支持者来自 2019 的特定交易问题；不能直接证明 2020 年双方多数均支持无例外的 universal 检查。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA110",
+      "input_sha256": "f8dc532a4f729e4528dd939e99109ad697a1c143b87fa7e3764032d66805e234",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "desire_vs_feasibility"
+      ],
+      "reason": "E2 明确确认购买兴趣，E1 也承认他提出想法；丹麦不出售不反驳 Trump 想买。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA111",
+      "input_sha256": "5d8857eae73957f44ea129ab9034d1b1bce9aebf91134de98e93ba235b2379dc",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "technical_definition"
+      ],
+      "reason": "2016 年获得消除地位、2019 年被移除正好三年；eliminated 是技术状态，不要求此前绝无孤立病例。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA112",
+      "input_sha256": "023d34909339fb5cda3bc90c879c83e6d310c682d379b38a227e51af46cd90b8",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "weather_and_causal_attribution_missing"
+      ],
+      "reason": "QA 支持驱逐及露宿，并报告歧视，但未交代寒冷天气或中国民众把新增病例归咎非洲人的具体说法；完整原因与限定未核对。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA113",
+      "input_sha256": "e7caf71c2d8ea53a50ed7327a764b8e3de2c0f23fb72b5543de5a7ad51066387",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "uncertain",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "different_quote",
+        "unverified_attribution"
+      ],
+      "reason": "给定 QA 核对的是禁牛肉引语，不是 Parrikar 因准许吃牛肉而死的引语；报道无证据也不等于已经证实原句的说话事件真假。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA114",
+      "input_sha256": "92640563b72d45bdf765f881b7848785f813c18821c1d6bfe720ac843d051f07",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "mismatch",
+        "negation": "not_applicable",
+        "scope": "mismatch",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "ratio_and_rank_contradiction"
+      ],
+      "reason": "105% 与 3304% 同一收支比例相差巨大，且明确另有 16 国返还更多，分别反驳数字与最高排名。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA115",
+      "input_sha256": "8ba7652e3cfa3465ddade86dac419e5f15a9d0ce2da06997351c2f67f04ab5e7",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "replacement_presupposition"
+      ],
+      "reason": "QA 明确该区域并未悬挂 EU 旗，否定换下 EU 旗这一事件所必需的先前状态。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA116",
+      "input_sha256": "937e0cc37997c9777e92c0aa9652050fb99cb8ad490c8d071e46e59d6ea8f1c5",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "qualifier_checks": {
+        "entity": "uncertain",
+        "time": "not_applicable",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "seats_vs_employees"
+      ],
+      "reason": "650 是议席数，不是议会雇员人数；知道确有雇员仍不能核对 little more than 635。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA117",
+      "input_sha256": "64d478e5ce840ad78a21508a1eb9b6609a591618af3dd01753250bb454b3b9bd",
+      "relation": "contradicts",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "not_applicable",
+        "negation": "mismatch",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "subsequent_personal_appearance"
+      ],
+      "reason": "QA 明确 Ringtone 在传言日期之后有本人露面，与此前已死相矛盾；事故经历不改变这条反证。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA118",
+      "input_sha256": "c78e017eb8bc93e0e9d501fc0de3c90f38b7dd7de9296436e63d97704332bb05",
+      "relation": "supports",
+      "evidence_ids": [
+        "E1"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "aligned",
+        "quantity_unit": "aligned",
+        "negation": "not_applicable",
+        "scope": "aligned",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "none"
+      ],
+      "reason": "1999–2008 年间真实 GDP 年均增长 6.9% 与原句的区间和平均值一致。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA119",
+      "input_sha256": "4525e8c73ddc9b1c3e28215a4ab362adf4c489af9acb6d42107b97d2892871c2",
+      "relation": "ambiguous",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "uncertain",
+        "negation": "not_applicable",
+        "scope": "uncertain",
+        "attribution": "not_applicable"
+      },
+      "issue_tags": [
+        "dose_scope",
+        "mixed_moderate_effects"
+      ],
+      "reason": "主要证据是过量/长期饮酒及实验水平，E2 对适量效果又有相反研究；原句未限定剂量，也未直接核对 COVID-19，不能把重度暴露结果无条件泛化。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    },
+    {
+      "audit_id": "EA120",
+      "input_sha256": "f065b33470ae25d5356f2e0506eeb03db2cbf2d0740debb27dc206d6d9166459",
+      "relation": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifier_checks": {
+        "entity": "aligned",
+        "time": "not_applicable",
+        "quantity_unit": "not_applicable",
+        "negation": "not_applicable",
+        "scope": "missing",
+        "attribution": "missing"
+      },
+      "issue_tags": [
+        "unofficial_account_not_event_disproof"
+      ],
+      "reason": "材料说明流传账号非官方，且没找到官方同类推文；原句是曾道歉而非仅问该推文真实性，缺少其他场合道歉与否的证据。",
+      "second_pass_note": "同一 Agent 对照已读完整 QA 与原句再次检查：支持须覆盖关键断言；不同主体/时期/单位不能直接作反证；缺证据不等于否定；确认相关 QA ID。非独立复核。"
+    }
+  ],
+  "first_pass_sha256": "ece0e798db3d21e0148b98ecbc4950059af02bb9c7df71c9b8bead997f2ac2db",
+  "review_stage": "same_agent_second_pass_before_outcome_join"
+}

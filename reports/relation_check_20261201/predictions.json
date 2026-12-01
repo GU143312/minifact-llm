@@ -1,0 +1,3726 @@
+[
+  {
+    "id": "MFR-2024",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"entityXMtimenXquantityXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0198",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMtimenXquantityU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"attr/entityXMnAXU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2157",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\", \"E3\", \"E4\"],\n  \"chk\": \"AAXMNN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\", \"E3\", \"E4\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0516",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXMNN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"org/A/sub/A/A/A/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0880",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMXMN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entity/A,time/X,quantity/X,scope/U,negation/X,attribution/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0108",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AUAUAU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AUAUAU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0260",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMtimenXquantityXMnegationANscopeXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"entityA-M scopeU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0675",
+    "gold": "REFUTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0203",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"UUXNNM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AUX/AUX/A/M/N/U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1017",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0952",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2177",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXMNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMquantityXMnegationAXscopeUXattributionM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0956",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"R\", \"ids\": [\"E1\"], \"chk\": \"AAXMNX\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"R\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2373",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AAXUXU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMscopeXnegationXscopeXattribution\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0778",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AAXNNM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0691",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AUX/AUX/X/X/X/X\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2882",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXMNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0572",
+    "gold": "SUPPORTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAXMNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1468",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAMUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"S\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"AAMAUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0992",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMtimenXquanXMnegMXscopeXMattrX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0806",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AUX/AUX/U/X/X/U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1097",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AUXXAU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0246",
+    "gold": "REFUTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"gov/AUUUXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AUX/AUX/U/M/N/U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2240",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"entityXMtimenXquanXMnegationUXscopeXMattributionU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2274",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E2\", \"E3\"],\n\"chk\": \"AAXMNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E2\", \"E3\"],\n\"chk\": \"entityXMunitN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0444",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMnegationAXquantityXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMquantityXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0757",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1184",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"R\", \"ids\": [\"E1\"], \"chk\": \"AAXMNX\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"R\", \"ids\": [\"E1\"], \"chk\": \"AAMUNX\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1064",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"S\", \"ids\": [\"E1\"], \"chk\": \"AAMUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1127",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2275",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AUX/AUX/X/X/X/X\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0912",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"S\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAMUNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAMUNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2233",
+    "gold": "REFUTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2284",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AP/A, 2019/Y, -, -, -, A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"event/A-event/A-event\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1733",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_json",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityA\", \"timeX\", \"unitA\", \"negX\", \"scopeU\", \"attribU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\", \"E2\", \"E3\"],\n    \"chk\": \"entityXMunitX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0980",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AUX/AUX/AUX/AUX/AUX/AUX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1513",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"quantity/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"S\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"UK/A/M/X/U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2049",
+    "gold": "REFUTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXMNN\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2899",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0629",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E2\"],\n  \"chk\": \"entityXMnegationAX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2877",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"S\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"S\", \"ids\": [\"E1\"], \"chk\": \"AAMAUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2018",
+    "gold": "REFUTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0086",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"R\", \"ids\": [\"E1\"], \"chk\": \"vote/AUUUNM\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0272",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAMUNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"S\", \"ids\": [\"E1\"], \"chk\": \"AAMNNM\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1005",
+    "gold": "REFUTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"AAXMNN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1358",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AUXMNXN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\", \"E3\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1004",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": true,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_checks",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [], \"chk\": \"NA/X/X/X/X/N\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": true,
+        "card": {
+          "rel": "U",
+          "ids": [],
+          "chk": "NAXUUU"
+        },
+        "error": null,
+        "raw_response": "{\"rel\": \"U\", \"ids\": [], \"chk\": \"NAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": false
+      }
+    }
+  },
+  {
+    "id": "MFR-0271",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0143",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMXMN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2061",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"entityXMunitXnegationUXscopeX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2937",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"entityXMnegationAXquantityXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1274",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"R\", \"ids\": [\"E1\"], \"chk\": \"AAMUNX\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2452",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\"],\n\"chk\": \"AUX/AUX/AUX/AUX/AUX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\n        \"E1\"\n    ],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2293",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"AUX/AUX/AUX/AUX/AUX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1188",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AAXMNN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMtimenXquantityXnegationXMscopeXattributionA\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1569",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXMNN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0200",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"AUX/AUX/AUX/AUX/AUX/AUX\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0441",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AUAUAU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"event/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1819",
+    "gold": "SUPPORTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMtimenXquantityMNscopeXMnegationAN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMscopeX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1909",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAMAUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"S\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityxA,timeU,unitU,negU,scopeU,attribU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0337",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"entity/A,time/M,quantity/M,scope/U,negation/A,attribution/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"entity/A,time/M,quantity/X,scope/U,negation/A,attribution/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1499",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAXMNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"entity/A,time/U,quantity/X,scope/U,negation/A,attribution/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0014",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_conflicts_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AUX/AUX/MX/NM/U/M\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1724",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAXMNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1729",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"quantity/AUAUAU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"subject/A time/U quantity/X unit/M\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2859",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E2\", \"E3\"],\n\"chk\": \"AUX/AUX/U/M/N\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E2\", \"E3\"],\n  \"chk\": \"quantity/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0814",
+    "gold": "SUPPORTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_json",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"NY/A\", \"2020/X\", \"gallon/A\", \"N/N\", \"S/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\", \"E3\"],\n  \"chk\": \"USA/AEUMX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1139",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"Michigan/X/Michigan/A/A/U/U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_json",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"Michigan/A\", \"time/X\", \"quantity/M\", \"negation/N\", \"scope/U\", \"attribution/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1633",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAMUNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0259",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"S\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"entityNN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"S\", \"ids\": [\"E1\"], \"chk\": \"entity-time-A\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0101",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AUX/AUX/X/X/X/X\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\", \"E3\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1910",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAMUNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AUAUAU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0963",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AUX/AUX/AUX/AUX/AUX/AUX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1728",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAXMNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0199",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0779",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAMNNM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"R\", \"ids\": [\"E1\"], \"chk\": \"AAMNNM\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1219",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMtimenXquantityU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMscopeXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1808",
+    "gold": "SUPPORTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"S\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityA/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2718",
+    "gold": "SUPPORTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0873",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AUX/AUX/AUX/AUX/AUX/U\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2436",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2100",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"6.9/AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"yr/A/m/U/U/U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1185",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAMUXU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2295",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityAETTAM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"S\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityAETYMXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2445",
+    "gold": "REFUTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAXMNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\n        \"E1\"\n    ],\n    \"chk\": \"AAXNNM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0783",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"subject/A,time/U,quantity/U,unit/A,negation/X,scope/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"event/AABAMM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2399",
+    "gold": "REFUTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2828",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AAXMNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1198",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXMNN\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXNNM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0351",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1483",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AUX/AUX/U/NX/NX/U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1329",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\"],\n\"chk\": \"AUX/AUX/AUX/AUX/AUX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1771",
+    "gold": "SUPPORTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AUXXAU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1946",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAMUNX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1952",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"S\",\n\"ids\": [\"E1\"],\n\"chk\": \"AUAUAU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"S\", \"ids\": [\"E1\"], \"chk\": \"event/A\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2047",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\", \"E3\"],\n  \"chk\": \"AUX/AUX/AUX/U/N/U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\", \"E3\"],\n  \"chk\": \"AUX/AUX/AUX/U/U/U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0635",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMtimenXquantityU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMscopeX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1343",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\", \"E3\"],\n  \"chk\": \"AAXMNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1854",
+    "gold": "SUPPORTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AUX/AUX/AUX/AUX/AUX/AUX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2556",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"agriculture/A, 2018-19/Y, -, -, -, S\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"quantity/AUAUMA\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0450",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMtimenXquantityXMnegationANscopeXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMnegXMscopeU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2022",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"S\",\n\"ids\": [\"E1\"],\n\"chk\": \"AAMNNM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"S\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"entity/entity/A,time/A,A,A/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2155",
+    "gold": "REFUTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E2\", \"E3\"],\n  \"chk\": \"entityXMnegationAX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E2\", \"E3\"],\n\"chk\": \"entityXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2108",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"entityXMtimenXquantityXMnegationAscopeXMattributionU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1822",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"subject/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"entity/A,time/U,quantity/U,time/U,entity/X\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2886",
+    "gold": "SUPPORTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"entityXMtimenXquantityU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\", \"E2\"], \"chk\": \"entityXMscopeX\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0953",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXMNU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1195",
+    "gold": "REFUTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\"],\n  \"chk\": \"Mike/entity X/time A/A/quantity/U/N/negation M/scope U/attribution U\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMscopeX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0666",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\", \"E3\"],\n  \"chk\": \"AAXNNM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\", \"E3\"],\n  \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0231",
+    "gold": "SUPPORTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": true,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\", \"E4\", \"E5\"],\n\"chk\": \"AAXUXU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\", \"E2\", \"E3\", \"E4\", \"E5\"],\n  \"chk\": \"entityXMscopeX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2036",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"law/AAX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1368",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AAXUUU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1607",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AUAUAU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"S\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAMUNU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1058",
+    "gold": "SUPPORTED",
+    "historical_D": "NOT_ENOUGH_INFO",
+    "D": "NOT_ENOUGH_INFO",
+    "C": "NOT_ENOUGH_INFO",
+    "R": "NOT_ENOUGH_INFO",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": true,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"U\",\n  \"ids\": [\"E1\"],\n  \"chk\": \"AAXNNM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\"rel\": \"U\", \"ids\": [\"E1\"], \"chk\": \"AUX/AUX/M/NEG/SCO/AU\"}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1983",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E2\", \"E3\"],\n\"chk\": \"law/AAX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n  \"rel\": \"R\",\n  \"ids\": [\"E1\", \"E2\", \"E3\"],\n  \"chk\": \"immigration/A segregation/N\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2439",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "ambiguous",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"R\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"life expectancy/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\", \"E3\"],\n\"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-1568",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AUX_AU_XU_UU_XX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"entityXMscopeXM\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0966",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "decisive_matches_gold",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n\"rel\": \"U\",\n\"ids\": [\"E1\", \"E2\"],\n\"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\", \"E2\"],\n    \"chk\": \"AUX/AUX/AUX/AUX/AUX/AUX\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-2296",
+    "gold": "REFUTED",
+    "historical_D": "REFUTED",
+    "D": "REFUTED",
+    "C": "REFUTED",
+    "R": "REFUTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"subject/Xntity\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"entity/A\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  },
+  {
+    "id": "MFR-0776",
+    "gold": "SUPPORTED",
+    "historical_D": "SUPPORTED",
+    "D": "SUPPORTED",
+    "C": "SUPPORTED",
+    "R": "SUPPORTED",
+    "corrected": false,
+    "harmed": false,
+    "agent_opportunity": false,
+    "agent_guard": false,
+    "agent_evidence_bucket": "insufficient",
+    "cards": {
+      "C": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"R\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"event/AUUUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      },
+      "R": {
+        "valid": false,
+        "card": null,
+        "error": "invalid_id_list",
+        "raw_response": "{\n    \"rel\": \"U\",\n    \"ids\": [\"E1\"],\n    \"chk\": \"AAXUUU\"\n}",
+        "ended_with_eos": true,
+        "fallback_to_D": true
+      }
+    }
+  }
+]
