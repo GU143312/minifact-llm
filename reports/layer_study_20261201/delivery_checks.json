@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-01T09:48:30.162136+00:00",
+  "delivery_tests": {
+    "command": "python -m unittest tests.test_layer_delivery -v",
+    "count": 6,
+    "failures": 0,
+    "skips": 0,
+    "seconds": 0.001
+  },
+  "data_check": {
+    "command": "python scripts/pipeline_adjustments.py check-data --bundle data/pipeline_repair_v1",
+    "passed": true,
+    "dev": 56,
+    "test": 120
+  },
+  "test_source_sha256": "fd4aa9a5bdb739bbd667f3c491d878dc8a467b4356b90263df5b5e1f69097533"
+}
