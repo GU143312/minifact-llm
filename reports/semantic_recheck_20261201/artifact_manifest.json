@@ -1,0 +1,50 @@
+{
+  "created_at_utc": "2026-12-01T15:08:27.160025+00:00",
+  "git_head": "e8608a042d4c9ebd0e1d771db4e2cff754924fdf",
+  "branch": "codex/pipeline-repair-20261130",
+  "method_sources_verified": 99,
+  "files_sha256": {
+    "analysis_review.json": "fca21910f64aa22597e749aa9dad109a8f532f53fde14d0d63dc35d764b3085d",
+    "ANALYSIS_REVIEW.md": "a0e45af775fa61249c243246d3ef0dafe0b3b28bb027d598e26bac2a24d8e492",
+    "analysis_review_decisions.json": "601209730b676ff6dd12b141bc8ef09033fbda7cb40fbc852e104b4f15d3b29e",
+    "expectations.json": "4d9c25dc6657fa6b79606c6b38c9dbd106c7d0bf6e6d80a55eb5fa276005cac5",
+    "fresh/metrics.json": "014d404de7a8a1088b8344ceb52694cbebb33f7b8d2d0b472727e4c6f44a6c3d",
+    "fresh/registration.json": "15b0384858502f4e6826dc7ce1aef21a24943f8c296fde4bd70066bb996de154",
+    "inputs.json": "287c4f2cbcb15092ef403f8949fb132f19adfcbae42eadcf2f7226f60ee7dadf",
+    "README.md": "fdd47cc7150eedba58e37f10434558c5e52d288e0d5e1b4ab850078028bbf7df",
+    "REPORT.md": "4cb8a653327e13bd7d3cfb32d4c69b93d1e7b69ac60b529001d67963a9ef475a",
+    "runtime_score_audit.json": "2addb9a3f0954e56e8187bf81017fa6d5624ba5d1d9792afc70d7b3c9a4e8da0",
+    "runtime_score_audit.registration.json": "bf8fc084e24ccd7c01ed9de40a2dfbe5b9e862d1d5e0a3065d99367fc0e4191a",
+    "v1_development/metrics.json": "03376cd8a18bdee2b8cfc346269df407df827edff133744b62d9afe6da87284d",
+    "v1_development/registration.json": "11c6b68b0dc3a5c536ac6cc8be109341aa049cd2b81a3910ae9252255c71a89c",
+    "v2_development/metrics.json": "ad6811261895444a03469c54bf27e14852d72486ee601043c96fc34b1e3cb550",
+    "v2_development/registration.json": "f3c9af3f4aee7a96aa8929b438b461d59adc22f419c29fdf74ef22bd43869cb1",
+    "VERIFICATION.md": "106398fb1b83090a77703dfeab1fd76b3099952421298fdd7ca0e037127cd92a"
+  },
+  "report_tools_sha256": {
+    "scripts/report_entailment_recheck.py": "573a85b66520f5d4fe8b6f8257cadf635317bd23e90c60d31b656a3d431ab319",
+    "scripts/review_semantic_analyses.py": "17b8b1ac29b0da40f7cdc2f3f98bc2c428fa17bb563efcef66bb5f146a4e28b3",
+    "scripts/audit_semantic_score_runtime.py": "5dbd08b08b711ccdb5ef46f8e472d313ee5471bf52d2b166fe4000b8b209d258"
+  },
+  "raw_runs": {
+    "v1_development": {
+      "directory": "E:\\MiniFact-LLM-runtime\\experiments\\semantic_recheck_v1_dev_20261201",
+      "run_sha256": "0bb679c3a4e2b87c782d9d6738fa0ed1691549fc108f3e4d9004522046e76b57",
+      "session_sha256": "7c9b9e06f82fbc25859cdc9837762d3cd4437ef99e239de3de4c3cddbf460c99"
+    },
+    "v2_development": {
+      "directory": "E:\\MiniFact-LLM-runtime\\experiments\\semantic_recheck_v2_dev_20261201",
+      "run_sha256": "27e45d7a1133bfd72e9d3fc1069042181ae80a34c1002ed170114aff2430c0b8",
+      "session_sha256": "45091171f926b3e7ce82b5d33599952fc7ce2e4da6768c617bcab8420ce70ac4"
+    },
+    "fresh": {
+      "directory": "E:\\MiniFact-LLM-runtime\\experiments\\semantic_recheck_v2_test_20261201",
+      "run_sha256": "1b2a33d37ea7e8bd200d41ec920731737d194b272d42079bf0ca8c74a65e09dc",
+      "session_sha256": "add9e7279cdaa3212f9fb93aec7f6e7658781130df428cddec401e25814b698d"
+    }
+  },
+  "numerical_prefix_check_passed": false,
+  "semantic_acceptance_passed": false,
+  "production_promoted": false,
+  "committed_or_pushed": false
+}

@@ -1,0 +1,21 @@
+{
+  "created_at_utc": "2026-12-01T11:18:47.286939+00:00",
+  "independent_review": false,
+  "corrections": [
+    {
+      "case_id": "EB01",
+      "field": "focal_target",
+      "old": "Jacobs 是否公开表示支持 Trump。",
+      "new": "Jacobs 是否不支持 Trump。",
+      "reason": "Polarity consistency: the contradicted target must be the original non-support claim, not its supporting counterstatement. No relation change."
+    },
+    {
+      "case_id": "EB22",
+      "field": "focal_target",
+      "old": "所指 2.9% 是否为从 2017 年全年到 2018 年全年的 GDP 变化。",
+      "new": "所指 2.9% 是否由媒体挑选零散月份得出。",
+      "reason": "Polarity consistency: the contradicted target is month selection, while the annual comparison is its evidence. No relation change."
+    }
+  ],
+  "note": "Original first pass and freeze retained; no mapping/labels read during recheck."
+}

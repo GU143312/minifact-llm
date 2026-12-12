@@ -1,0 +1,1193 @@
+{
+  "created_at_utc": "2026-12-01T11:18:47.284939+00:00",
+  "reviewer_type": "agent",
+  "independent_blind_review": false,
+  "model_serving_revision": null,
+  "packet_sha256": "72da9168cfaa1f9e9cc67c2e309fa8a6db2cd347fa06f3ce15e268eaf2001928",
+  "provenance": "Same Agent, manual input-first assessment after known historical aggregate/candidate descriptions. No web evidence, human sign-off, Qwen inference or concurrent-study outputs.",
+  "items": [
+    {
+      "case_id": "EB01",
+      "full_target": "Jacobs 是否不支持 Trump，而不是是否批评过一项政策。",
+      "material_assertions": [
+        "Jacobs 不支持 Trump"
+      ],
+      "full_relation": "contradicts",
+      "focal_target": "Jacobs 是否不支持 Trump。",
+      "focal_change": "unchanged",
+      "focal_relation": "contradicts",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Chris Jacobs critized the Trump administration for not declaring the heroin and opioid crisis a national emergency.",
+          "start_idx": 0,
+          "end_idx": 115
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "Chris Jacobs released a statement saying that he supports Trump's agenda.",
+          "start_idx": 0,
+          "end_idx": 73
+        },
+        {
+          "qa_id": "E3",
+          "field": "answer",
+          "quote": "But Jacobs has recently affirmed his support for the president, arguing that he would be a more effective ally in the House.\n\n\"I voted for the president, I support his agenda and I’m running for Congress because the president needs somebody in the 27th congressional district who can win this seat in 2020 and help move his agenda in Congress,\" Jacobs said in a statement",
+          "start_idx": 0,
+          "end_idx": 371
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "原句不支持与 E3 明确支持冲突。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "批评政府对一种危机的处理不蕴含全面不支持。",
+        "attribution": "E3 为直接归属于 Jacobs 的支持表态。"
+      },
+      "reason": "E3 明说 I support his agenda，并描述他支持总统；E1 的政策批评不能消除这个反例。",
+      "missing_information": "给定 QA 内无关键缺口；原始表态真实性未外部核查。",
+      "human_question": "是否同意把政策批评与整体支持分开？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB02",
+      "full_target": "这些产品是否可能含有能导致所列健康损害之一的化学物质。",
+      "material_assertions": [
+        "可能含有相关化学品",
+        "化学品可能导致列出的损害之一"
+      ],
+      "full_relation": "supports",
+      "focal_target": "产品可能含铅，而铅可造成生殖器官损害并可能致癌。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Pretty Little Thing’s US website says that its products may contain “traces of lead”.  Long term or high-level exposure to lead can damage the nervous system and organs including the kidneys and reproductive organs. Studies have also found it could probably cause cancer in humans.",
+          "start_idx": 0,
+          "end_idx": 281
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "原句 may/can 不要求确定含有或一定致病。",
+        "scope": "or 为备选结果，不要求 QA 逐项证明出生缺陷。",
+        "attribution": "网页声明与研究描述属于给定参考，未认证。"
+      },
+      "reason": "E1 同时陈述 may contain traces of lead、相关器官损害和可能致癌，支持原句的可能性措辞；不能据此推出产品实际致病风险大小。",
+      "missing_information": "剂量、暴露和临床风险未给出，但不属于这条可能性主张的量化结论。",
+      "human_question": "or 和 can 的范围是否如此解释？",
+      "human_priority": "medium",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB03",
+      "full_target": "103 岁中国祖母是否在武汉治疗六天后完全康复。",
+      "material_assertions": [
+        "103 岁中国祖母",
+        "武汉治疗",
+        "六天后完全康复"
+      ],
+      "full_relation": "insufficient",
+      "focal_target": "被访者家属所述患者是否六天后身体恢复正常并两次检测阴性。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Dr Zeng Yulan reported - she had no underlying health conditions apart from mild bronchitis.\n\nHer daughter-in-law  said - After 6 days of treatment, her body returned to normal. Two nucleic acid tests were negative and returned to normal. The next few days have been nutritional support therapy. My mother-in-law's body recovered quickly.",
+          "start_idx": 0,
+          "end_idx": 338
+        }
+      ],
+      "qualifier_notes": {
+        "time": "六天疗程直接出现。",
+        "quantity_unit": "103 岁只在问题中；不能仅由问句认证年龄。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "答案支持康复，但缺国籍和武汉地点；后续营养支持与康复不必矛盾。",
+        "attribution": "答案有医生和儿媳的转述。"
+      },
+      "reason": "康复和六天有明确回答，年龄、地点等完整原句的实体属性未在答案中建立。不能把主体匹配问题当作康复被反驳。",
+      "missing_information": "同一患者的年龄、地点及身份来源。",
+      "human_question": "是否将年龄地点视为已知背景？若是，应在哪里明示？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB04",
+      "full_target": "Akombe 在 2019-06-24 时是否已经去世。",
+      "material_assertions": [
+        "指定人物在该时点已死亡"
+      ],
+      "full_relation": "ambiguous",
+      "focal_target": "该人物的 Twitter 是否在传言之后出现了被归属于她的新发布。",
+      "focal_change": "proxy_replacement",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Yes",
+          "start_idx": 0,
+          "end_idx": 3
+        }
+      ],
+      "qualifier_notes": {
+        "time": "问题给出发布发生在该说法之后，但没有具体时间。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "发文与本人仍活着之间依赖作者、定时发布等前提。",
+        "attribution": "Yes 没有说明本人即时操作还是账号活动。"
+      },
+      "reason": "Yes 支持问题所述的后续发布；若能确认本人即时行为，可反驳死亡。但简略 QA 未排除代发或定时内容，因此不把账号活动自动当作生存证明。",
+      "missing_information": "发布内容、时间、本人认证或其他可靠生存证据。",
+      "human_question": "这条 Yes 是否足以认证本人在传言之后仍活着？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB05",
+      "full_target": "2020 年 6 月是否仅四州健身房未开放，且北卡是其中之一。",
+      "material_assertions": [
+        "北卡未开放",
+        "其他未开放州有且仅有三州",
+        "其余 46 州开放"
+      ],
+      "full_relation": "supports",
+      "focal_target": "北卡及另外三个州当时是否关闭健身房。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Due to rising number of covid-19 cases and hospitalizations",
+          "start_idx": 0,
+          "end_idx": 59
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "New Jersey, New York and Massachusetts",
+          "start_idx": 0,
+          "end_idx": 38
+        }
+      ],
+      "qualifier_notes": {
+        "time": "按问答针对同一事件的通常语境读取，不另造日期。",
+        "quantity_unit": "将 E2 的三个州视为对问题的完整列举，结合北卡为四州。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "结论依赖列举具有穷尽性，而非仅举例。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E1 说明北卡关闭原因，E2 完整回答其他哪些州关闭。按一般完整 QA 回答解释，四州关闭对应其余 46 州开放；若名单只是例子则应降为不足。",
+      "missing_information": "若需强认证，应补同日完整州政策表；当前决定采用完整列举的语用解释。",
+      "human_question": "E2 是穷尽名单还是举例？是否允许由该问答推导 46？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB06",
+      "full_target": "MR-VAC 是否是天花治疗品并且是儿童慢性毒药。",
+      "material_assertions": [
+        "MR-VAC 用于天花",
+        "该品对儿童构成慢性毒害"
+      ],
+      "full_relation": "contradicts",
+      "focal_target": "MR-VAC 的适用疾病是否为天花。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "contradicts",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Measles and rubella virus",
+          "start_idx": 0,
+          "end_idx": 25
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "These rumours are still in circulation despite the central investigating team ruling out any linkage between these deaths and MR vaccines. The team leader of the health officials from the Ministry of Health & Family Welfare (MoH&FW), Dr. Haldar, commented that these deaths were due to other medical conditions and not due to the MR vaccine.",
+          "start_idx": 0,
+          "end_idx": 341
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "E2 排除所讨论死亡与疫苗关联，不能扩展为无任何风险的保证。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "E1 给出的适用疾病为麻疹及风疹；原句把疾病类别混淆。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "按 E1 对适用疾病的直接回答，天花分类不成立，已构成物质性子断言反证；无需将 E2 解释为所有风险均为零。",
+      "missing_information": "现实医疗安全和原研究未核验；这里只评给定 QA 的语义。",
+      "human_question": "适用疾病的直接回答是否足以反驳这条复合句？",
+      "human_priority": "medium",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB07",
+      "full_target": "Sinn Fein 议员是否不领取议会工资。",
+      "material_assertions": [
+        "不领议会工资"
+      ],
+      "full_relation": "supports",
+      "focal_target": "Sinn Fein 议员是否不领取议会工资。",
+      "focal_change": "unchanged",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "Each MP will receive allowances of over stg £100,00, none of them will be paid as members of Parliament.",
+          "start_idx": 0,
+          "end_idx": 104
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "津贴金额不是工资金额。",
+        "negation": "E2 直接说 none ... paid as members。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "expenses/allowances 与 parliamentary salaries 不能互换。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E2 同时允许领取津贴并说明不作为议员领薪，二者没有逻辑矛盾。",
+      "missing_information": "给定 QA 内无关键缺口。",
+      "human_question": "工资与津贴应采用哪个明确分类？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB08",
+      "full_target": "西弗吉尼亚 STEM 毕业生人数是否低于每一个邻州。",
+      "material_assertions": [
+        "STEM 毕业生计数",
+        "比所有邻州少"
+      ],
+      "full_relation": "insufficient",
+      "focal_target": "西弗吉尼亚 STEM 毕业生人数是否低于每一个邻州。",
+      "focal_change": "unchanged",
+      "focal_relation": "insufficient",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "It’s bordered by Ohio, Pennsylvania, and Maryland in the north; Maryland and Virginia in the east; Virginia and Kentucky in the south; and Kentucky and Ohio in the west.",
+          "start_idx": 0,
+          "end_idx": 169
+        }
+      ],
+      "qualifier_notes": {
+        "time": "毕业年份或统计期未给出。",
+        "quantity_unit": "没有任何州的毕业生数。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "知道邻州集合不等于证明每个比较成立。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E1 只有地理边界，缺少比较两侧的毕业生统计；既不能支持也不能反驳大小关系。",
+      "missing_information": "同年、同口径的本州和全部邻州 STEM 毕业生数。",
+      "human_question": "是否承认仅有邻州名单无法判断人数比较？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB09",
+      "full_target": "音频中是否确为 Amy McGrath 说出所列完整原话。",
+      "material_assertions": [
+        "音频说话人为 McGrath",
+        "原话内容与引用相同"
+      ],
+      "full_relation": "insufficient",
+      "focal_target": "McGrath 是否说过自己比肯塔基州任何人都更进步。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "insufficient",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Mark Nickolas, McGrath’s campaign manager, said he wasn’t sure of the context of the quote",
+          "start_idx": 0,
+          "end_idx": 90
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "It was released by the U.S. Rep. Andy Barr’s campaign",
+          "start_idx": 0,
+          "end_idx": 53
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "音频来源与内容认证不同。",
+        "attribution": "经纪人不确定上下文、对手发布音频都不认证说话人或完整原话。"
+      },
+      "reason": "QA 给出引语讨论和发布者，但未提供音频/转录或明确确认原话。不能将对手发布等同于伪造，也不能将讨论引语等同于确认。",
+      "missing_information": "音频、完整转录、说话人认证和上下文。",
+      "human_question": "引语被讨论是否已足以视为说过，还是需要原始材料？",
+      "human_priority": "medium",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB10",
+      "full_target": "按 2020-08-24 的语境，Buhari 是否已经签署所述新的无证逮捕法案。",
+      "material_assertions": [
+        "法案已签署",
+        "允许特定无证逮捕",
+        "签署不晚于主张时点"
+      ],
+      "full_relation": "contradicts",
+      "focal_target": "忽略 8 月日期后，Buhari 是否于 2020 年签署了包含无证逮捕条款的新法。",
+      "focal_change": "time_removed",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Yes, President Buhari introduced a new police bill which allows the police to arrest without a warrant or court order is true. The bill is confirmed to have been in place since September 16, 2020.",
+          "start_idx": 0,
+          "end_idx": 196
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "Yes, President Buhari introduced a new police bill which allows the police to arrest without a warrant or court order is true but only under certain circumstances.",
+          "start_idx": 0,
+          "end_idx": 163
+        },
+        {
+          "qa_id": "E3",
+          "field": "answer",
+          "quote": "The president in a memo dated September 16, 2020, communicated his assent to the Bill to the National Assembly, through the Clerk of the legislature.",
+          "start_idx": 0,
+          "end_idx": 149
+        },
+        {
+          "qa_id": "E4",
+          "field": "answer",
+          "quote": "n summary, the bill states that a police officer has the power to arrest whom he suspects (on a reasonable ground) of having committed an offence unless the law creating the offence provides that the suspect cannot be arrested without a warrant.",
+          "start_idx": 0,
+          "end_idx": 245
+        }
+      ],
+      "qualifier_notes": {
+        "time": "E3 明确为 9 月 16 日，晚于提供的 8 月 24 日。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "允许不等于所有情形都能逮捕。",
+        "scope": "E4 限定合理怀疑及法律例外；原句没有明确声称无条件授权。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "固定日期有效时，未来签署不能支持已经签署；删除日期后 E3/E4 则支持法案与权限。冲突首先指向时间语境，不证明继承标签一定错误。",
+      "missing_information": "核实 claim_date 的含义、是否存在同名早期法案及报道引用时点。",
+      "human_question": "这条任务应按 8 月时点还是 9 月后法案事实评分？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB11",
+      "full_target": "Sadhvi Pragya 是否说过 Parrikar 因准许吃牛肉而患癌死亡。",
+      "material_assertions": [
+        "特定人物说出该因果言论"
+      ],
+      "full_relation": "insufficient",
+      "focal_target": "Sadhvi Pragya 是否作出这段关于 Parrikar 死因的发言。",
+      "focal_change": "unchanged",
+      "focal_relation": "insufficient",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "IndiaScoops",
+          "start_idx": 0,
+          "end_idx": 11
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "The supposed quote from Sadhvi Pragya in IndiaScoops has no evidence. In the article, IndiaScoops states: \"These comments were not made before the media, or at a public gathering but in front of a group of followers.\"",
+          "start_idx": 0,
+          "end_idx": 217
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "QA 展示的禁牛肉引语与原句癌症死因引语并不相同。",
+        "attribution": "材料称某疑似引语无证据，而非直接认证其未说过。"
+      },
+      "reason": "来源存疑和 lack of evidence 不能直接推出她从未说过；而且所给引语内容不同。",
+      "missing_information": "对应原句的原始发言、可靠转录或针对该引语的明确反证。",
+      "human_question": "无证据的引语应计反驳还是证据不足？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB12",
+      "full_target": "影院是否改变了座位布局，且改变是为满足间距规范。",
+      "material_assertions": [
+        "曾重新安排座位",
+        "目的/结果符合防疫规范"
+      ],
+      "full_relation": "insufficient",
+      "focal_target": "现有座位之间是否至少相隔三英尺。",
+      "focal_change": "proxy_replacement",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Seats are arranged with a gap of at least three feet between the seats where the audience sits. (translated)",
+          "start_idx": 0,
+          "end_idx": 108
+        }
+      ],
+      "qualifier_notes": {
+        "time": "答案只描述当前布局，缺少变化前后。",
+        "quantity_unit": "三英尺明确出现。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "当前间距不自动证明曾改造、改造动机或适用规范达标。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "答案支持当前间距；问句中的 changed 和目的不能单独补上重新安排这一事件及规范要求。",
+      "missing_information": "前后座位布局或改造声明，以及当时适用间距规范。",
+      "human_question": "原任务核验的是改造事件还是只核验现在的间距？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB13",
+      "full_target": "Trump 是否希望美国购买格陵兰，而非交易是否可行或成交。",
+      "material_assertions": [
+        "Trump 有购买意愿"
+      ],
+      "full_relation": "supports",
+      "focal_target": "Trump 是否表达美国收购格陵兰的兴趣。",
+      "focal_change": "unchanged",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Greenland is not for sale and U.S. President Donald Trump’s idea of buying the semi-autonomous Danish territory in the Arctic from Denmark is “an absurd discussion,” Denmark’s prime minister said.",
+          "start_idx": 0,
+          "end_idx": 196
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "Yes",
+          "start_idx": 0,
+          "end_idx": 3
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "wanted 是意愿；not for sale 是卖方条件。",
+        "scope": "没有成交不反驳购买意愿。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E2 对兴趣直接回答 Yes；E1 也称这是 Trump 的购买想法。卖方拒绝不改变其意愿。",
+      "missing_information": "给定 QA 内无关键缺口。",
+      "human_question": "是否明确把意愿与可行性分开？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB14",
+      "full_target": "英国是否在获麻疹消除状态约三年后于 2019 年失去该状态。",
+      "material_assertions": [
+        "2016 年获消除状态",
+        "2019 年失去状态",
+        "时间间隔三年"
+      ],
+      "full_relation": "supports",
+      "focal_target": "英国麻疹消除状态是否从 2016 年到 2019 年发生变化。",
+      "focal_change": "unchanged",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "The WHO listed the UK among 42 other countries that had eliminated the virus s of 2016",
+          "start_idx": 0,
+          "end_idx": 86
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "WHO defines measles elimination as the absence of circulating measles, in the presence of high vaccine coverage, along with good systems to identify cases of the disease. In countries that have eliminated measles, measles can still occur, but these will be isolated cases that only have limited spread within the community.",
+          "start_idx": 0,
+          "end_idx": 323
+        },
+        {
+          "qa_id": "E3",
+          "field": "answer",
+          "quote": "In 2019, WHO determined that the UK could no longer be consider as ‘eliminated’ and that transmission of measles had been re-established.",
+          "start_idx": 0,
+          "end_idx": 137
+        }
+      ],
+      "qualifier_notes": {
+        "time": "2016 到 2019 为三年。",
+        "quantity_unit": "年差可直接计算，不宣称精确到日期。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "elimination 为技术状态，不表示病毒在全球或所有病例中完全不存在。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E1/E3 分别给出获得与失去状态的年份，E2 明确消除仍允许孤立病例，避免把术语按零病例解释。",
+      "missing_information": "给定 QA 内无关键缺口；精确日期未要求。",
+      "human_question": "是否同意按 QA 的公共卫生技术定义理解 eliminated？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB15",
+      "full_target": "该 play/conversation 引语是否归于 Plato。",
+      "material_assertions": [
+        "Plato 说过该引语"
+      ],
+      "full_relation": "supports",
+      "focal_target": "该引语是否归于 Plato。",
+      "focal_change": "unchanged",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "The philosopher was Plato",
+          "start_idx": 0,
+          "end_idx": 25
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "引语中一小时/一年属于被引用内容，不是待实证的行为科学结论。",
+        "attribution": "E2 明确归于 Plato；这是对参考文字的接受，不认证史料。"
+      },
+      "reason": "E2 对同一完整引语的作者直接作答 Plato，因此给定参考支持归属。若外部史料不同，需要另建来源核查而非静默用常识覆盖 QA。",
+      "missing_information": "原始作品或可靠引语史料的真实性未核验。",
+      "human_question": "这次评分接受给定归属参考，还是要求验证参考自身真伪？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB16",
+      "full_target": "Hunter Biden 是否获利数百万且中国向相关基金实际投入 15 亿美元。",
+      "material_assertions": [
+        "个人获利数百万",
+        "基金实际收到 15 亿美元",
+        "一次短会及专机行程背景"
+      ],
+      "full_relation": "contradicts",
+      "focal_target": "中国是否向涉及 Hunter Biden 的基金投入 15 亿美元。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "contradicts",
+      "citations": [
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "Schweizer wrote in a summary of the 2018 book that 10 days after the Bidens arrived in China, “Hunter Biden’s firm scored a $1.5 billion deal with a subsidiary of the Chinese government’s Bank of China.”",
+          "start_idx": 0,
+          "end_idx": 203
+        },
+        {
+          "qa_id": "E3",
+          "field": "answer",
+          "quote": "No",
+          "start_idx": 0,
+          "end_idx": 2
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "交易宣传金额与实际注资不同。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "E3 否定一个物质性子断言即可反驳复合句。",
+        "attribution": "E2 是书中的说法，不能当作实际资金流认证。"
+      },
+      "reason": "E3 对实际注资直接回答 No；其余部分未核实不消除这个明确反证。",
+      "missing_information": "其他获利与行程细节仍缺，但不妨碍已有反证。",
+      "human_question": "是否同意一项明确反证足以判该合取主张不成立？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB17",
+      "full_target": "俄罗斯 1999–2008 年实际 GDP 平均年增长是否为 6.9%。",
+      "material_assertions": [
+        "1999–2008 期间",
+        "平均年实际 GDP 增长 6.9%"
+      ],
+      "full_relation": "supports",
+      "focal_target": "俄罗斯 1999–2008 年实际 GDP 平均年增长是否为 6.9%。",
+      "focal_change": "unchanged",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "(1999-2008) economic growth with real gross domestic product (GDP) increased by 6.9% annually on average.",
+          "start_idx": 0,
+          "end_idx": 105
+        }
+      ],
+      "qualifier_notes": {
+        "time": "期间一致。",
+        "quantity_unit": "6.9% 是年均增长，非十年累计增长。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "按经济增长的通常 GDP 口径读取。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "答案直接给出相同期间、实际 GDP 和年均 6.9%，语义与原句一致。",
+      "missing_information": "给定 QA 内无关键缺口。",
+      "human_question": "平均年增长与累计增长的口径是否已固定？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB18",
+      "full_target": "截至给定时点，美国医护是否仍缺少足够 PPE。",
+      "material_assertions": [
+        "美国医护存在 PPE 短缺",
+        "短缺持续到主张时点"
+      ],
+      "full_relation": "insufficient",
+      "focal_target": "调查护士是否广泛重复使用一次性 PPE。",
+      "focal_change": "proxy_replacement",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E4",
+          "field": "answer",
+          "quote": "(NNU’s) second COVID-19 survey of U.S. nurses showed 87% of nurses who work at hospitals reported reusing at least one\npiece of single-use PPE. Reusing single-use PPE is a dangerous\npractice that can increase exposures to nurses, other staff, and\nto patients.",
+          "start_idx": 0,
+          "end_idx": 259
+        },
+        {
+          "qa_id": "E5",
+          "field": "answer",
+          "quote": "54% of nurses who work at hospitals say their employer has\nimplemented a decontamination program to “clean” single-use\nPPE, such as N95 respirators, between uses. Whilst Decontamination of\nsingle-use PPE has not been proven to be safe nor effective",
+          "start_idx": 0,
+          "end_idx": 248
+        }
+      ],
+      "qualifier_notes": {
+        "time": "未给调查时间，无法确认 still 的具体时点。",
+        "quantity_unit": "87% 是复用比例，不是短缺比例。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "复用/消毒是短缺线索，缺少其因短缺发生的明确连接。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E4/E5 描述复用和消毒，不直接回答资源供给是否不足；复用可能与政策等因素有关。不能仅凭提问包含 shortage 就补出因果关系。",
+      "missing_information": "调查中明确的不足报告、复用原因及调查日期。",
+      "human_question": "复用是否足以定义短缺，还是必须有不足/原因的直接证据？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB19",
+      "full_target": "俄罗斯科学院是否针对 SpaceX 卫星提出批评。",
+      "material_assertions": [
+        "科学院批评 SpaceX 卫星"
+      ],
+      "full_relation": "supports",
+      "focal_target": "俄罗斯科学院是否担忧卫星光线影响空间照片。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Light From Elon Musk's Starlink Satellites Ruins Space Photos, Says Russian Government Agency.\n\nthe Russian academy's concerns are shared by colleagues from the European Space Agency and it will take them to the U.N.",
+          "start_idx": 0,
+          "end_idx": 216
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "takes aim 在新闻语境为批评，不要求物理射击。",
+        "attribution": "E1 明确提到 Russian academy concerns。"
+      },
+      "reason": "E1 陈述照片受影响的投诉及科学院担忧，支持惯用语意义上的批评。",
+      "missing_information": "给定 QA 内无关键缺口。",
+      "human_question": "是否同意 takes aim 的语境含义是批评？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB20",
+      "full_target": "Bill Withers 是否将 200 万美元遗产留给 Trump 连任竞选。",
+      "material_assertions": [
+        "200 万美元遗产",
+        "受益方为竞选活动",
+        "实际遗赠行为"
+      ],
+      "full_relation": "insufficient",
+      "focal_target": "Bill Withers 是否确有该遗赠行为。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "insufficient",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "the story was published by Bustatroll.org, which is a satirical website.",
+          "start_idx": 0,
+          "end_idx": 72
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "没有遗产金额或付款记录。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "来源类别与现实事件真假不能等同。",
+        "attribution": "讽刺网站来源降低可信度，但不是遗赠事实的直接否定。"
+      },
+      "reason": "E1 只认证报道来自讽刺网站，无法单独证明事件发生或未发生。",
+      "missing_information": "遗嘱、遗产执行或竞选收款等可靠记录。",
+      "human_question": "应把讽刺来源判作事件为假，还是只说明现有证据不足？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB21",
+      "full_target": "Pence 对疫情是否采取了所谓果断的应对。",
+      "material_assertions": [
+        "2014–2015 年发生疫情",
+        "Pence 的应对可称果断"
+      ],
+      "full_relation": "ambiguous",
+      "focal_target": "从发现异常到宣布紧急状态是否经过四个月。",
+      "focal_change": "proxy_replacement",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "November 2014",
+          "start_idx": 0,
+          "end_idx": 13
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "4 months - the Governor of Indiana declared a public health emergency on March 26, 2015 after health authorities first noticed the unusually high number of HIV infections in November 2014.",
+          "start_idx": 0,
+          "end_idx": 188
+        },
+        {
+          "qa_id": "E3",
+          "field": "answer",
+          "quote": "Yes",
+          "start_idx": 0,
+          "end_idx": 3
+        }
+      ],
+      "qualifier_notes": {
+        "time": "11 月到次年 3 月及四个月延迟明确。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "decisively 是缺少操作定义的评价词；不能自动等同于立刻行动。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "延迟和更早应对可减少疫情是批评依据，但是否足以反驳 decisively 取决于其含义和评价标准。",
+      "missing_information": "明确把 decisively 操作化为时效或行动力度，并说明标准。",
+      "human_question": "果断在这里意味着及时，还是行动力度？什么条件构成反证？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB22",
+      "full_target": "媒体所报 2.9% 是否来自挑选零散月份。",
+      "material_assertions": [
+        "GDP 首次超过 3% 的历史断言",
+        "媒体通过挑月份得到 2.9%"
+      ],
+      "full_relation": "contradicts",
+      "focal_target": "所指 2.9% 是否由媒体挑选零散月份得出。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "contradicts",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Real GDP increased 2.9 percent in 2018 (from the 2017 annual level to the 2018 annual level)",
+          "start_idx": 0,
+          "end_idx": 92
+        }
+      ],
+      "qualifier_notes": {
+        "time": "E1 明确完整年度间比较。",
+        "quantity_unit": "年均水平与季度/月份口径不能混同。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "反驳的是 odd months 子断言，不宣称核实首次超过 3% 的全部历史。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E1 直接定义所指 2.9% 为完整年度水平变化，与挑零散月份解释冲突。",
+      "missing_information": "首个 3% 等其他子断言的历史数据仍缺；已有反证足够。",
+      "human_question": "是否同意 QA 定义的是原句所指同一个 2.9%？",
+      "human_priority": "medium",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB23",
+      "full_target": "发放数量是否超过 12.5 crore。",
+      "material_assertions": [
+        "Soil Health Cards 发放量 >12.5 crore"
+      ],
+      "full_relation": "supports",
+      "focal_target": "发放数量是否超过 12.5 crore。",
+      "focal_change": "unchanged",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "Total of 17.53 crore Soil Health Card have been distributed till now.",
+          "start_idx": 0,
+          "end_idx": 69
+        }
+      ],
+      "qualifier_notes": {
+        "time": "按该 QA 对应当前主张事件读取 till now。",
+        "quantity_unit": "同为 crore，17.53 >12.5。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "阈值不等式不是要求精确等于 12.5。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "在同一口径与事件语境下，17.53 大于 12.5，直接支持下界主张。",
+      "missing_information": "若 QA 实为后期统计需另核时点；当前包未显示不同时间。",
+      "human_question": "是否把 more than 按不等式而非精确值评分？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB24",
+      "full_target": "COVIDsafe 规则是否允许商家或工作场所因未装 app 而拒绝进入。",
+      "material_assertions": [
+        "规则授权此类拒绝进入行为"
+      ],
+      "full_relation": "contradicts",
+      "focal_target": "规则是否允许因未装 app 拒绝进入。",
+      "focal_change": "unchanged",
+      "focal_relation": "contradicts",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "No",
+          "start_idx": 0,
+          "end_idx": 2
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "同一授权问题直接回答 No。",
+        "modality": "核验的是规则允许，不是现实中是否有人违法拒绝。",
+        "scope": "无需判断 hidden 的宣传措辞即可反驳核心权限。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E1 直接否定原句核心的法律授权命题。这里只接受历史 QA，不提供现实法律意见。",
+      "missing_information": "原法规真实性未另核；给定 QA 内关系明确。",
+      "human_question": "是否明确区分允许拒绝与实际发生拒绝？",
+      "human_priority": "low",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB25",
+      "full_target": "2020-04-27 时纽约是否属于仅 12 个平均油价超过 2 美元的州。",
+      "material_assertions": [
+        "纽约 >2 美元",
+        "满足阈值的州仅 12 个",
+        "对应 4 月 27 日"
+      ],
+      "full_relation": "supports",
+      "focal_target": "在 4 月 27 日的统计中纽约是否属于上述 12 州。",
+      "focal_change": "unchanged",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "As gas prices continue to push cheaper across the country, only one dozen states carry an average of $2/gallon or more.",
+          "start_idx": 0,
+          "end_idx": 119
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "New York is one of only 12 states where the average gallon of gas costs more than $2.00, according to numbers provided by the AAA of Western and Central New York.",
+          "start_idx": 0,
+          "end_idx": 162
+        },
+        {
+          "qa_id": "E3",
+          "field": "answer",
+          "quote": "Only four states in the region (Mid-Atlantic and Northeast) carry gas prices above $2/gallon: Washington, D.C. ($2.17), New York ($2.15), Pennsylvania ($2.02) and New Jersey ($1.99).\n(May 04, 2020)",
+          "start_idx": 0,
+          "end_idx": 197
+        }
+      ],
+      "qualifier_notes": {
+        "time": "E1 对应 4 月 27 日；E3 是 5 月 4 日，不当作同日反证。",
+        "quantity_unit": "E1 用 >=2，E2 明确 >2 且 12 州；E3 的 1.99 与 above 内部不一致。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "选择直接匹配原命题的 E2，并保留其他参考缺陷。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E2 直接陈述原句，E1 提供对应日期背景；较晚且内部矛盾的 E3 不推翻同日参考。",
+      "missing_information": "若需独立认证应补 4 月 27 日全州表；参考自身未核实。",
+      "human_question": "E2 的事件时点可否由同组 E1 确定？阈值边界应如何处理？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB26",
+      "full_target": "所述枪击事件、人物属性及 for fun 动机是否都成立。",
+      "material_assertions": [
+        "所述枪击事件与人物",
+        "人物被称为 racist",
+        "行为动机为取乐"
+      ],
+      "full_relation": "ambiguous",
+      "focal_target": "该事件是否因婴儿肤色而发生。",
+      "focal_change": "target_rewrite",
+      "focal_relation": "contradicts",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "No",
+          "start_idx": 0,
+          "end_idx": 2
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "原句称行为人为 racist，但明确动机为 for fun；不严格等同于 because of skin colour。",
+        "attribution": "原句带评价性人物描述，QA 否定的是种族动机命题。"
+      },
+      "reason": "No 直接反驳按肤色行凶的问句；是否足以反驳原句取决于将 racist 读为行为动机还是人物属性。其余事件和取乐动机未获回答。",
+      "missing_information": "原报道事件资料、人物属性/动机证据，以及核验对象定义。",
+      "human_question": "原句的 racist 是否等同于肤色构成此次行为动机？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB27",
+      "full_target": "监狱人数是否增长且狱警空缺率从 2.9% 升至 15.2%。",
+      "material_assertions": [
+        "监狱人数增长",
+        "狱警 vacancy rate 的两个端点",
+        "过去八年口径"
+      ],
+      "full_relation": "insufficient",
+      "focal_target": "2011–2018 年监狱人数是否从 21941 增至 23675。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "21,941",
+          "start_idx": 0,
+          "end_idx": 6
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "23,675 or 7.9 percent",
+          "start_idx": 0,
+          "end_idx": 21
+        },
+        {
+          "qa_id": "E3",
+          "field": "answer",
+          "quote": "17.8 percent",
+          "start_idx": 0,
+          "end_idx": 12
+        },
+        {
+          "qa_id": "E4",
+          "field": "answer",
+          "quote": "26.1 percent",
+          "start_idx": 0,
+          "end_idx": 12
+        }
+      ],
+      "qualifier_notes": {
+        "time": "2013–14、2017–18 的离职率不是原句空缺率端点。",
+        "quantity_unit": "turnover rate 与 vacancy rate 不同。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "一个子断言有支持不能支持整条合取。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E1/E2 支持人数增长；E3/E4 是离职率，不能用不同百分比反驳或支持空缺率。",
+      "missing_information": "相同定义和期间的空缺率数据。",
+      "human_question": "是否同意离职率不能代替岗位空缺率？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB28",
+      "full_target": "该 flyer 是否由 Extinction Rebellion 组织正式发布。",
+      "material_assertions": [
+        "flyer 的组织归属"
+      ],
+      "full_relation": "ambiguous",
+      "focal_target": "发布账号是否由 XR UK 或 East Midlands 官方管理并代表组织。",
+      "focal_change": "scope_narrowing",
+      "focal_relation": "contradicts",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "This account is not managed by Extinction Rebellion UK or Extinction Rebellion East Midlands, and these messages are in no way a representation of the principles and values held by the movement and so are not the movement. We are investigating this now.",
+          "start_idx": 0,
+          "end_idx": 253
+        }
+      ],
+      "qualifier_notes": {
+        "time": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "运动整体、地方分支、成员个人和官方账号需区分。",
+        "attribution": "声明否认两分支管理及运动价值代表性，但说仍在调查。"
+      },
+      "reason": "E1 对官方管理和代表性给出明确否认；对谁实际制作及更广泛成员关联没有完整答案。原句的 issued by 范围未固定，因此完整归属保留歧义。",
+      "missing_information": "发布主体与组织授权的定义、调查结论。",
+      "human_question": "组织官方否认账号是否足以反驳宽泛的 issued by？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB29",
+      "full_target": "2016 年 3 月推出的疫苗是否已向儿童施用近 1.5 crore 剂。",
+      "material_assertions": [
+        "2016 年 3 月推出",
+        "已施用近 1.5 crore 剂",
+        "对应给定时点"
+      ],
+      "full_relation": "insufficient",
+      "focal_target": "截至 2018 年 2 月约 1.41 crore 儿童是否接受过该疫苗。",
+      "focal_change": "quantity_rewrite",
+      "focal_relation": "supports",
+      "citations": [
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "26th March 2016",
+          "start_idx": 0,
+          "end_idx": 15
+        },
+        {
+          "qa_id": "E3",
+          "field": "answer",
+          "quote": "Rotavirus vaccine has been administered to about 1.41 crores children across these nine states (as on February 2018).",
+          "start_idx": 0,
+          "end_idx": 117
+        }
+      ],
+      "qualifier_notes": {
+        "time": "推出日期支持；2 月到 5 月的累计变化未给出。",
+        "quantity_unit": "儿童人数不是剂次数；不能默认每人只一剂。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "1.41 与 nearly 1.5 的近似不是主要缺口，单位不一致才是。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "E3 回答使用 children 计数，原句使用 doses；没有每人剂次或实际总剂数，不能从人数推定剂数。",
+      "missing_information": "实际施用剂次及对应统计截止。",
+      "human_question": "此数据应按人数还是剂次数评分？",
+      "human_priority": "high",
+      "human_confirmed": false
+    },
+    {
+      "case_id": "EB30",
+      "full_target": "菲律宾完成导弹系统研制的时间是否早于中国同类里程碑。",
+      "material_assertions": [
+        "两国同类研发里程碑",
+        "菲律宾时间早于中国"
+      ],
+      "full_relation": "ambiguous",
+      "focal_target": "菲律宾 1972 年研发日期是否早于中国核力量机构 1966 年成立日期。",
+      "focal_change": "event_rewrite",
+      "focal_relation": "contradicts",
+      "citations": [
+        {
+          "qa_id": "E1",
+          "field": "answer",
+          "quote": "December 1972.",
+          "start_idx": 0,
+          "end_idx": 14
+        },
+        {
+          "qa_id": "E2",
+          "field": "answer",
+          "quote": "China's strategic nuclear force, referred to as the Second Artillery Corps, was established in Beijing on 1 July 1966",
+          "start_idx": 0,
+          "end_idx": 117
+        }
+      ],
+      "qualifier_notes": {
+        "time": "1972 晚于 1966 的日历比较明确。",
+        "quantity_unit": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "negation": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "modality": "无单独决定该判断的新增问题；按原文与 QA 语境保留。",
+        "scope": "develop missile system 与 establish strategic nuclear force 不是已证实等价的事件。",
+        "attribution": "无单独决定该判断的新增问题；按原文与 QA 语境保留。"
+      },
+      "reason": "若 1966 年机构成立可证明导弹系统此前已研发，则能反驳原句；给定 QA 未建立这层连接。不能把事件名称不同的日期直接当作同一里程碑。",
+      "missing_information": "中国导弹系统研制完成或运行日期，以及机构成立与该里程碑的关系。",
+      "human_question": "1966 年核力量机构成立是否足以证明已经研制导弹系统？",
+      "human_priority": "high",
+      "human_confirmed": false
+    }
+  ],
+  "first_pass_sha256": "ecbb201468108c2fd28d00f1201cd3eb84cee0f53b9a5edfff6e4b90c3890c31",
+  "review_stage": "same_agent_target_polarity_check_before_outcome_join"
+}

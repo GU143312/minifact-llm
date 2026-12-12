@@ -1,0 +1,4108 @@
+[
+  {
+    "key": "old-B-sem-01-0-support",
+    "stored_choice": "FALSE",
+    "numeric": {
+      "prefix_length": 271,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "14004": -9.312590599060059,
+          "8996": -9.047575440490618e-05
+        },
+        "vocabulary_argmax": 8996
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "14004": -9.312590599060059,
+          "8996": -9.047575440490618e-05
+        },
+        "vocabulary_argmax": 8996
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "14004": -9.320077896118164,
+          "8996": -8.976056415122002e-05
+        },
+        "vocabulary_argmax": 8996
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "TRUE",
+          "token_ids": [
+            14004,
+            151645
+          ],
+          "native_logprobs": [
+            -9.34383773803711,
+            -5.030505417380482e-05
+          ],
+          "stored_logprobs": [
+            -9.34383773803711,
+            -5.030505417380482e-05
+          ],
+          "fp32_head_logprobs": [
+            -9.343280792236328,
+            -5.054346183896996e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "14004": -9.34383773803711,
+              "8996": -8.761498611420393e-05
+            },
+            "vocabulary_argmax": 8996
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "14004": -9.343280792236328,
+              "8996": -8.77341881277971e-05
+            },
+            "vocabulary_argmax": 8996
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.21875
+        },
+        {
+          "label": "FALSE",
+          "token_ids": [
+            8996,
+            151645
+          ],
+          "native_logprobs": [
+            -8.761498611420393e-05,
+            -5.209310256759636e-05
+          ],
+          "stored_logprobs": [
+            -8.761498611420393e-05,
+            -5.209310256759636e-05
+          ],
+          "fp32_head_logprobs": [
+            -8.77341881277971e-05,
+            -5.209310256759636e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "14004": -9.34383773803711,
+              "8996": -8.761498611420393e-05
+            },
+            "vocabulary_argmax": 8996
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "14004": -9.343280792236328,
+              "8996": -8.77341881277971e-05
+            },
+            "vocabulary_argmax": 8996
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.21875
+        }
+      ],
+      "detailed": true,
+      "choices": {
+        "native_complete": "FALSE",
+        "fp32_head_complete": "FALSE",
+        "native_first_token_only": "FALSE"
+      },
+      "scores": {
+        "native_complete": {
+          "TRUE": -9.343888043091283,
+          "FALSE": -0.0001397080886818003
+        },
+        "fp32_head_complete": {
+          "TRUE": -9.343331335698167,
+          "FALSE": -0.00013982729069539346
+        },
+        "native_first_token_only": {
+          "TRUE": -9.34383773803711,
+          "FALSE": -8.761498611420393e-05
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.03124713897705078,
+      "prefix_vs_appended_same_keep2_gap": 0.03124713897705078,
+      "prefix_vs_appended_fp32_head_gap": 0.023202896118164062,
+      "fixed_hidden_head_shape": {
+        "1": {
+          "candidate_logprobs": {
+            "14004": -9.312590599060059,
+            "8996": -9.047575440490618e-05
+          },
+          "vocabulary_argmax": 8996
+        },
+        "2": {
+          "candidate_logprobs": {
+            "14004": -9.312590599060059,
+            "8996": -9.047575440490618e-05
+          },
+          "vocabulary_argmax": 8996
+        },
+        "16": {
+          "candidate_logprobs": {
+            "14004": -9.312590599060059,
+            "8996": -9.047575440490618e-05
+          },
+          "vocabulary_argmax": 8996
+        },
+        "fp32": {
+          "candidate_logprobs": {
+            "14004": -9.320077896118164,
+            "8996": -8.976056415122002e-05
+          },
+          "vocabulary_argmax": 8996
+        },
+        "native_1_vs_2_gap": 0.0,
+        "native_1_vs_16_gap": 0.0
+      },
+      "fp32_chunk_size_gap": 0.0
+    }
+  },
+  {
+    "key": "old-B-sem-01-0-compatible",
+    "stored_choice": "FALSE",
+    "numeric": {
+      "prefix_length": 284,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "14004": -2.265784502029419,
+          "8996": -0.10953447967767715
+        },
+        "vocabulary_argmax": 8996
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "14004": -2.265784502029419,
+          "8996": -0.10953447967767715
+        },
+        "vocabulary_argmax": 8996
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "14004": -2.272984266281128,
+          "8996": -0.10870440304279327
+        },
+        "vocabulary_argmax": 8996
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "TRUE",
+          "token_ids": [
+            14004,
+            151645
+          ],
+          "native_logprobs": [
+            -2.265784502029419,
+            -4.60137271147687e-05
+          ],
+          "stored_logprobs": [
+            -2.265784502029419,
+            -4.60137271147687e-05
+          ],
+          "fp32_head_logprobs": [
+            -2.2703466415405273,
+            -4.577531944960356e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "14004": -2.265784502029419,
+              "8996": -0.10953447967767715
+            },
+            "vocabulary_argmax": 8996
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "14004": -2.2703466415405273,
+              "8996": -0.10900771617889404
+            },
+            "vocabulary_argmax": 8996
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.125
+        },
+        {
+          "label": "FALSE",
+          "token_ids": [
+            8996,
+            151645
+          ],
+          "native_logprobs": [
+            -0.10953447967767715,
+            -6.472854875028133e-05
+          ],
+          "stored_logprobs": [
+            -0.10953447967767715,
+            -6.472854875028133e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.10900771617889404,
+            -6.437094270950183e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "14004": -2.265784502029419,
+              "8996": -0.10953447967767715
+            },
+            "vocabulary_argmax": 8996
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "14004": -2.2703466415405273,
+              "8996": -0.10900771617889404
+            },
+            "vocabulary_argmax": 8996
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.125
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "FALSE",
+        "fp32_head_complete": "FALSE",
+        "native_first_token_only": "FALSE"
+      },
+      "scores": {
+        "native_complete": {
+          "TRUE": -2.2658305157565337,
+          "FALSE": -0.10959920822642744
+        },
+        "fp32_head_complete": {
+          "TRUE": -2.270392416859977,
+          "FALSE": -0.10907208712160354
+        },
+        "native_first_token_only": {
+          "TRUE": -2.265784502029419,
+          "FALSE": -0.10953447967767715
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.0,
+      "prefix_vs_appended_same_keep2_gap": 0.0,
+      "prefix_vs_appended_fp32_head_gap": 0.002637624740600586
+    }
+  },
+  {
+    "key": "old-B-sem-01-2-compatible",
+    "stored_choice": "FALSE",
+    "numeric": {
+      "prefix_length": 285,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "14004": -17.015625,
+          "8996": -1.1920928244535389e-07
+        },
+        "vocabulary_argmax": 8996
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "14004": -17.015625,
+          "8996": -1.1920928244535389e-07
+        },
+        "vocabulary_argmax": 8996
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "14004": -16.99932289123535,
+          "8996": -1.1920928244535389e-07
+        },
+        "vocabulary_argmax": 8996
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "TRUE",
+          "token_ids": [
+            14004,
+            151645
+          ],
+          "native_logprobs": [
+            -17.015625,
+            -4.935142715112306e-05
+          ],
+          "stored_logprobs": [
+            -17.015625,
+            -4.935142715112306e-05
+          ],
+          "fp32_head_logprobs": [
+            -17.005416870117188,
+            -4.95898348162882e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "14004": -17.015625,
+              "8996": -1.1920928244535389e-07
+            },
+            "vocabulary_argmax": 8996
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "14004": -17.005416870117188,
+              "8996": -1.1920928244535389e-07
+            },
+            "vocabulary_argmax": 8996
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.15625
+        },
+        {
+          "label": "FALSE",
+          "token_ids": [
+            8996,
+            151645
+          ],
+          "native_logprobs": [
+            -1.1920928244535389e-07,
+            -5.6265202147187665e-05
+          ],
+          "stored_logprobs": [
+            -1.1920928244535389e-07,
+            -5.6265202147187665e-05
+          ],
+          "fp32_head_logprobs": [
+            -1.1920928244535389e-07,
+            -5.61460001335945e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "14004": -17.015625,
+              "8996": -1.1920928244535389e-07
+            },
+            "vocabulary_argmax": 8996
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "14004": -17.005416870117188,
+              "8996": -1.1920928244535389e-07
+            },
+            "vocabulary_argmax": 8996
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.15625
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "FALSE",
+        "fp32_head_complete": "FALSE",
+        "native_first_token_only": "FALSE"
+      },
+      "scores": {
+        "native_complete": {
+          "TRUE": -17.01567435142715,
+          "FALSE": -5.638441142963302e-05
+        },
+        "fp32_head_complete": {
+          "TRUE": -17.005466459952004,
+          "FALSE": -5.626520941603985e-05
+        },
+        "native_first_token_only": {
+          "TRUE": -17.015625,
+          "FALSE": -1.1920928244535389e-07
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.0,
+      "prefix_vs_appended_same_keep2_gap": 0.0,
+      "prefix_vs_appended_fp32_head_gap": 0.0060939788818359375
+    }
+  },
+  {
+    "key": "old-S-sem-01-0-decision",
+    "stored_choice": "C",
+    "numeric": {
+      "prefix_length": 557,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -3.6422948837280273,
+          "33": -1.1422947645187378,
+          "34": -0.4235447943210602
+        },
+        "vocabulary_argmax": 34
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -3.6422948837280273,
+          "33": -1.1422947645187378,
+          "34": -0.4235447943210602
+        },
+        "vocabulary_argmax": 34
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -3.6342625617980957,
+          "33": -1.139477252960205,
+          "34": -0.42524388432502747
+        },
+        "vocabulary_argmax": 34
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -3.4313693046569824,
+            -0.00012718822108581662
+          ],
+          "stored_logprobs": [
+            -3.4313693046569824,
+            -0.00012718822108581662
+          ],
+          "fp32_head_logprobs": [
+            -3.4403302669525146,
+            -0.00012814177898690104
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -3.4313693046569824,
+              "33": -1.2126193046569824,
+              "34": -0.40011924505233765
+            },
+            "vocabulary_argmax": 34
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -3.4403302669525146,
+              "33": -1.2067028284072876,
+              "34": -0.4023243486881256
+            },
+            "vocabulary_argmax": 34
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1875
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -1.2126193046569824,
+            -8.785339014139026e-05
+          ],
+          "stored_logprobs": [
+            -1.2126193046569824,
+            -8.785339014139026e-05
+          ],
+          "fp32_head_logprobs": [
+            -1.2067028284072876,
+            -8.785339014139026e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -3.4313693046569824,
+              "33": -1.2126193046569824,
+              "34": -0.40011924505233765
+            },
+            "vocabulary_argmax": 34
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -3.4403302669525146,
+              "33": -1.2067028284072876,
+              "34": -0.4023243486881256
+            },
+            "vocabulary_argmax": 34
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1875
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -0.40011924505233765,
+            -7.891343557275832e-05
+          ],
+          "stored_logprobs": [
+            -0.40011924505233765,
+            -7.891343557275832e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.4023243486881256,
+            -7.855583680793643e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -3.4313693046569824,
+              "33": -1.2126193046569824,
+              "34": -0.40011924505233765
+            },
+            "vocabulary_argmax": 34
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -3.4403302669525146,
+              "33": -1.2067028284072876,
+              "34": -0.4023243486881256
+            },
+            "vocabulary_argmax": 34
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1875
+        }
+      ],
+      "detailed": true,
+      "choices": {
+        "native_complete": "C",
+        "fp32_head_complete": "C",
+        "native_first_token_only": "C"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -3.4314964928780682,
+          "B": -1.2127071580471238,
+          "C": -0.4001981584879104
+        },
+        "fp32_head_complete": {
+          "A": -3.4404584087315015,
+          "B": -1.206790681797429,
+          "C": -0.40240290452493355
+        },
+        "native_first_token_only": {
+          "A": -3.4313693046569824,
+          "B": -1.2126193046569824,
+          "C": -0.40011924505233765
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.21092557907104492,
+      "prefix_vs_appended_same_keep2_gap": 0.21092557907104492,
+      "prefix_vs_appended_fp32_head_gap": 0.19393229484558105,
+      "fixed_hidden_head_shape": {
+        "1": {
+          "candidate_logprobs": {
+            "32": -3.6422948837280273,
+            "33": -1.1422947645187378,
+            "34": -0.4235447943210602
+          },
+          "vocabulary_argmax": 34
+        },
+        "2": {
+          "candidate_logprobs": {
+            "32": -3.6422948837280273,
+            "33": -1.1422947645187378,
+            "34": -0.4235447943210602
+          },
+          "vocabulary_argmax": 34
+        },
+        "16": {
+          "candidate_logprobs": {
+            "32": -3.6422948837280273,
+            "33": -1.1422947645187378,
+            "34": -0.4235447943210602
+          },
+          "vocabulary_argmax": 34
+        },
+        "fp32": {
+          "candidate_logprobs": {
+            "32": -3.6342625617980957,
+            "33": -1.139477252960205,
+            "34": -0.42524388432502747
+          },
+          "vocabulary_argmax": 34
+        },
+        "native_1_vs_2_gap": 0.0,
+        "native_1_vs_16_gap": 0.0
+      },
+      "fp32_chunk_size_gap": 0.0
+    }
+  },
+  {
+    "key": "old-G-sem-02-0-decision",
+    "stored_choice": "A",
+    "numeric": {
+      "prefix_length": 611,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -0.33974671363830566,
+          "33": -1.3084967136383057,
+          "34": -4.027246475219727
+        },
+        "vocabulary_argmax": 32
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -0.33974671363830566,
+          "33": -1.3084967136383057,
+          "34": -4.027246475219727
+        },
+        "vocabulary_argmax": 32
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -0.338637113571167,
+          "33": -1.3110148906707764,
+          "34": -4.033480644226074
+        },
+        "vocabulary_argmax": 32
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -0.32440701127052307,
+            -0.00012373158824630082
+          ],
+          "stored_logprobs": [
+            -0.32440701127052307,
+            -0.00012373158824630082
+          ],
+          "fp32_head_logprobs": [
+            -0.31943708658218384,
+            -0.00012432756193447858
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -0.32440701127052307,
+              "33": -1.3556569814682007,
+              "34": -3.9494071006774902
+            },
+            "vocabulary_argmax": 32
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -0.31943708658218384,
+              "33": -1.369241714477539,
+              "34": -3.9558544158935547
+            },
+            "vocabulary_argmax": 32
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.53125
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -1.3556569814682007,
+            -8.49926145747304e-05
+          ],
+          "stored_logprobs": [
+            -1.3556569814682007,
+            -8.49926145747304e-05
+          ],
+          "fp32_head_logprobs": [
+            -1.369241714477539,
+            -8.49926145747304e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -0.32440701127052307,
+              "33": -1.3556569814682007,
+              "34": -3.9494071006774902
+            },
+            "vocabulary_argmax": 32
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -0.31943708658218384,
+              "33": -1.369241714477539,
+              "34": -3.9558544158935547
+            },
+            "vocabulary_argmax": 32
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.53125
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -3.9494071006774902,
+            -7.152301259338856e-05
+          ],
+          "stored_logprobs": [
+            -3.9494071006774902,
+            -7.152301259338856e-05
+          ],
+          "fp32_head_logprobs": [
+            -3.9558544158935547,
+            -7.164221460698172e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -0.32440701127052307,
+              "33": -1.3556569814682007,
+              "34": -3.9494071006774902
+            },
+            "vocabulary_argmax": 32
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -0.31943708658218384,
+              "33": -1.369241714477539,
+              "34": -3.9558544158935547
+            },
+            "vocabulary_argmax": 32
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.53125
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "A",
+        "fp32_head_complete": "A",
+        "native_first_token_only": "A"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -0.32453074285876937,
+          "B": -1.3557419740827754,
+          "C": -3.9494786236900836
+        },
+        "fp32_head_complete": {
+          "A": -0.3195614141441183,
+          "B": -1.3693267070921138,
+          "C": -3.9559260581081617
+        },
+        "native_first_token_only": {
+          "A": -0.32440701127052307,
+          "B": -1.3556569814682007,
+          "C": -3.9494071006774902
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.07783937454223633,
+      "prefix_vs_appended_same_keep2_gap": 0.07783937454223633,
+      "prefix_vs_appended_fp32_head_gap": 0.07762622833251953
+    }
+  },
+  {
+    "key": "old-G-sem-01-2-decision",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 613,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -13.96875286102295,
+          "33": -3.2186455882765586e-06,
+          "34": -12.93750286102295
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -13.96875286102295,
+          "33": -3.2186455882765586e-06,
+          "34": -12.93750286102295
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -13.967888832092285,
+          "33": -3.2186455882765586e-06,
+          "34": -12.938433647155762
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -14.00000286102295,
+            -0.0002307625545654446
+          ],
+          "stored_logprobs": [
+            -14.00000286102295,
+            -0.0002307625545654446
+          ],
+          "fp32_head_logprobs": [
+            -13.990797996520996,
+            -0.00023135847004596144
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -14.00000286102295,
+              "33": -3.2186455882765586e-06,
+              "34": -12.95312786102295
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -13.990797996520996,
+              "33": -3.2186455882765586e-06,
+              "34": -12.935050010681152
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.15625
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -3.2186455882765586e-06,
+            -0.00010668662434909493
+          ],
+          "stored_logprobs": [
+            -3.2186455882765586e-06,
+            -0.00010668662434909493
+          ],
+          "fp32_head_logprobs": [
+            -3.2186455882765586e-06,
+            -0.00010644822759786621
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -14.00000286102295,
+              "33": -3.2186455882765586e-06,
+              "34": -12.95312786102295
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -13.990797996520996,
+              "33": -3.2186455882765586e-06,
+              "34": -12.935050010681152
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.15625
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -12.95312786102295,
+            -8.177422569133341e-05
+          ],
+          "stored_logprobs": [
+            -12.95312786102295,
+            -8.177422569133341e-05
+          ],
+          "fp32_head_logprobs": [
+            -12.935050010681152,
+            -8.141662692651153e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -14.00000286102295,
+              "33": -3.2186455882765586e-06,
+              "34": -12.95312786102295
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -13.990797996520996,
+              "33": -3.2186455882765586e-06,
+              "34": -12.935050010681152
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.15625
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -14.000233623577515,
+          "B": -0.00010990526993737149,
+          "C": -12.95320963524864
+        },
+        "fp32_head_complete": {
+          "A": -13.991029354991042,
+          "B": -0.00010966687318614277,
+          "C": -12.935131427308079
+        },
+        "native_first_token_only": {
+          "A": -14.00000286102295,
+          "B": -3.2186455882765586e-06,
+          "C": -12.95312786102295
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.03125,
+      "prefix_vs_appended_same_keep2_gap": 0.03125,
+      "prefix_vs_appended_fp32_head_gap": 0.022909164428710938
+    }
+  },
+  {
+    "key": "fresh-02-0",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 632,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -1.7350629568099976,
+          "33": -0.20381300151348114,
+          "34": -4.828813076019287
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -1.7350629568099976,
+          "33": -0.20381300151348114,
+          "34": -4.828813076019287
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -1.755355715751648,
+          "33": -0.19934450089931488,
+          "34": -4.842578887939453
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -1.7601515054702759,
+            -0.00011455356434453279
+          ],
+          "stored_logprobs": [
+            -1.7601515054702759,
+            -0.00011455356434453279
+          ],
+          "fp32_head_logprobs": [
+            -1.768234372138977,
+            -0.00011526874004630372
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -1.7601515054702759,
+              "33": -0.19765152037143707,
+              "34": -4.916401386260986
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -1.768234372138977,
+              "33": -0.1960717886686325,
+              "34": -4.904544830322266
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1015625
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -0.19765152037143707,
+            -8.427741704508662e-05
+          ],
+          "stored_logprobs": [
+            -0.19765152037143707,
+            -8.427741704508662e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.1960717886686325,
+            -8.40390202938579e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -1.7601515054702759,
+              "33": -0.19765152037143707,
+              "34": -4.916401386260986
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -1.768234372138977,
+              "33": -0.1960717886686325,
+              "34": -4.904544830322266
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1015625
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -4.916401386260986,
+            -7.021180499577895e-05
+          ],
+          "stored_logprobs": [
+            -4.916401386260986,
+            -7.021180499577895e-05
+          ],
+          "fp32_head_logprobs": [
+            -4.904544830322266,
+            -6.985420623095706e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -1.7601515054702759,
+              "33": -0.19765152037143707,
+              "34": -4.916401386260986
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -1.768234372138977,
+              "33": -0.1960717886686325,
+              "34": -4.904544830322266
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1015625
+        }
+      ],
+      "detailed": true,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -1.7602660590346204,
+          "B": -0.19773579778848216,
+          "C": -4.916471598065982
+        },
+        "fp32_head_complete": {
+          "A": -1.7683496408790234,
+          "B": -0.19615582768892637,
+          "C": -4.904614684528497
+        },
+        "native_first_token_only": {
+          "A": -1.7601515054702759,
+          "B": -0.19765152037143707,
+          "C": -4.916401386260986
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.08758831024169922,
+      "prefix_vs_appended_same_keep2_gap": 0.08758831024169922,
+      "prefix_vs_appended_fp32_head_gap": 0.0619659423828125,
+      "fixed_hidden_head_shape": {
+        "1": {
+          "candidate_logprobs": {
+            "32": -1.7350629568099976,
+            "33": -0.20381300151348114,
+            "34": -4.828813076019287
+          },
+          "vocabulary_argmax": 33
+        },
+        "2": {
+          "candidate_logprobs": {
+            "32": -1.7350629568099976,
+            "33": -0.20381300151348114,
+            "34": -4.828813076019287
+          },
+          "vocabulary_argmax": 33
+        },
+        "16": {
+          "candidate_logprobs": {
+            "32": -1.7350629568099976,
+            "33": -0.20381300151348114,
+            "34": -4.828813076019287
+          },
+          "vocabulary_argmax": 33
+        },
+        "fp32": {
+          "candidate_logprobs": {
+            "32": -1.755355715751648,
+            "33": -0.19934450089931488,
+            "34": -4.842578887939453
+          },
+          "vocabulary_argmax": 33
+        },
+        "native_1_vs_2_gap": 0.0,
+        "native_1_vs_16_gap": 0.0
+      },
+      "fp32_chunk_size_gap": 0.0
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-02-0",
+        "text": "In this fictional record: The one-off Zephyr inspection ended on 14 May 2032.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          },
+          {
+            "question": "What happened on the recorded date?",
+            "answer": "The one-off Zephyr inspection ended on 14 May 2032.",
+            "url": "https://fiction.invalid/record"
+          }
+        ]
+      },
+      "analysis": "Target fact: The one-off Zephyr inspection ended on 14 May 2032.\nDecisive detail: The inspection ended on 14 May 2032, matching the statement.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "A",
+        "word": "SUPPORTED"
+      },
+      "no_note_selection": {
+        "letter": "B",
+        "relation": "contradicts",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -12.09390926361084,
+            -0.00014172980445437133
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.0015752502949908376,
+            0.0017700580647215247
+          ],
+          "sequence_logprob": -12.094050993415294
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -0.0001591317413840443,
+            -9.417090768693015e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.0015752502949908376,
+            0.0011933918576687574
+          ],
+          "sequence_logprob": -0.00025330264907097444
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -8.78140926361084,
+            -8.11782301752828e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.0015752502949908376,
+            0.00104150315746665
+          ],
+          "sequence_logprob": -8.781490441841015
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-02-2",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 631,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -17.620874404907227,
+          "33": -0.0271238274872303,
+          "34": -3.6208739280700684
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -17.620874404907227,
+          "33": -0.0271238274872303,
+          "34": -3.6208739280700684
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -17.605409622192383,
+          "33": -0.027405481785535812,
+          "34": -3.6106841564178467
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -17.543598175048828,
+            -0.000300958170555532
+          ],
+          "stored_logprobs": [
+            -17.543598175048828,
+            -0.000300958170555532
+          ],
+          "fp32_head_logprobs": [
+            -17.55181121826172,
+            -0.000300958170555532
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -17.543598175048828,
+              "33": -0.027972843497991562,
+              "34": -3.590472936630249
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -17.55181121826172,
+              "33": -0.02735421434044838,
+              "34": -3.612532615661621
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.3125
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -0.027972843497991562,
+            -9.83428253675811e-05
+          ],
+          "stored_logprobs": [
+            -0.027972843497991562,
+            -9.83428253675811e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.02735421434044838,
+            -9.858122211880982e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -17.543598175048828,
+              "33": -0.027972843497991562,
+              "34": -3.590472936630249
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -17.55181121826172,
+              "33": -0.02735421434044838,
+              "34": -3.612532615661621
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.3125
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -3.590472936630249,
+            -7.712543447269127e-05
+          ],
+          "stored_logprobs": [
+            -3.590472936630249,
+            -7.712543447269127e-05
+          ],
+          "fp32_head_logprobs": [
+            -3.612532615661621,
+            -7.70062324590981e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -17.543598175048828,
+              "33": -0.027972843497991562,
+              "34": -3.590472936630249
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -17.55181121826172,
+              "33": -0.02735421434044838,
+              "34": -3.612532615661621
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.3125
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -17.543899133219384,
+          "B": -0.028071186323359143,
+          "C": -3.5905500620647217
+        },
+        "fp32_head_complete": {
+          "A": -17.552112176432274,
+          "B": -0.02745279556256719,
+          "C": -3.61260962189408
+        },
+        "native_first_token_only": {
+          "A": -17.543598175048828,
+          "B": -0.027972843497991562,
+          "C": -3.590472936630249
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.07727622985839844,
+      "prefix_vs_appended_same_keep2_gap": 0.07727622985839844,
+      "prefix_vs_appended_fp32_head_gap": 0.05359840393066406
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-02-2",
+        "text": "In this fictional record: The one-off Zephyr inspection ended on 14 May 2032.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          },
+          {
+            "question": "What happened on the recorded date?",
+            "answer": "The one-off Zephyr inspection began on 14 May 2032; its ending date is not recorded.",
+            "url": "https://fiction.invalid/record"
+          }
+        ]
+      },
+      "analysis": "Target fact: The one-off Zephyr inspection ended on 14 May 2032.\nDecisive detail: The ending date is not recorded in the evidence.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "C",
+        "word": "NOT_ENOUGH_INFO"
+      },
+      "no_note_selection": {
+        "letter": "B",
+        "relation": "contradicts",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -17.347349166870117,
+            -0.00024089295766316354
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.02381500042974949,
+            0.0032418021000921726
+          ],
+          "sequence_logprob": -17.34759005982778
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -0.003600069787353277,
+            -9.595887240720913e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.02381500042974949,
+            0.0012219290947541595
+          ],
+          "sequence_logprob": -0.0036960286597604863
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -5.628600120544434,
+            -7.974783511599526e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.02381500042974949,
+            0.0010291351936757565
+          ],
+          "sequence_logprob": -5.62867986837955
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-05-0",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 603,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -7.286013603210449,
+          "33": -0.004763682838529348,
+          "34": -5.504763603210449
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -7.286013603210449,
+          "33": -0.004763682838529348,
+          "34": -5.504763603210449
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -7.283514976501465,
+          "33": -0.004752174485474825,
+          "34": -5.507990837097168
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -6.943382740020752,
+            -0.00011753345461329445
+          ],
+          "stored_logprobs": [
+            -6.943382740020752,
+            -0.00011753345461329445
+          ],
+          "fp32_head_logprobs": [
+            -6.950089931488037,
+            -0.00011693747364915907
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -6.943382740020752,
+              "33": -0.005882925353944302,
+              "34": -5.318382740020752
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -6.950089931488037,
+              "33": -0.005956161767244339,
+              "34": -5.302335262298584
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.625
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -0.005882925353944302,
+            -7.486063259420916e-05
+          ],
+          "stored_logprobs": [
+            -0.005882925353944302,
+            -7.486063259420916e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.005956161767244339,
+            -7.462222856702283e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -6.943382740020752,
+              "33": -0.005882925353944302,
+              "34": -5.318382740020752
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -6.950089931488037,
+              "33": -0.005956161767244339,
+              "34": -5.302335262298584
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.625
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -5.318382740020752,
+            -7.199982064776123e-05
+          ],
+          "stored_logprobs": [
+            -5.318382740020752,
+            -7.199982064776123e-05
+          ],
+          "fp32_head_logprobs": [
+            -5.302335262298584,
+            -7.176141662057489e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -6.943382740020752,
+              "33": -0.005882925353944302,
+              "34": -5.318382740020752
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -6.950089931488037,
+              "33": -0.005956161767244339,
+              "34": -5.302335262298584
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.625
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -6.943500273475365,
+          "B": -0.005957785986538511,
+          "C": -5.3184547398414
+        },
+        "fp32_head_complete": {
+          "A": -6.950206868961686,
+          "B": -0.006030783995811362,
+          "C": -5.302407023715205
+        },
+        "native_first_token_only": {
+          "A": -6.943382740020752,
+          "B": -0.005882925353944302,
+          "C": -5.318382740020752
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.34263086318969727,
+      "prefix_vs_appended_same_keep2_gap": 0.34263086318969727,
+      "prefix_vs_appended_fp32_head_gap": 0.33342504501342773
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-05-0",
+        "text": "In this fictional record: Nobody entered the Kel vault on Thursday.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "What does the record say about entry into the Kel vault on Thursday?",
+            "answer": "No person entered the Kel vault on Thursday.",
+            "url": "https://fiction.invalid/record"
+          },
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          }
+        ]
+      },
+      "analysis": "Target fact: Nobody entered the Kel vault on Thursday.\nDecisive detail: The statement matches the evidence exactly, with no incompatible or missing details.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "A",
+        "word": "SUPPORTED"
+      },
+      "no_note_selection": {
+        "letter": "B",
+        "relation": "contradicts",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -10.043076515197754,
+            -0.00011455356434453279
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.2582045793533325,
+            0.0014557527611032128
+          ],
+          "sequence_logprob": -10.043191068762098
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -0.07432661950588226,
+            -8.022463589441031e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.2582045793533325,
+            0.0010273405350744724
+          ],
+          "sequence_logprob": -0.07440684414177667
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -2.636826515197754,
+            -7.223821739898995e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.2582045793533325,
+            0.0009437695844098926
+          ],
+          "sequence_logprob": -2.636898753415153
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-05-2",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 613,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -15.002400398254395,
+          "33": -0.0024000192061066628,
+          "34": -6.033649921417236
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -15.002400398254395,
+          "33": -0.0024000192061066628,
+          "34": -6.033649921417236
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -15.001443862915039,
+          "33": -0.0024075114633888006,
+          "34": -6.030510425567627
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -15.018025398254395,
+            -0.0002615109842736274
+          ],
+          "stored_logprobs": [
+            -15.018025398254395,
+            -0.0002615109842736274
+          ],
+          "fp32_head_logprobs": [
+            -15.012138366699219,
+            -0.0002592465898487717
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -15.018025398254395,
+              "33": -0.0024000192061066628,
+              "34": -6.033649921417236
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -15.012138366699219,
+              "33": -0.0024295118637382984,
+              "34": -6.021426677703857
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.09375
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -0.0024000192061066628,
+            -9.30981186684221e-05
+          ],
+          "stored_logprobs": [
+            -0.0024000192061066628,
+            -9.30981186684221e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.0024295118637382984,
+            -9.285972191719338e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -15.018025398254395,
+              "33": -0.0024000192061066628,
+              "34": -6.033649921417236
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -15.012138366699219,
+              "33": -0.0024295118637382984,
+              "34": -6.021426677703857
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.09375
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -6.033649921417236,
+            -8.21318244561553e-05
+          ],
+          "stored_logprobs": [
+            -6.033649921417236,
+            -8.21318244561553e-05
+          ],
+          "fp32_head_logprobs": [
+            -6.021426677703857,
+            -8.272782724816352e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -15.018025398254395,
+              "33": -0.0024000192061066628,
+              "34": -6.033649921417236
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -15.012138366699219,
+              "33": -0.0024295118637382984,
+              "34": -6.021426677703857
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.09375
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -15.018286909238668,
+          "B": -0.002493117324775085,
+          "C": -6.0337320532416925
+        },
+        "fp32_head_complete": {
+          "A": -15.012397613289068,
+          "B": -0.002522371585655492,
+          "C": -6.021509405531106
+        },
+        "native_first_token_only": {
+          "A": -15.018025398254395,
+          "B": -0.0024000192061066628,
+          "C": -6.033649921417236
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.015625,
+      "prefix_vs_appended_same_keep2_gap": 0.015625,
+      "prefix_vs_appended_fp32_head_gap": 0.010694503784179688
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-05-2",
+        "text": "In this fictional record: Nobody entered the Kel vault on Thursday.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "What does the record say about entry into the Kel vault on Thursday?",
+            "answer": "A guard stood outside the Kel vault on Thursday; the record does not state whether anybody entered.",
+            "url": "https://fiction.invalid/record"
+          },
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          }
+        ]
+      },
+      "analysis": "Target fact: Nobody entered the Kel vault on Thursday.\nDecisive detail: The record explicitly states a guard was present but does not confirm entry.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "C",
+        "word": "NOT_ENOUGH_INFO"
+      },
+      "no_note_selection": {
+        "letter": "C",
+        "relation": "unresolved",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -14.3047456741333,
+            -0.0001597276859683916
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.44709309935569763,
+            0.002026132307946682
+          ],
+          "sequence_logprob": -14.30490540181927
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -1.8047451972961426,
+            -8.225102646974847e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.44709309935569763,
+            0.0010623238049447536
+          ],
+          "sequence_logprob": -1.8048274483226123
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -0.17974524199962616,
+            -6.90197994117625e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.44709309935569763,
+            0.0009070875821635127
+          ],
+          "sequence_logprob": -0.17981426179903792
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-08-0",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 658,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -16.046884536743164,
+          "33": -9.059865078597795e-06,
+          "34": -11.640633583068848
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -16.046884536743164,
+          "33": -9.059865078597795e-06,
+          "34": -11.640633583068848
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -16.06147575378418,
+          "33": -8.940656698541716e-06,
+          "34": -11.651040077209473
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -16.015634536743164,
+            -0.000259723310591653
+          ],
+          "stored_logprobs": [
+            -16.015634536743164,
+            -0.000259723310591653
+          ],
+          "fp32_head_logprobs": [
+            -16.016523361206055,
+            -0.0002603192115202546
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.015634536743164,
+              "33": -9.179073458653875e-06,
+              "34": -11.625009536743164
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.016523361206055,
+              "33": -9.298280929215252e-06,
+              "34": -11.61552619934082
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.12548828125
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -9.179073458653875e-06,
+            -9.595887240720913e-05
+          ],
+          "stored_logprobs": [
+            -9.179073458653875e-06,
+            -9.595887240720913e-05
+          ],
+          "fp32_head_logprobs": [
+            -9.298280929215252e-06,
+            -9.655486064730212e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.015634536743164,
+              "33": -9.179073458653875e-06,
+              "34": -11.625009536743164
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.016523361206055,
+              "33": -9.298280929215252e-06,
+              "34": -11.61552619934082
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.12548828125
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -11.625009536743164,
+            -6.937739817658439e-05
+          ],
+          "stored_logprobs": [
+            -11.625009536743164,
+            -6.937739817658439e-05
+          ],
+          "fp32_head_logprobs": [
+            -11.61552619934082,
+            -6.961580220377073e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.015634536743164,
+              "33": -9.179073458653875e-06,
+              "34": -11.625009536743164
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.016523361206055,
+              "33": -9.298280929215252e-06,
+              "34": -11.61552619934082
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.12548828125
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -16.015894260053756,
+          "B": -0.000105137945865863,
+          "C": -11.62507891414134
+        },
+        "fp32_head_complete": {
+          "A": -16.016783680417575,
+          "B": -0.00010585314157651737,
+          "C": -11.615595815143024
+        },
+        "native_first_token_only": {
+          "A": -16.015634536743164,
+          "B": -9.179073458653875e-06,
+          "C": -11.625009536743164
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.03125,
+      "prefix_vs_appended_same_keep2_gap": 0.03125,
+      "prefix_vs_appended_fp32_head_gap": 0.044952392578125
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-08-0",
+        "text": "In this fictional record: Occupancy of the Ilex building fell after the transfer.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          },
+          {
+            "question": "What occupancy counts are recorded?",
+            "answer": "The Ilex building had exactly 60 occupants before the transfer and exactly 45 after it.",
+            "url": "https://fiction.invalid/record"
+          }
+        ]
+      },
+      "analysis": "Target fact: Occupancy of the Ilex building fell after the transfer.\nDecisive detail: The Ilex building had exactly 60 occupants before the transfer and exactly 45 after it.\nIncompatible information: Before classification, the statement \"In this fictional record: Occupancy of the Ilex building fell after the transfer.\" is logically established by the evidence provided.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "A",
+        "word": "SUPPORTED"
+      },
+      "no_note_selection": {
+        "letter": "C",
+        "relation": "unresolved",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -17.954837799072266,
+            -0.0002256377338198945
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.19086728990077972,
+            0.002992150839418173
+          ],
+          "sequence_logprob": -17.955063436806086
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -3.0485873222351074,
+            -7.962863310240209e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.19086728990077972,
+            0.0010242498246952891
+          ],
+          "sequence_logprob": -3.04866695086821
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -0.04858744144439697,
+            -6.568216485902667e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.19086728990077972,
+            0.0008595559047535062
+          ],
+          "sequence_logprob": -0.048653123609256
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-09-0",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 665,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -16.656423568725586,
+          "33": -0.0001740304142003879,
+          "34": -8.656423568725586
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -16.656423568725586,
+          "33": -0.0001740304142003879,
+          "34": -8.656423568725586
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -16.638532638549805,
+          "33": -0.00017569905321579427,
+          "34": -8.646739959716797
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -16.625173568725586,
+            -0.00020930961181875318
+          ],
+          "stored_logprobs": [
+            -16.625173568725586,
+            -0.00020930961181875318
+          ],
+          "fp32_head_logprobs": [
+            -16.612001419067383,
+            -0.0002115741081070155
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.625173568725586,
+              "33": -0.00017414960893802345,
+              "34": -8.656424522399902
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.612001419067383,
+              "33": -0.00017307691450696439,
+              "34": -8.662346839904785
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.125
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -0.00017414960893802345,
+            -9.083335316972807e-05
+          ],
+          "stored_logprobs": [
+            -0.00017414960893802345,
+            -9.083335316972807e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.00017307691450696439,
+            -9.107174992095679e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.625173568725586,
+              "33": -0.00017414960893802345,
+              "34": -8.656424522399902
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.612001419067383,
+              "33": -0.00017307691450696439,
+              "34": -8.662346839904785
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.125
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -8.656424522399902,
+            -7.462222856702283e-05
+          ],
+          "stored_logprobs": [
+            -8.656424522399902,
+            -7.462222856702283e-05
+          ],
+          "fp32_head_logprobs": [
+            -8.662346839904785,
+            -7.509902934543788e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.625173568725586,
+              "33": -0.00017414960893802345,
+              "34": -8.656424522399902
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.612001419067383,
+              "33": -0.00017307691450696439,
+              "34": -8.662346839904785
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.125
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -16.625382878337405,
+          "B": -0.0002649829621077515,
+          "C": -8.65649914462847
+        },
+        "fp32_head_complete": {
+          "A": -16.61221299317549,
+          "B": -0.0002641486644279212,
+          "C": -8.66242193893413
+        },
+        "native_first_token_only": {
+          "A": -16.625173568725586,
+          "B": -0.00017414960893802345,
+          "C": -8.656424522399902
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.03125,
+      "prefix_vs_appended_same_keep2_gap": 0.03125,
+      "prefix_vs_appended_fp32_head_gap": 0.026531219482421875
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-09-0",
+        "text": "In this fictional record: The Rilo device launched in 2031 had reached 90 cumulative shipments by the end of 2033.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "What launch and cumulative shipment history is recorded for the Rilo device?",
+            "answer": "Rilo launched in 2031. Its cumulative shipments reached exactly 90 by 31 December 2033.",
+            "url": "https://fiction.invalid/record"
+          },
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          }
+        ]
+      },
+      "analysis": "Target fact: The Rilo device reached 90 cumulative shipments by the end of 2033.\nDecisive detail: The shipment count is exactly 90, and the end date is 31 December 2033.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "A",
+        "word": "SUPPORTED"
+      },
+      "no_note_selection": {
+        "letter": "B",
+        "relation": "contradicts",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -16.54044532775879,
+            -0.00015841660206206143
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.16679690778255463,
+            0.0019402883481234312
+          ],
+          "sequence_logprob": -16.54060374436085
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -0.04044594615697861,
+            -9.035655966727063e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.16679690778255463,
+            0.0011606172192841768
+          ],
+          "sequence_logprob": -0.04053630271664588
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -3.2279460430145264,
+            -7.724463648628443e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.16679690778255463,
+            0.0010062599321827292
+          ],
+          "sequence_logprob": -3.2280232876510127
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-09-2",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 658,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -16.272003173828125,
+          "33": -0.39700353145599365,
+          "34": -1.1157535314559937
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -16.272003173828125,
+          "33": -0.39700353145599365,
+          "34": -1.1157535314559937
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -16.28387451171875,
+          "33": -0.3896537125110626,
+          "34": -1.1310057640075684
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -16.266725540161133,
+            -0.0003922408213838935
+          ],
+          "stored_logprobs": [
+            -16.266725540161133,
+            -0.0003922408213838935
+          ],
+          "fp32_head_logprobs": [
+            -16.2785701751709,
+            -0.00039033422945067286
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.266725540161133,
+              "33": -0.40735113620758057,
+              "34": -1.0948511362075806
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.2785701751709,
+              "33": -0.40330612659454346,
+              "34": -1.1029444932937622
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.19921875
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -0.40735113620758057,
+            -9.643566590966657e-05
+          ],
+          "stored_logprobs": [
+            -0.40735113620758057,
+            -9.643566590966657e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.40330612659454346,
+            -9.691245941212401e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.266725540161133,
+              "33": -0.40735113620758057,
+              "34": -1.0948511362075806
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.2785701751709,
+              "33": -0.40330612659454346,
+              "34": -1.1029444932937622
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.19921875
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -1.0948511362075806,
+            -7.402622577501461e-05
+          ],
+          "stored_logprobs": [
+            -1.0948511362075806,
+            -7.402622577501461e-05
+          ],
+          "fp32_head_logprobs": [
+            -1.1029444932937622,
+            -7.426462980220094e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.266725540161133,
+              "33": -0.40735113620758057,
+              "34": -1.0948511362075806
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.2785701751709,
+              "33": -0.40330612659454346,
+              "34": -1.1029444932937622
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.19921875
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -16.267117780982517,
+          "B": -0.40744757187349023,
+          "C": -1.0949251624333556
+        },
+        "fp32_head_complete": {
+          "A": -16.27896050940035,
+          "B": -0.4034030390539556,
+          "C": -1.1030187579235644
+        },
+        "native_first_token_only": {
+          "A": -16.266725540161133,
+          "B": -0.40735113620758057,
+          "C": -1.0948511362075806
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.020902395248413086,
+      "prefix_vs_appended_same_keep2_gap": 0.020902395248413086,
+      "prefix_vs_appended_fp32_head_gap": 0.028061270713806152
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-09-2",
+        "text": "In this fictional record: The Rilo device launched in 2031 had reached 90 cumulative shipments by the end of 2033.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "What launch and cumulative shipment history is recorded for the Rilo device?",
+            "answer": "Rilo launched in 2031. Its cumulative shipments eventually reached 90, but the date of that milestone is absent.",
+            "url": "https://fiction.invalid/record"
+          },
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          }
+        ]
+      },
+      "analysis": "Target fact: The Rilo device reached 90 cumulative shipments by the end of 2033.\nDecisive detail: The exact date by which the Rilo device reached 90 cumulative shipments is missing.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "C",
+        "word": "NOT_ENOUGH_INFO"
+      },
+      "no_note_selection": {
+        "letter": "B",
+        "relation": "contradicts",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -17.622812271118164,
+            -0.00021646064124070108
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.6551099419593811,
+            0.002658016746863723
+          ],
+          "sequence_logprob": -17.623028731759405
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -0.45093730092048645,
+            -9.297892393078655e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.6551099419593811,
+            0.0011769740376621485
+          ],
+          "sequence_logprob": -0.45103027984441724
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -1.013437271118164,
+            -7.712543447269127e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.6551099419593811,
+            0.0009982134215533733
+          ],
+          "sequence_logprob": -1.0135143965526368
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-11-0",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 612,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -9.876863479614258,
+          "33": -0.001863292302004993,
+          "34": -6.314363479614258
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -9.876863479614258,
+          "33": -0.001863292302004993,
+          "34": -6.314363479614258
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -9.878554344177246,
+          "33": -0.0018951804377138615,
+          "34": -6.29685115814209
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -9.87704086303711,
+            -0.0001225396408699453
+          ],
+          "stored_logprobs": [
+            -9.87704086303711,
+            -0.0001225396408699453
+          ],
+          "fp32_head_logprobs": [
+            -9.878877639770508,
+            -0.00012218205665703863
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -9.87704086303711,
+              "33": -0.0020411626901477575,
+              "34": -6.220791339874268
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -9.878877639770508,
+              "33": -0.002062219427898526,
+              "34": -6.210180759429932
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1875
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -0.0020411626901477575,
+            -9.131014667218551e-05
+          ],
+          "stored_logprobs": [
+            -0.0020411626901477575,
+            -9.131014667218551e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.002062219427898526,
+            -9.07141511561349e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -9.87704086303711,
+              "33": -0.0020411626901477575,
+              "34": -6.220791339874268
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -9.878877639770508,
+              "33": -0.002062219427898526,
+              "34": -6.210180759429932
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1875
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -6.220791339874268,
+            -8.83301836438477e-05
+          ],
+          "stored_logprobs": [
+            -6.220791339874268,
+            -8.83301836438477e-05
+          ],
+          "fp32_head_logprobs": [
+            -6.210180759429932,
+            -8.809178689261898e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -9.87704086303711,
+              "33": -0.0020411626901477575,
+              "34": -6.220791339874268
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -9.878877639770508,
+              "33": -0.002062219427898526,
+              "34": -6.210180759429932
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1875
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -9.87716340267798,
+          "B": -0.002132472836819943,
+          "C": -6.220879670057911
+        },
+        "fp32_head_complete": {
+          "A": -9.878999821827165,
+          "B": -0.002152933579054661,
+          "C": -6.210268851216824
+        },
+        "native_first_token_only": {
+          "A": -9.87704086303711,
+          "B": -0.0020411626901477575,
+          "C": -6.220791339874268
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.09357213973999023,
+      "prefix_vs_appended_same_keep2_gap": 0.09357213973999023,
+      "prefix_vs_appended_fp32_head_gap": 0.0866703987121582
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-11-0",
+        "text": "In this fictional record: Replacing the Fen valve caused the reduction in leakage.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "What causal conclusion is established by the recorded trial?",
+            "answer": "The controlled trial established that replacing the Fen valve caused the reduction in leakage.",
+            "url": "https://fiction.invalid/record"
+          },
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          }
+        ]
+      },
+      "analysis": "The target fact established is: Replacing the Fen valve caused the reduction in leakage. The decisive detail is the causal conclusion explicitly stated in the evidence, which matches the statement.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "A",
+        "word": "SUPPORTED"
+      },
+      "no_note_selection": {
+        "letter": "B",
+        "relation": "contradicts",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -18.859418869018555,
+            -0.00015639036428183317
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.00048577316920273006,
+            0.001987724332138896
+          ],
+          "sequence_logprob": -18.859575259382837
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -4.3987260141875595e-05,
+            -8.642300235806033e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.00048577316920273006,
+            0.0011255977442488074
+          ],
+          "sequence_logprob": -0.00013041026249993593
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -10.031293869018555,
+            -7.712543447269127e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.00048577316920273006,
+            0.001010035746730864
+          ],
+          "sequence_logprob": -10.031370994453027
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-12-0",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 623,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -9.394770622253418,
+          "33": -0.20727050304412842,
+          "34": -1.6760205030441284
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -9.394770622253418,
+          "33": -0.20727050304412842,
+          "34": -1.6760205030441284
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -9.376526832580566,
+          "33": -0.20485426485538483,
+          "34": -1.6865932941436768
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -9.22551155090332,
+            -0.00012575789878610522
+          ],
+          "stored_logprobs": [
+            -9.22551155090332,
+            -0.00012575789878610522
+          ],
+          "fp32_head_logprobs": [
+            -9.198116302490234,
+            -0.0001264730526600033
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -9.22551155090332,
+              "33": -0.2255111038684845,
+              "34": -1.600511074066162
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -9.198116302490234,
+              "33": -0.2270893156528473,
+              "34": -1.59430730342865
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.140625
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -0.2255111038684845,
+            -9.154854342341423e-05
+          ],
+          "stored_logprobs": [
+            -0.2255111038684845,
+            -9.154854342341423e-05
+          ],
+          "fp32_head_logprobs": [
+            -0.2270893156528473,
+            -9.119095193454996e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -9.22551155090332,
+              "33": -0.2255111038684845,
+              "34": -1.600511074066162
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -9.198116302490234,
+              "33": -0.2270893156528473,
+              "34": -1.59430730342865
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.140625
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -1.600511074066162,
+            -7.664863369427621e-05
+          ],
+          "stored_logprobs": [
+            -1.600511074066162,
+            -7.664863369427621e-05
+          ],
+          "fp32_head_logprobs": [
+            -1.59430730342865,
+            -7.676783570786938e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -9.22551155090332,
+              "33": -0.2255111038684845,
+              "34": -1.600511074066162
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -9.198116302490234,
+              "33": -0.2270893156528473,
+              "34": -1.59430730342865
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.140625
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -9.225637308802106,
+          "B": -0.2256026524119079,
+          "C": -1.6005877226998564
+        },
+        "fp32_head_complete": {
+          "A": -9.198242775542894,
+          "B": -0.22718050660478184,
+          "C": -1.5943840712643578
+        },
+        "native_first_token_only": {
+          "A": -9.22551155090332,
+          "B": -0.2255111038684845,
+          "C": -1.600511074066162
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.16925907135009766,
+      "prefix_vs_appended_same_keep2_gap": 0.16925907135009766,
+      "prefix_vs_appended_fp32_head_gap": 0.17841053009033203
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-12-0",
+        "text": "In this fictional record: Mira signed the Leto permit and filed it on Tuesday.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          },
+          {
+            "question": "What actions on the Leto permit are recorded for Mira?",
+            "answer": "Mira signed the Leto permit on Tuesday and filed it on Tuesday.",
+            "url": "https://fiction.invalid/record"
+          }
+        ]
+      },
+      "analysis": "Target fact: Mira signed and filed the Leto permit on Tuesday.\nDecisive detail: The actions on the Leto permit are recorded for Mira, including signing and filing on Tuesday.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "A",
+        "word": "SUPPORTED"
+      },
+      "no_note_selection": {
+        "letter": "C",
+        "relation": "unresolved",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -8.689041137695312,
+            -0.00011848701251437888
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.2336912453174591,
+            0.0014913949416950345
+          ],
+          "sequence_logprob": -8.689159624707827
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -2.7827916145324707,
+            -8.105902816168964e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.2336912453174591,
+            0.0010438694152981043
+          ],
+          "sequence_logprob": -2.7828726735606324
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -0.06404156982898712,
+            -6.83045873302035e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.2336912453174591,
+            0.0008902963018044829
+          ],
+          "sequence_logprob": -0.06410987441631733
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-02-1",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 654,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -19.59375,
+          "33": -4.768370445162873e-07,
+          "34": -14.640625
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -19.59375,
+          "33": -4.768370445162873e-07,
+          "34": -14.640625
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -19.60352897644043,
+          "33": -4.768370445162873e-07,
+          "34": -14.64072036743164
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -19.59375,
+            -0.0006369707407429814
+          ],
+          "stored_logprobs": [
+            -19.59375,
+            -0.0006369707407429814
+          ],
+          "fp32_head_logprobs": [
+            -19.611154556274414,
+            -0.0006378046819008887
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -19.59375,
+              "33": -4.768370445162873e-07,
+              "34": -14.640625
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -19.611154556274414,
+              "33": -4.768370445162873e-07,
+              "34": -14.650108337402344
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1875
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -4.768370445162873e-07,
+            -8.427741704508662e-05
+          ],
+          "stored_logprobs": [
+            -4.768370445162873e-07,
+            -8.427741704508662e-05
+          ],
+          "fp32_head_logprobs": [
+            -4.768370445162873e-07,
+            -8.40390202938579e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -19.59375,
+              "33": -4.768370445162873e-07,
+              "34": -14.640625
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -19.611154556274414,
+              "33": -4.768370445162873e-07,
+              "34": -14.650108337402344
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1875
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -14.640625,
+            -7.593343616463244e-05
+          ],
+          "stored_logprobs": [
+            -14.640625,
+            -7.593343616463244e-05
+          ],
+          "fp32_head_logprobs": [
+            -14.650108337402344,
+            -7.629103492945433e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -19.59375,
+              "33": -4.768370445162873e-07,
+              "34": -14.640625
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -19.611154556274414,
+              "33": -4.768370445162873e-07,
+              "34": -14.650108337402344
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.1875
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -19.594386970740743,
+          "B": -8.475425408960291e-05,
+          "C": -14.640700933436165
+        },
+        "fp32_head_complete": {
+          "A": -19.611792360956315,
+          "B": -8.451585733837419e-05,
+          "C": -14.650184628437273
+        },
+        "native_first_token_only": {
+          "A": -19.59375,
+          "B": -4.768370445162873e-07,
+          "C": -14.640625
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.0,
+      "prefix_vs_appended_same_keep2_gap": 0.0,
+      "prefix_vs_appended_fp32_head_gap": 0.009387969970703125
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-02-1",
+        "text": "In this fictional record: The one-off Zephyr inspection ended on 14 May 2032.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          },
+          {
+            "question": "What happened on the recorded date?",
+            "answer": "The one-off Zephyr inspection ended on 15 May 2032, not 14 May.",
+            "url": "https://fiction.invalid/record"
+          }
+        ]
+      },
+      "analysis": "Target fact: The one-off Zephyr inspection ended on 14 May 2032.\nDecisive detail: The inspection ended on 15 May 2032 in the evidence, contradicting the statement's claim of 14 May 2032.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "B",
+        "word": "REFUTED"
+      },
+      "no_note_selection": {
+        "letter": "B",
+        "relation": "contradicts",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -20.859376907348633,
+            -0.0004884004010818899
+          ],
+          "token_full_vocab_entropy_nats": [
+            3.666542761493474e-05,
+            0.007025570143014193
+          ],
+          "sequence_logprob": -20.859865307749715
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -2.622600959512056e-06,
+            -7.950943836476654e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            3.666542761493474e-05,
+            0.0010345536284148693
+          ],
+          "sequence_logprob": -8.21320393242786e-05
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -12.84375286102295,
+            -7.652943895664066e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            3.666542761493474e-05,
+            0.000997859868220985
+          ],
+          "sequence_logprob": -12.843829390461906
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-05-1",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 621,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -12.750008583068848,
+          "33": -8.22540732769994e-06,
+          "34": -12.125008583068848
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -12.750008583068848,
+          "33": -8.22540732769994e-06,
+          "34": -12.125008583068848
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -12.760293006896973,
+          "33": -8.34461570775602e-06,
+          "34": -12.120171546936035
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -12.781258583068848,
+            -0.00033063191222026944
+          ],
+          "stored_logprobs": [
+            -12.781258583068848,
+            -0.00033063191222026944
+          ],
+          "fp32_head_logprobs": [
+            -12.789525032043457,
+            -0.0003292018664069474
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -12.781258583068848,
+              "33": -8.583032467868179e-06,
+              "34": -12.062508583068848
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -12.789525032043457,
+              "33": -8.4638240878121e-06,
+              "34": -12.074116706848145
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.3125
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -8.583032467868179e-06,
+            -8.49926145747304e-05
+          ],
+          "stored_logprobs": [
+            -8.583032467868179e-06,
+            -8.49926145747304e-05
+          ],
+          "fp32_head_logprobs": [
+            -8.4638240878121e-06,
+            -8.451581379631534e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -12.781258583068848,
+              "33": -8.583032467868179e-06,
+              "34": -12.062508583068848
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -12.789525032043457,
+              "33": -8.4638240878121e-06,
+              "34": -12.074116706848145
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.3125
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -12.062508583068848,
+            -7.235741941258311e-05
+          ],
+          "stored_logprobs": [
+            -12.062508583068848,
+            -7.235741941258311e-05
+          ],
+          "fp32_head_logprobs": [
+            -12.074116706848145,
+            -7.188061863416806e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -12.781258583068848,
+              "33": -8.583032467868179e-06,
+              "34": -12.062508583068848
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -12.789525032043457,
+              "33": -8.4638240878121e-06,
+              "34": -12.074116706848145
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.3125
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -12.781589214981068,
+          "B": -9.357564704259858e-05,
+          "C": -12.06258094048826
+        },
+        "fp32_head_complete": {
+          "A": -12.789854233909864,
+          "B": -9.297963788412744e-05,
+          "C": -12.074188587466779
+        },
+        "native_first_token_only": {
+          "A": -12.781258583068848,
+          "B": -8.583032467868179e-06,
+          "C": -12.062508583068848
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.0625,
+      "prefix_vs_appended_same_keep2_gap": 0.0625,
+      "prefix_vs_appended_fp32_head_gap": 0.046054840087890625
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-05-1",
+        "text": "In this fictional record: Nobody entered the Kel vault on Thursday.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "What does the record say about entry into the Kel vault on Thursday?",
+            "answer": "A guard entered the Kel vault on Thursday.",
+            "url": "https://fiction.invalid/record"
+          },
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          }
+        ]
+      },
+      "analysis": "Target fact: Nobody entered the Kel vault on Thursday.\nDecisive detail: The statement \"Nobody entered the Kel vault on Thursday\" is directly contradicted by evidence E1, which says \"A guard entered the Kel vault on Thursday.\"",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "B",
+        "word": "REFUTED"
+      },
+      "no_note_selection": {
+        "letter": "B",
+        "relation": "contradicts",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -15.812503814697266,
+            -0.00022921319759916514
+          ],
+          "token_full_vocab_entropy_nats": [
+            5.5548625823576e-05,
+            0.002999081974849105
+          ],
+          "sequence_logprob": -15.812733027894865
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -4.0531076592742465e-06,
+            -7.879423355916515e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            5.5548625823576e-05,
+            0.0010201416444033384
+          ],
+          "sequence_logprob": -8.28473412184394e-05
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -12.437503814697266,
+            -6.878139538457617e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            5.5548625823576e-05,
+            0.0009098144364543259
+          ],
+          "sequence_logprob": -12.43757259609265
+        }
+      ]
+    }
+  },
+  {
+    "key": "fresh-12-1",
+    "stored_choice": "B",
+    "numeric": {
+      "prefix_length": 628,
+      "prefix_keep1": {
+        "candidate_logprobs": {
+          "32": -16.703126907348633,
+          "33": -2.264974000354414e-06,
+          "34": -13.000001907348633
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_keep2": {
+        "candidate_logprobs": {
+          "32": -16.703126907348633,
+          "33": -2.264974000354414e-06,
+          "34": -13.000001907348633
+        },
+        "vocabulary_argmax": 33
+      },
+      "prefix_fp32_head": {
+        "candidate_logprobs": {
+          "32": -16.702226638793945,
+          "33": -2.264974000354414e-06,
+          "34": -12.994831085205078
+        },
+        "vocabulary_argmax": 33
+      },
+      "same_input_hidden_max_abs_difference": 0.0,
+      "candidates": [
+        {
+          "label": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "native_logprobs": [
+            -16.640626907348633,
+            -0.00021205084340181202
+          ],
+          "stored_logprobs": [
+            -16.640626907348633,
+            -0.00021205084340181202
+          ],
+          "fp32_head_logprobs": [
+            -16.6500301361084,
+            -0.00021288513380568475
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.640626907348633,
+              "33": -2.50339189733495e-06,
+              "34": -12.87500286102295
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.6500301361084,
+              "33": -2.50339189733495e-06,
+              "34": -12.887179374694824
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.28125
+        },
+        {
+          "label": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "native_logprobs": [
+            -2.50339189733495e-06,
+            -8.141662692651153e-05
+          ],
+          "stored_logprobs": [
+            -2.50339189733495e-06,
+            -8.141662692651153e-05
+          ],
+          "fp32_head_logprobs": [
+            -2.50339189733495e-06,
+            -8.070142939686775e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.640626907348633,
+              "33": -2.50339189733495e-06,
+              "34": -12.87500286102295
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.6500301361084,
+              "33": -2.50339189733495e-06,
+              "34": -12.887179374694824
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.28125
+        },
+        {
+          "label": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "native_logprobs": [
+            -12.87500286102295,
+            -6.985420623095706e-05
+          ],
+          "stored_logprobs": [
+            -12.87500286102295,
+            -6.985420623095706e-05
+          ],
+          "fp32_head_logprobs": [
+            -12.887179374694824,
+            -6.97350042173639e-05
+          ],
+          "native_vs_stored_max_abs": 0.0,
+          "appended_first": {
+            "candidate_logprobs": {
+              "32": -16.640626907348633,
+              "33": -2.50339189733495e-06,
+              "34": -12.87500286102295
+            },
+            "vocabulary_argmax": 33
+          },
+          "appended_first_fp32_head": {
+            "candidate_logprobs": {
+              "32": -16.6500301361084,
+              "33": -2.50339189733495e-06,
+              "34": -12.887179374694824
+            },
+            "vocabulary_argmax": 33
+          },
+          "prefix_vs_appended_hidden_max_abs": 0.28125
+        }
+      ],
+      "detailed": false,
+      "choices": {
+        "native_complete": "B",
+        "fp32_head_complete": "B",
+        "native_first_token_only": "B"
+      },
+      "scores": {
+        "native_complete": {
+          "A": -16.640838958192035,
+          "B": -8.392001882384648e-05,
+          "C": -12.87507271522918
+        },
+        "fp32_head_complete": {
+          "A": -16.650243021242204,
+          "B": -8.32048212942027e-05,
+          "C": -12.887249109699042
+        },
+        "native_first_token_only": {
+          "A": -16.640626907348633,
+          "B": -2.50339189733495e-06,
+          "C": -12.87500286102295
+        }
+      },
+      "causal_future_token_hidden_max_abs": 0.0,
+      "causal_future_token_logprob_max_abs": 0.0,
+      "same_input_keep1_vs_keep2_gap": 0.0,
+      "prefix_vs_appended_native_gap": 0.1249990463256836,
+      "prefix_vs_appended_same_keep2_gap": 0.1249990463256836,
+      "prefix_vs_appended_fp32_head_gap": 0.1076517105102539
+    },
+    "semantic": {
+      "input": {
+        "id": "fresh-12-1",
+        "text": "In this fictional record: Mira signed the Leto permit and filed it on Tuesday.",
+        "context": {
+          "claim_date": null,
+          "speaker": null,
+          "location_ISO_code": null
+        },
+        "evidence": [
+          {
+            "question": "How is the unrelated storage drawer labelled?",
+            "answer": "The drawer is labelled K9.",
+            "url": "https://fiction.invalid/drawer"
+          },
+          {
+            "question": "What actions on the Leto permit are recorded for Mira?",
+            "answer": "Mira signed the Leto permit on Tuesday but filed it on Wednesday, not Tuesday.",
+            "url": "https://fiction.invalid/record"
+          }
+        ]
+      },
+      "analysis": "Target fact: Mira signed the Leto permit on Tuesday.\nDecisive detail: The evidence states Mira signed the Leto permit on Tuesday, but filed it on Wednesday, contradicting the statement.",
+      "greedy_response": "B",
+      "readbacks": {
+        "letter": "B",
+        "word": "REFUTED"
+      },
+      "no_note_selection": {
+        "letter": "B",
+        "relation": "contradicts",
+        "tie": false
+      },
+      "no_note_candidates": [
+        {
+          "letter": "A",
+          "token_ids": [
+            32,
+            151645
+          ],
+          "token_logprobs": [
+            -19.156585693359375,
+            -0.0002131234941771254
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.0030184704810380936,
+            0.0028383866883814335
+          ],
+          "sequence_logprob": -19.156798816853552
+        },
+        {
+          "letter": "B",
+          "token_ids": [
+            33,
+            151645
+          ],
+          "token_logprobs": [
+            -0.00033539868309162557,
+            -8.272782724816352e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.0030184704810380936,
+            0.001071296283043921
+          ],
+          "sequence_logprob": -0.0004181265103397891
+        },
+        {
+          "letter": "C",
+          "token_ids": [
+            34,
+            151645
+          ],
+          "token_logprobs": [
+            -8.000335693359375,
+            -7.211902266135439e-05
+          ],
+          "token_full_vocab_entropy_nats": [
+            0.0030184704810380936,
+            0.0009433975210413337
+          ],
+          "sequence_logprob": -8.000407812382036
+        }
+      ]
+    }
+  }
+]

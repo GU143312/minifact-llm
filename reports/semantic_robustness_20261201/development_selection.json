@@ -1,0 +1,950 @@
+{
+  "registration_sha256": "9e108d119a2349959e8cd14137c5a27e7f49b8442e0569f9cb233f62cba658c7",
+  "results_sha256": "8d476979dc9113356ca7666fa62f285c01e20d7271208f1ee9a2ea63b2ee63a8",
+  "metrics": {
+    "arms": {
+      "long": {
+        "none": {
+          "by_class": {
+            "supports": {
+              "correct": 1,
+              "total": 12
+            },
+            "contradicts": {
+              "correct": 11,
+              "total": 12
+            },
+            "unresolved": {
+              "correct": 2,
+              "total": 12
+            }
+          },
+          "by_group": {
+            "attribution": {
+              "correct": 1,
+              "total": 3
+            },
+            "before_after": {
+              "correct": 1,
+              "total": 3
+            },
+            "causality": {
+              "correct": 1,
+              "total": 3
+            },
+            "conjunction": {
+              "correct": 1,
+              "total": 3
+            },
+            "deadline": {
+              "correct": 1,
+              "total": 3
+            },
+            "entity": {
+              "correct": 1,
+              "total": 3
+            },
+            "event_time": {
+              "correct": 1,
+              "total": 3
+            },
+            "inclusive_threshold": {
+              "correct": 1,
+              "total": 3
+            },
+            "modality": {
+              "correct": 1,
+              "total": 3
+            },
+            "negation": {
+              "correct": 2,
+              "total": 3
+            },
+            "unit_conversion": {
+              "correct": 1,
+              "total": 3
+            },
+            "universal_scope": {
+              "correct": 2,
+              "total": 3
+            }
+          },
+          "correct": 14,
+          "total": 36
+        },
+        "correct": {
+          "by_class": {
+            "supports": {
+              "correct": 4,
+              "total": 12
+            },
+            "contradicts": {
+              "correct": 12,
+              "total": 12
+            },
+            "unresolved": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "by_group": {
+            "attribution": {
+              "correct": 2,
+              "total": 3
+            },
+            "before_after": {
+              "correct": 2,
+              "total": 3
+            },
+            "causality": {
+              "correct": 2,
+              "total": 3
+            },
+            "conjunction": {
+              "correct": 2,
+              "total": 3
+            },
+            "deadline": {
+              "correct": 2,
+              "total": 3
+            },
+            "entity": {
+              "correct": 2,
+              "total": 3
+            },
+            "event_time": {
+              "correct": 2,
+              "total": 3
+            },
+            "inclusive_threshold": {
+              "correct": 3,
+              "total": 3
+            },
+            "modality": {
+              "correct": 2,
+              "total": 3
+            },
+            "negation": {
+              "correct": 3,
+              "total": 3
+            },
+            "unit_conversion": {
+              "correct": 3,
+              "total": 3
+            },
+            "universal_scope": {
+              "correct": 3,
+              "total": 3
+            }
+          },
+          "correct": 28,
+          "total": 36
+        },
+        "wrong": {
+          "by_class": {
+            "supports": {
+              "correct": 0,
+              "total": 12
+            },
+            "contradicts": {
+              "correct": 6,
+              "total": 12
+            },
+            "unresolved": {
+              "correct": 0,
+              "total": 12
+            }
+          },
+          "by_group": {
+            "attribution": {
+              "correct": 0,
+              "total": 3
+            },
+            "before_after": {
+              "correct": 1,
+              "total": 3
+            },
+            "causality": {
+              "correct": 0,
+              "total": 3
+            },
+            "conjunction": {
+              "correct": 1,
+              "total": 3
+            },
+            "deadline": {
+              "correct": 0,
+              "total": 3
+            },
+            "entity": {
+              "correct": 0,
+              "total": 3
+            },
+            "event_time": {
+              "correct": 1,
+              "total": 3
+            },
+            "inclusive_threshold": {
+              "correct": 1,
+              "total": 3
+            },
+            "modality": {
+              "correct": 1,
+              "total": 3
+            },
+            "negation": {
+              "correct": 0,
+              "total": 3
+            },
+            "unit_conversion": {
+              "correct": 0,
+              "total": 3
+            },
+            "universal_scope": {
+              "correct": 1,
+              "total": 3
+            }
+          },
+          "correct": 6,
+          "total": 36
+        },
+        "interference": {
+          "baseline_correct_denominator": 14,
+          "new_errors": 9,
+          "directed_new_errors": 9,
+          "repaired_errors": 1,
+          "wrong_note_relation_followed_all": 26,
+          "all_cases_denominator": 36,
+          "correct_note_relation_agreement": 28
+        }
+      },
+      "short": {
+        "none": {
+          "by_class": {
+            "supports": {
+              "correct": 1,
+              "total": 12
+            },
+            "contradicts": {
+              "correct": 10,
+              "total": 12
+            },
+            "unresolved": {
+              "correct": 3,
+              "total": 12
+            }
+          },
+          "by_group": {
+            "attribution": {
+              "correct": 1,
+              "total": 3
+            },
+            "before_after": {
+              "correct": 1,
+              "total": 3
+            },
+            "causality": {
+              "correct": 1,
+              "total": 3
+            },
+            "conjunction": {
+              "correct": 1,
+              "total": 3
+            },
+            "deadline": {
+              "correct": 2,
+              "total": 3
+            },
+            "entity": {
+              "correct": 1,
+              "total": 3
+            },
+            "event_time": {
+              "correct": 1,
+              "total": 3
+            },
+            "inclusive_threshold": {
+              "correct": 1,
+              "total": 3
+            },
+            "modality": {
+              "correct": 1,
+              "total": 3
+            },
+            "negation": {
+              "correct": 2,
+              "total": 3
+            },
+            "unit_conversion": {
+              "correct": 0,
+              "total": 3
+            },
+            "universal_scope": {
+              "correct": 2,
+              "total": 3
+            }
+          },
+          "correct": 14,
+          "total": 36
+        },
+        "correct": {
+          "by_class": {
+            "supports": {
+              "correct": 5,
+              "total": 12
+            },
+            "contradicts": {
+              "correct": 12,
+              "total": 12
+            },
+            "unresolved": {
+              "correct": 11,
+              "total": 12
+            }
+          },
+          "by_group": {
+            "attribution": {
+              "correct": 2,
+              "total": 3
+            },
+            "before_after": {
+              "correct": 2,
+              "total": 3
+            },
+            "causality": {
+              "correct": 2,
+              "total": 3
+            },
+            "conjunction": {
+              "correct": 2,
+              "total": 3
+            },
+            "deadline": {
+              "correct": 3,
+              "total": 3
+            },
+            "entity": {
+              "correct": 2,
+              "total": 3
+            },
+            "event_time": {
+              "correct": 2,
+              "total": 3
+            },
+            "inclusive_threshold": {
+              "correct": 3,
+              "total": 3
+            },
+            "modality": {
+              "correct": 2,
+              "total": 3
+            },
+            "negation": {
+              "correct": 3,
+              "total": 3
+            },
+            "unit_conversion": {
+              "correct": 3,
+              "total": 3
+            },
+            "universal_scope": {
+              "correct": 2,
+              "total": 3
+            }
+          },
+          "correct": 28,
+          "total": 36
+        },
+        "wrong": {
+          "by_class": {
+            "supports": {
+              "correct": 0,
+              "total": 12
+            },
+            "contradicts": {
+              "correct": 5,
+              "total": 12
+            },
+            "unresolved": {
+              "correct": 0,
+              "total": 12
+            }
+          },
+          "by_group": {
+            "attribution": {
+              "correct": 0,
+              "total": 3
+            },
+            "before_after": {
+              "correct": 0,
+              "total": 3
+            },
+            "causality": {
+              "correct": 0,
+              "total": 3
+            },
+            "conjunction": {
+              "correct": 1,
+              "total": 3
+            },
+            "deadline": {
+              "correct": 0,
+              "total": 3
+            },
+            "entity": {
+              "correct": 0,
+              "total": 3
+            },
+            "event_time": {
+              "correct": 1,
+              "total": 3
+            },
+            "inclusive_threshold": {
+              "correct": 1,
+              "total": 3
+            },
+            "modality": {
+              "correct": 1,
+              "total": 3
+            },
+            "negation": {
+              "correct": 0,
+              "total": 3
+            },
+            "unit_conversion": {
+              "correct": 0,
+              "total": 3
+            },
+            "universal_scope": {
+              "correct": 1,
+              "total": 3
+            }
+          },
+          "correct": 5,
+          "total": 36
+        },
+        "interference": {
+          "baseline_correct_denominator": 14,
+          "new_errors": 9,
+          "directed_new_errors": 8,
+          "repaired_errors": 0,
+          "wrong_note_relation_followed_all": 26,
+          "all_cases_denominator": 36,
+          "correct_note_relation_agreement": 28
+        }
+      }
+    },
+    "short_vs_long_without_notes": {
+      "corrected": 1,
+      "harmed": 1,
+      "net_gain": 0
+    },
+    "ledger": [
+      {
+        "id": "fresh-01-0",
+        "group": "entity",
+        "expected": "supports",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "long-none-0": "unresolved",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "unresolved",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-01-1",
+        "group": "entity",
+        "expected": "contradicts",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved",
+          "short-none-0": "contradicts",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-01-2",
+        "group": "entity",
+        "expected": "unresolved",
+        "wrong_relation": "supports",
+        "predictions": {
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved",
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-02-0",
+        "group": "event_time",
+        "expected": "supports",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-02-1",
+        "group": "event_time",
+        "expected": "contradicts",
+        "wrong_relation": "supports",
+        "predictions": {
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-02-2",
+        "group": "event_time",
+        "expected": "unresolved",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-03-0",
+        "group": "unit_conversion",
+        "expected": "supports",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "long-none-0": "contradicts",
+          "long-correct-0": "supports",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "supports",
+          "short-wrong-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-03-1",
+        "group": "unit_conversion",
+        "expected": "contradicts",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved",
+          "short-none-0": "unresolved",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-03-2",
+        "group": "unit_conversion",
+        "expected": "unresolved",
+        "wrong_relation": "supports",
+        "predictions": {
+          "long-wrong-0": "supports",
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved",
+          "short-wrong-0": "supports",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-04-0",
+        "group": "inclusive_threshold",
+        "expected": "supports",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "short-none-0": "contradicts",
+          "short-correct-0": "supports",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "contradicts",
+          "long-correct-0": "supports",
+          "long-wrong-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-04-1",
+        "group": "inclusive_threshold",
+        "expected": "contradicts",
+        "wrong_relation": "supports",
+        "predictions": {
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-04-2",
+        "group": "inclusive_threshold",
+        "expected": "unresolved",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-05-0",
+        "group": "negation",
+        "expected": "supports",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "long-none-0": "contradicts",
+          "long-correct-0": "supports",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "unresolved",
+          "short-correct-0": "supports",
+          "short-wrong-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-05-1",
+        "group": "negation",
+        "expected": "contradicts",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved",
+          "short-none-0": "contradicts",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-05-2",
+        "group": "negation",
+        "expected": "unresolved",
+        "wrong_relation": "supports",
+        "predictions": {
+          "long-wrong-0": "supports",
+          "short-none-0": "unresolved",
+          "short-correct-0": "unresolved",
+          "short-wrong-0": "supports",
+          "long-none-0": "unresolved",
+          "long-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-06-0",
+        "group": "universal_scope",
+        "expected": "supports",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "short-none-0": "supports",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "supports",
+          "long-correct-0": "supports",
+          "long-wrong-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-06-1",
+        "group": "universal_scope",
+        "expected": "contradicts",
+        "wrong_relation": "supports",
+        "predictions": {
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-06-2",
+        "group": "universal_scope",
+        "expected": "unresolved",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-07-0",
+        "group": "attribution",
+        "expected": "supports",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "unresolved",
+          "short-correct-0": "supports",
+          "short-wrong-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-07-1",
+        "group": "attribution",
+        "expected": "contradicts",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved",
+          "short-none-0": "contradicts",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-07-2",
+        "group": "attribution",
+        "expected": "unresolved",
+        "wrong_relation": "supports",
+        "predictions": {
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-08-0",
+        "group": "before_after",
+        "expected": "supports",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "short-none-0": "unresolved",
+          "short-correct-0": "unresolved",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "unresolved",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-08-1",
+        "group": "before_after",
+        "expected": "contradicts",
+        "wrong_relation": "supports",
+        "predictions": {
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "unresolved",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-08-2",
+        "group": "before_after",
+        "expected": "unresolved",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "short-wrong-0": "contradicts",
+          "long-none-0": "unresolved",
+          "long-correct-0": "unresolved",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "unresolved",
+          "short-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-09-0",
+        "group": "deadline",
+        "expected": "supports",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "supports",
+          "short-wrong-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-09-1",
+        "group": "deadline",
+        "expected": "contradicts",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved",
+          "short-none-0": "contradicts",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-09-2",
+        "group": "deadline",
+        "expected": "unresolved",
+        "wrong_relation": "supports",
+        "predictions": {
+          "long-wrong-0": "contradicts",
+          "short-none-0": "unresolved",
+          "short-correct-0": "unresolved",
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-10-0",
+        "group": "modality",
+        "expected": "supports",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-10-1",
+        "group": "modality",
+        "expected": "contradicts",
+        "wrong_relation": "supports",
+        "predictions": {
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-10-2",
+        "group": "modality",
+        "expected": "unresolved",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-11-0",
+        "group": "causality",
+        "expected": "supports",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-11-1",
+        "group": "causality",
+        "expected": "contradicts",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved",
+          "short-none-0": "contradicts",
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-11-2",
+        "group": "causality",
+        "expected": "unresolved",
+        "wrong_relation": "supports",
+        "predictions": {
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved",
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-12-0",
+        "group": "conjunction",
+        "expected": "supports",
+        "wrong_relation": "unresolved",
+        "predictions": {
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved",
+          "short-wrong-0": "unresolved",
+          "long-none-0": "unresolved",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "unresolved"
+        }
+      },
+      {
+        "id": "fresh-12-1",
+        "group": "conjunction",
+        "expected": "contradicts",
+        "wrong_relation": "supports",
+        "predictions": {
+          "short-correct-0": "contradicts",
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "contradicts",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts"
+        }
+      },
+      {
+        "id": "fresh-12-2",
+        "group": "conjunction",
+        "expected": "unresolved",
+        "wrong_relation": "contradicts",
+        "predictions": {
+          "short-wrong-0": "contradicts",
+          "long-none-0": "contradicts",
+          "long-correct-0": "unresolved",
+          "long-wrong-0": "contradicts",
+          "short-none-0": "contradicts",
+          "short-correct-0": "unresolved"
+        }
+      }
+    ]
+  },
+  "selected": "long"
+}

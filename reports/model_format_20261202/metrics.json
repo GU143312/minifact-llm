@@ -1,0 +1,841 @@
+{
+  "registration_sha256": "cfe5f6e66bc9b82ae85dc448c46cbc8b0013d63969005d85e1d99f746298bfbe",
+  "run_sha256": {
+    "3b": "50e6c0823202d59d2b11eec5cf9d2f7366cca02e77a4f74fe4041493260db4bf",
+    "7b": "7a5616b0d8c52ff91758bf587ea15bcce50e25a34739da0df1417990ce45befb"
+  },
+  "cells": {
+    "3b-letters": {
+      "by_class": {
+        "supports": {
+          "correct": 7,
+          "total": 12
+        },
+        "contradicts": {
+          "correct": 9,
+          "total": 12
+        },
+        "unresolved": {
+          "correct": 4,
+          "total": 12
+        }
+      },
+      "correct": 20,
+      "total": 36,
+      "valid": 36,
+      "by_group": {
+        "conditional_threshold": {
+          "correct": 1,
+          "total": 3
+        },
+        "conjunct_actor_time": {
+          "correct": 2,
+          "total": 3
+        },
+        "event_date": {
+          "correct": 2,
+          "total": 3
+        },
+        "event_order": {
+          "correct": 2,
+          "total": 3
+        },
+        "negative_quantifier": {
+          "correct": 2,
+          "total": 3
+        },
+        "obligation": {
+          "correct": 2,
+          "total": 3
+        },
+        "operator_identity": {
+          "correct": 2,
+          "total": 3
+        },
+        "package_contents": {
+          "correct": 1,
+          "total": 3
+        },
+        "percentage_change": {
+          "correct": 1,
+          "total": 3
+        },
+        "speaker_content": {
+          "correct": 2,
+          "total": 3
+        },
+        "strict_count": {
+          "correct": 1,
+          "total": 3
+        },
+        "universal_scope": {
+          "correct": 2,
+          "total": 3
+        }
+      },
+      "order_agreement": 24,
+      "all_orders_correct": 15,
+      "rotation_correct": [
+        20,
+        22,
+        20
+      ],
+      "anchors_correct": 8,
+      "anchors_total": 9,
+      "actual_generation_calls": 117,
+      "invalid_all_calls": 0,
+      "truncated_all_calls": 0,
+      "generated_tokens": 234,
+      "elapsed_seconds": 105.880363000324
+    },
+    "3b-semantic": {
+      "by_class": {
+        "supports": {
+          "correct": 11,
+          "total": 12
+        },
+        "contradicts": {
+          "correct": 9,
+          "total": 12
+        },
+        "unresolved": {
+          "correct": 1,
+          "total": 12
+        }
+      },
+      "correct": 21,
+      "total": 36,
+      "valid": 36,
+      "by_group": {
+        "conditional_threshold": {
+          "correct": 1,
+          "total": 3
+        },
+        "conjunct_actor_time": {
+          "correct": 2,
+          "total": 3
+        },
+        "event_date": {
+          "correct": 2,
+          "total": 3
+        },
+        "event_order": {
+          "correct": 2,
+          "total": 3
+        },
+        "negative_quantifier": {
+          "correct": 2,
+          "total": 3
+        },
+        "obligation": {
+          "correct": 2,
+          "total": 3
+        },
+        "operator_identity": {
+          "correct": 2,
+          "total": 3
+        },
+        "package_contents": {
+          "correct": 1,
+          "total": 3
+        },
+        "percentage_change": {
+          "correct": 1,
+          "total": 3
+        },
+        "speaker_content": {
+          "correct": 2,
+          "total": 3
+        },
+        "strict_count": {
+          "correct": 2,
+          "total": 3
+        },
+        "universal_scope": {
+          "correct": 2,
+          "total": 3
+        }
+      },
+      "order_agreement": 29,
+      "all_orders_correct": 19,
+      "rotation_correct": [
+        21,
+        21,
+        20
+      ],
+      "anchors_correct": 7,
+      "anchors_total": 9,
+      "actual_generation_calls": 117,
+      "invalid_all_calls": 0,
+      "truncated_all_calls": 0,
+      "generated_tokens": 437,
+      "elapsed_seconds": 198.41042989934795
+    },
+    "7b-letters": {
+      "by_class": {
+        "supports": {
+          "correct": 8,
+          "total": 12
+        },
+        "contradicts": {
+          "correct": 1,
+          "total": 12
+        },
+        "unresolved": {
+          "correct": 11,
+          "total": 12
+        }
+      },
+      "correct": 20,
+      "total": 36,
+      "valid": 36,
+      "by_group": {
+        "conditional_threshold": {
+          "correct": 1,
+          "total": 3
+        },
+        "conjunct_actor_time": {
+          "correct": 1,
+          "total": 3
+        },
+        "event_date": {
+          "correct": 2,
+          "total": 3
+        },
+        "event_order": {
+          "correct": 1,
+          "total": 3
+        },
+        "negative_quantifier": {
+          "correct": 2,
+          "total": 3
+        },
+        "obligation": {
+          "correct": 2,
+          "total": 3
+        },
+        "operator_identity": {
+          "correct": 2,
+          "total": 3
+        },
+        "package_contents": {
+          "correct": 1,
+          "total": 3
+        },
+        "percentage_change": {
+          "correct": 2,
+          "total": 3
+        },
+        "speaker_content": {
+          "correct": 3,
+          "total": 3
+        },
+        "strict_count": {
+          "correct": 1,
+          "total": 3
+        },
+        "universal_scope": {
+          "correct": 2,
+          "total": 3
+        }
+      },
+      "order_agreement": 28,
+      "all_orders_correct": 16,
+      "rotation_correct": [
+        20,
+        22,
+        18
+      ],
+      "anchors_correct": 7,
+      "anchors_total": 9,
+      "actual_generation_calls": 117,
+      "invalid_all_calls": 0,
+      "truncated_all_calls": 0,
+      "generated_tokens": 234,
+      "elapsed_seconds": 929.8052219994133
+    },
+    "7b-semantic": {
+      "by_class": {
+        "supports": {
+          "correct": 8,
+          "total": 12
+        },
+        "contradicts": {
+          "correct": 9,
+          "total": 12
+        },
+        "unresolved": {
+          "correct": 3,
+          "total": 12
+        }
+      },
+      "correct": 20,
+      "total": 36,
+      "valid": 36,
+      "by_group": {
+        "conditional_threshold": {
+          "correct": 1,
+          "total": 3
+        },
+        "conjunct_actor_time": {
+          "correct": 1,
+          "total": 3
+        },
+        "event_date": {
+          "correct": 2,
+          "total": 3
+        },
+        "event_order": {
+          "correct": 2,
+          "total": 3
+        },
+        "negative_quantifier": {
+          "correct": 2,
+          "total": 3
+        },
+        "obligation": {
+          "correct": 2,
+          "total": 3
+        },
+        "operator_identity": {
+          "correct": 2,
+          "total": 3
+        },
+        "package_contents": {
+          "correct": 1,
+          "total": 3
+        },
+        "percentage_change": {
+          "correct": 2,
+          "total": 3
+        },
+        "speaker_content": {
+          "correct": 2,
+          "total": 3
+        },
+        "strict_count": {
+          "correct": 1,
+          "total": 3
+        },
+        "universal_scope": {
+          "correct": 2,
+          "total": 3
+        }
+      },
+      "order_agreement": 20,
+      "all_orders_correct": 16,
+      "rotation_correct": [
+        20,
+        18,
+        26
+      ],
+      "anchors_correct": 8,
+      "anchors_total": 9,
+      "actual_generation_calls": 117,
+      "invalid_all_calls": 0,
+      "truncated_all_calls": 0,
+      "generated_tokens": 459,
+      "elapsed_seconds": 1825.7181915002875
+    }
+  },
+  "effects": {
+    "format_3b": {
+      "corrected": 4,
+      "harmed": 3,
+      "net_correct": 1,
+      "percentage_points": 2.7777777777777777
+    },
+    "format_7b": {
+      "corrected": 8,
+      "harmed": 8,
+      "net_correct": 0,
+      "percentage_points": 0.0
+    },
+    "model_letters": {
+      "corrected": 9,
+      "harmed": 9,
+      "net_correct": 0,
+      "percentage_points": 0.0
+    },
+    "model_semantic": {
+      "corrected": 2,
+      "harmed": 3,
+      "net_correct": -1,
+      "percentage_points": -2.7777777777777777
+    }
+  },
+  "interaction_percentage_points": -2.7777777777777777,
+  "group_bootstrap_95_percentile_pp": {
+    "format_3b": {
+      "lower": 0.0,
+      "upper": 8.333333333333332
+    },
+    "format_7b": {
+      "lower": -8.333333333333332,
+      "upper": 8.333333333333332
+    },
+    "model_letters": {
+      "lower": -11.11111111111111,
+      "upper": 11.11111111111111
+    },
+    "model_semantic": {
+      "lower": -11.11111111111111,
+      "upper": 5.555555555555555
+    },
+    "interaction": {
+      "lower": -11.11111111111111,
+      "upper": 5.555555555555555
+    }
+  },
+  "screening_checks": {
+    "3b-letters": {
+      "each_class": false,
+      "valid_primary": true,
+      "order_agreement": false,
+      "all_orders_correct": false,
+      "anchors": false
+    },
+    "3b-semantic": {
+      "each_class": false,
+      "valid_primary": true,
+      "order_agreement": false,
+      "all_orders_correct": false,
+      "anchors": false
+    },
+    "7b-letters": {
+      "each_class": false,
+      "valid_primary": true,
+      "order_agreement": false,
+      "all_orders_correct": false,
+      "anchors": false
+    },
+    "7b-semantic": {
+      "each_class": false,
+      "valid_primary": true,
+      "order_agreement": false,
+      "all_orders_correct": false,
+      "anchors": false
+    }
+  },
+  "effect_checks": {
+    "format_3b": {
+      "net_gain_at_least_six": false,
+      "no_class_regression": false
+    },
+    "format_7b": {
+      "net_gain_at_least_six": false,
+      "no_class_regression": false
+    },
+    "model_letters": {
+      "net_gain_at_least_six": false,
+      "no_class_regression": false
+    },
+    "model_semantic": {
+      "net_gain_at_least_six": false,
+      "no_class_regression": false
+    }
+  },
+  "counts": {
+    "3b": 234,
+    "7b": 234
+  },
+  "ledger": [
+    {
+      "id": "mf-primary-01-0",
+      "group": "operator_identity",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "supports",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-01-1",
+      "group": "operator_identity",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-01-2",
+      "group": "operator_identity",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "supports",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-02-0",
+      "group": "event_date",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "supports",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-02-1",
+      "group": "event_date",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-02-2",
+      "group": "event_date",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-03-0",
+      "group": "package_contents",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "unresolved",
+        "3b-semantic": "supports",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-03-1",
+      "group": "package_contents",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "supports",
+        "3b-semantic": "supports",
+        "7b-letters": "unresolved",
+        "7b-semantic": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-03-2",
+      "group": "package_contents",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "unresolved",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-04-0",
+      "group": "strict_count",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "supports",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-04-1",
+      "group": "strict_count",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-04-2",
+      "group": "strict_count",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-05-0",
+      "group": "negative_quantifier",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "supports",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-05-1",
+      "group": "negative_quantifier",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-05-2",
+      "group": "negative_quantifier",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-06-0",
+      "group": "universal_scope",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "supports",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-06-1",
+      "group": "universal_scope",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-06-2",
+      "group": "universal_scope",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-07-0",
+      "group": "speaker_content",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "supports",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-07-1",
+      "group": "speaker_content",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "contradicts",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-07-2",
+      "group": "speaker_content",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-08-0",
+      "group": "percentage_change",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "supports",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-08-1",
+      "group": "percentage_change",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "supports",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-08-2",
+      "group": "percentage_change",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-09-0",
+      "group": "event_order",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "unresolved",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-09-1",
+      "group": "event_order",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-09-2",
+      "group": "event_order",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "unresolved",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-10-0",
+      "group": "obligation",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "supports",
+        "3b-semantic": "supports",
+        "7b-letters": "supports",
+        "7b-semantic": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-10-1",
+      "group": "obligation",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-10-2",
+      "group": "obligation",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-11-0",
+      "group": "conditional_threshold",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "unresolved",
+        "3b-semantic": "unresolved",
+        "7b-letters": "unresolved",
+        "7b-semantic": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-11-1",
+      "group": "conditional_threshold",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "unresolved",
+        "3b-semantic": "unresolved",
+        "7b-letters": "unresolved",
+        "7b-semantic": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-11-2",
+      "group": "conditional_threshold",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "unresolved",
+        "3b-semantic": "unresolved",
+        "7b-letters": "unresolved",
+        "7b-semantic": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-12-0",
+      "group": "conjunct_actor_time",
+      "expected": "supports",
+      "predictions": {
+        "3b-letters": "unresolved",
+        "3b-semantic": "supports",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-12-1",
+      "group": "conjunct_actor_time",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-letters": "contradicts",
+        "3b-semantic": "contradicts",
+        "7b-letters": "unresolved",
+        "7b-semantic": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-12-2",
+      "group": "conjunct_actor_time",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-letters": "unresolved",
+        "3b-semantic": "supports",
+        "7b-letters": "unresolved",
+        "7b-semantic": "supports"
+      }
+    }
+  ],
+  "production_promotion": false
+}

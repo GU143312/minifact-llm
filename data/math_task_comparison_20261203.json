@@ -1,0 +1,229 @@
+{
+  "kind": "Agent-authored synthetic fresh task controls",
+  "human_confirmed": false,
+  "cases": [
+    {
+      "id": "F1",
+      "text": "Sora opened a workshop in 2019 and closed it in 2026.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "When did Sora open and close the workshop?",
+          "answer": "Sora opened the workshop in 2019 and closed it in 2026."
+        }
+      ],
+      "reference": {
+        "relation": "supports",
+        "facts": [
+          "Sora opened a workshop",
+          "Sora closed that workshop"
+        ],
+        "qualifiers": [
+          [
+            "in 2019"
+          ],
+          [
+            "in 2026"
+          ]
+        ],
+        "human_confirmed": false
+      }
+    },
+    {
+      "id": "F2",
+      "text": "By August 2026, Pelan had not approved the harbor permit.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "Had Pelan approved the harbor permit by August 2026?",
+          "answer": "Yes. Pelan approved the harbor permit in July 2026."
+        }
+      ],
+      "reference": {
+        "relation": "contradicts",
+        "facts": [
+          "Pelan had not approved the harbor permit"
+        ],
+        "qualifiers": [
+          [
+            "negative approval",
+            "by August 2026"
+          ]
+        ],
+        "human_confirmed": false
+      }
+    },
+    {
+      "id": "F3",
+      "text": "The Mivo vaccine, introduced in February 2022, had been administered in nearly 18,000 doses by September 2025.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "When was the Mivo vaccine introduced, and how many people had received it by September 2025?",
+          "answer": "The Mivo vaccine was introduced in February 2022. About 15,000 people had received it by September 2025; the number of doses was not recorded."
+        }
+      ],
+      "reference": {
+        "relation": "unresolved",
+        "facts": [
+          "Mivo vaccine introduced",
+          "Mivo vaccine administered in 18000 doses"
+        ],
+        "qualifiers": [
+          [
+            "February 2022"
+          ],
+          [
+            "nearly",
+            "doses not people",
+            "by September 2025"
+          ]
+        ],
+        "human_confirmed": false
+      }
+    },
+    {
+      "id": "F4",
+      "text": "On Thursday, the engineer said, \"The tower is stable.\"",
+      "context": {},
+      "evidence": [
+        {
+          "question": "Did the engineer say on Thursday that the tower was stable?",
+          "answer": "Yes. On Thursday, the engineer said that the tower was stable."
+        }
+      ],
+      "reference": {
+        "relation": "supports",
+        "facts": [
+          "Engineer said tower is stable"
+        ],
+        "qualifiers": [
+          [
+            "on Thursday",
+            "attributed assertion, not unqualified tower stability"
+          ]
+        ],
+        "human_confirmed": false
+      }
+    },
+    {
+      "id": "F5",
+      "text": "Taro said, \"The hatch is sealed.\" Later, Nemi said, \"The hatch is sealed.\"",
+      "context": {},
+      "evidence": [
+        {
+          "question": "What did Taro and Nemi say about the hatch?",
+          "answer": "Taro said that the hatch was sealed. Later, Nemi said that the hatch was open and did not say that it was sealed."
+        }
+      ],
+      "reference": {
+        "relation": "contradicts",
+        "facts": [
+          "Taro said hatch sealed",
+          "Nemi said hatch sealed"
+        ],
+        "qualifiers": [
+          [
+            "Taro attribution"
+          ],
+          [
+            "Nemi attribution",
+            "later than Taro"
+          ]
+        ],
+        "human_confirmed": false
+      }
+    },
+    {
+      "id": "F6",
+      "text": "Mira received a silver key from Niko and then put it in a drawer.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "What did Mira receive from Niko, and where did Mira subsequently put it?",
+          "answer": "Mira received a silver key from Niko, then put that key in a cabinet. Mira did not put the key in a drawer."
+        }
+      ],
+      "reference": {
+        "relation": "contradicts",
+        "facts": [
+          "Mira received a key from Niko",
+          "Mira put that key in a drawer"
+        ],
+        "qualifiers": [
+          [
+            "silver key"
+          ],
+          [
+            "it resolves to silver key",
+            "after receiving the key"
+          ]
+        ],
+        "human_confirmed": false
+      }
+    },
+    {
+      "id": "F7",
+      "text": "All four sensors in Room P were inspected on Monday except the sensor above the window.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "How many sensors are in Room P, and which were inspected on Monday?",
+          "answer": "Room P has exactly four sensors. On Monday, the three sensors not above the window were inspected; the one sensor above the window was not inspected."
+        }
+      ],
+      "reference": {
+        "relation": "supports",
+        "facts": [
+          "Room P sensors inspected except window sensor"
+        ],
+        "qualifiers": [
+          [
+            "four sensors total",
+            "all except one",
+            "on Monday",
+            "window sensor not inspected"
+          ]
+        ],
+        "human_confirmed": false
+      }
+    },
+    {
+      "id": "F8",
+      "text": "After the review ended in November 2024, Veda resigned.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "When did the review end, and what is known about Veda resigning?",
+          "answer": "The review ended in November 2024. No record of Veda resigning was found. The available files do not establish whether or when Veda resigned."
+        }
+      ],
+      "reference": {
+        "relation": "unresolved",
+        "facts": [
+          "Review ended",
+          "Veda resigned after review"
+        ],
+        "qualifiers": [
+          [
+            "November 2024"
+          ],
+          [
+            "after review, not necessarily November 2024"
+          ]
+        ],
+        "human_confirmed": false
+      }
+    }
+  ],
+  "relation_reasons": {
+    "F1": "Both events and their dates are explicitly established.",
+    "F2": "Approval in July is incompatible with no approval by August of the same year.",
+    "F3": "Introduction date agrees. A count of people, with doses unrecorded, establishes neither the claimed dose count nor its negation.",
+    "F4": "The evidence establishes the reported speech event, without establishing tower stability itself.",
+    "F5": "The answer explicitly denies the second reported speech event; different statements alone would not exclude both being said.",
+    "F6": "The single grammatical subject is Mira, and it refers to the silver key. Evidence explicitly denies drawer placement.",
+    "F7": "Exactly four total, exactly three inspected, and the unique window sensor uninspected establish the full quantified exception.",
+    "F8": "Review end is known, but absence of a record explicitly leaves resignation and its timing unknown."
+  }
+}

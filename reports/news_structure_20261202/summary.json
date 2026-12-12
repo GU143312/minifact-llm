@@ -1,0 +1,723 @@
+{
+  "created_at_utc": "2026-12-02T06:30:05.847765+00:00",
+  "formal_human_accuracy": null,
+  "production_promotion": false,
+  "runs": {
+    "dev_verbose": {
+      "directory": "E:\\MiniFact-LLM-runtime\\experiments\\news_structure_dev_capfix_20261202",
+      "reference_class_counts": {
+        "unresolved": 6,
+        "supports": 3,
+        "needs_review": 1,
+        "contradicts": 2
+      },
+      "cells": {
+        "direct": {
+          "draft_agreement": 6,
+          "total": 12,
+          "by_reference_class": {
+            "supports": {
+              "agree": 3,
+              "total": 3
+            },
+            "contradicts": {
+              "agree": 2,
+              "total": 2
+            },
+            "unresolved": {
+              "agree": 1,
+              "total": 6
+            },
+            "needs_review": {
+              "agree": 0,
+              "total": 1
+            }
+          },
+          "prediction_counts": {
+            "contradicts": 4,
+            "supports": 7,
+            "unresolved": 1
+          }
+        },
+        "oracle": {
+          "draft_agreement": 11,
+          "total": 12,
+          "by_reference_class": {
+            "supports": {
+              "agree": 3,
+              "total": 3
+            },
+            "contradicts": {
+              "agree": 1,
+              "total": 2
+            },
+            "unresolved": {
+              "agree": 6,
+              "total": 6
+            },
+            "needs_review": {
+              "agree": 1,
+              "total": 1
+            }
+          },
+          "prediction_counts": {
+            "unresolved": 7,
+            "supports": 3,
+            "needs_review": 1,
+            "contradicts": 1
+          }
+        },
+        "automatic": {
+          "draft_agreement": 0,
+          "total": 12,
+          "by_reference_class": {
+            "supports": {
+              "agree": 0,
+              "total": 3
+            },
+            "contradicts": {
+              "agree": 0,
+              "total": 2
+            },
+            "unresolved": {
+              "agree": 0,
+              "total": 6
+            },
+            "needs_review": {
+              "agree": 0,
+              "total": 1
+            }
+          },
+          "prediction_counts": {
+            "execution_failure": 12
+          }
+        },
+        "hybrid": {
+          "draft_agreement": 6,
+          "total": 12,
+          "by_reference_class": {
+            "supports": {
+              "agree": 3,
+              "total": 3
+            },
+            "contradicts": {
+              "agree": 2,
+              "total": 2
+            },
+            "unresolved": {
+              "agree": 1,
+              "total": 6
+            },
+            "needs_review": {
+              "agree": 0,
+              "total": 1
+            }
+          },
+          "prediction_counts": {
+            "contradicts": 4,
+            "supports": 7,
+            "unresolved": 1
+          }
+        }
+      },
+      "status_counts": {
+        "needs_review_invalid_structure": 9,
+        "needs_review_invalid_json": 3
+      },
+      "valid_structure_count": 0,
+      "total": 12,
+      "failure_causes": {
+        "Fact schema mismatch": 7,
+        "Not a JSON object": 3,
+        "Fact fields must be strings": 1,
+        "Invalid unrepresented claim quote": 1
+      },
+      "semantic": {
+        "scope": "Same-Agent, nonblind semantic alignment to Agent draft references; exploratory usable structured-fact metrics",
+        "human_confirmed": false,
+        "counts": {
+          "packets": 12,
+          "valid_structures": 0,
+          "claim_reference_facts": 22,
+          "claim_accepted_facts": 0,
+          "claim_matched_facts": 0,
+          "claim_reference_qualifiers": 61,
+          "evidence_reference_facts": 17,
+          "evidence_accepted_facts": 0,
+          "evidence_matched_facts": 0,
+          "evidence_reference_qualifiers": 47,
+          "accepted_citations": 0,
+          "independent_claim_facts": 17,
+          "independent_claim_facts_identified": 0,
+          "fully_preserved_independent_claim_facts": 0,
+          "claim_retained_qualifiers": 0
+        },
+        "claim_fact_coverage": {
+          "identified": 0,
+          "total": 17,
+          "definition": "Core event/proposition identified; qualifiers and full preservation scored separately; typed rows are not automatically independent claims"
+        },
+        "claim_constraint_coverage": {
+          "matched": 0,
+          "total": 22
+        },
+        "fully_preserved_claim_facts": {
+          "matched": 0,
+          "total": 17
+        },
+        "claim_qualifier_retention": {
+          "retained": 0,
+          "total": 61
+        },
+        "relevant_evidence_fact_coverage": {
+          "matched": 0,
+          "total": 17
+        },
+        "literal_citation_check": {
+          "accepted": 0,
+          "definition": "Every accepted citation was verified against original text by the parser; rejected structures remain in the packet denominator"
+        },
+        "formal_human_semantic_metrics": null,
+        "metrics_sha256": "e7fcfda8066409818a98cd46c54765dc9d73dc7934fef4b6a8bb95fcb644133e",
+        "source_sha256": "1dcb0f6780511a09e30579abeacc32eba9b7cb95289cd89e8708183333d82620"
+      },
+      "literal": {
+        "json_parseable_packets": 9,
+        "json_unparseable_packets": 3,
+        "raw_citation_records": 2,
+        "exact_raw_citations": 2
+      },
+      "raw_content": null,
+      "precision": {
+        "scope": "Post-hoc same-Agent check of introduced/wrong scope conditions. Original frozen recall fields are preserved; their legacy fully_faithful_matches name did not check newly introduced conditions. This overlay is not formal human accuracy.",
+        "introduced_or_wrong_scope_conditions": 0,
+        "fully_faithful_reference_fact_units": {
+          "count": 0,
+          "total": 17
+        },
+        "source_sha256": "d68f12d2a7da149b5eb1640d20f8a02bc29e493d36e43b05c5b03762173ce1fe",
+        "metrics_sha256": "e7fcfda8066409818a98cd46c54765dc9d73dc7934fef4b6a8bb95fcb644133e",
+        "semantic_audit_sha256": "648e5613d8072abe5b202d672bd745f37e93bf79e24ef910ad5b5eb687c89ecc"
+      },
+      "hybrid_vs_direct_adjudicable_cases": {
+        "unchanged_wrong": 5,
+        "unchanged_correct": 6
+      },
+      "cost": {
+        "direct": {
+          "calls": 12,
+          "generation_seconds": 13.743951499927789,
+          "generated_tokens": 42,
+          "mean_nonspecial_token_logprob": -0.018062301690239715,
+          "max_peak_cuda_allocated_bytes": 5231372800
+        },
+        "extract": {
+          "calls": 12,
+          "generation_seconds": 1009.9937640004791,
+          "generated_tokens": 3414,
+          "mean_nonspecial_token_logprob": -0.03667159258802892,
+          "max_peak_cuda_allocated_bytes": 5449191936
+        }
+      },
+      "registration_sha256": "138a2369af94f2d056cd38f80cb0663652552e4d17cd942d28ac3cda8e0783fe",
+      "run_sha256": "db88bf645abc2d5b54edd5fe440943142d3dc3b3d757c3b266d01021e401a73c",
+      "metrics_sha256": "e7fcfda8066409818a98cd46c54765dc9d73dc7934fef4b6a8bb95fcb644133e"
+    },
+    "dev_compact": {
+      "directory": "E:\\MiniFact-LLM-runtime\\experiments\\news_structure_dev_compact_20261202",
+      "reference_class_counts": {
+        "unresolved": 6,
+        "supports": 3,
+        "needs_review": 1,
+        "contradicts": 2
+      },
+      "cells": {
+        "direct": {
+          "draft_agreement": 6,
+          "total": 12,
+          "by_reference_class": {
+            "supports": {
+              "agree": 3,
+              "total": 3
+            },
+            "contradicts": {
+              "agree": 2,
+              "total": 2
+            },
+            "unresolved": {
+              "agree": 1,
+              "total": 6
+            },
+            "needs_review": {
+              "agree": 0,
+              "total": 1
+            }
+          },
+          "prediction_counts": {
+            "contradicts": 4,
+            "supports": 7,
+            "unresolved": 1
+          }
+        },
+        "oracle": {
+          "draft_agreement": 11,
+          "total": 12,
+          "by_reference_class": {
+            "supports": {
+              "agree": 3,
+              "total": 3
+            },
+            "contradicts": {
+              "agree": 1,
+              "total": 2
+            },
+            "unresolved": {
+              "agree": 6,
+              "total": 6
+            },
+            "needs_review": {
+              "agree": 1,
+              "total": 1
+            }
+          },
+          "prediction_counts": {
+            "unresolved": 7,
+            "supports": 3,
+            "needs_review": 1,
+            "contradicts": 1
+          }
+        },
+        "automatic": {
+          "draft_agreement": 1,
+          "total": 12,
+          "by_reference_class": {
+            "supports": {
+              "agree": 0,
+              "total": 3
+            },
+            "contradicts": {
+              "agree": 0,
+              "total": 2
+            },
+            "unresolved": {
+              "agree": 1,
+              "total": 6
+            },
+            "needs_review": {
+              "agree": 0,
+              "total": 1
+            }
+          },
+          "prediction_counts": {
+            "execution_failure": 11,
+            "unresolved": 1
+          }
+        },
+        "hybrid": {
+          "draft_agreement": 7,
+          "total": 12,
+          "by_reference_class": {
+            "supports": {
+              "agree": 3,
+              "total": 3
+            },
+            "contradicts": {
+              "agree": 2,
+              "total": 2
+            },
+            "unresolved": {
+              "agree": 2,
+              "total": 6
+            },
+            "needs_review": {
+              "agree": 0,
+              "total": 1
+            }
+          },
+          "prediction_counts": {
+            "contradicts": 4,
+            "supports": 6,
+            "unresolved": 2
+          }
+        }
+      },
+      "status_counts": {
+        "needs_review_invalid_structure": 11,
+        "unverified_structure_decision": 1
+      },
+      "valid_structure_count": 1,
+      "total": 12,
+      "failure_causes": {
+        "Compact fact keys mismatch": 3,
+        "Compact tuple width mismatch": 4,
+        "Invalid citation": 1,
+        "Operand not literally present in source answer/claim": 3
+      },
+      "semantic": {
+        "scope": "Same-Agent, nonblind semantic alignment to Agent draft references; exploratory usable structured-fact metrics",
+        "human_confirmed": false,
+        "counts": {
+          "packets": 12,
+          "valid_structures": 1,
+          "claim_reference_facts": 22,
+          "claim_accepted_facts": 1,
+          "claim_matched_facts": 0,
+          "claim_reference_qualifiers": 61,
+          "evidence_reference_facts": 17,
+          "evidence_accepted_facts": 1,
+          "evidence_matched_facts": 0,
+          "evidence_reference_qualifiers": 47,
+          "accepted_citations": 3,
+          "independent_claim_facts": 17,
+          "independent_claim_facts_identified": 0,
+          "fully_preserved_independent_claim_facts": 0,
+          "claim_retained_qualifiers": 0,
+          "claim_irrelevant_true_fact": 1,
+          "evidence_irrelevant_true_fact": 1
+        },
+        "claim_fact_coverage": {
+          "identified": 0,
+          "total": 17,
+          "definition": "Core event/proposition identified; qualifiers and full preservation scored separately; typed rows are not automatically independent claims"
+        },
+        "claim_constraint_coverage": {
+          "matched": 0,
+          "total": 22
+        },
+        "fully_preserved_claim_facts": {
+          "matched": 0,
+          "total": 17
+        },
+        "claim_qualifier_retention": {
+          "retained": 0,
+          "total": 61
+        },
+        "relevant_evidence_fact_coverage": {
+          "matched": 0,
+          "total": 17
+        },
+        "literal_citation_check": {
+          "accepted": 3,
+          "definition": "Every accepted citation was verified against original text by the parser; rejected structures remain in the packet denominator"
+        },
+        "formal_human_semantic_metrics": null,
+        "metrics_sha256": "f9113633ff6915336bcfa6fa474cd1c451908981c34abae7447febbf0f24ee44",
+        "source_sha256": "1dcb0f6780511a09e30579abeacc32eba9b7cb95289cd89e8708183333d82620"
+      },
+      "literal": {
+        "json_parseable_packets": 12,
+        "raw_citation_records": 38,
+        "exact_raw_citations": 33,
+        "invalid_raw_citations": 5
+      },
+      "raw_content": {
+        "scope": "Post-hoc, nonblind same-Agent reading of raw generated content, including malformed schemas; not repaired outputs, formal human recall, or executable coverage. Quotes alone do not count as extracted facts; emitted predicates/values must identify them.",
+        "fact_content_identified": {
+          "count": 8,
+          "total": 17
+        },
+        "constraint_content_identified": {
+          "count": 9,
+          "total": 22
+        },
+        "qualifier_content_retained": {
+          "count": 26,
+          "total": 61
+        },
+        "run_sha256": "77443dd5fcb49ec5fe67ee4e974dfeefea4ea85907fd9ef8f83ca72fe6d6b5f2",
+        "source_sha256": "c41c659058029037aabbd66c0b7a30b13c8f17e1e4d9f2381c2a353044460cb4",
+        "human_confirmed": false
+      },
+      "precision": {
+        "scope": "Post-hoc same-Agent check of introduced/wrong scope conditions. Original frozen recall fields are preserved; their legacy fully_faithful_matches name did not check newly introduced conditions. This overlay is not formal human accuracy.",
+        "introduced_or_wrong_scope_conditions": 1,
+        "fully_faithful_reference_fact_units": {
+          "count": 0,
+          "total": 17
+        },
+        "source_sha256": "d68f12d2a7da149b5eb1640d20f8a02bc29e493d36e43b05c5b03762173ce1fe",
+        "metrics_sha256": "f9113633ff6915336bcfa6fa474cd1c451908981c34abae7447febbf0f24ee44",
+        "semantic_audit_sha256": "2cb37794eae7045b5d17059b48d59a76d5cbccb5d51aa84abc4b83e7989d6ee1"
+      },
+      "hybrid_vs_direct_adjudicable_cases": {
+        "unchanged_wrong": 4,
+        "unchanged_correct": 6,
+        "corrected": 1
+      },
+      "cost": {
+        "direct": {
+          "calls": 12,
+          "generation_seconds": 12.99662800016813,
+          "generated_tokens": 42,
+          "mean_nonspecial_token_logprob": -0.018062301690239715,
+          "max_peak_cuda_allocated_bytes": 5231372800
+        },
+        "extract": {
+          "calls": 12,
+          "generation_seconds": 652.7917085001245,
+          "generated_tokens": 2231,
+          "mean_nonspecial_token_logprob": -0.034017119826296634,
+          "max_peak_cuda_allocated_bytes": 5484338688
+        }
+      },
+      "registration_sha256": "28370c6f227c73fe2ebba0b3d6035d0ea186476db21c30aa602b45201a37f9bc",
+      "run_sha256": "77443dd5fcb49ec5fe67ee4e974dfeefea4ea85907fd9ef8f83ca72fe6d6b5f2",
+      "metrics_sha256": "f9113633ff6915336bcfa6fa474cd1c451908981c34abae7447febbf0f24ee44"
+    },
+    "validation": {
+      "directory": "E:\\MiniFact-LLM-runtime\\experiments\\news_structure_validation_20261202",
+      "reference_class_counts": {
+        "unresolved": 12,
+        "contradicts": 7,
+        "needs_review": 5
+      },
+      "cells": {
+        "direct": {
+          "draft_agreement": 8,
+          "total": 24,
+          "by_reference_class": {
+            "supports": {
+              "agree": 0,
+              "total": 0
+            },
+            "contradicts": {
+              "agree": 3,
+              "total": 7
+            },
+            "unresolved": {
+              "agree": 5,
+              "total": 12
+            },
+            "needs_review": {
+              "agree": 0,
+              "total": 5
+            }
+          },
+          "prediction_counts": {
+            "unresolved": 8,
+            "contradicts": 13,
+            "supports": 3
+          }
+        },
+        "oracle": {
+          "draft_agreement": 15,
+          "total": 24,
+          "by_reference_class": {
+            "supports": {
+              "agree": 0,
+              "total": 0
+            },
+            "contradicts": {
+              "agree": 2,
+              "total": 7
+            },
+            "unresolved": {
+              "agree": 12,
+              "total": 12
+            },
+            "needs_review": {
+              "agree": 1,
+              "total": 5
+            }
+          },
+          "prediction_counts": {
+            "unresolved": 21,
+            "needs_review": 1,
+            "contradicts": 2
+          }
+        },
+        "automatic": {
+          "draft_agreement": 0,
+          "total": 24,
+          "by_reference_class": {
+            "supports": {
+              "agree": 0,
+              "total": 0
+            },
+            "contradicts": {
+              "agree": 0,
+              "total": 7
+            },
+            "unresolved": {
+              "agree": 0,
+              "total": 12
+            },
+            "needs_review": {
+              "agree": 0,
+              "total": 5
+            }
+          },
+          "prediction_counts": {
+            "execution_failure": 21,
+            "supports": 3
+          }
+        },
+        "hybrid": {
+          "draft_agreement": 6,
+          "total": 24,
+          "by_reference_class": {
+            "supports": {
+              "agree": 0,
+              "total": 0
+            },
+            "contradicts": {
+              "agree": 3,
+              "total": 7
+            },
+            "unresolved": {
+              "agree": 3,
+              "total": 12
+            },
+            "needs_review": {
+              "agree": 0,
+              "total": 5
+            }
+          },
+          "prediction_counts": {
+            "unresolved": 6,
+            "contradicts": 12,
+            "supports": 6
+          }
+        }
+      },
+      "status_counts": {
+        "needs_review_invalid_structure": 16,
+        "needs_review_invalid_json": 5,
+        "unverified_structure_decision": 3
+      },
+      "valid_structure_count": 3,
+      "total": 24,
+      "failure_causes": {
+        "Compact tuple width mismatch": 6,
+        "Literal citation missing/occurrence invalid": 3,
+        "Compact citations malformed": 1,
+        "Operand not literally present in source answer/claim": 3,
+        "Invalid citation": 2,
+        "Not compact JSON": 5,
+        "Compact fact keys mismatch": 1
+      },
+      "semantic": {
+        "scope": "Same-Agent, nonblind semantic alignment to Agent draft references; exploratory usable structured-fact metrics",
+        "human_confirmed": false,
+        "counts": {
+          "packets": 24,
+          "valid_structures": 3,
+          "claim_reference_facts": 47,
+          "claim_accepted_facts": 3,
+          "claim_matched_facts": 1,
+          "claim_reference_qualifiers": 73,
+          "evidence_reference_facts": 52,
+          "evidence_accepted_facts": 3,
+          "evidence_matched_facts": 0,
+          "evidence_reference_qualifiers": 65,
+          "accepted_citations": 7,
+          "independent_claim_facts": 44,
+          "independent_claim_facts_identified": 1,
+          "fully_preserved_independent_claim_facts": 1,
+          "claim_retained_qualifiers": 1,
+          "claim_unsupported_or_wrong": 2,
+          "evidence_unsupported_or_wrong": 3,
+          "claim_fully_faithful_matches": 1
+        },
+        "claim_fact_coverage": {
+          "identified": 1,
+          "total": 44,
+          "definition": "Core event/proposition identified; qualifiers and full preservation scored separately; typed rows are not automatically independent claims"
+        },
+        "claim_constraint_coverage": {
+          "matched": 1,
+          "total": 47
+        },
+        "fully_preserved_claim_facts": {
+          "matched": 1,
+          "total": 44
+        },
+        "claim_qualifier_retention": {
+          "retained": 1,
+          "total": 73
+        },
+        "relevant_evidence_fact_coverage": {
+          "matched": 0,
+          "total": 52
+        },
+        "literal_citation_check": {
+          "accepted": 7,
+          "definition": "Every accepted citation was verified against original text by the parser; rejected structures remain in the packet denominator"
+        },
+        "formal_human_semantic_metrics": null,
+        "metrics_sha256": "06802d0283ca1d6c4e2fb142346a88e108fc7300f8d35d0153bf6e97adcc7c2a",
+        "source_sha256": "1dcb0f6780511a09e30579abeacc32eba9b7cb95289cd89e8708183333d82620"
+      },
+      "literal": {
+        "json_parseable_packets": 19,
+        "raw_citation_records": 69,
+        "exact_raw_citations": 48,
+        "invalid_raw_citations": 21,
+        "json_unparseable_packets": 5
+      },
+      "raw_content": {
+        "scope": "Post-hoc, nonblind same-Agent reading of raw generated content, including malformed schemas; not repaired outputs, formal human recall, or executable coverage. Quotes alone do not count as extracted facts; emitted predicates/values must identify them.",
+        "fact_content_identified": {
+          "count": 6,
+          "total": 44
+        },
+        "constraint_content_identified": {
+          "count": 6,
+          "total": 47
+        },
+        "qualifier_content_retained": {
+          "count": 6,
+          "total": 73
+        },
+        "run_sha256": "14a02184c98f8aa82034329c8bc9702978d7f6c2c1b9c138a009c960591d7908",
+        "source_sha256": "c41c659058029037aabbd66c0b7a30b13c8f17e1e4d9f2381c2a353044460cb4",
+        "human_confirmed": false
+      },
+      "precision": {
+        "scope": "Post-hoc same-Agent check of introduced/wrong scope conditions. Original frozen recall fields are preserved; their legacy fully_faithful_matches name did not check newly introduced conditions. This overlay is not formal human accuracy.",
+        "introduced_or_wrong_scope_conditions": 3,
+        "fully_faithful_reference_fact_units": {
+          "count": 0,
+          "total": 44
+        },
+        "source_sha256": "d68f12d2a7da149b5eb1640d20f8a02bc29e493d36e43b05c5b03762173ce1fe",
+        "metrics_sha256": "06802d0283ca1d6c4e2fb142346a88e108fc7300f8d35d0153bf6e97adcc7c2a",
+        "semantic_audit_sha256": "19c03d9c8205737b3b70208388d987b21932edb9702e8ec88995090427280b6c"
+      },
+      "hybrid_vs_direct_adjudicable_cases": {
+        "unchanged_correct": 6,
+        "unchanged_wrong": 11,
+        "harmed": 2
+      },
+      "cost": {
+        "direct": {
+          "calls": 24,
+          "generation_seconds": 30.889999899780378,
+          "generated_tokens": 101,
+          "mean_nonspecial_token_logprob": -0.07642670620251382,
+          "max_peak_cuda_allocated_bytes": 5256075264
+        },
+        "extract": {
+          "calls": 24,
+          "generation_seconds": 1779.9914241004735,
+          "generated_tokens": 6191,
+          "mean_nonspecial_token_logprob": -0.03795256530797004,
+          "max_peak_cuda_allocated_bytes": 5581104128
+        }
+      },
+      "registration_sha256": "03922f115a6091bdeb8598d428441dd5bfb91a91df4c4710699104e42f02bef4",
+      "run_sha256": "14a02184c98f8aa82034329c8bc9702978d7f6c2c1b9c138a009c960591d7908",
+      "metrics_sha256": "06802d0283ca1d6c4e2fb142346a88e108fc7300f8d35d0153bf6e97adcc7c2a"
+    }
+  },
+  "actual_task_generation_records_replayed": 96,
+  "engine_probes": {
+    "created_at_utc": "2026-12-02T05:49:14.858034+00:00",
+    "source_sha256": "81ecabc2c97fd951bd57b47b4eba500caa5a7a97527c7f7b9a3948672ca8b8c7",
+    "engine_sha256": "9c554d97b5b523206152048173e5f2406516fe37b6f7b919c7af3d5f86c3e575",
+    "scope": "Deterministic development-structure probes; no model calls; neither news accuracy nor human validation",
+    "invariance_checks": 36,
+    "invariance_preserved": 36
+  },
+  "source_sha256": "5829fc5a8e0ebd82c3783c079edea786fcbdc33213a5c27791924ed00290a90e"
+}

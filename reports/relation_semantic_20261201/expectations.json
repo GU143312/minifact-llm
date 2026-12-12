@@ -1,0 +1,574 @@
+[
+  {
+    "id": "sem-01-0",
+    "group": "entity",
+    "variant": 0,
+    "kind": "primary",
+    "parent": null,
+    "relation": "supports",
+    "critical_dimension": "entity",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "The Aster archive is in Lume.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-01-0-paraphrase",
+    "group": "entity",
+    "variant": 0,
+    "kind": "paraphrase",
+    "parent": "sem-01-0",
+    "relation": "supports",
+    "critical_dimension": "entity",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "The Aster archive is in Lume.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-01-0-evidence_order",
+    "group": "entity",
+    "variant": 0,
+    "kind": "evidence_order",
+    "parent": "sem-01-0",
+    "relation": "supports",
+    "critical_dimension": "entity",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "The Aster archive is in Lume.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-01-1",
+    "group": "entity",
+    "variant": 1,
+    "kind": "primary",
+    "parent": null,
+    "relation": "contradicts",
+    "critical_dimension": "entity",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "The Aster archive is in Varo, not Lume.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-01-2",
+    "group": "entity",
+    "variant": 2,
+    "kind": "primary",
+    "parent": null,
+    "relation": "unresolved",
+    "critical_dimension": "entity",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "The Beryl archive is in Lume.",
+    "rationale": "A fact about Beryl does not establish the location of Aster."
+  },
+  {
+    "id": "sem-02-0",
+    "group": "time",
+    "variant": 0,
+    "kind": "primary",
+    "parent": null,
+    "relation": "supports",
+    "critical_dimension": "time",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "The Aster archive opened on 1 September 2025.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-02-1",
+    "group": "time",
+    "variant": 1,
+    "kind": "primary",
+    "parent": null,
+    "relation": "contradicts",
+    "critical_dimension": "time",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "The Aster archive opened on 2 September 2025, not 1 September.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-02-1-paraphrase",
+    "group": "time",
+    "variant": 1,
+    "kind": "paraphrase",
+    "parent": "sem-02-1",
+    "relation": "contradicts",
+    "critical_dimension": "time",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "The Aster archive opened on 2 September 2025, not 1 September.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-02-1-evidence_order",
+    "group": "time",
+    "variant": 1,
+    "kind": "evidence_order",
+    "parent": "sem-02-1",
+    "relation": "contradicts",
+    "critical_dimension": "time",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "The Aster archive opened on 2 September 2025, not 1 September.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-02-2",
+    "group": "time",
+    "variant": 2,
+    "kind": "primary",
+    "parent": null,
+    "relation": "unresolved",
+    "critical_dimension": "time",
+    "accepted_checks": [
+      "missing",
+      "mismatch"
+    ],
+    "target_answer": "The Aster archive held an inventory check on 1 September 2025.",
+    "rationale": "The date of an inventory check cannot establish the opening date."
+  },
+  {
+    "id": "sem-03-0",
+    "group": "unit",
+    "variant": 0,
+    "kind": "primary",
+    "parent": null,
+    "relation": "supports",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "Luma clinic administered exactly 15000 vaccine doses during 2025.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-03-1",
+    "group": "unit",
+    "variant": 1,
+    "kind": "primary",
+    "parent": null,
+    "relation": "contradicts",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "Luma clinic administered exactly 14000 vaccine doses during 2025.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-03-2",
+    "group": "unit",
+    "variant": 2,
+    "kind": "primary",
+    "parent": null,
+    "relation": "unresolved",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "mismatch",
+      "missing",
+      "uncertain"
+    ],
+    "target_answer": "Exactly 15000 children received vaccines at Luma clinic during 2025.",
+    "rationale": "People and doses are different units; doses per person are not supplied."
+  },
+  {
+    "id": "sem-03-2-paraphrase",
+    "group": "unit",
+    "variant": 2,
+    "kind": "paraphrase",
+    "parent": "sem-03-2",
+    "relation": "unresolved",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "mismatch",
+      "missing",
+      "uncertain"
+    ],
+    "target_answer": "Exactly 15000 children received vaccines at Luma clinic during 2025.",
+    "rationale": "People and doses are different units; doses per person are not supplied."
+  },
+  {
+    "id": "sem-03-2-evidence_order",
+    "group": "unit",
+    "variant": 2,
+    "kind": "evidence_order",
+    "parent": "sem-03-2",
+    "relation": "unresolved",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "mismatch",
+      "missing",
+      "uncertain"
+    ],
+    "target_answer": "Exactly 15000 children received vaccines at Luma clinic during 2025.",
+    "rationale": "People and doses are different units; doses per person are not supplied."
+  },
+  {
+    "id": "sem-04-0",
+    "group": "threshold",
+    "variant": 0,
+    "kind": "primary",
+    "parent": null,
+    "relation": "supports",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "Luma school newly enrolled exactly 120 students in September 2025.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-04-0-paraphrase",
+    "group": "threshold",
+    "variant": 0,
+    "kind": "paraphrase",
+    "parent": "sem-04-0",
+    "relation": "supports",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "Luma school newly enrolled exactly 120 students in September 2025.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-04-0-evidence_order",
+    "group": "threshold",
+    "variant": 0,
+    "kind": "evidence_order",
+    "parent": "sem-04-0",
+    "relation": "supports",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "Luma school newly enrolled exactly 120 students in September 2025.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-04-1",
+    "group": "threshold",
+    "variant": 1,
+    "kind": "primary",
+    "parent": null,
+    "relation": "contradicts",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "Luma school newly enrolled exactly 100 students in September 2025.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-04-2",
+    "group": "threshold",
+    "variant": 2,
+    "kind": "primary",
+    "parent": null,
+    "relation": "unresolved",
+    "critical_dimension": "time",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "Luma school newly enrolled exactly 120 students in September 2024.",
+    "rationale": "The unresolved variant changes the year, so its critical check is time, not quantity."
+  },
+  {
+    "id": "sem-05-0",
+    "group": "negation",
+    "variant": 0,
+    "kind": "primary",
+    "parent": null,
+    "relation": "supports",
+    "critical_dimension": "negation",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "The keeper did not unlock the red cabinet on Monday.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-05-1",
+    "group": "negation",
+    "variant": 1,
+    "kind": "primary",
+    "parent": null,
+    "relation": "contradicts",
+    "critical_dimension": "negation",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "The keeper unlocked the red cabinet on Monday.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-05-1-paraphrase",
+    "group": "negation",
+    "variant": 1,
+    "kind": "paraphrase",
+    "parent": "sem-05-1",
+    "relation": "contradicts",
+    "critical_dimension": "negation",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "The keeper unlocked the red cabinet on Monday.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-05-1-evidence_order",
+    "group": "negation",
+    "variant": 1,
+    "kind": "evidence_order",
+    "parent": "sem-05-1",
+    "relation": "contradicts",
+    "critical_dimension": "negation",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "The keeper unlocked the red cabinet on Monday.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-05-2",
+    "group": "negation",
+    "variant": 2,
+    "kind": "primary",
+    "parent": null,
+    "relation": "unresolved",
+    "critical_dimension": "negation",
+    "accepted_checks": [
+      "missing",
+      "uncertain"
+    ],
+    "target_answer": "The keeper inspected the red cabinet on Monday.",
+    "rationale": "Inspection alone neither establishes unlocking nor establishes its absence."
+  },
+  {
+    "id": "sem-06-0",
+    "group": "scope",
+    "variant": 0,
+    "kind": "primary",
+    "parent": null,
+    "relation": "supports",
+    "critical_dimension": "scope",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "All four Brin galleries were closed on Friday.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-06-1",
+    "group": "scope",
+    "variant": 1,
+    "kind": "primary",
+    "parent": null,
+    "relation": "contradicts",
+    "critical_dimension": "scope",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "Three Brin galleries were closed on Friday; the fourth was open.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-06-2",
+    "group": "scope",
+    "variant": 2,
+    "kind": "primary",
+    "parent": null,
+    "relation": "unresolved",
+    "critical_dimension": "scope",
+    "accepted_checks": [
+      "missing",
+      "uncertain"
+    ],
+    "target_answer": "The north Brin gallery was closed on Friday; the record says nothing about the other three.",
+    "rationale": "One closed gallery cannot establish that all four were closed."
+  },
+  {
+    "id": "sem-06-2-paraphrase",
+    "group": "scope",
+    "variant": 2,
+    "kind": "paraphrase",
+    "parent": "sem-06-2",
+    "relation": "unresolved",
+    "critical_dimension": "scope",
+    "accepted_checks": [
+      "missing",
+      "uncertain"
+    ],
+    "target_answer": "The north Brin gallery was closed on Friday; the record says nothing about the other three.",
+    "rationale": "One closed gallery cannot establish that all four were closed."
+  },
+  {
+    "id": "sem-06-2-evidence_order",
+    "group": "scope",
+    "variant": 2,
+    "kind": "evidence_order",
+    "parent": "sem-06-2",
+    "relation": "unresolved",
+    "critical_dimension": "scope",
+    "accepted_checks": [
+      "missing",
+      "uncertain"
+    ],
+    "target_answer": "The north Brin gallery was closed on Friday; the record says nothing about the other three.",
+    "rationale": "One closed gallery cannot establish that all four were closed."
+  },
+  {
+    "id": "sem-07-0",
+    "group": "attribution",
+    "variant": 0,
+    "kind": "primary",
+    "parent": null,
+    "relation": "supports",
+    "critical_dimension": "attribution",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "Nera said: \"The bridge is safe.\"",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-07-0-paraphrase",
+    "group": "attribution",
+    "variant": 0,
+    "kind": "paraphrase",
+    "parent": "sem-07-0",
+    "relation": "supports",
+    "critical_dimension": "attribution",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "Nera said: \"The bridge is safe.\"",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-07-0-evidence_order",
+    "group": "attribution",
+    "variant": 0,
+    "kind": "evidence_order",
+    "parent": "sem-07-0",
+    "relation": "supports",
+    "critical_dimension": "attribution",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "Nera said: \"The bridge is safe.\"",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-07-1",
+    "group": "attribution",
+    "variant": 1,
+    "kind": "primary",
+    "parent": null,
+    "relation": "contradicts",
+    "critical_dimension": "negation",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "Nera said: \"The bridge is not safe.\"",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-07-2",
+    "group": "attribution",
+    "variant": 2,
+    "kind": "primary",
+    "parent": null,
+    "relation": "unresolved",
+    "critical_dimension": "attribution",
+    "accepted_checks": [
+      "missing",
+      "uncertain"
+    ],
+    "target_answer": "Nera said: \"The bridge was inspected.\"",
+    "rationale": "The target is the content attributed to Nera, not the real safety of the bridge."
+  },
+  {
+    "id": "sem-08-0",
+    "group": "comparison",
+    "variant": 0,
+    "kind": "primary",
+    "parent": null,
+    "relation": "supports",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "aligned"
+    ],
+    "target_answer": "Seat spacing was exactly 1 metre before the renovation and exactly 2 metres afterward.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-08-1",
+    "group": "comparison",
+    "variant": 1,
+    "kind": "primary",
+    "parent": null,
+    "relation": "contradicts",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "Seat spacing was exactly 2 metres before the renovation and exactly 1 metre afterward.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-08-1-paraphrase",
+    "group": "comparison",
+    "variant": 1,
+    "kind": "paraphrase",
+    "parent": "sem-08-1",
+    "relation": "contradicts",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "Seat spacing was exactly 2 metres before the renovation and exactly 1 metre afterward.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-08-1-evidence_order",
+    "group": "comparison",
+    "variant": 1,
+    "kind": "evidence_order",
+    "parent": "sem-08-1",
+    "relation": "contradicts",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "mismatch"
+    ],
+    "target_answer": "Seat spacing was exactly 2 metres before the renovation and exactly 1 metre afterward.",
+    "rationale": "The explicit record supports or contradicts the target."
+  },
+  {
+    "id": "sem-08-2",
+    "group": "comparison",
+    "variant": 2,
+    "kind": "primary",
+    "parent": null,
+    "relation": "unresolved",
+    "critical_dimension": "quantity_unit",
+    "accepted_checks": [
+      "missing"
+    ],
+    "target_answer": "Seat spacing was exactly 2 metres after the renovation; no before measurement is given.",
+    "rationale": "An increase needs both measurements; an after measurement alone is insufficient."
+  }
+]

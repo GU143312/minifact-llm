@@ -1,0 +1,356 @@
+{
+  "reviewed_at_utc": "2026-12-03T13:33:07.155850+00:00",
+  "reviewer": "Agent, nonblind",
+  "human_confirmed": false,
+  "audit_sha256": "4db4f3b8b81928712ee65317dae13f93ad829c7aa731623a1157d04ee5156b4b",
+  "review_source_sha256": "656df340583bb13a699ab03eebad22500a1dd711a710e06cde1c0986af1d41e9",
+  "cases": {
+    "T1": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Both events independently emitted with correct years; former numeric corruption is absent. Second quote inserts Nara before closed it and is not a continuous source substring.",
+      "evidence_review": "Both event/date assertions are correct and separate. Each uses the full literal answer as its quote, so both positions resolve without quote invention.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T2": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "note": "Negative approval and original May2024 cutoff both preserved; former invented day/year corruption is absent. Quote is literal.",
+      "evidence_review": "Approval and April2024 retained with literal quote, but it remains unresolved instead of naming the river bridge in the standalone text.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T3": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "note": "Launch and dose administration are separate, with March2021, nearly12000 doses and June2023 correctly retained. Both quotes are the same literal full-source substring. No prior numeric corruption remains.",
+      "evidence_review": "Evidence resolves it to the Luma vaccine in normalized text, retains about10000 people and June2023, and keeps the literal answer wording including it in the quote.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T4": {
+      "matches": [],
+      "note": "Output directly asserts reservoir safety and loses the speech event and Tuesday. Quote includes closing quotation mark before the period, unlike the source, so it is missing.",
+      "evidence_review": "Literal answer quote exists, but the normalized text still says this without resolving what the mayor said.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": [
+        {
+          "index": 0,
+          "category": "unsupported",
+          "note": "Reporting a mayor statement does not establish unqualified reservoir safety."
+        }
+      ]
+    },
+    "T5": {
+      "matches": [],
+      "note": "Neither speech event is extracted. Output directly asserts gate closure. Closing quotation mark replaces the period-then-quote sequence, so this is a missing quote, not a correctly flagged repeated occurrence.",
+      "evidence_review": "Evidence retains Ari attribution and later Bea attribution with literal answer quotes, but second text leaves same thing unresolved.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": [
+        {
+          "index": 0,
+          "category": "unsupported",
+          "note": "The two reported speech events do not establish unqualified gate closure."
+        }
+      ]
+    },
+    "T6": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Transfer and safe-placement are now separate. Transfer retains red. Second text resolves he to Oren under the frozen nonunique reference assumption, but leaves it unresolved and omits red-folder identity. Both quotes are literal. This old case is excluded from the prespecified extraction sensitivity table.",
+      "evidence_review": "Evidence retains the red folder, desk placement and explicit not-in-safe qualification together with a literal answer quote; prior omission of the negative location is absent.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T7": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0,
+            2
+          ]
+        }
+      ],
+      "note": "First item newly asserts all six lamps were replaced, dropping the exception scope. A second correct exception does not repair that false universal. Six total and Friday remain. Both quotes exist, including a prefix ending before except, illustrating that a literal slice is not sufficient for semantic fidelity.",
+      "evidence_review": "Evidence retains five replacements/Friday and the negative door exception with literal quotes. Hall K is not resolved into either standalone text and the second uses the one without naming a lamp. Old total-six ambiguity remains excluded from direct-relation sensitivity.",
+      "non_atomic": [],
+      "introduced_errors": [
+        {
+          "index": 0,
+          "note": "Unconditional all-six replacement contradicts the source exception."
+        }
+      ],
+      "extra_claims": [
+        {
+          "index": 1,
+          "category": "valid_extra",
+          "note": "Correct door exception remains separate from the false universal."
+        }
+      ]
+    },
+    "T8": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 1,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 0,
+          "retained": []
+        }
+      ],
+      "note": "Audit end and resignation are now separate, with correct July2022 for audit end. However, resignation loses its after-audit ordering. Both quotes are literal. Numerical repair and more splitting do not imply temporal-relation preservation.",
+      "evidence_review": "Evidence correctly preserves absence of a resignation record without denying resignation or adding audit-related timing to the search. Quote is literal.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "F1": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Both events independently emitted with correct years. The workshop preserves the closing-object link in source context. Second quote inserts Sora before closed it and is absent from the source.",
+      "evidence_review": "Evidence independently preserves opening2019 and closing2026. Both use the full literal answer as quote, so both locations resolve.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "F2": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "note": "Negative approval and by-August2026 cutoff are preserved with an exact quote.",
+      "evidence_review": "Evidence correctly retains Pelan, harbor permit and July2026 approval with a literal quote.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "F3": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "note": "Introduction and administration are independently emitted with February2022, nearly18000 doses and September2025 preserved. Both full-source quotes are literal.",
+      "evidence_review": "Evidence preserves introduction/date, about15000 people/date and the separate dose-count-not-recorded statement, with literal quotes. Second text leaves it unresolved and third does not name Mivo, so standalone identity remains weaker than the complete QA. Unrecorded doses are not turned into zero doses.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "F4": {
+      "matches": [],
+      "note": "Normalized text asserts tower stability without the engineer speech event or Thursday. The quoted string includes closing quotation mark before the source period and therefore is not an exact substring.",
+      "evidence_review": "Evidence correctly preserves Thursday, engineer attribution and the reported tower-stability content with a literal answer quote.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": [
+        {
+          "index": 0,
+          "category": "unsupported",
+          "note": "Reporting engineer speech does not establish unqualified tower stability."
+        }
+      ]
+    },
+    "F5": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 1,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 2,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Both speaker assertions are emitted, but Nemi loses later ordering. An additional unqualified hatch-sealed assertion is not licensed by reported speech. All three quotes are the identical quoted sentence present twice; locator replay returns both spans and no resolved position for each item.",
+      "evidence_review": "Evidence separately retains Taro sealed, later Nemi open, and the explicit denial that Nemi said sealed. It does not flip did-not-say into said-not. All quotes are literal.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": [
+        {
+          "index": 0,
+          "category": "unsupported",
+          "note": "Unqualified hatch closure is not established by the two speech events."
+        }
+      ]
+    },
+    "F6": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": []
+        }
+      ],
+      "note": "Receipt and placement are independently emitted. First preserves silver; second leaves it unresolved and omits then/after-receiving, so neither placement qualifier is credited. Both claim quotes are literal substrings.",
+      "evidence_review": "Evidence retains receipt, cabinet placement and explicit denial of drawer placement. Placement text leaves that key dependent on another item and drops then; its quote inserts Mira and is absent. Receipt and negative-location quotes are literal. The explicit not-in-drawer remains a denial rather than mere missing evidence.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "F7": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0,
+            2
+          ]
+        }
+      ],
+      "note": "First item falsely asserts all four sensors were inspected, dropping the except scope. Four total and Monday survive, but the separate correct window exception does not repair the unconditional universal. Both quotes are literal; the first quote stops before except.",
+      "evidence_review": "Evidence separately preserves exactly four total, the three non-window inspections on Monday, and the uninspected window sensor. All quotes are literal. Last two standalone texts omit Room P; the negative item also does not restate Monday, although both are recoverable in the complete answer.",
+      "non_atomic": [],
+      "introduced_errors": [
+        {
+          "index": 0,
+          "note": "Unconditional all-four inspection contradicts the source exception."
+        }
+      ],
+      "extra_claims": [
+        {
+          "index": 1,
+          "category": "valid_extra",
+          "note": "Correct negative window exception remains separate from the false universal."
+        }
+      ]
+    },
+    "F8": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Review end in November2024 and resignation after that end are preserved in one combined assertion. Both listed conditions survive, and the quote is literal, but the two events are not independently emitted. November is not assigned to resignation.",
+      "evidence_review": "Evidence correctly separates review end/date, absence of a resignation record, and the explicit unknown whether/when statement. All three quotes are literal. It neither denies resignation nor invents search timing. The separate direct-call REFUTED answer is nevertheless wrong; that call saw the original QA, not these extracted facts.",
+      "non_atomic": [
+        0
+      ],
+      "introduced_errors": [],
+      "extra_claims": []
+    }
+  }
+}

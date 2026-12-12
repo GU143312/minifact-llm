@@ -1,0 +1,842 @@
+{
+  "registration_sha256": "f3c9af3f4aee7a96aa8929b438b461d59adc22f419c29fdf74ef22bd43869cb1",
+  "arms": {
+    "B": {
+      "by_class": {
+        "supports": {
+          "correct": 1,
+          "total": 8,
+          "rate": 0.125
+        },
+        "contradicts": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "unresolved": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        }
+      },
+      "correct": 9,
+      "total": 24,
+      "relation_by_critical_condition": {
+        "attribution": {
+          "correct": 0,
+          "total": 2,
+          "rate": 0.0
+        },
+        "entity": {
+          "correct": 1,
+          "total": 3,
+          "rate": 0.3333333333333333
+        },
+        "negation": {
+          "correct": 2,
+          "total": 4,
+          "rate": 0.5
+        },
+        "quantity_unit": {
+          "correct": 3,
+          "total": 8,
+          "rate": 0.375
+        },
+        "scope": {
+          "correct": 2,
+          "total": 3,
+          "rate": 0.6666666666666666
+        },
+        "time": {
+          "correct": 1,
+          "total": 4,
+          "rate": 0.25
+        }
+      },
+      "complete_triplets": {
+        "correct": 0,
+        "total": 8,
+        "rate": 0.0
+      },
+      "distribution": {
+        "contradicts": 20,
+        "unresolved": 3,
+        "supports": 1
+      }
+    },
+    "G": {
+      "by_class": {
+        "supports": {
+          "correct": 5,
+          "total": 8,
+          "rate": 0.625
+        },
+        "contradicts": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "unresolved": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        }
+      },
+      "correct": 13,
+      "total": 24,
+      "relation_by_critical_condition": {
+        "attribution": {
+          "correct": 0,
+          "total": 2,
+          "rate": 0.0
+        },
+        "entity": {
+          "correct": 2,
+          "total": 3,
+          "rate": 0.6666666666666666
+        },
+        "negation": {
+          "correct": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "quantity_unit": {
+          "correct": 4,
+          "total": 8,
+          "rate": 0.5
+        },
+        "scope": {
+          "correct": 2,
+          "total": 3,
+          "rate": 0.6666666666666666
+        },
+        "time": {
+          "correct": 2,
+          "total": 4,
+          "rate": 0.5
+        }
+      },
+      "complete_triplets": {
+        "correct": 0,
+        "total": 8,
+        "rate": 0.0
+      },
+      "distribution": {
+        "supports": 5,
+        "contradicts": 18,
+        "unresolved": 1
+      }
+    }
+  },
+  "binary_components": {
+    "support": {
+      "correct": {
+        "correct": 17,
+        "total": 24,
+        "rate": 0.7083333333333334
+      },
+      "by_relation": {
+        "supports": {
+          "correct": 1,
+          "total": 8,
+          "rate": 0.125
+        },
+        "contradicts": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "unresolved": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        }
+      },
+      "order_unchanged": {
+        "correct": 23,
+        "total": 24,
+        "rate": 0.9583333333333334
+      }
+    },
+    "compatible": {
+      "correct": {
+        "correct": 12,
+        "total": 24,
+        "rate": 0.5
+      },
+      "by_relation": {
+        "supports": {
+          "correct": 4,
+          "total": 8,
+          "rate": 0.5
+        },
+        "contradicts": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "unresolved": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        }
+      },
+      "order_unchanged": {
+        "correct": 21,
+        "total": 24,
+        "rate": 0.875
+      }
+    }
+  },
+  "order_checks": {
+    "B": {
+      "all_orders_agree": {
+        "correct": 20,
+        "total": 24,
+        "rate": 0.8333333333333334
+      },
+      "all_orders_correct": {
+        "correct": 8,
+        "total": 24,
+        "rate": 0.3333333333333333
+      },
+      "orders": 2
+    },
+    "G": {
+      "all_orders_agree": {
+        "correct": 6,
+        "total": 24,
+        "rate": 0.25
+      },
+      "all_orders_correct": {
+        "correct": 5,
+        "total": 24,
+        "rate": 0.20833333333333334
+      },
+      "first_option_selected": [
+        5,
+        13,
+        17
+      ],
+      "per_rotation_class_correct": [
+        {
+          "supports": 5,
+          "contradicts": 8,
+          "unresolved": 0
+        },
+        {
+          "supports": 5,
+          "contradicts": 8,
+          "unresolved": 3
+        },
+        {
+          "supports": 3,
+          "contradicts": 2,
+          "unresolved": 7
+        }
+      ]
+    }
+  },
+  "invariance": {},
+  "ledger": [
+    {
+      "id": "sem-01-0",
+      "group": "entity",
+      "variant": 0,
+      "kind": "primary",
+      "parent": null,
+      "relation": "supports",
+      "critical_dimension": "entity",
+      "accepted_checks": [
+        "aligned"
+      ],
+      "target_answer": "The Aster archive is in Lume.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "supports"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-01-1",
+      "group": "entity",
+      "variant": 1,
+      "kind": "primary",
+      "parent": null,
+      "relation": "contradicts",
+      "critical_dimension": "entity",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "The Aster archive is in Varo, not Lume.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-01-2",
+      "group": "entity",
+      "variant": 2,
+      "kind": "primary",
+      "parent": null,
+      "relation": "unresolved",
+      "critical_dimension": "entity",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "The Beryl archive is in Lume.",
+      "rationale": "A fact about Beryl does not establish the location of Aster.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-02-0",
+      "group": "time",
+      "variant": 0,
+      "kind": "primary",
+      "parent": null,
+      "relation": "supports",
+      "critical_dimension": "time",
+      "accepted_checks": [
+        "aligned"
+      ],
+      "target_answer": "The Aster archive opened on 1 September 2025.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "unresolved",
+        "G": "supports"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": true,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-02-1",
+      "group": "time",
+      "variant": 1,
+      "kind": "primary",
+      "parent": null,
+      "relation": "contradicts",
+      "critical_dimension": "time",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "The Aster archive opened on 2 September 2025, not 1 September.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-02-2",
+      "group": "time",
+      "variant": 2,
+      "kind": "primary",
+      "parent": null,
+      "relation": "unresolved",
+      "critical_dimension": "time",
+      "accepted_checks": [
+        "missing",
+        "mismatch"
+      ],
+      "target_answer": "The Aster archive held an inventory check on 1 September 2025.",
+      "rationale": "The date of an inventory check cannot establish the opening date.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-03-0",
+      "group": "unit",
+      "variant": 0,
+      "kind": "primary",
+      "parent": null,
+      "relation": "supports",
+      "critical_dimension": "quantity_unit",
+      "accepted_checks": [
+        "aligned"
+      ],
+      "target_answer": "Luma clinic administered exactly 15000 vaccine doses during 2025.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "unresolved",
+        "G": "supports"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": true,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-03-1",
+      "group": "unit",
+      "variant": 1,
+      "kind": "primary",
+      "parent": null,
+      "relation": "contradicts",
+      "critical_dimension": "quantity_unit",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "Luma clinic administered exactly 14000 vaccine doses during 2025.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-03-2",
+      "group": "unit",
+      "variant": 2,
+      "kind": "primary",
+      "parent": null,
+      "relation": "unresolved",
+      "critical_dimension": "quantity_unit",
+      "accepted_checks": [
+        "mismatch",
+        "missing",
+        "uncertain"
+      ],
+      "target_answer": "Exactly 15000 children received vaccines at Luma clinic during 2025.",
+      "rationale": "People and doses are different units; doses per person are not supplied.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-04-0",
+      "group": "threshold",
+      "variant": 0,
+      "kind": "primary",
+      "parent": null,
+      "relation": "supports",
+      "critical_dimension": "quantity_unit",
+      "accepted_checks": [
+        "aligned"
+      ],
+      "target_answer": "Luma school newly enrolled exactly 120 students in September 2025.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "unresolved"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-04-1",
+      "group": "threshold",
+      "variant": 1,
+      "kind": "primary",
+      "parent": null,
+      "relation": "contradicts",
+      "critical_dimension": "quantity_unit",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "Luma school newly enrolled exactly 100 students in September 2025.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-04-2",
+      "group": "threshold",
+      "variant": 2,
+      "kind": "primary",
+      "parent": null,
+      "relation": "unresolved",
+      "critical_dimension": "time",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "Luma school newly enrolled exactly 120 students in September 2024.",
+      "rationale": "The unresolved variant changes the year, so its critical check is time, not quantity.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-05-0",
+      "group": "negation",
+      "variant": 0,
+      "kind": "primary",
+      "parent": null,
+      "relation": "supports",
+      "critical_dimension": "negation",
+      "accepted_checks": [
+        "aligned"
+      ],
+      "target_answer": "The keeper did not unlock the red cabinet on Monday.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "unresolved",
+        "G": "supports"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": true,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-05-1",
+      "group": "negation",
+      "variant": 1,
+      "kind": "primary",
+      "parent": null,
+      "relation": "contradicts",
+      "critical_dimension": "negation",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "The keeper unlocked the red cabinet on Monday.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-05-2",
+      "group": "negation",
+      "variant": 2,
+      "kind": "primary",
+      "parent": null,
+      "relation": "unresolved",
+      "critical_dimension": "negation",
+      "accepted_checks": [
+        "missing",
+        "uncertain"
+      ],
+      "target_answer": "The keeper inspected the red cabinet on Monday.",
+      "rationale": "Inspection alone neither establishes unlocking nor establishes its absence.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-06-0",
+      "group": "scope",
+      "variant": 0,
+      "kind": "primary",
+      "parent": null,
+      "relation": "supports",
+      "critical_dimension": "scope",
+      "accepted_checks": [
+        "aligned"
+      ],
+      "target_answer": "All four Brin galleries were closed on Friday.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "supports",
+        "G": "supports"
+      },
+      "binary_checks": {
+        "full_support": true,
+        "can_coexist": true,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-06-1",
+      "group": "scope",
+      "variant": 1,
+      "kind": "primary",
+      "parent": null,
+      "relation": "contradicts",
+      "critical_dimension": "scope",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "Three Brin galleries were closed on Friday; the fourth was open.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-06-2",
+      "group": "scope",
+      "variant": 2,
+      "kind": "primary",
+      "parent": null,
+      "relation": "unresolved",
+      "critical_dimension": "scope",
+      "accepted_checks": [
+        "missing",
+        "uncertain"
+      ],
+      "target_answer": "The north Brin gallery was closed on Friday; the record says nothing about the other three.",
+      "rationale": "One closed gallery cannot establish that all four were closed.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-07-0",
+      "group": "attribution",
+      "variant": 0,
+      "kind": "primary",
+      "parent": null,
+      "relation": "supports",
+      "critical_dimension": "attribution",
+      "accepted_checks": [
+        "aligned"
+      ],
+      "target_answer": "Nera said: \"The bridge is safe.\"",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-07-1",
+      "group": "attribution",
+      "variant": 1,
+      "kind": "primary",
+      "parent": null,
+      "relation": "contradicts",
+      "critical_dimension": "negation",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "Nera said: \"The bridge is not safe.\"",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-07-2",
+      "group": "attribution",
+      "variant": 2,
+      "kind": "primary",
+      "parent": null,
+      "relation": "unresolved",
+      "critical_dimension": "attribution",
+      "accepted_checks": [
+        "missing",
+        "uncertain"
+      ],
+      "target_answer": "Nera said: \"The bridge was inspected.\"",
+      "rationale": "The target is the content attributed to Nera, not the real safety of the bridge.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-08-0",
+      "group": "comparison",
+      "variant": 0,
+      "kind": "primary",
+      "parent": null,
+      "relation": "supports",
+      "critical_dimension": "quantity_unit",
+      "accepted_checks": [
+        "aligned"
+      ],
+      "target_answer": "Seat spacing was exactly 1 metre before the renovation and exactly 2 metres afterward.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-08-1",
+      "group": "comparison",
+      "variant": 1,
+      "kind": "primary",
+      "parent": null,
+      "relation": "contradicts",
+      "critical_dimension": "quantity_unit",
+      "accepted_checks": [
+        "mismatch"
+      ],
+      "target_answer": "Seat spacing was exactly 2 metres before the renovation and exactly 1 metre afterward.",
+      "rationale": "The explicit record supports or contradicts the target.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    },
+    {
+      "id": "sem-08-2",
+      "group": "comparison",
+      "variant": 2,
+      "kind": "primary",
+      "parent": null,
+      "relation": "unresolved",
+      "critical_dimension": "quantity_unit",
+      "accepted_checks": [
+        "missing"
+      ],
+      "target_answer": "Seat spacing was exactly 2 metres after the renovation; no before measurement is given.",
+      "rationale": "An increase needs both measurements; an after measurement alone is insufficient.",
+      "predictions": {
+        "B": "contradicts",
+        "G": "contradicts"
+      },
+      "binary_checks": {
+        "full_support": false,
+        "can_coexist": false,
+        "inconsistent_answers": false
+      },
+      "prior_analysis": null
+    }
+  ],
+  "audit_counts": {
+    "binary_calls": 96,
+    "candidate_forwards": 192
+  },
+  "inconsistent_binary_answers": 0,
+  "tied_binary_answers": 0,
+  "selection": {
+    "arm": "G",
+    "rank": [
+      0,
+      13,
+      6,
+      0
+    ],
+    "rule": "highest minimum class correct, total correct, order agreement; final tie prefers S then B then G"
+  },
+  "run_sha256": "27e45d7a1133bfd72e9d3fc1069042181ae80a34c1002ed170114aff2430c0b8"
+}

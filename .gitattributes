@@ -17,3 +17,14 @@ reports/phase2_development/** -text
 reports/pipeline_repair_20261130/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 reports/pipeline_adjustments_20261130/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 reports/review_diagnosis_20261130/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Preserve generated report bytes referenced by the December study manifests.
+reports/*_2026120[1-7]/**/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# These frozen transcripts quote model output verbatim, including whitespace.
+reports/bounded_validation_20261204/CASE_REVIEW.md whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+reports/math_task_comparison_20261203/CASE_REVIEW.md whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+reports/evaluation_basis_20261201/CASES.md whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# The original report generators include a final empty line in these hashes.
+reports/relation_semantic_20261201/REPORT.md whitespace=-blank-at-eof
+reports/semantic_followup_20261201/EVIDENCE.md whitespace=-blank-at-eof
+reports/semantic_recheck_20261201/ANALYSIS_REVIEW.md whitespace=-blank-at-eof
+reports/semantic_recheck_20261201/REPORT.md whitespace=-blank-at-eof

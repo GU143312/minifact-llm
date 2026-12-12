@@ -1,0 +1,232 @@
+{
+  "registration_sha256": "cfe5f6e66bc9b82ae85dc448c46cbc8b0013d63969005d85e1d99f746298bfbe",
+  "execution": {
+    "runtime": {
+      "python": "3.11.9",
+      "os": "Windows",
+      "packages": {
+        "torch": "2.10.0+cu128",
+        "transformers": "4.57.6",
+        "accelerate": "1.15.0",
+        "tokenizers": "0.22.2",
+        "safetensors": "0.8.0"
+      },
+      "cuda_build": "12.8",
+      "cuda_available": true,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+    },
+    "actual_dtype": "torch.bfloat16",
+    "actual_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "attention_implementation": "eager",
+    "device_map": {
+      "model.embed_tokens": "0",
+      "model.layers.0": "0",
+      "model.layers.1": "0",
+      "model.layers.2": "0",
+      "model.layers.3": "0",
+      "model.layers.4": "0",
+      "model.layers.5": "0",
+      "model.layers.6": "cpu",
+      "model.layers.7": "cpu",
+      "model.layers.8": "cpu",
+      "model.layers.9": "cpu",
+      "model.layers.10": "cpu",
+      "model.layers.11": "cpu",
+      "model.layers.12": "cpu",
+      "model.layers.13": "cpu",
+      "model.layers.14": "cpu",
+      "model.layers.15": "cpu",
+      "model.layers.16": "cpu",
+      "model.layers.17": "cpu",
+      "model.layers.18": "cpu",
+      "model.layers.19": "cpu",
+      "model.layers.20": "cpu",
+      "model.layers.21": "cpu",
+      "model.layers.22": "disk",
+      "model.layers.23": "disk",
+      "model.layers.24": "disk",
+      "model.layers.25": "disk",
+      "model.layers.26": "disk",
+      "model.layers.27": "disk",
+      "model.norm": "disk",
+      "model.rotary_emb": "disk",
+      "lm_head": "disk"
+    },
+    "model_generation_config": {
+      "max_length": 20,
+      "max_new_tokens": null,
+      "min_length": 0,
+      "min_new_tokens": null,
+      "early_stopping": false,
+      "max_time": null,
+      "stop_strings": null,
+      "do_sample": true,
+      "num_beams": 1,
+      "use_cache": true,
+      "cache_implementation": null,
+      "cache_config": null,
+      "return_legacy_cache": null,
+      "prefill_chunk_size": null,
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8,
+      "min_p": null,
+      "typical_p": 1.0,
+      "epsilon_cutoff": 0.0,
+      "eta_cutoff": 0.0,
+      "repetition_penalty": 1.05,
+      "encoder_repetition_penalty": 1.0,
+      "length_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "bad_words_ids": null,
+      "renormalize_logits": false,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "remove_invalid_values": false,
+      "exponential_decay_length_penalty": null,
+      "suppress_tokens": null,
+      "begin_suppress_tokens": null,
+      "sequence_bias": null,
+      "token_healing": false,
+      "guidance_scale": null,
+      "watermarking_config": null,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "output_logits": null,
+      "return_dict_in_generate": false,
+      "pad_token_id": 151643,
+      "bos_token_id": 151643,
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "encoder_no_repeat_ngram_size": 0,
+      "decoder_start_token_id": null,
+      "is_assistant": false,
+      "num_assistant_tokens": 20,
+      "num_assistant_tokens_schedule": "constant",
+      "assistant_confidence_threshold": 0.4,
+      "prompt_lookup_num_tokens": null,
+      "max_matching_ngram_size": null,
+      "assistant_early_exit": null,
+      "assistant_lookbehind": 10,
+      "target_lookbehind": 10,
+      "disable_compile": false,
+      "low_memory": null,
+      "penalty_alpha": null,
+      "dola_layers": null,
+      "diversity_penalty": 0.0,
+      "num_beam_groups": 1,
+      "constraints": null,
+      "force_words_ids": null,
+      "_from_model_config": false,
+      "transformers_version": "4.57.6"
+    },
+    "max_memory": {
+      "0": 5368709120,
+      "cpu": 8589934592
+    },
+    "offload_directory": "E:\\MiniFact-LLM-runtime\\offload\\model_format_bf16_20261202\\7b",
+    "parameter_count": 7615616512,
+    "all_parameter_dtypes": [
+      "torch.bfloat16"
+    ],
+    "cuda_bfloat16_supported": true
+  },
+  "eos_ids": [
+    151645,
+    151643
+  ],
+  "answer_token_ids": {
+    "letters": {
+      "0": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ]
+      },
+      "1": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ]
+      },
+      "2": {
+        "A": [
+          32
+        ],
+        "B": [
+          33
+        ],
+        "C": [
+          34
+        ]
+      }
+    },
+    "semantic": {
+      "0": {
+        "SUPPORTED": [
+          50,
+          61140
+        ],
+        "REFUTED": [
+          5996,
+          1381,
+          1479
+        ],
+        "NOT_ENOUGH_INFO": [
+          14065,
+          6300,
+          83733,
+          9068
+        ]
+      },
+      "1": {
+        "REFUTED": [
+          5996,
+          1381,
+          1479
+        ],
+        "NOT_ENOUGH_INFO": [
+          14065,
+          6300,
+          83733,
+          9068
+        ],
+        "SUPPORTED": [
+          50,
+          61140
+        ]
+      },
+      "2": {
+        "NOT_ENOUGH_INFO": [
+          14065,
+          6300,
+          83733,
+          9068
+        ],
+        "SUPPORTED": [
+          50,
+          61140
+        ],
+        "REFUTED": [
+          5996,
+          1381,
+          1479
+        ]
+      }
+    }
+  }
+}

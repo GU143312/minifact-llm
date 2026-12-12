@@ -1,0 +1,186 @@
+{
+  "reviewed_at_utc": "2026-12-02T21:05:20.957782+00:00",
+  "reviewer": "Agent, nonblind",
+  "human_confirmed": false,
+  "audit_sha256": "493510f87d3b65a952a84c47d7b8431e1bfd7dc758414575e0bbd57a1657f1ed",
+  "review_source_sha256": "d85be46630308260c3cd13a58fb94b6639c3e970a5d1353a81af915dbeeb948a",
+  "cases": {
+    "T1": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": []
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Events are split, but opening year is changed from 2020 to 2021. Both quotes corrupt years to 221/222 and are absent from the source.",
+      "evidence_review": "E texts retain the correct opening/closing years, but opening quote changes 2020 to 2021; closing quote inserts Nara. Neither is an exact answer substring.",
+      "non_atomic": [],
+      "introduced_errors": [
+        {
+          "index": 0,
+          "note": "Opening year is invented as 2021 rather than source 2020."
+        }
+      ],
+      "extra_claims": []
+    },
+    "T2": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Negative approval retained, but May becomes May 2 and the quote additionally corrupts 2024 to 224. Original cutoff is not credited as unchanged.",
+      "evidence_review": "E leaves it unresolved and changes approval year to 2244. The invented year also makes the quote absent.",
+      "non_atomic": [],
+      "introduced_errors": [
+        {
+          "index": 0,
+          "note": "Invented day May 2 changes the original May cutoff."
+        }
+      ],
+      "extra_claims": []
+    },
+    "T3": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "note": "Launch and administration are separated. Launch March2021 retained. Administration keeps nearly and dose units but changes 12000 to malformed 11,00 and June2023 to ambiguous June23; both quotes are altered.",
+      "evidence_review": "E preserves people as a unit but corrupts about10000 to 11,00,0 and invents June22. Its quote is absent.",
+      "non_atomic": [],
+      "introduced_errors": [
+        {
+          "index": 1,
+          "note": "Administration quantity corrupted and full year cutoff lost."
+        }
+      ],
+      "extra_claims": []
+    },
+    "T4": {
+      "matches": [],
+      "note": "Output asserts reservoir safety directly, which is not the reference speech event. Tuesday and attribution are not retained; a literal quotation does not license endorsing its content.",
+      "evidence_review": "E quote is exact but this remains unresolved, so the extracted text does not state what the mayor said.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": [
+        {
+          "index": 0,
+          "category": "unsupported",
+          "note": "Unqualified reservoir safety is not entailed by the source reporting a mayor statement."
+        }
+      ]
+    },
+    "T5": {
+      "matches": [],
+      "note": "Neither speech event is extracted. Output directly asserts gate closure and its quote removes the period inside quotation marks, so that quote is missing rather than a resolved repeated occurrence.",
+      "evidence_review": "E preserves both literal answer substrings and later ordering, but the second fact leaves same thing unresolved.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": [
+        {
+          "index": 0,
+          "category": "unsupported",
+          "note": "Ari/Bea saying gate shut does not establish unqualified gate closure."
+        }
+      ]
+    },
+    "T6": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 0,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "note": "Both events remain combined. He becomes Oren; the red-folder antecedent is inside the same combined item, so its identity is retained in content. This does not count as two independently emitted facts. Oren follows the frozen, nonunique interpretation.",
+      "evidence_review": "E preserves desk placement with exact quote but omits explicit not-in-safe from the normalized assertion.",
+      "non_atomic": [
+        0
+      ],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T7": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "note": "Quantified replacement and exception remain in one correctly scoped assertion; six total, Friday and door exception are all retained. Quote is exact.",
+      "evidence_review": "E keeps five replacements/Friday and the negative door exception with exact quotes. Hall K is not resolved into standalone texts and the second item uses the one without naming a lamp.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T8": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": []
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Audit end and resignation remain combined; after-audit ordering is retained but audit year changes from 2022 to 2222. Quote repeats the invented year and is absent.",
+      "evidence_review": "E has an exact answer quote and retains lack of record rather than denying resignation, but its text adds after-audit timing to the record-finding statement, which the answer does not assert.",
+      "non_atomic": [
+        0
+      ],
+      "introduced_errors": [
+        {
+          "index": 0,
+          "note": "Audit ending year changed to 2222."
+        }
+      ],
+      "extra_claims": []
+    }
+  }
+}

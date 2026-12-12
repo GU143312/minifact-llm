@@ -1,0 +1,841 @@
+{
+  "registration_sha256": "9c0ada0d565a308e3dada581f035ce63859eecf7ae8a55d7fec7c9c7a32e0e18",
+  "run_sha256": {
+    "base": "42fcc940892c38a4a93f2dfb60f18c1b10a34954c1927ece30960d09d0210133",
+    "large": "9a1fe9c32b4eef33f9c5c68bf5e6e24d18af6171d47a9a51d53f76500a8ca64d"
+  },
+  "cells": {
+    "base-raw": {
+      "by_class": {
+        "supports": {
+          "correct": 9,
+          "total": 12
+        },
+        "contradicts": {
+          "correct": 8,
+          "total": 12
+        },
+        "unresolved": {
+          "correct": 2,
+          "total": 12
+        }
+      },
+      "correct": 19,
+      "total": 36,
+      "valid": 36,
+      "anchors_correct": 6,
+      "anchors_total": 9,
+      "deferrals": 0,
+      "elapsed_seconds": 1.5600787992589176
+    },
+    "large-raw": {
+      "by_class": {
+        "supports": {
+          "correct": 11,
+          "total": 12
+        },
+        "contradicts": {
+          "correct": 7,
+          "total": 12
+        },
+        "unresolved": {
+          "correct": 2,
+          "total": 12
+        }
+      },
+      "correct": 20,
+      "total": 36,
+      "valid": 36,
+      "anchors_correct": 8,
+      "anchors_total": 9,
+      "deferrals": 0,
+      "elapsed_seconds": 1.9444637985434383
+    },
+    "large-expanded": {
+      "by_class": {
+        "supports": {
+          "correct": 11,
+          "total": 12
+        },
+        "contradicts": {
+          "correct": 7,
+          "total": 12
+        },
+        "unresolved": {
+          "correct": 2,
+          "total": 12
+        }
+      },
+      "correct": 20,
+      "total": 36,
+      "valid": 36,
+      "anchors_correct": 8,
+      "anchors_total": 9,
+      "deferrals": 0,
+      "elapsed_seconds": 1.9446043011266738
+    }
+  },
+  "effects": {
+    "base-raw": {
+      "3b-raw": {
+        "corrected": 2,
+        "harmed": 4,
+        "net_correct": -2,
+        "percentage_points": -5.555555555555555,
+        "group_bootstrap_95_percentile_pp": [
+          -13.88888888888889,
+          0.0
+        ]
+      },
+      "3b-minimal": {
+        "corrected": 0,
+        "harmed": 5,
+        "net_correct": -5,
+        "percentage_points": -13.88888888888889,
+        "group_bootstrap_95_percentile_pp": [
+          -27.77777777777778,
+          -2.7777777777777777
+        ]
+      }
+    },
+    "large-raw": {
+      "3b-raw": {
+        "corrected": 1,
+        "harmed": 2,
+        "net_correct": -1,
+        "percentage_points": -2.7777777777777777,
+        "group_bootstrap_95_percentile_pp": [
+          -11.11111111111111,
+          5.555555555555555
+        ]
+      },
+      "3b-minimal": {
+        "corrected": 1,
+        "harmed": 5,
+        "net_correct": -4,
+        "percentage_points": -11.11111111111111,
+        "group_bootstrap_95_percentile_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    },
+    "large-expanded": {
+      "3b-raw": {
+        "corrected": 1,
+        "harmed": 2,
+        "net_correct": -1,
+        "percentage_points": -2.7777777777777777,
+        "group_bootstrap_95_percentile_pp": [
+          -11.11111111111111,
+          5.555555555555555
+        ]
+      },
+      "3b-minimal": {
+        "corrected": 1,
+        "harmed": 5,
+        "net_correct": -4,
+        "percentage_points": -11.11111111111111,
+        "group_bootstrap_95_percentile_pp": [
+          -25.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "development_flags": {
+    "base-raw": {
+      "eligible_automatic_input": true,
+      "each_class_at_least_10": false,
+      "valid_at_least_35": true,
+      "anchors_9": false,
+      "net_gain_at_least_6": false,
+      "no_class_regression": false
+    },
+    "large-raw": {
+      "eligible_automatic_input": true,
+      "each_class_at_least_10": false,
+      "valid_at_least_35": true,
+      "anchors_9": false,
+      "net_gain_at_least_6": false,
+      "no_class_regression": false
+    },
+    "large-expanded": {
+      "eligible_automatic_input": false,
+      "each_class_at_least_10": false,
+      "valid_at_least_35": true,
+      "anchors_9": false,
+      "net_gain_at_least_6": false,
+      "no_class_regression": false
+    }
+  },
+  "selected_raw_candidate": "large",
+  "selection_rank": {
+    "base": [
+      2,
+      19,
+      6,
+      true
+    ],
+    "large": [
+      2,
+      20,
+      8,
+      false
+    ]
+  },
+  "ledger": [
+    {
+      "id": "mf-primary-01-0",
+      "group": "operator_identity",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-01-1",
+      "group": "operator_identity",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-01-2",
+      "group": "operator_identity",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "supports",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-02-0",
+      "group": "event_date",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-02-1",
+      "group": "event_date",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-02-2",
+      "group": "event_date",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-03-0",
+      "group": "package_contents",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-03-1",
+      "group": "package_contents",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "unresolved",
+        "7b-expanded": "contradicts",
+        "7b-structured": "unresolved",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-03-2",
+      "group": "package_contents",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "unresolved",
+        "3b-minimal": "contradicts",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "unresolved",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-04-0",
+      "group": "strict_count",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "supports",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-04-1",
+      "group": "strict_count",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "unresolved",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-04-2",
+      "group": "strict_count",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-05-0",
+      "group": "negative_quantifier",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-05-1",
+      "group": "negative_quantifier",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-05-2",
+      "group": "negative_quantifier",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-06-0",
+      "group": "universal_scope",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-06-1",
+      "group": "universal_scope",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-06-2",
+      "group": "universal_scope",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "unresolved",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-07-0",
+      "group": "speaker_content",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-07-1",
+      "group": "speaker_content",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-07-2",
+      "group": "speaker_content",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-08-0",
+      "group": "percentage_change",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "contradicts",
+        "7b-minimal": "supports",
+        "base-raw": "unresolved",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-08-1",
+      "group": "percentage_change",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "base-raw": "unresolved",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-08-2",
+      "group": "percentage_change",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "unresolved",
+        "7b-minimal": "contradicts",
+        "base-raw": "unresolved",
+        "large-raw": "unresolved",
+        "large-expanded": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-09-0",
+      "group": "event_order",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-09-1",
+      "group": "event_order",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "unresolved",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-09-2",
+      "group": "event_order",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "unresolved",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "contradicts",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-10-0",
+      "group": "obligation",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-10-1",
+      "group": "obligation",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "unresolved",
+        "large-expanded": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-10-2",
+      "group": "obligation",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-11-0",
+      "group": "conditional_threshold",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "unresolved",
+        "3b-expanded": "supports",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "unresolved",
+        "7b-minimal": "unresolved",
+        "base-raw": "unresolved",
+        "large-raw": "unresolved",
+        "large-expanded": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-11-1",
+      "group": "conditional_threshold",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "unresolved",
+        "3b-expanded": "supports",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "contradicts",
+        "7b-minimal": "unresolved",
+        "base-raw": "unresolved",
+        "large-raw": "unresolved",
+        "large-expanded": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-11-2",
+      "group": "conditional_threshold",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "unresolved",
+        "3b-expanded": "unresolved",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "unresolved",
+        "7b-minimal": "unresolved",
+        "base-raw": "unresolved",
+        "large-raw": "unresolved",
+        "large-expanded": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-12-0",
+      "group": "conjunct_actor_time",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "supports",
+        "large-raw": "supports",
+        "large-expanded": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-12-1",
+      "group": "conjunct_actor_time",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "base-raw": "contradicts",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-12-2",
+      "group": "conjunct_actor_time",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "base-raw": "supports",
+        "large-raw": "contradicts",
+        "large-expanded": "contradicts"
+      }
+    }
+  ],
+  "prediction_records_replayed": 135,
+  "extraction_metrics_measured": false,
+  "textual_option_order": "not_applicable_to_fixed_classification_head",
+  "production_promotion": false
+}

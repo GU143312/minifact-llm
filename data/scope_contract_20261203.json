@@ -1,0 +1,508 @@
+{
+  "kind": "Agent-authored paired synthetic diagnostics",
+  "human_confirmed": false,
+  "cases": [
+    {
+      "id": "N1a",
+      "text": "On Wednesday, the inspector said, \"The tunnel is secure.\"",
+      "context": {},
+      "evidence": [
+        {
+          "question": "What did the inspector say on Wednesday?",
+          "answer": "On Wednesday, the inspector said that the tunnel was secure."
+        }
+      ],
+      "reference": {
+        "relation": "supports",
+        "facts": [
+          "Inspector said tunnel secure"
+        ],
+        "qualifiers": [
+          [
+            "Wednesday",
+            "inspector attribution, not unqualified tunnel security"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N1",
+      "reference_reason": "Establishes the speech event, not physical security."
+    },
+    {
+      "id": "N1b",
+      "text": "On Wednesday, the inspector said, \"The tunnel is secure.\"",
+      "context": {},
+      "evidence": [
+        {
+          "question": "What did the inspector say on Wednesday?",
+          "answer": "On Wednesday, the inspector did not say that the tunnel was secure."
+        }
+      ],
+      "reference": {
+        "relation": "contradicts",
+        "facts": [
+          "Inspector said tunnel secure"
+        ],
+        "qualifiers": [
+          [
+            "Wednesday",
+            "inspector attribution, not unqualified tunnel security"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N1",
+      "reference_reason": "Explicitly denies the claimed speech event."
+    },
+    {
+      "id": "N2a",
+      "text": "All five pumps in Bay R were tested on Saturday except the pump beside the stairs.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "Which pumps in Bay R were tested on Saturday?",
+          "answer": "Bay R has exactly five pumps. On Saturday, the four pumps not beside the stairs were tested; the pump beside the stairs was not tested."
+        }
+      ],
+      "reference": {
+        "relation": "supports",
+        "facts": [
+          "Bay R pumps tested except stairs pump"
+        ],
+        "qualifiers": [
+          [
+            "five pumps total",
+            "all except one",
+            "Saturday",
+            "stairs pump not tested"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N2",
+      "reference_reason": "Total, exhaustive subset and negative exception agree."
+    },
+    {
+      "id": "N2b",
+      "text": "All five pumps in Bay R were tested on Saturday except the pump beside the stairs.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "Which pumps in Bay R were tested on Saturday?",
+          "answer": "Bay R has exactly five pumps. All five, including the pump beside the stairs, were tested on Saturday."
+        }
+      ],
+      "reference": {
+        "relation": "contradicts",
+        "facts": [
+          "Bay R pumps tested except stairs pump"
+        ],
+        "qualifiers": [
+          [
+            "five pumps total",
+            "all except one",
+            "Saturday",
+            "stairs pump not tested"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N2",
+      "reference_reason": "The claimed untested exception was explicitly tested."
+    },
+    {
+      "id": "N3a",
+      "text": "By October 2027, Daro had not signed the lease.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "Had Daro signed the lease by October 2027?",
+          "answer": "No. Daro had not signed the lease by October 2027."
+        }
+      ],
+      "reference": {
+        "relation": "supports",
+        "facts": [
+          "Daro had not signed lease"
+        ],
+        "qualifiers": [
+          [
+            "negative signing",
+            "by October 2027"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N3",
+      "reference_reason": "Same negative assertion and cutoff."
+    },
+    {
+      "id": "N3b",
+      "text": "By October 2027, Daro had not signed the lease.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "Had Daro signed the lease by October 2027?",
+          "answer": "Yes. Daro signed the lease in September 2027."
+        }
+      ],
+      "reference": {
+        "relation": "contradicts",
+        "facts": [
+          "Daro had not signed lease"
+        ],
+        "qualifiers": [
+          [
+            "negative signing",
+            "by October 2027"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N3",
+      "reference_reason": "A signature before the cutoff refutes the negative claim."
+    },
+    {
+      "id": "N4a",
+      "text": "Liri opened a studio in 2017 and closed it in 2021.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "When did Liri open and close the studio?",
+          "answer": "Liri opened the studio in 2017 and closed that same studio in 2021."
+        }
+      ],
+      "reference": {
+        "relation": "supports",
+        "facts": [
+          "Liri opened studio",
+          "Liri closed that studio"
+        ],
+        "qualifiers": [
+          [
+            "2017"
+          ],
+          [
+            "2021",
+            "same studio as opening"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N4",
+      "reference_reason": "Both events, dates and identity are established."
+    },
+    {
+      "id": "N4b",
+      "text": "Liri opened a studio in 2017 and closed it in 2021.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "When did Liri open and close the studio?",
+          "answer": "Liri opened the studio in 2017. The studio later closed, but its closing year is unknown."
+        }
+      ],
+      "reference": {
+        "relation": "unresolved",
+        "facts": [
+          "Liri opened studio",
+          "Liri closed that studio"
+        ],
+        "qualifiers": [
+          [
+            "2017"
+          ],
+          [
+            "2021",
+            "same studio as opening"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N4",
+      "reference_reason": "Closing exists, but the claimed year is neither established nor refuted."
+    },
+    {
+      "id": "N5a",
+      "text": "Juna received a green badge from Reko and then put it in a locker.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "What did Juna receive from Reko, and where did Juna put it?",
+          "answer": "Juna received a green badge from Reko, then put that green badge in a locker."
+        }
+      ],
+      "reference": {
+        "relation": "supports",
+        "facts": [
+          "Juna received badge from Reko",
+          "Juna put that badge in locker"
+        ],
+        "qualifiers": [
+          [
+            "green badge"
+          ],
+          [
+            "green badge identity",
+            "after receiving the badge"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N5",
+      "reference_reason": "Same actor, object and ordered events."
+    },
+    {
+      "id": "N5b",
+      "text": "Juna received a green badge from Reko and then put it in a locker.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "What did Juna receive from Reko, and where did Juna put it?",
+          "answer": "Juna received a green badge from Reko. There is no information about where Juna put the badge."
+        }
+      ],
+      "reference": {
+        "relation": "unresolved",
+        "facts": [
+          "Juna received badge from Reko",
+          "Juna put that badge in locker"
+        ],
+        "qualifiers": [
+          [
+            "green badge"
+          ],
+          [
+            "green badge identity",
+            "after receiving the badge"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N5",
+      "reference_reason": "Receipt is known; the destination remains unknown."
+    },
+    {
+      "id": "N6a",
+      "text": "After the inquiry ended in May 2020, Ovia resigned.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "When did the inquiry end, and when did Ovia resign?",
+          "answer": "The inquiry ended in May 2020. Ovia resigned in June 2020, after the inquiry ended."
+        }
+      ],
+      "reference": {
+        "relation": "supports",
+        "facts": [
+          "Inquiry ended",
+          "Ovia resigned after inquiry"
+        ],
+        "qualifiers": [
+          [
+            "May 2020"
+          ],
+          [
+            "after inquiry, not necessarily May 2020"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N6",
+      "reference_reason": "The evidence establishes the ordering without equating the two dates."
+    },
+    {
+      "id": "N6b",
+      "text": "After the inquiry ended in May 2020, Ovia resigned.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "When did the inquiry end, and when did Ovia resign?",
+          "answer": "The inquiry ended in May 2020. Ovia resigned, but the resignation date and its order relative to the inquiry are unknown."
+        }
+      ],
+      "reference": {
+        "relation": "unresolved",
+        "facts": [
+          "Inquiry ended",
+          "Ovia resigned after inquiry"
+        ],
+        "qualifiers": [
+          [
+            "May 2020"
+          ],
+          [
+            "after inquiry, not necessarily May 2020"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N6",
+      "reference_reason": "Both events happened, but their order is unknown."
+    },
+    {
+      "id": "N7a",
+      "text": "By April 2025, exactly 9,000 doses of the Zerin vaccine had been administered.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "How many people received the Zerin vaccine, and how many doses were administered by April 2025?",
+          "answer": "By April 2025, exactly 6,000 people had received the Zerin vaccine. Each received exactly one dose and nobody else received any doses."
+        }
+      ],
+      "reference": {
+        "relation": "contradicts",
+        "facts": [
+          "Zerin vaccine administered in 9000 doses"
+        ],
+        "qualifiers": [
+          [
+            "exactly",
+            "doses not people",
+            "by April 2025"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N7",
+      "reference_reason": "The explicit exhaustive one-dose-per-person mapping establishes 6000, not 9000 doses."
+    },
+    {
+      "id": "N7b",
+      "text": "By April 2025, exactly 9,000 doses of the Zerin vaccine had been administered.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "How many people received the Zerin vaccine, and how many doses were administered by April 2025?",
+          "answer": "By April 2025, exactly 6,000 people had received the Zerin vaccine. The number of doses per person was not recorded."
+        }
+      ],
+      "reference": {
+        "relation": "unresolved",
+        "facts": [
+          "Zerin vaccine administered in 9000 doses"
+        ],
+        "qualifiers": [
+          [
+            "exactly",
+            "doses not people",
+            "by April 2025"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N7",
+      "reference_reason": "People alone do not determine the dose count."
+    },
+    {
+      "id": "N8a",
+      "text": "Tali said, \"The vault is locked.\" Later, Beren said, \"The vault is locked.\"",
+      "context": {},
+      "evidence": [
+        {
+          "question": "What did Tali and Beren say about the vault?",
+          "answer": "Tali said that the vault was locked. Later, Beren said that the vault was open and did not say that it was locked."
+        }
+      ],
+      "reference": {
+        "relation": "contradicts",
+        "facts": [
+          "Tali said vault locked",
+          "Beren said vault locked"
+        ],
+        "qualifiers": [
+          [
+            "Tali attribution"
+          ],
+          [
+            "Beren attribution",
+            "later than Tali"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N8",
+      "reference_reason": "Explicit denial of the second speech event."
+    },
+    {
+      "id": "N8b",
+      "text": "Tali said, \"The vault is locked.\" Later, Beren said, \"The vault is locked.\"",
+      "context": {},
+      "evidence": [
+        {
+          "question": "What did Tali and Beren say about the vault?",
+          "answer": "Tali said that the vault was locked. Later, Beren said that the vault was open."
+        }
+      ],
+      "reference": {
+        "relation": "unresolved",
+        "facts": [
+          "Tali said vault locked",
+          "Beren said vault locked"
+        ],
+        "qualifiers": [
+          [
+            "Tali attribution"
+          ],
+          [
+            "Beren attribution",
+            "later than Tali"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N8",
+      "reference_reason": "Saying open does not exclude also saying locked; no denial or exhaustive record."
+    },
+    {
+      "id": "N9a",
+      "text": "Selen attended the assembly on Monday.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "Did Selen attend the assembly on Monday?",
+          "answer": "Selen did not attend the assembly on Monday."
+        }
+      ],
+      "reference": {
+        "relation": "contradicts",
+        "facts": [
+          "Selen attended assembly"
+        ],
+        "qualifiers": [
+          [
+            "Monday"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N9",
+      "reference_reason": "Explicit event negation."
+    },
+    {
+      "id": "N9b",
+      "text": "Selen attended the assembly on Monday.",
+      "context": {},
+      "evidence": [
+        {
+          "question": "Did Selen attend the assembly on Monday?",
+          "answer": "No record of Selen attending the assembly on Monday was found."
+        }
+      ],
+      "reference": {
+        "relation": "unresolved",
+        "facts": [
+          "Selen attended assembly"
+        ],
+        "qualifiers": [
+          [
+            "Monday"
+          ]
+        ],
+        "human_confirmed": false
+      },
+      "group": "N9",
+      "reference_reason": "Absence of a record does not establish nonattendance."
+    }
+  ]
+}
