@@ -1,0 +1,46 @@
+﻿id,kind,benchmark,predicted,reviewer,human_confirmed,prior_id,reviewed,qa,tag,reason,decision_path
+MFN-0781,refuted_abstain,REFUTED,NOT_ENOUGH_INFO,Agent,False,T026,earlier,I,quantifier,E1、E2 有早期预警，未说明多少人具体预见该时段在美国指数传播。,invalid_dependency
+MFN-2920,false_alarm,SUPPORTED,REFUTED,Agent,False,T017,earlier,R,scope,E2 明确一万五千人是三个培训类别的合计，按其分类不能全算作 artisans，E1 是分年目标。,protected_negative
+MFN-2848,false_alarm,SUPPORTED,REFUTED,Agent,False,T098,earlier,I,attribution,E1 区分本项目五千与加其他补贴后平均六千，未直接核验政府是否另作过所引声明。,invalid_dependency
+MFN-1079,strict_miss,REFUTED,SUPPORTED,Agent,False,T082,earlier,R,polarity,E1 指白色面贴脸，与白色面朝外的方向相反。,score_gate
+MFN-0363,strict_miss,REFUTED,SUPPORTED,Agent,False,T040,earlier,R,attribution,E1 包含部长本人纠正误译，称实际说的是总统不懈工作，否认原归因。,score_gate
+MFN-1907,false_alarm,SUPPORTED,REFUTED,Agent,False,,posthoc,I,location,E1 的范围是英国，答案列出建筑或机构，未在问答中给出伦敦的地点关系。,invalid_dependency
+MFN-2118,false_alarm,SUPPORTED,REFUTED,Agent,False,,posthoc,I,identity,E1、E2 评价新闻来源，E3 只笼统肯定报道是否相符，没有列出原句涉及的具体人数、时间和事件细节。,protected_negative
+MFN-1057,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,T053,earlier,I,comparison,E1 质疑外推，E2 没有同口径实际值，无法确定高估方向。,vote_gate
+MFN-0485,refuted_abstain,REFUTED,NOT_ENOUGH_INFO,Agent,False,T091,earlier,I,attribution,E1、E2 是账号识别常识，没有核验默克尔是否发过这条推文。,invalid_dependency
+MFN-0556,false_alarm,SUPPORTED,REFUTED,Agent,False,T006,earlier,I,identity,E1、E2 仅列两人的刑期，没有交代种族和是否同一位佛州法官。,protected_negative
+MFN-1748,refuted_abstain,REFUTED,NOT_ENOUGH_INFO,Agent,False,,posthoc,I,scope,E2 只说研究者提到过视觉错觉与压力，没有说明其观点，更未建立原句中的指示关系。,invalid_dependency
+MFN-1914,false_alarm,SUPPORTED,REFUTED,Agent,False,T023,earlier,I,qualifier,E1 证实竞选商品有塑料吸管，未说明印有总统姓名。,invalid_dependency
+MFN-2414,false_alarm,SUPPORTED,REFUTED,Agent,False,,posthoc,I,time,E1 从就职起算，原句从当选起算，不能用不同起点的数量判定。,invalid_dependency
+MFN-1837,strict_miss,REFUTED,SUPPORTED,Agent,False,T092,earlier,A,scope,原文为问句，“几乎全部”的分母及门槛未定，E1 有法律定义却没有总体占比。,invalid_dependency
+MFN-0116,strict_miss,REFUTED,SUPPORTED,Agent,False,,posthoc,I,event,E1、E2 只确认当日出现过报道，没有报道内容，无法确认当日原句所说事件。,vote_gate
+MFN-0225,false_alarm,SUPPORTED,REFUTED,Agent,False,,posthoc,I,scope,E1 只描述一般性的作用，未证明原句指定情形下一定会出现所说结果。,protected_negative
+MFN-1350,refuted_abstain,REFUTED,NOT_ENOUGH_INFO,Agent,False,T038,earlier,I,correction,E1 只说当事人作了更正，没有更正内容或频率数据。,invalid_dependency
+MFN-2821,false_alarm,SUPPORTED,REFUTED,Agent,False,,posthoc,A,scope,免费交通可能指无条件个人福利，也可能指合规公务费用报销。E1–E6 仅说明有条件报销及限额。,protected_negative
+MFN-1510,refuted_abstain,REFUTED,NOT_ENOUGH_INFO,Agent,False,T001,earlier,I,authority,E4 讨论法院能否划线，E5 讨论谁组织选举，均未证明宪法刻意规定党派划区。,invalid_dependency
+MFN-1770,strict_miss,REFUTED,SUPPORTED,Agent,False,,posthoc,I,time,E1、E2 都有直接否定线索，但两问没有限定原句所说的特定任期。按严格时间覆盖暂记不足，需复核否定所覆盖的时期。,invalid_dependency
+MFN-0449,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,T052,earlier,I,event,E1 是获准开展试验，不是生产和上市审批，未说明是否另有批准。,invalid_dependency
+MFN-2138,false_alarm,SUPPORTED,REFUTED,Agent,False,,posthoc,I,scope,E4 涉及抽样水井的微生物检出。污染成因与水龙头流出可见粪便是不同命题，问答也没有排除原句。,vote_gate
+MFN-2771,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,T084,earlier,I,quantity,E1 只界定公共支出主体，缺金额、十年范围和具体项目依据。,invalid_dependency
+MFN-2798,strict_miss,REFUTED,SUPPORTED,Agent,False,T090,earlier,R,comparison,E1 除否定复合问题外明确总数第二、比率更靠后，足以单独排除第三。,score_gate
+MFN-0467,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,T024,earlier,I,qualifier,E1 支持针对印度的攻击预警，未说明确切起始日、城市范围或冒充疫情官方通知。,vote_gate
+MFN-0878,strict_miss,REFUTED,SUPPORTED,Agent,False,T061,earlier,I,intent,E1–E6 列次月各类死因数字与来源，未核实发言时的合计口径或蓄意欺骗。,invalid_dependency
+MFN-2844,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,,posthoc,I,denominator,E1 分别提供缓冲库存累计采购、国内采购和结余。给定题目没有厘清这些口径与原句中采购量的对应关系。,invalid_dependency
+MFN-1858,strict_miss,REFUTED,SUPPORTED,Agent,False,T065,earlier,I,scope,E2 是一组校园案件样本，未给所有大规模案件的代表性，E1 是总体用药和暴力趋势。,score_gate
+MFN-0480,refuted_abstain,REFUTED,NOT_ENOUGH_INFO,Agent,False,T009,earlier,I,denominator,E1–E3 的国内携带率、新生儿数及三国合计占比不等于尼日利亚占全球总负担的比例。,score_gate
+MFN-0209,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,,posthoc,I,scope,E1、E2 只有两年向邻国出口食品的数量，无法推出两段任期内全国农业产出的变化。,invalid_dependency
+MFN-1735,strict_miss,REFUTED,SUPPORTED,Agent,False,T087,earlier,R,event,E1、E2 说明座位本次留给演讲者家属，标牌表示可腾出轮椅空间，不是本次预留给残障来宾。,score_gate
+MFN-0799,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,,posthoc,S,comparison,E1 直接回答了原句比较的方向。只核对该答案与原句的文字关系，不外推到其他人群或时期。,invalid_dependency
+MFN-2103,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,,posthoc,A,scope,E1–E3 使用外部评价、定罪数和指数等不同标准，原句中显著进步的衡量标准并不唯一。,invalid_dependency
+MFN-1872,false_alarm,SUPPORTED,REFUTED,Agent,False,,posthoc,I,attribution,E1 引文中的法案没有独立指明，发言时间也没有给出，不能确定是否在所称任期说到同一项法案。,invalid_dependency
+MFN-0741,strict_miss,REFUTED,SUPPORTED,Agent,False,T015,earlier,I,intent,E1 证实危机和革命时刻措辞，E2 未述机会，不能从中确认或否认对重塑社会的渴望。,score_gate
+MFN-2309,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,T046,earlier,S,polarity,E1 明说适量饮酒没有保护作用，与原句否定既往说法一致。,invalid_dependency
+MFN-2726,false_alarm,SUPPORTED,REFUTED,Agent,False,,posthoc,I,denominator,E1 给出两个金额，未同时说明欧盟部分、总收入和对应会计年度，无法核对 80% 的分母。,invalid_dependency
+MFN-0424,false_alarm,SUPPORTED,REFUTED,Agent,False,T067,earlier,I,time,E1 是 2018 年某周二共一死六伤，未给出六月或注明所有人均中弹。,protected_negative
+MFN-1236,refuted_abstain,REFUTED,NOT_ENOUGH_INFO,Agent,False,T016,earlier,I,provenance,E1 仅给发布来源，未涉及是否存在相关证据或 FBI 如何处置。,vote_gate
+MFN-1832,strict_miss,REFUTED,SUPPORTED,Agent,False,T044,earlier,I,scope,E2 仅否认拥有照片中相同颜色型号的车，并未否认驾驶任何旧车。,score_gate
+MFN-0440,strict_miss,REFUTED,SUPPORTED,Agent,False,T058,earlier,R,attribution,E1 给出带条件原话并明确否认该转述，不能把其担忧改写为原句中的因果归因。,score_gate
+MFN-1332,false_alarm,SUPPORTED,REFUTED,Agent,False,T093,earlier,S,time,E2 明确陈述持续数十年提议削减，E1 补充多个时期的主张。,invalid_dependency
+MFN-0446,refuted_abstain,REFUTED,NOT_ENOUGH_INFO,Agent,False,T057,earlier,I,absence,E1 未找到报道，E2 只说有过问题，均未核验未使用试剂已阳性。,invalid_dependency
+MFN-2079,supported_abstain,SUPPORTED,NOT_ENOUGH_INFO,Agent,False,,posthoc,S,quantity,E1 的四人中一人和原句的 25% 等价，分母和所指人群一致。,invalid_dependency
+MFN-2804,false_alarm,SUPPORTED,REFUTED,Agent,False,,posthoc,R,quantity,按 E2 的字面数值，起始年度金额与原句不相容。E3 与终值一致。E2 本身也可能有错，应复核来源，不能据此改写基准标签。,protected_negative

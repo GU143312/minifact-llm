@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>MiniFact · 证据够不够，错误在哪里</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#f8f8f5,#171b1f); --ink: light-dark(#132a36,#ecf4f5);
+  --sub: light-dark(#50646e,#b1c2cb); --line: light-dark(#d3dcda,#3c4a50);
+  --card: light-dark(#ffffff,#20292e); --accent: light-dark(#005f6d,#7bdcda);
+  --good: light-dark(#106540,#84d6a3); --bad: light-dark(#a33c27,#ffaf9d);
+  --soft: color-mix(in srgb,var(--accent) 7%,var(--card));
+  --muted: color-mix(in srgb,var(--sub) 15%,transparent);
+  --base: light-dark(#5d6971,#c3cbd0);
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--paper); color:var(--ink); font:15px/1.65 system-ui,-apple-system,"Microsoft YaHei",sans-serif; font-variant-numeric:tabular-nums}
+main {width:min(1120px,100%); margin:auto; padding:26px 36px 40px}
+header,nav,.line,.control,.brand {display:flex; align-items:center; flex-wrap:wrap; gap:12px}
+header {justify-content:space-between; color:var(--sub); border-bottom:1px solid var(--line); padding-bottom:16px}
+.brand {font-size:15px; font-weight:650; color:var(--accent); letter-spacing:.03em}
+.mark {display:inline-block; height:20px; width:19px; background:linear-gradient(to right,var(--accent) 0 21%,transparent 21% 40%,var(--accent) 40% 61%,transparent 61% 80%,var(--accent) 80%); clip-path:polygon(0 31%,60% 31%,60% 0,100% 0,100% 100%,0 100%)}
+p,h1,h2,h3 {margin:0}
+h1 {font-size:clamp(25px,3.8vw,38px); margin:23px 0 6px; line-height:1.32; letter-spacing:-.025em; font-weight:720}
+h2 {font-size:19px; line-height:1.45; font-weight:650}
+h3 {font-size:16px; font-weight:600}
+.subtitle,#description,.foot,.note,.micro,small {color:var(--sub)}
+small,.micro {font-size:13px}
+nav {gap:7px; margin:21px 0 18px}
+nav button {padding-inline:12px; flex:1 1 auto}
+button,select {font:inherit; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:7px; padding:8px 14px; min-height:42px; max-width:100%}
+button[aria-pressed=true] {background:var(--ink); color:var(--paper); border-color:var(--ink); font-weight:600}
+button:hover,select:hover {border-color:var(--accent)}
+.panel {padding:24px 28px; border:1px solid var(--line); border-radius:14px; background:var(--card); margin-bottom:16px}
+.control {justify-content:space-between; align-items:flex-start; margin-bottom:8px}
+.control label {display:flex; align-items:center; gap:9px; max-width:100%; flex-wrap:wrap}
+.control label span {font-size:13px; color:var(--sub)}
+#description {max-width:78ch; font-size:14px; margin-top:4px}
+.finding {border-left:4px solid var(--accent); background:var(--soft); padding:12px 16px; margin:17px 0 12px; font-size:15px; line-height:1.8}
+.legend {display:flex; flex-wrap:wrap; gap:6px 17px; color:var(--sub); font-size:13px; padding:8px 0}
+.dot {width:11px; height:11px; display:inline-block; border-radius:50%; vertical-align:baseline; background:var(--accent); margin-right:6px}
+.hollow {background:var(--card); border:2px solid var(--base)}
+.flag {display:inline-block; height:11px; border-left:2px dashed var(--sub); margin:0 8px 0 3px}
+.row {display:grid; grid-template-columns:134px 1fr 134px 134px 96px; gap:15px; align-items:center; text-align:right; padding:12px 0; border-top:1px solid var(--line); line-height:1.35}
+.row.head {font-size:13px; color:var(--sub); border:none; padding:5px 0 8px}
+.row>div:first-child {text-align:left}
+.row small {display:block; margin-top:4px}
+.track {height:27px; position:relative; margin:0 8px; background:repeating-linear-gradient(90deg,var(--muted) 0 1px,transparent 1px 25%)}
+.track:after {content:""; position:absolute; top:13px; left:0; right:0; height:2px; background:var(--muted)}
+.track>* {position:absolute; z-index:1}
+.track .flag {height:27px; margin:0; top:0}
+.track .dot {left:0; top:8px; transform:translateX(-50%); width:12px; height:12px}
+.track .hollow {width:16px; height:16px; top:6px}
+.gap {height:4px; top:12px; background:var(--accent)}
+.base {color:var(--sub)}
+.now {color:var(--accent)}
+.now,.base {font-size:18px}
+.gain {color:var(--good)}
+.loss {color:var(--bad)}
+.delta {font-weight:620; font-size:17px}
+.axis {display:flex; justify-content:space-between; padding-inline:5px; color:var(--sub)}
+.note {font-size:13px; margin-top:11px}
+.detail {display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:28px}
+.detail h2 {margin-bottom:10px}
+.detail p {font-size:14px; line-height:1.8; margin:7px 0}
+.detail b {color:var(--accent)}
+.tablewrap {overflow:auto}
+table {border-collapse:collapse; width:100%; font-size:14px}
+th,td {font-weight:450; padding:7px 8px; text-align:right; border-bottom:1px solid var(--line)}
+th {font-size:13px; color:var(--sub)}
+th:first-child,td:first-child {text-align:left; padding-left:0}
+td:last-child,th:last-child {padding-right:0}
+summary {color:var(--accent); font-weight:600; margin:8px 0}
+details p {margin:6px 0}
+.foot {font-size:13px; padding:0 5px}
+@media(max-width:890px) {
+  main {padding:18px 21px} .row {grid-template-columns:110px 1fr 100px 100px 86px; gap:9px}
+  .panel {padding:20px} .detail {gap:18px}
+}
+@media(max-width:690px) {
+  .detail {grid-template-columns:1fr}
+  .row {grid-template-columns:1fr 1fr 1fr; gap:7px; padding-block:13px}
+  .row>div:first-child {grid-column:1 / 3}
+  .row .track {grid-row:2; grid-column:1/4}
+  .row .base {grid-row:3; grid-column:1 / 2; text-align:left}
+  .row .now {grid-row:3; grid-column:2 / 4}
+  .row .delta {grid-row:1; grid-column:3 / 4; white-space:nowrap}
+  .row .delta small,.row>div:first-child small {display:inline; margin-left:5px}
+  .row.head {display:none} .row .base,.row .now {font-size:16px}
+  .row .base:before {content:"直判  "; font-size:13px}
+  .row .now:before {content:"对照方法  "; font-size:13px}
+  .row .delta {font-size:15px}
+  nav {display:grid; grid-template-columns:1fr 1fr; gap:6px}
+  nav button {font-size:14px; padding:7px; line-height:1.5}
+  select {font-size:16px} button,select {min-height:44px}
+  .control {gap:10px}
+}
+@media(max-width:425px) {
+  main {padding:14px 10px 26px} h1 {font-size:25px}
+  .panel {padding:16px 13px} .finding {padding:10px 11px}
+  .row>div:first-child small,.row .delta small {display:block; margin-left:0}
+  .control label {width:100%} select {width:100%} .subtitle {font-size:14px}
+}
+@media print {main{padding:0} nav,.control label{display:none} .panel{break-inside:avoid} body{font-size:12px}}
+</style>
+</head>
+<body>
+<main id="minifact">
+<header><div class="brand"><span class="mark" aria-hidden="true"></span>MiniFact · 研究记录</div><small>2026 年 12 月 16 至 17 日　/　证据核对实验</small></header>
+<h1>证据够不够，错误在哪里？</h1>
+<p class="subtitle">先看真实声明，再检查局部错误和数字口径。各组回答不同问题，分别计分。</p>
+<nav aria-label="选择实验" id="groups"></nav>
+<section class="panel">
+<div class="control">
+  <div><h2 id="topic"></h2><p id="size" class="micro"></p></div>
+  <label><span>与原始直判比较</span><select id="method"></select></label>
+</div>
+<p id="description"></p>
+<p class="finding" id="headline" aria-live="polite"></p>
+<div class="legend"><span><i class="dot hollow"></i>原始 3B 直判</span><span><i class="dot"></i><span id="other"></span></span><span><i class="flag"></i>验收线</span></div>
+<div id="results" aria-label="准确率和三项风险的同题对比"></div>
+<p id="uncertainty" class="note"></p>
+</section>
+<section class="panel detail">
+  <div><h2 id="probe"></h2><div id="detail"></div></div>
+  <div><h2>哪些判断变了？</h2><div id="moves"></div></div>
+</section>
+<details class="foot">
+<summary>读数方法与数据来源</summary>
+<p>对真假配平的样本，所有弃答与无效都计错。假判真是明确放过错误，含弃答未检出还包括没有明确指出冲突的情况。真判假衡量误伤。三个风险列按各自真假分母计算，不相加。</p>
+<p>目标为配平准确率严格超过 80%，比原始直判至少多 5 个百分点，差值置信区间下限为正。三项风险分别不得超过 10%、15%、25%，也不得高于直判。仍要检验风险变化上界与额外反例。命中一条线不代表整体验收通过。</p>
+<p>真实声明来自 Karisani 与 Ji 发布的 Snopes 子集。摘要来自 Niu 等人的 RAGTruth。人口统计句由项目按 Eurostat 的地区表编写。规范句与首轮改写共用地区，后两轮另取 144 地和 84 地。失业月报取真实发布句并另写对照。旧题只作回归。图中区间采用同组重采样 10,000 次。转述或模型评分并不构成独立证据。</p>
+<p>报道与财报改写取自 Laban 等人的 SummEdits，按 CC BY 4.0 使用并重新配对。追加方法采用 Tang 等人的 MiniCheck 结合本项目训练的局部核对器。筛查只决定是否送复核，明确判反另计。</p>
+</details>
+</main>
+<script type="application/json" id="data">__ALIGNMENT_DATA__</script>
+<script>
+"use strict";
+const get=id=>document.getElementById(id);
+const db=JSON.parse(get("data").textContent);
+const fmt=n=>(100*n).toFixed(1)+"%";
+const signed=n=>(n>0?"+":n<0?"−":"")+(100*Math.abs(n)).toFixed(1);
+const sign=(pos,change)=>Math.abs(change)<1e-9?"":(pos?change>0:change<0)?"gain":"loss";
+const ratio=(n,d)=>d?n+" / "+d+"（"+fmt(n/d)+"）":"—";
+const metric=[
+  ["准确率","correct","n",.8,"大于 80%"],
+  ["假判真","strict","f",.1,"不超过 10%"],
+  ["含弃答未检出","missed","f",.15,"不超过 15%"],
+  ["真判假","fp","t",.25,"不超过 25%"]
+];
+const nice=db.labels;
+let active=db.sets[0];
+function table(columns,values) {
+  return '<div class="tablewrap"><table><thead><tr>'+columns.map(x=>'<th scope="col">'+x+'</th>').join("")+
+    '</tr></thead><tbody>'+values.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+}
+function brief(t) {return "<p>"+t+"</p>"}
+function choose(view){
+  active=view;
+  [...get("groups").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(db.sets[i]===active)));
+  get("method").replaceChildren();
+  for (const m of active.options) {const o=document.createElement("option");o.value=m;o.textContent=nice[m];get("method").append(o)}
+  get("topic").textContent=active.title;
+  get("description").textContent=active.description;
+  get("size").textContent="主比较 "+active.totals.D.n+" 条　·　"+(active.edit?"相符、不相符各 ":"真、假各 ")+active.totals.D.f+" 条";
+  get("probe").textContent=active.subtitle;
+  draw();
+}
+function riskGap(base,candidate,edit){
+  const {t,f,strict,missed,fp}=candidate;
+  const required=Math.max(Math.floor(4*candidate.n/5)+1,base.correct+Math.ceil(candidate.n/20));
+  const labels=edit?["不相符判支持","未明确判反","相符判反"]:["假判真","未检出","真判假"];
+  const counts=[strict-Math.min(base.strict,Math.floor(f/10)),
+                missed-Math.min(base.missed,Math.floor(3*f/20)),
+                fp-Math.min(base.fp,Math.floor(t/4))];
+  const issues=counts.map((gap,i)=>gap>0?labels[i]+"少 "+gap+" 条":"").filter(Boolean);
+  const text=issues.length?"三项风险中，至少还需"+issues.join("、")+"。各项缺口不可相加。":
+    "三项风险的观察值都在上限内。是否能排除风险上升，还要看区间和其他对照。";
+  return "同时达到两项准确率要求，至少需答对 "+required+" 条。"+text;
+}
+function draw(){
+  const view=active, m=get("method").value, a=view.totals.D, b=view.totals[m];
+  const difference=(b.correct-a.correct)/b.n;
+  const gap=Math.max(0,Math.floor(.8*b.n)+1-b.correct);
+  get("other").textContent=nice[m];
+  get("headline").textContent=nice[m]+"答对 "+b.correct+" 条，"+(gap?"距离严格超过 80% 还差 "+gap+" 条。":"准确率超过 80%。")+
+    "与直判相比，答对数"+delta(b.correct-a.correct)+"，未明确检出的错误"+delta(b.missed-a.missed)+"。";
+  let s='<div class="row head"><div>指标</div><div class="axis"><span>0%</span><span>50%</span><span>100%</span></div><div>原始直判</div><div>对照方法</div><div>差值 / 百分点</div></div>';
+  metric.forEach(([title,k,n,threshold,goal],i)=>{
+    if(view.edit)title=["准确率","不相符判支持","未明确判反","相符判反"][i];
+    const x=a[k]/a[n],y=b[k]/b[n];
+    s+='<div class="row measure"><div><h3>'+title+'</h3><small>'+goal+'</small></div>'+
+       '<div class="track" aria-hidden="true"><i class="flag" style="left:'+threshold*100+'%"></i>'+
+       '<i class="gap" style="left:'+Math.min(x,y)*100+'%;width:'+Math.abs(y-x)*100+'%"></i>'+
+       '<i class="dot hollow" style="left:'+x*100+'%"></i><i class="dot" style="left:'+y*100+'%"></i></div>'+
+       '<div class="base">'+fmt(x)+'<small>'+a[k]+' / '+a[n]+'</small></div>'+
+       '<div class="now">'+fmt(y)+'<small>'+b[k]+' / '+b[n]+'</small></div>'+
+       '<div class="delta '+sign(i===0,y-x)+'">'+signed(y-x)+'<small>百分点</small></div></div>';
+  });
+  get("results").innerHTML=s;
+  const ci=view.ci[m];
+  get("uncertainty").textContent=ci?"准确率差 "+signed(difference)+" 个百分点，按"+view.unit+"重采样的 95% 区间为 "+signed(ci[0])+" 至 "+signed(ci[1])+" 个百分点。":"此项是解释结果的对照，未作为主方法选择。";
+  const w=view.moves[m];
+  get("moves").innerHTML=brief("同一批题，原先错后改对 <b>"+w[0]+"</b> 条，原先对后改错 <b>"+w[1]+"</b> 条。")+
+    table(["风险","新增","挽回","净变化"],(view.edit?["不相符判支持","未明确判反","相符判反"]:["假判真","含弃答未检出","真判假"]).map((label,i)=>{
+      const pair=w[i+2];return [label,pair[0],pair[1],signedInt(pair[0]-pair[1])]}))+
+    brief("其中 "+b.abstain+" 条判为证据不足，"+b.invalid+" 条无效。"+(view.edit?"下方筛查另算送交复核的结果。":"未检出已包含假判真。"))+
+    brief(riskGap(a,b,view.edit));
+  get("detail").innerHTML=view.details[m].map(brief).join("");
+}
+function delta(n){return n===0?"不变":(n>0?"增加 ":"减少 ")+Math.abs(n)+" 条"}
+function signedInt(n){return (n>0?"+":"")+n}
+for(const v of db.sets){
+  const b=document.createElement("button");b.type="button";b.textContent=v.name;
+  b.addEventListener("click",()=>choose(v));get("groups").append(b)
+}
+get("method").addEventListener("change",draw);
+choose(active);
+</script>
+</body>
+</html>

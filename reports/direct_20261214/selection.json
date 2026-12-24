@@ -1,0 +1,42 @@
+{
+  "method": "Q4+R4+NLI_state/fallback",
+  "family": "base",
+  "plan": {
+    "recipe": {
+      "signals": [
+        "Q4",
+        "R4",
+        "NLI"
+      ],
+      "hidden": [
+        "Q4",
+        "R4"
+      ]
+    },
+    "estimator": "Q4+R4+NLI_state",
+    "decision": {
+      "policy": "fallback",
+      "lower": -0.05,
+      "upper": 0.2,
+      "oof_max_risk_excess": 0.0,
+      "oof_utility": 0.9255833333333333
+    },
+    "oof_digest": "f8df628d5cdaa4be55b8cb425e96099ff852b5b1ed962dec409feecf54397739"
+  },
+  "reads": [
+    "Q4",
+    "R4",
+    "NLI",
+    "D"
+  ],
+  "required_with_baseline": [
+    "D",
+    "Q4",
+    "R4",
+    "NLI"
+  ],
+  "coefficient_sha256": "908fcef308d843c267db11c9ba5368cbd897ac824850a02531f141f7e3ba3900",
+  "parameters": 5131,
+  "choice_sha256": "7b454dd0024811c0387fa3cb8903703bfeb4ba721a0c1bd19dd5de596c87040f",
+  "utc": "2026-12-13T21:11:15.812512+00:00"
+}

@@ -1,0 +1,530 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-01T09:39:01.296892+00:00",
+  "registered_source_files": 69,
+  "previous_65_files_unchanged": true,
+  "historical_artifacts_unchanged": 66,
+  "registration_sha256": "fe1d23f80e4b3e5922e5af72e2d9c5fbe21fcb8158b3212ed1170f0966969a3e",
+  "snapshot_sha256": "3ca2d04dede7d9d0eef9f8394ca60ed40b81f72490b8eb07dded4627af6fcc9b",
+  "snapshot_crc_and_hashes_passed": true,
+  "preflight": {
+    "registered_at_utc": "2026-12-01T08:13:34.017514+00:00",
+    "registered_source_files": 69,
+    "previous_65_unchanged": true,
+    "python_tests": 359,
+    "failures": 0,
+    "skips": 0,
+    "test_seconds": 54.183,
+    "test_command": "E:/MiniFact-LLM-runtime/.venv/Scripts/python.exe -m unittest discover -s tests",
+    "real_tokenizer_test_enabled": true,
+    "tests_log_sha256": "0f0d14b383a649c0be74dba428680f8c35a4d98228a92e09c02601d4c3420ea6",
+    "registration_sha256": "fe1d23f80e4b3e5922e5af72e2d9c5fbe21fcb8158b3212ed1170f0966969a3e",
+    "snapshot_sha256": "3ca2d04dede7d9d0eef9f8394ca60ed40b81f72490b8eb07dded4627af6fcc9b"
+  },
+  "stages": {
+    "selection": {
+      "arm_results": 12,
+      "generation_calls": 12,
+      "run_sha256": "00836a838bf3b3c4cee29163558b1b4826500d312ee4f778b72067eefb94889a",
+      "freeze_sha256": "e937df6d90f3b13c20069cad5275899d737abb3ee2baff8ec0dd463567705808",
+      "failures": []
+    },
+    "diagnostic": {
+      "arm_results": 60,
+      "generation_calls": 60,
+      "run_sha256": "697009f47cf0dd1daf96891c324e61c71954f9fc20bdb9041aa526adcc7b6c25",
+      "freeze_sha256": "5c56fc683b01bba16f9da61c2796c2ed6a78368e3526f2a7fb17818019eeedc3",
+      "failures": []
+    },
+    "test": {
+      "arm_results": 360,
+      "generation_calls": 1017,
+      "run_sha256": "ce1f9279f0af89db3e9c4b8015824014ea113feba679ab5626ad083ca8ee85d8",
+      "freeze_sha256": "16539c12b40177642738a1c53dcef65cc0cae2f0139ad4b9263d757fbf38af09",
+      "failures": []
+    }
+  },
+  "H_direct_reproduction": [
+    {
+      "id": "MFR-2024",
+      "same": true
+    },
+    {
+      "id": "MFR-0198",
+      "same": true
+    },
+    {
+      "id": "MFR-2157",
+      "same": true
+    },
+    {
+      "id": "MFR-0516",
+      "same": true
+    },
+    {
+      "id": "MFR-0880",
+      "same": true
+    },
+    {
+      "id": "MFR-0108",
+      "same": true
+    },
+    {
+      "id": "MFR-0260",
+      "same": true
+    },
+    {
+      "id": "MFR-0675",
+      "same": true
+    },
+    {
+      "id": "MFR-0203",
+      "same": true
+    },
+    {
+      "id": "MFR-1017",
+      "same": true
+    },
+    {
+      "id": "MFR-0952",
+      "same": true
+    },
+    {
+      "id": "MFR-2177",
+      "same": true
+    },
+    {
+      "id": "MFR-0956",
+      "same": true
+    },
+    {
+      "id": "MFR-2373",
+      "same": true
+    },
+    {
+      "id": "MFR-0778",
+      "same": true
+    },
+    {
+      "id": "MFR-0691",
+      "same": true
+    },
+    {
+      "id": "MFR-2882",
+      "same": true
+    },
+    {
+      "id": "MFR-0572",
+      "same": true
+    },
+    {
+      "id": "MFR-1468",
+      "same": true
+    },
+    {
+      "id": "MFR-0992",
+      "same": true
+    },
+    {
+      "id": "MFR-0806",
+      "same": true
+    },
+    {
+      "id": "MFR-1097",
+      "same": true
+    },
+    {
+      "id": "MFR-0246",
+      "same": true
+    },
+    {
+      "id": "MFR-2240",
+      "same": true
+    },
+    {
+      "id": "MFR-2274",
+      "same": true
+    },
+    {
+      "id": "MFR-0444",
+      "same": true
+    },
+    {
+      "id": "MFR-0757",
+      "same": true
+    },
+    {
+      "id": "MFR-1184",
+      "same": true
+    },
+    {
+      "id": "MFR-1064",
+      "same": true
+    },
+    {
+      "id": "MFR-1127",
+      "same": true
+    },
+    {
+      "id": "MFR-2275",
+      "same": true
+    },
+    {
+      "id": "MFR-0912",
+      "same": true
+    },
+    {
+      "id": "MFR-2233",
+      "same": true
+    },
+    {
+      "id": "MFR-2284",
+      "same": true
+    },
+    {
+      "id": "MFR-1733",
+      "same": true
+    },
+    {
+      "id": "MFR-0980",
+      "same": true
+    },
+    {
+      "id": "MFR-1513",
+      "same": true
+    },
+    {
+      "id": "MFR-2049",
+      "same": true
+    },
+    {
+      "id": "MFR-2899",
+      "same": true
+    },
+    {
+      "id": "MFR-0629",
+      "same": true
+    },
+    {
+      "id": "MFR-2877",
+      "same": true
+    },
+    {
+      "id": "MFR-2018",
+      "same": true
+    },
+    {
+      "id": "MFR-0086",
+      "same": true
+    },
+    {
+      "id": "MFR-0272",
+      "same": true
+    },
+    {
+      "id": "MFR-1005",
+      "same": true
+    },
+    {
+      "id": "MFR-1358",
+      "same": true
+    },
+    {
+      "id": "MFR-1004",
+      "same": true
+    },
+    {
+      "id": "MFR-0271",
+      "same": true
+    },
+    {
+      "id": "MFR-0143",
+      "same": true
+    },
+    {
+      "id": "MFR-2061",
+      "same": true
+    },
+    {
+      "id": "MFR-2937",
+      "same": true
+    },
+    {
+      "id": "MFR-1274",
+      "same": true
+    },
+    {
+      "id": "MFR-2452",
+      "same": true
+    },
+    {
+      "id": "MFR-2293",
+      "same": true
+    },
+    {
+      "id": "MFR-1188",
+      "same": true
+    },
+    {
+      "id": "MFR-1569",
+      "same": true
+    },
+    {
+      "id": "MFR-0200",
+      "same": true
+    },
+    {
+      "id": "MFR-0441",
+      "same": true
+    },
+    {
+      "id": "MFR-1819",
+      "same": true
+    },
+    {
+      "id": "MFR-1909",
+      "same": true
+    },
+    {
+      "id": "MFR-0337",
+      "same": true
+    },
+    {
+      "id": "MFR-1499",
+      "same": true
+    },
+    {
+      "id": "MFR-0014",
+      "same": true
+    },
+    {
+      "id": "MFR-1724",
+      "same": true
+    },
+    {
+      "id": "MFR-1729",
+      "same": true
+    },
+    {
+      "id": "MFR-2859",
+      "same": true
+    },
+    {
+      "id": "MFR-0814",
+      "same": true
+    },
+    {
+      "id": "MFR-1139",
+      "same": true
+    },
+    {
+      "id": "MFR-1633",
+      "same": true
+    },
+    {
+      "id": "MFR-0259",
+      "same": true
+    },
+    {
+      "id": "MFR-0101",
+      "same": true
+    },
+    {
+      "id": "MFR-1910",
+      "same": true
+    },
+    {
+      "id": "MFR-0963",
+      "same": true
+    },
+    {
+      "id": "MFR-1728",
+      "same": true
+    },
+    {
+      "id": "MFR-0199",
+      "same": true
+    },
+    {
+      "id": "MFR-0779",
+      "same": true
+    },
+    {
+      "id": "MFR-1219",
+      "same": true
+    },
+    {
+      "id": "MFR-1808",
+      "same": true
+    },
+    {
+      "id": "MFR-2718",
+      "same": true
+    },
+    {
+      "id": "MFR-0873",
+      "same": true
+    },
+    {
+      "id": "MFR-2436",
+      "same": true
+    },
+    {
+      "id": "MFR-2100",
+      "same": true
+    },
+    {
+      "id": "MFR-1185",
+      "same": true
+    },
+    {
+      "id": "MFR-2295",
+      "same": true
+    },
+    {
+      "id": "MFR-2445",
+      "same": true
+    },
+    {
+      "id": "MFR-0783",
+      "same": true
+    },
+    {
+      "id": "MFR-2399",
+      "same": true
+    },
+    {
+      "id": "MFR-2828",
+      "same": true
+    },
+    {
+      "id": "MFR-1198",
+      "same": true
+    },
+    {
+      "id": "MFR-0351",
+      "same": true
+    },
+    {
+      "id": "MFR-1483",
+      "same": true
+    },
+    {
+      "id": "MFR-1329",
+      "same": true
+    },
+    {
+      "id": "MFR-1771",
+      "same": true
+    },
+    {
+      "id": "MFR-1946",
+      "same": true
+    },
+    {
+      "id": "MFR-1952",
+      "same": true
+    },
+    {
+      "id": "MFR-2047",
+      "same": true
+    },
+    {
+      "id": "MFR-0635",
+      "same": true
+    },
+    {
+      "id": "MFR-1343",
+      "same": true
+    },
+    {
+      "id": "MFR-1854",
+      "same": true
+    },
+    {
+      "id": "MFR-2556",
+      "same": true
+    },
+    {
+      "id": "MFR-0450",
+      "same": true
+    },
+    {
+      "id": "MFR-2022",
+      "same": true
+    },
+    {
+      "id": "MFR-2155",
+      "same": true
+    },
+    {
+      "id": "MFR-2108",
+      "same": true
+    },
+    {
+      "id": "MFR-1822",
+      "same": true
+    },
+    {
+      "id": "MFR-2886",
+      "same": true
+    },
+    {
+      "id": "MFR-0953",
+      "same": true
+    },
+    {
+      "id": "MFR-1195",
+      "same": true
+    },
+    {
+      "id": "MFR-0666",
+      "same": true
+    },
+    {
+      "id": "MFR-0231",
+      "same": true
+    },
+    {
+      "id": "MFR-2036",
+      "same": true
+    },
+    {
+      "id": "MFR-1368",
+      "same": true
+    },
+    {
+      "id": "MFR-1607",
+      "same": true
+    },
+    {
+      "id": "MFR-1058",
+      "same": true
+    },
+    {
+      "id": "MFR-1983",
+      "same": true
+    },
+    {
+      "id": "MFR-2439",
+      "same": true
+    },
+    {
+      "id": "MFR-1568",
+      "same": true
+    },
+    {
+      "id": "MFR-0966",
+      "same": true
+    },
+    {
+      "id": "MFR-2296",
+      "same": true
+    },
+    {
+      "id": "MFR-0776",
+      "same": true
+    }
+  ],
+  "limits": "Identical greedy D calls within H check runtime consistency, not independent repeats or generalization. All mismatches would be retained, never rerun for a preferred outcome."
+}

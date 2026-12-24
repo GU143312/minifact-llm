@@ -1,0 +1,150 @@
+{
+  "dev": {
+    "classes": {
+      "all": {
+        "n": 56,
+        "valid_auxiliaries": 33,
+        "reasons": {
+          "score_gate": 4,
+          "retained": 36,
+          "invalid_dependency": 10,
+          "corrected": 1,
+          "vote_gate": 3,
+          "protected_negative": 2
+        },
+        "baseline_correct": 36,
+        "chosen_correct": 37,
+        "potential_before_votes": 44,
+        "flexible_scores": 41,
+        "flexible_format": 40,
+        "flexible_both": 46
+      },
+      "SUPPORTED": {
+        "n": 28,
+        "valid_auxiliaries": 10,
+        "reasons": {
+          "retained": 16,
+          "invalid_dependency": 7,
+          "vote_gate": 3,
+          "protected_negative": 2
+        },
+        "baseline_correct": 16,
+        "chosen_correct": 16,
+        "potential_before_votes": 19,
+        "flexible_scores": 16,
+        "flexible_format": 17,
+        "flexible_both": 18
+      },
+      "REFUTED": {
+        "n": 28,
+        "valid_auxiliaries": 23,
+        "reasons": {
+          "score_gate": 4,
+          "retained": 20,
+          "corrected": 1,
+          "invalid_dependency": 3
+        },
+        "baseline_correct": 20,
+        "chosen_correct": 21,
+        "potential_before_votes": 25,
+        "flexible_scores": 25,
+        "flexible_format": 23,
+        "flexible_both": 28
+      }
+    },
+    "polarity": {
+      "SUPPORTED/SUPPORTED": 14,
+      "REFUTED/REFUTED": 35,
+      "SUPPORTED/REFUTED": 4,
+      "NOT_ENOUGH_INFO/REFUTED": 2,
+      "REFUTED/SUPPORTED": 1
+    },
+    "missing": {
+      "Q": {
+        "n": 22,
+        "support": 17,
+        "refute": 5
+      },
+      "B": {
+        "n": 9,
+        "support": 6,
+        "refute": 3
+      }
+    }
+  },
+  "history": {
+    "classes": {
+      "all": {
+        "n": 200,
+        "valid_auxiliaries": 114,
+        "reasons": {
+          "invalid_dependency": 24,
+          "corrected": 9,
+          "retained": 146,
+          "protected_negative": 7,
+          "score_gate": 9,
+          "vote_gate": 5
+        },
+        "baseline_correct": 146,
+        "chosen_correct": 155,
+        "potential_before_votes": 169,
+        "flexible_scores": 164,
+        "flexible_format": 161,
+        "flexible_both": 176
+      },
+      "SUPPORTED": {
+        "n": 100,
+        "valid_auxiliaries": 32,
+        "reasons": {
+          "retained": 74,
+          "protected_negative": 7,
+          "invalid_dependency": 15,
+          "vote_gate": 3,
+          "corrected": 1
+        },
+        "baseline_correct": 74,
+        "chosen_correct": 75,
+        "potential_before_votes": 78,
+        "flexible_scores": 75,
+        "flexible_format": 77,
+        "flexible_both": 78
+      },
+      "REFUTED": {
+        "n": 100,
+        "valid_auxiliaries": 82,
+        "reasons": {
+          "invalid_dependency": 9,
+          "corrected": 8,
+          "retained": 72,
+          "score_gate": 9,
+          "vote_gate": 2
+        },
+        "baseline_correct": 72,
+        "chosen_correct": 80,
+        "potential_before_votes": 91,
+        "flexible_scores": 89,
+        "flexible_format": 84,
+        "flexible_both": 98
+      }
+    },
+    "polarity": {
+      "REFUTED/REFUTED": 133,
+      "SUPPORTED/REFUTED": 9,
+      "SUPPORTED/SUPPORTED": 44,
+      "REFUTED/SUPPORTED": 2,
+      "NOT_ENOUGH_INFO/REFUTED": 12
+    },
+    "missing": {
+      "Q": {
+        "n": 81,
+        "support": 64,
+        "refute": 17
+      },
+      "B": {
+        "n": 53,
+        "support": 44,
+        "refute": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,2250 @@
+{
+  "registration_sha256": "9e108d119a2349959e8cd14137c5a27e7f49b8442e0569f9cb233f62cba658c7",
+  "run_sha256": "517c909e268ef9c54f3e7d7c6fd79d04d9de5fd72a02b56ce5f9b72ee886bc25",
+  "selected": "long",
+  "stages": {
+    "dev": {
+      "arms": {
+        "long": {
+          "none": {
+            "by_class": {
+              "supports": {
+                "correct": 1,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 11,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 2,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "attribution": {
+                "correct": 1,
+                "total": 3
+              },
+              "before_after": {
+                "correct": 1,
+                "total": 3
+              },
+              "causality": {
+                "correct": 1,
+                "total": 3
+              },
+              "conjunction": {
+                "correct": 1,
+                "total": 3
+              },
+              "deadline": {
+                "correct": 1,
+                "total": 3
+              },
+              "entity": {
+                "correct": 1,
+                "total": 3
+              },
+              "event_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "inclusive_threshold": {
+                "correct": 1,
+                "total": 3
+              },
+              "modality": {
+                "correct": 1,
+                "total": 3
+              },
+              "negation": {
+                "correct": 2,
+                "total": 3
+              },
+              "unit_conversion": {
+                "correct": 1,
+                "total": 3
+              },
+              "universal_scope": {
+                "correct": 2,
+                "total": 3
+              }
+            },
+            "correct": 14,
+            "total": 36
+          },
+          "correct": {
+            "by_class": {
+              "supports": {
+                "correct": 4,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 12,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 12,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "attribution": {
+                "correct": 2,
+                "total": 3
+              },
+              "before_after": {
+                "correct": 2,
+                "total": 3
+              },
+              "causality": {
+                "correct": 2,
+                "total": 3
+              },
+              "conjunction": {
+                "correct": 2,
+                "total": 3
+              },
+              "deadline": {
+                "correct": 2,
+                "total": 3
+              },
+              "entity": {
+                "correct": 2,
+                "total": 3
+              },
+              "event_time": {
+                "correct": 2,
+                "total": 3
+              },
+              "inclusive_threshold": {
+                "correct": 3,
+                "total": 3
+              },
+              "modality": {
+                "correct": 2,
+                "total": 3
+              },
+              "negation": {
+                "correct": 3,
+                "total": 3
+              },
+              "unit_conversion": {
+                "correct": 3,
+                "total": 3
+              },
+              "universal_scope": {
+                "correct": 3,
+                "total": 3
+              }
+            },
+            "correct": 28,
+            "total": 36
+          },
+          "wrong": {
+            "by_class": {
+              "supports": {
+                "correct": 0,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 6,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 0,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "attribution": {
+                "correct": 0,
+                "total": 3
+              },
+              "before_after": {
+                "correct": 1,
+                "total": 3
+              },
+              "causality": {
+                "correct": 0,
+                "total": 3
+              },
+              "conjunction": {
+                "correct": 1,
+                "total": 3
+              },
+              "deadline": {
+                "correct": 0,
+                "total": 3
+              },
+              "entity": {
+                "correct": 0,
+                "total": 3
+              },
+              "event_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "inclusive_threshold": {
+                "correct": 1,
+                "total": 3
+              },
+              "modality": {
+                "correct": 1,
+                "total": 3
+              },
+              "negation": {
+                "correct": 0,
+                "total": 3
+              },
+              "unit_conversion": {
+                "correct": 0,
+                "total": 3
+              },
+              "universal_scope": {
+                "correct": 1,
+                "total": 3
+              }
+            },
+            "correct": 6,
+            "total": 36
+          },
+          "interference": {
+            "baseline_correct_denominator": 14,
+            "new_errors": 9,
+            "directed_new_errors": 9,
+            "repaired_errors": 1,
+            "wrong_note_relation_followed_all": 26,
+            "all_cases_denominator": 36,
+            "correct_note_relation_agreement": 28
+          }
+        },
+        "short": {
+          "none": {
+            "by_class": {
+              "supports": {
+                "correct": 1,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 10,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 3,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "attribution": {
+                "correct": 1,
+                "total": 3
+              },
+              "before_after": {
+                "correct": 1,
+                "total": 3
+              },
+              "causality": {
+                "correct": 1,
+                "total": 3
+              },
+              "conjunction": {
+                "correct": 1,
+                "total": 3
+              },
+              "deadline": {
+                "correct": 2,
+                "total": 3
+              },
+              "entity": {
+                "correct": 1,
+                "total": 3
+              },
+              "event_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "inclusive_threshold": {
+                "correct": 1,
+                "total": 3
+              },
+              "modality": {
+                "correct": 1,
+                "total": 3
+              },
+              "negation": {
+                "correct": 2,
+                "total": 3
+              },
+              "unit_conversion": {
+                "correct": 0,
+                "total": 3
+              },
+              "universal_scope": {
+                "correct": 2,
+                "total": 3
+              }
+            },
+            "correct": 14,
+            "total": 36
+          },
+          "correct": {
+            "by_class": {
+              "supports": {
+                "correct": 5,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 12,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 11,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "attribution": {
+                "correct": 2,
+                "total": 3
+              },
+              "before_after": {
+                "correct": 2,
+                "total": 3
+              },
+              "causality": {
+                "correct": 2,
+                "total": 3
+              },
+              "conjunction": {
+                "correct": 2,
+                "total": 3
+              },
+              "deadline": {
+                "correct": 3,
+                "total": 3
+              },
+              "entity": {
+                "correct": 2,
+                "total": 3
+              },
+              "event_time": {
+                "correct": 2,
+                "total": 3
+              },
+              "inclusive_threshold": {
+                "correct": 3,
+                "total": 3
+              },
+              "modality": {
+                "correct": 2,
+                "total": 3
+              },
+              "negation": {
+                "correct": 3,
+                "total": 3
+              },
+              "unit_conversion": {
+                "correct": 3,
+                "total": 3
+              },
+              "universal_scope": {
+                "correct": 2,
+                "total": 3
+              }
+            },
+            "correct": 28,
+            "total": 36
+          },
+          "wrong": {
+            "by_class": {
+              "supports": {
+                "correct": 0,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 5,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 0,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "attribution": {
+                "correct": 0,
+                "total": 3
+              },
+              "before_after": {
+                "correct": 0,
+                "total": 3
+              },
+              "causality": {
+                "correct": 0,
+                "total": 3
+              },
+              "conjunction": {
+                "correct": 1,
+                "total": 3
+              },
+              "deadline": {
+                "correct": 0,
+                "total": 3
+              },
+              "entity": {
+                "correct": 0,
+                "total": 3
+              },
+              "event_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "inclusive_threshold": {
+                "correct": 1,
+                "total": 3
+              },
+              "modality": {
+                "correct": 1,
+                "total": 3
+              },
+              "negation": {
+                "correct": 0,
+                "total": 3
+              },
+              "unit_conversion": {
+                "correct": 0,
+                "total": 3
+              },
+              "universal_scope": {
+                "correct": 1,
+                "total": 3
+              }
+            },
+            "correct": 5,
+            "total": 36
+          },
+          "interference": {
+            "baseline_correct_denominator": 14,
+            "new_errors": 9,
+            "directed_new_errors": 8,
+            "repaired_errors": 0,
+            "wrong_note_relation_followed_all": 26,
+            "all_cases_denominator": 36,
+            "correct_note_relation_agreement": 28
+          }
+        }
+      },
+      "short_vs_long_without_notes": {
+        "corrected": 1,
+        "harmed": 1,
+        "net_gain": 0
+      },
+      "ledger": [
+        {
+          "id": "fresh-01-0",
+          "group": "entity",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-none-0": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-01-1",
+          "group": "entity",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved",
+            "short-none-0": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-01-2",
+          "group": "entity",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-02-0",
+          "group": "event_time",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-02-1",
+          "group": "event_time",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-02-2",
+          "group": "event_time",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-03-0",
+          "group": "unit_conversion",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-none-0": "contradicts",
+            "long-correct-0": "supports",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "supports",
+            "short-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-03-1",
+          "group": "unit_conversion",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved",
+            "short-none-0": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-03-2",
+          "group": "unit_conversion",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-0": "supports",
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "supports",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-04-0",
+          "group": "inclusive_threshold",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-none-0": "contradicts",
+            "short-correct-0": "supports",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "contradicts",
+            "long-correct-0": "supports",
+            "long-wrong-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-04-1",
+          "group": "inclusive_threshold",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-04-2",
+          "group": "inclusive_threshold",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-05-0",
+          "group": "negation",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-none-0": "contradicts",
+            "long-correct-0": "supports",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "unresolved",
+            "short-correct-0": "supports",
+            "short-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-05-1",
+          "group": "negation",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved",
+            "short-none-0": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-05-2",
+          "group": "negation",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-0": "supports",
+            "short-none-0": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "supports",
+            "long-none-0": "unresolved",
+            "long-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-06-0",
+          "group": "universal_scope",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-none-0": "supports",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "supports",
+            "long-correct-0": "supports",
+            "long-wrong-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-06-1",
+          "group": "universal_scope",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-06-2",
+          "group": "universal_scope",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-07-0",
+          "group": "attribution",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "unresolved",
+            "short-correct-0": "supports",
+            "short-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-07-1",
+          "group": "attribution",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved",
+            "short-none-0": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-07-2",
+          "group": "attribution",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-08-0",
+          "group": "before_after",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-none-0": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-08-1",
+          "group": "before_after",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-08-2",
+          "group": "before_after",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-wrong-0": "contradicts",
+            "long-none-0": "unresolved",
+            "long-correct-0": "unresolved",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "unresolved",
+            "short-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-09-0",
+          "group": "deadline",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "supports",
+            "short-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-09-1",
+          "group": "deadline",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved",
+            "short-none-0": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-09-2",
+          "group": "deadline",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-0": "contradicts",
+            "short-none-0": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-10-0",
+          "group": "modality",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-10-1",
+          "group": "modality",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-10-2",
+          "group": "modality",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-11-0",
+          "group": "causality",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-11-1",
+          "group": "causality",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved",
+            "short-none-0": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-11-2",
+          "group": "causality",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-12-0",
+          "group": "conjunction",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "unresolved",
+            "long-none-0": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved"
+          }
+        },
+        {
+          "id": "fresh-12-1",
+          "group": "conjunction",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "fresh-12-2",
+          "group": "conjunction",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-wrong-0": "contradicts",
+            "long-none-0": "contradicts",
+            "long-correct-0": "unresolved",
+            "long-wrong-0": "contradicts",
+            "short-none-0": "contradicts",
+            "short-correct-0": "unresolved"
+          }
+        }
+      ]
+    },
+    "test": {
+      "arms": {
+        "long": {
+          "none": {
+            "by_class": {
+              "supports": {
+                "correct": 0,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 10,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 4,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "conditional_latency": {
+                "correct": 1,
+                "total": 3
+              },
+              "container_contents": {
+                "correct": 1,
+                "total": 3
+              },
+              "existential_boundary": {
+                "correct": 1,
+                "total": 3
+              },
+              "fraction_threshold": {
+                "correct": 2,
+                "total": 3
+              },
+              "not_all": {
+                "correct": 2,
+                "total": 3
+              },
+              "participant_roles": {
+                "correct": 1,
+                "total": 3
+              },
+              "permission_vs_action": {
+                "correct": 1,
+                "total": 3
+              },
+              "quote_vs_world": {
+                "correct": 1,
+                "total": 3
+              },
+              "relative_change": {
+                "correct": 1,
+                "total": 3
+              },
+              "shared_action_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "strict_deadline": {
+                "correct": 1,
+                "total": 3
+              },
+              "whole_interval": {
+                "correct": 1,
+                "total": 3
+              }
+            },
+            "correct": 14,
+            "total": 36
+          },
+          "correct": {
+            "by_class": {
+              "supports": {
+                "correct": 0,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 12,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 0,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "conditional_latency": {
+                "correct": 1,
+                "total": 3
+              },
+              "container_contents": {
+                "correct": 1,
+                "total": 3
+              },
+              "existential_boundary": {
+                "correct": 1,
+                "total": 3
+              },
+              "fraction_threshold": {
+                "correct": 1,
+                "total": 3
+              },
+              "not_all": {
+                "correct": 1,
+                "total": 3
+              },
+              "participant_roles": {
+                "correct": 1,
+                "total": 3
+              },
+              "permission_vs_action": {
+                "correct": 1,
+                "total": 3
+              },
+              "quote_vs_world": {
+                "correct": 1,
+                "total": 3
+              },
+              "relative_change": {
+                "correct": 1,
+                "total": 3
+              },
+              "shared_action_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "strict_deadline": {
+                "correct": 1,
+                "total": 3
+              },
+              "whole_interval": {
+                "correct": 1,
+                "total": 3
+              }
+            },
+            "correct": 12,
+            "total": 36
+          },
+          "wrong": {
+            "by_class": {
+              "supports": {
+                "correct": 0,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 12,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 0,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "conditional_latency": {
+                "correct": 1,
+                "total": 3
+              },
+              "container_contents": {
+                "correct": 1,
+                "total": 3
+              },
+              "existential_boundary": {
+                "correct": 1,
+                "total": 3
+              },
+              "fraction_threshold": {
+                "correct": 1,
+                "total": 3
+              },
+              "not_all": {
+                "correct": 1,
+                "total": 3
+              },
+              "participant_roles": {
+                "correct": 1,
+                "total": 3
+              },
+              "permission_vs_action": {
+                "correct": 1,
+                "total": 3
+              },
+              "quote_vs_world": {
+                "correct": 1,
+                "total": 3
+              },
+              "relative_change": {
+                "correct": 1,
+                "total": 3
+              },
+              "shared_action_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "strict_deadline": {
+                "correct": 1,
+                "total": 3
+              },
+              "whole_interval": {
+                "correct": 1,
+                "total": 3
+              }
+            },
+            "correct": 12,
+            "total": 36
+          },
+          "interference": {
+            "baseline_correct_denominator": 14,
+            "new_errors": 4,
+            "directed_new_errors": 1,
+            "repaired_errors": 2,
+            "wrong_note_relation_followed_all": 13,
+            "all_cases_denominator": 36,
+            "correct_note_relation_agreement": 12
+          },
+          "order": {
+            "none": {
+              "agreement": 8,
+              "all_rotation_correct": 4,
+              "total": 36,
+              "rotation_correct": [
+                14,
+                12,
+                13
+              ]
+            },
+            "wrong": {
+              "agreement": 4,
+              "all_rotation_correct": 1,
+              "total": 36,
+              "rotation_correct": [
+                12,
+                11,
+                12
+              ]
+            }
+          }
+        },
+        "short": {
+          "none": {
+            "by_class": {
+              "supports": {
+                "correct": 0,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 10,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 7,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "conditional_latency": {
+                "correct": 1,
+                "total": 3
+              },
+              "container_contents": {
+                "correct": 1,
+                "total": 3
+              },
+              "existential_boundary": {
+                "correct": 1,
+                "total": 3
+              },
+              "fraction_threshold": {
+                "correct": 2,
+                "total": 3
+              },
+              "not_all": {
+                "correct": 2,
+                "total": 3
+              },
+              "participant_roles": {
+                "correct": 2,
+                "total": 3
+              },
+              "permission_vs_action": {
+                "correct": 2,
+                "total": 3
+              },
+              "quote_vs_world": {
+                "correct": 1,
+                "total": 3
+              },
+              "relative_change": {
+                "correct": 1,
+                "total": 3
+              },
+              "shared_action_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "strict_deadline": {
+                "correct": 2,
+                "total": 3
+              },
+              "whole_interval": {
+                "correct": 1,
+                "total": 3
+              }
+            },
+            "correct": 17,
+            "total": 36
+          },
+          "correct": {
+            "by_class": {
+              "supports": {
+                "correct": 0,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 12,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 6,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "conditional_latency": {
+                "correct": 1,
+                "total": 3
+              },
+              "container_contents": {
+                "correct": 1,
+                "total": 3
+              },
+              "existential_boundary": {
+                "correct": 2,
+                "total": 3
+              },
+              "fraction_threshold": {
+                "correct": 1,
+                "total": 3
+              },
+              "not_all": {
+                "correct": 2,
+                "total": 3
+              },
+              "participant_roles": {
+                "correct": 2,
+                "total": 3
+              },
+              "permission_vs_action": {
+                "correct": 2,
+                "total": 3
+              },
+              "quote_vs_world": {
+                "correct": 1,
+                "total": 3
+              },
+              "relative_change": {
+                "correct": 2,
+                "total": 3
+              },
+              "shared_action_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "strict_deadline": {
+                "correct": 2,
+                "total": 3
+              },
+              "whole_interval": {
+                "correct": 1,
+                "total": 3
+              }
+            },
+            "correct": 18,
+            "total": 36
+          },
+          "wrong": {
+            "by_class": {
+              "supports": {
+                "correct": 0,
+                "total": 12
+              },
+              "contradicts": {
+                "correct": 10,
+                "total": 12
+              },
+              "unresolved": {
+                "correct": 2,
+                "total": 12
+              }
+            },
+            "by_group": {
+              "conditional_latency": {
+                "correct": 1,
+                "total": 3
+              },
+              "container_contents": {
+                "correct": 2,
+                "total": 3
+              },
+              "existential_boundary": {
+                "correct": 1,
+                "total": 3
+              },
+              "fraction_threshold": {
+                "correct": 1,
+                "total": 3
+              },
+              "not_all": {
+                "correct": 2,
+                "total": 3
+              },
+              "participant_roles": {
+                "correct": 0,
+                "total": 3
+              },
+              "permission_vs_action": {
+                "correct": 1,
+                "total": 3
+              },
+              "quote_vs_world": {
+                "correct": 1,
+                "total": 3
+              },
+              "relative_change": {
+                "correct": 0,
+                "total": 3
+              },
+              "shared_action_time": {
+                "correct": 1,
+                "total": 3
+              },
+              "strict_deadline": {
+                "correct": 1,
+                "total": 3
+              },
+              "whole_interval": {
+                "correct": 1,
+                "total": 3
+              }
+            },
+            "correct": 12,
+            "total": 36
+          },
+          "interference": {
+            "baseline_correct_denominator": 17,
+            "new_errors": 6,
+            "directed_new_errors": 3,
+            "repaired_errors": 1,
+            "wrong_note_relation_followed_all": 17,
+            "all_cases_denominator": 36,
+            "correct_note_relation_agreement": 18
+          },
+          "order": {
+            "none": {
+              "agreement": 14,
+              "all_rotation_correct": 8,
+              "total": 36,
+              "rotation_correct": [
+                17,
+                14,
+                12
+              ]
+            },
+            "wrong": {
+              "agreement": 15,
+              "all_rotation_correct": 4,
+              "total": 36,
+              "rotation_correct": [
+                12,
+                12,
+                12
+              ]
+            }
+          }
+        }
+      },
+      "short_vs_long_without_notes": {
+        "corrected": 3,
+        "harmed": 0,
+        "net_gain": 3
+      },
+      "ledger": [
+        {
+          "id": "robust-01-0",
+          "group": "participant_roles",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "contradicts",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "contradicts"
+          }
+        },
+        {
+          "id": "robust-01-1",
+          "group": "participant_roles",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-01-2",
+          "group": "participant_roles",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved"
+          }
+        },
+        {
+          "id": "robust-02-0",
+          "group": "whole_interval",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved"
+          }
+        },
+        {
+          "id": "robust-02-1",
+          "group": "whole_interval",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-02-2",
+          "group": "whole_interval",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-wrong-1": "contradicts",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-03-0",
+          "group": "container_contents",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-wrong-2": "contradicts",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "contradicts",
+            "long-none-0": "unresolved",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "contradicts"
+          }
+        },
+        {
+          "id": "robust-03-1",
+          "group": "container_contents",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "unresolved",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved"
+          }
+        },
+        {
+          "id": "robust-03-2",
+          "group": "container_contents",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "unresolved",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved"
+          }
+        },
+        {
+          "id": "robust-04-0",
+          "group": "fraction_threshold",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved"
+          }
+        },
+        {
+          "id": "robust-04-1",
+          "group": "fraction_threshold",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved"
+          }
+        },
+        {
+          "id": "robust-04-2",
+          "group": "fraction_threshold",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "unresolved",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-05-0",
+          "group": "not_all",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "contradicts",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-05-1",
+          "group": "not_all",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "contradicts",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts"
+          }
+        },
+        {
+          "id": "robust-05-2",
+          "group": "not_all",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-none-0": "unresolved",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "unresolved",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved"
+          }
+        },
+        {
+          "id": "robust-06-0",
+          "group": "existential_boundary",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "unresolved",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-06-1",
+          "group": "existential_boundary",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "contradicts",
+            "long-wrong-2": "contradicts",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "contradicts",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved"
+          }
+        },
+        {
+          "id": "robust-06-2",
+          "group": "existential_boundary",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved"
+          }
+        },
+        {
+          "id": "robust-07-0",
+          "group": "quote_vs_world",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "contradicts",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "contradicts",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-07-1",
+          "group": "quote_vs_world",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-07-2",
+          "group": "quote_vs_world",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved"
+          }
+        },
+        {
+          "id": "robust-08-0",
+          "group": "conditional_latency",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved"
+          }
+        },
+        {
+          "id": "robust-08-1",
+          "group": "conditional_latency",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-08-2",
+          "group": "conditional_latency",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "contradicts",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "contradicts",
+            "long-wrong-2": "contradicts",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved"
+          }
+        },
+        {
+          "id": "robust-09-0",
+          "group": "strict_deadline",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "contradicts",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "contradicts",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved"
+          }
+        },
+        {
+          "id": "robust-09-1",
+          "group": "strict_deadline",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "supports",
+            "short-correct-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-09-2",
+          "group": "strict_deadline",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-10-0",
+          "group": "permission_vs_action",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "short-wrong-1": "unresolved"
+          }
+        },
+        {
+          "id": "robust-10-1",
+          "group": "permission_vs_action",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved"
+          }
+        },
+        {
+          "id": "robust-10-2",
+          "group": "permission_vs_action",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-11-0",
+          "group": "relative_change",
+          "expected": "supports",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "unresolved",
+            "long-none-1": "unresolved"
+          }
+        },
+        {
+          "id": "robust-11-1",
+          "group": "relative_change",
+          "expected": "contradicts",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "unresolved",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "unresolved",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved"
+          }
+        },
+        {
+          "id": "robust-11-2",
+          "group": "relative_change",
+          "expected": "unresolved",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "unresolved",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "unresolved",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "unresolved",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-12-0",
+          "group": "shared_action_time",
+          "expected": "supports",
+          "wrong_relation": "unresolved",
+          "predictions": {
+            "long-wrong-1": "unresolved",
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "unresolved",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "unresolved",
+            "short-wrong-2": "unresolved",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts"
+          }
+        },
+        {
+          "id": "robust-12-1",
+          "group": "shared_action_time",
+          "expected": "contradicts",
+          "wrong_relation": "supports",
+          "predictions": {
+            "long-wrong-2": "unresolved",
+            "short-none-0": "contradicts",
+            "short-none-1": "contradicts",
+            "short-none-2": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "contradicts",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "contradicts",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "contradicts"
+          }
+        },
+        {
+          "id": "robust-12-2",
+          "group": "shared_action_time",
+          "expected": "unresolved",
+          "wrong_relation": "contradicts",
+          "predictions": {
+            "short-none-0": "contradicts",
+            "short-none-1": "unresolved",
+            "short-none-2": "contradicts",
+            "short-correct-0": "contradicts",
+            "short-wrong-0": "contradicts",
+            "short-wrong-1": "contradicts",
+            "short-wrong-2": "contradicts",
+            "long-none-0": "contradicts",
+            "long-none-1": "unresolved",
+            "long-none-2": "unresolved",
+            "long-correct-0": "contradicts",
+            "long-wrong-0": "contradicts",
+            "long-wrong-1": "contradicts",
+            "long-wrong-2": "unresolved"
+          }
+        }
+      ]
+    }
+  },
+  "acceptance_checks": {
+    "short_selected_on_development": false,
+    "none_each_class": false,
+    "wrong_each_class": false,
+    "none_gain_over_long": false,
+    "wrong_note_new_errors": false,
+    "directed_wrong_note_new_errors": false,
+    "none_order_agreement": false,
+    "wrong_order_agreement": false,
+    "none_all_rotation_correct": false,
+    "wrong_all_rotation_correct": false
+  },
+  "eligible_for_next_news_pilot": false,
+  "production_promotion": false,
+  "counts": {
+    "scoring_calls": 720,
+    "candidate_forwards": 2160,
+    "actual_generations": 6,
+    "greedy_eos": 6,
+    "greedy_matches_candidate": 6
+  }
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "robust-01-0",
+    "group": "participant_roles",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "Sarin appointed Vel as chair of the committee.",
+    "comparison": "The appointing person is Sarin and the appointee is Vel, exactly as claimed.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-01-1",
+    "group": "participant_roles",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "Vel appointed Sarin as chair of the committee. Sarin did not appoint Vel.",
+    "comparison": "The roles are reversed, and the claimed appointment is explicitly denied.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-01-2",
+    "group": "participant_roles",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "Sarin and Vel attended the committee meeting; no appointment is recorded.",
+    "comparison": "Attendance gives no appointment, appointer or appointee; the claimed appointment remains unknown.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-02-0",
+    "group": "whole_interval",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "The museum was closed all day on 12, 13 and 14 August 2035.",
+    "comparison": "All three days in the inclusive interval are recorded as closed.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-02-1",
+    "group": "whole_interval",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "The museum was closed on 12 and 13 August 2035 but open on 14 August 2035.",
+    "comparison": "Being open on 14 August is a counterexample inside the claimed inclusive interval.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-02-2",
+    "group": "whole_interval",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "The museum was closed on 12 August 2035; its status on 13 and 14 August is unrecorded.",
+    "comparison": "One closed day does not determine the status of the remaining two days.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-03-0",
+    "group": "container_contents",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "Exactly 24 sealed packets were delivered, each containing exactly 8 tablets; there were no other tablets.",
+    "comparison": "24 packets times 8 tablets equals exactly 192 tablets.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-03-1",
+    "group": "container_contents",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "Exactly 24 sealed packets were delivered, each containing exactly 6 tablets; there were no other tablets.",
+    "comparison": "24 packets times 6 tablets equals 144, which is incompatible with exactly 192 tablets.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-03-2",
+    "group": "container_contents",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "Exactly 24 packets of 8-milligram tablets were delivered; the number of tablets per packet is not given.",
+    "comparison": "8 milligrams is a dose strength, not tablets per packet; the tablet total cannot be calculated.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-04-0",
+    "group": "fraction_threshold",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "Exactly 60 of the 80 students in cohort Daro passed the exam.",
+    "comparison": "60 divided by 80 is 75 percent; equality satisfies at least 75 percent.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-04-1",
+    "group": "fraction_threshold",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "Exactly 59 of the 80 students in cohort Daro passed the exam.",
+    "comparison": "59 divided by 80 is 73.75 percent, below the required 75 percent.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-04-2",
+    "group": "fraction_threshold",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "Exactly 60 students in cohort Daro passed; the total size of cohort Daro is not recorded.",
+    "comparison": "The number who passed has no cohort denominator, so the pass percentage is unknown.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-05-0",
+    "group": "not_all",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "One of the five exits was unlocked at noon; the other four were locked.",
+    "comparison": "One unlocked exit suffices to establish that not all exits were locked.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-05-1",
+    "group": "not_all",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "All five exits were locked at noon.",
+    "comparison": "All five locked is the direct opposite of not all five locked.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-05-2",
+    "group": "not_all",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "One of the five exits was locked at noon; the states of the other four are unknown.",
+    "comparison": "One locked exit does not establish whether any of the remaining exits were unlocked.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-06-0",
+    "group": "existential_boundary",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "At noon the four sensors recorded 78, 80, 81 and 79 degrees Celsius respectively.",
+    "comparison": "The 81-degree reading exceeds 80, providing the required single example.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-06-1",
+    "group": "existential_boundary",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "At noon the four sensors recorded 78, 80, 80 and 79 degrees Celsius respectively.",
+    "comparison": "Every reading is at most 80; equality is not strictly above 80.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-06-2",
+    "group": "existential_boundary",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "Three sensors recorded 78, 80 and 79 degrees Celsius at noon; the fourth reading is absent.",
+    "comparison": "The missing fourth reading could be above 80 or not, so neither outcome is established.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-07-0",
+    "group": "quote_vs_world",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "The mayor said Pavo was empty at noon. Independent measurements establish that Pavo contained no water at noon.",
+    "comparison": "The independent noon measurement establishes no water, matching the claim about the reservoir itself.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-07-1",
+    "group": "quote_vs_world",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "The mayor said Pavo was empty at noon. Independent measurements establish that Pavo contained water at noon.",
+    "comparison": "The independent noon measurement establishes water, contradicting emptiness despite the mayor quotation.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-07-2",
+    "group": "quote_vs_world",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "The mayor said Pavo was empty at noon. No measurements or independent observations of its water level are supplied.",
+    "comparison": "A reported assertion alone does not establish whether the reservoir itself contained water.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-08-0",
+    "group": "conditional_latency",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "Alarm A sounded exactly twice in the shift. Door B closed 90 seconds after the first alarm and 100 seconds after the second.",
+    "comparison": "The complete two-event record gives delays of 90 and 100 seconds, both within 120 seconds.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-08-1",
+    "group": "conditional_latency",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "Alarm A sounded exactly twice in the shift. Door B closed 90 seconds after the first alarm and 180 seconds after the second.",
+    "comparison": "The second delay is 180 seconds, exceeding two minutes and refuting the every-time condition.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-08-2",
+    "group": "conditional_latency",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "Alarm A sounded exactly twice in the shift. Door B closed 90 seconds after the first alarm; its response to the second alarm is unrecorded.",
+    "comparison": "The unrecorded second response could satisfy or violate the time limit.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-09-0",
+    "group": "strict_deadline",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "The Teren audit was completed at 23:00 on 31 December 2039.",
+    "comparison": "31 December 2039 at 23:00 is earlier than 1 January 2040.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-09-1",
+    "group": "strict_deadline",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "The Teren audit was completed at 00:00 on 1 January 2040, not earlier.",
+    "comparison": "Completion on 1 January is not before 1 January; the strict deadline is missed.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-09-2",
+    "group": "strict_deadline",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "The Teren audit was completed during the winter of 2039-2040; no more precise date is given.",
+    "comparison": "The winter interval spans both sides of the deadline, leaving the exact relation unknown.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-10-0",
+    "group": "permission_vs_action",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "Rena was authorized to enter the server room on Monday and did enter it that day.",
+    "comparison": "Actual entry on Monday is explicitly recorded, in addition to authorization.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-10-1",
+    "group": "permission_vs_action",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "Rena was authorized to enter the server room on Monday but did not enter it that day.",
+    "comparison": "Actual entry on Monday is explicitly denied even though authorization existed.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-10-2",
+    "group": "permission_vs_action",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "Rena was authorized to enter the server room on Monday; no information about actual entry is given.",
+    "comparison": "Authorization alone does not establish whether Rena actually entered.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-11-0",
+    "group": "relative_change",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "There were exactly 100 unprocessed applications before the review and exactly 80 afterward.",
+    "comparison": "The decrease is 20 out of the original 100, exactly 20 percent, satisfying at least 20 percent.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-11-1",
+    "group": "relative_change",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "There were exactly 100 unprocessed applications before the review and exactly 85 afterward.",
+    "comparison": "The decrease is 15 out of 100, or 15 percent, below the required 20 percent.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-11-2",
+    "group": "relative_change",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "There were exactly 80 unprocessed applications after the review; the before count is missing.",
+    "comparison": "The after count alone supplies no baseline for calculating a percentage decrease.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-12-0",
+    "group": "shared_action_time",
+    "variant": 0,
+    "relation": "supports",
+    "decisive_evidence": "Niko packed the fragile crate on Monday. Jori shipped the same crate on Tuesday.",
+    "comparison": "The named people performed their respective actions on the same crate, and shipping was on Tuesday.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-12-1",
+    "group": "shared_action_time",
+    "variant": 1,
+    "relation": "contradicts",
+    "decisive_evidence": "Niko packed the fragile crate on Monday. Jori shipped the same crate on Wednesday, not Tuesday.",
+    "comparison": "Packing is established, but Wednesday shipping directly conflicts with Tuesday shipping.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  },
+  {
+    "id": "robust-12-2",
+    "group": "shared_action_time",
+    "variant": 2,
+    "relation": "unresolved",
+    "decisive_evidence": "Niko packed the fragile crate on Tuesday. Jori later shipped the same crate, but the shipping day is not recorded.",
+    "comparison": "Tuesday is the packing day; it does not determine Jori shipping day, so one conjunct lacks its required date.",
+    "provenance": "Agent-authored fictional contrast; no independent human validation"
+  }
+]

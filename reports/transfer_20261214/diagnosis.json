@@ -1,0 +1,150 @@
+{
+  "post_score": true,
+  "selection": false,
+  "decisions": "c6659b7ed5ee7a69d62e454be188d9d8343ade62d73ada6af0faf20de324f37c",
+  "same_C_S_scores": true,
+  "C_to_S": {
+    "time": [
+      {
+        "truth": "REFUTED",
+        "old": "REFUTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 1
+      },
+      {
+        "truth": "REFUTED",
+        "old": "SUPPORTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 5
+      },
+      {
+        "truth": "SUPPORTED",
+        "old": "REFUTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 2
+      },
+      {
+        "truth": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 5
+      }
+    ],
+    "risk": [
+      {
+        "truth": "REFUTED",
+        "old": "REFUTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 1
+      },
+      {
+        "truth": "REFUTED",
+        "old": "SUPPORTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 5
+      },
+      {
+        "truth": "REFUTED",
+        "old": "SUPPORTED",
+        "new": "REFUTED",
+        "n": 1
+      }
+    ],
+    "reversal": [
+      {
+        "truth": "REFUTED",
+        "old": "REFUTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 6
+      },
+      {
+        "truth": "REFUTED",
+        "old": "SUPPORTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 16
+      },
+      {
+        "truth": "REFUTED",
+        "old": "SUPPORTED",
+        "new": "REFUTED",
+        "n": 2
+      },
+      {
+        "truth": "SUPPORTED",
+        "old": "REFUTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 1
+      },
+      {
+        "truth": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 1
+      },
+      {
+        "truth": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "REFUTED",
+        "n": 3
+      }
+    ],
+    "absence": [
+      {
+        "truth": "NOT_ENOUGH_INFO",
+        "old": "REFUTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 2
+      },
+      {
+        "truth": "NOT_ENOUGH_INFO",
+        "old": "SUPPORTED",
+        "new": "NOT_ENOUGH_INFO",
+        "n": 3
+      },
+      {
+        "truth": "SUPPORTED",
+        "old": "SUPPORTED",
+        "new": "REFUTED",
+        "n": 1
+      }
+    ]
+  },
+  "review_cues": [
+    {
+      "cue": false,
+      "n": 36,
+      "matches": {
+        "D": 28,
+        "C": 35,
+        "S": 35
+      }
+    },
+    {
+      "cue": true,
+      "n": 24,
+      "matches": {
+        "D": 17,
+        "C": 23,
+        "S": 23
+      }
+    }
+  ],
+  "hypothetical_sensitivity": {
+    "time": {
+      "new": 4,
+      "saved": 18,
+      "n": 190,
+      "observed": -0.004094718536725717,
+      "additional_new_to_cross_zero": 1,
+      "hypothetical_upper": 0.0032228283544948333
+    },
+    "risk": {
+      "new": 10,
+      "saved": 29,
+      "n": 400,
+      "observed": -0.003594822130095432,
+      "additional_new_to_cross_zero": 2,
+      "hypothetical_upper": 0.0027281140017081373
+    }
+  }
+}

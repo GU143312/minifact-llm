@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>MiniFact · 关键事实与证据充分性</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1a3440;--dim:#526874;--bg:#f3f6f6;--line:#d9e2e3;--accent:#006d68;--accent2:#d9f0ec;--clay:#a04224;--rule:#122c36;--num:ui-monospace,Consolas,monospace}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.65 "Segoe UI","Microsoft Yahei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#112f3a;color:#fff;border-bottom:5px solid #b7dbcf}
+.wrap{width:min(1180px,94%);margin:auto}header .wrap{padding:30px 0 33px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#a2e0d0;font-size:14px;letter-spacing:.1em}.mark{font-size:22px;color:white;font-weight:700;letter-spacing:.02em}
+.mark span{color:#a8e7cf}.tag{letter-spacing:.06em}
+h1{text-wrap:balance;font-size:clamp(25px,3.1vw,39px);line-height:1.35;letter-spacing:.01em;margin:.54em 0 .18em;font-weight:650}
+h2{font-weight:650;font-size:clamp(21px,2.2vw,28px);line-height:1.4;margin:0 0 .65em}
+h3{font-size:18px;line-height:1.5;margin:12px 0}
+p{margin:.56em 0}.sub{color:#d6e4e7;margin:0}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.23em}
+.picker{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:17px 0}
+button,select{font:inherit;color:inherit;border-radius:6px;cursor:pointer;min-height:43px;padding:5px 13px;background:white;border:1px solid #96adb0}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #008891;outline-offset:3px}
+.picker label{font-size:14px;color:var(--dim)}
+.picker select{font-weight:650;min-width:230px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{padding:5px 14px;border-color:#c3d1d3;font-size:14px}
+button:hover{background:#f6fcfb}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.right{margin-left:auto}
+section,.sheet{background:#fff;border:1px solid var(--line);border-radius:11px;padding:clamp(15px,2.5vw,30px);margin:0 0 20px;box-shadow:0 2px 4px #18394a06}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--accent);margin:0 0 .6em}
+.small,small{color:var(--dim);font-size:14px}
+.compare{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:22px 0 26px}
+.metric{min-width:0;padding-right:16px;border-right:1px solid var(--line)}
+.metric:last-child{border:0;padding-right:0}
+.big{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin:8px 0 5px;font-size:16px}
+.big strong{font-weight:650;font-size:clamp(27px,3vw,38px);line-height:1.4;letter-spacing:-.04em}
+.big span{color:var(--dim);font:14px var(--num)}
+.track{height:9px;background:#e4eded;position:relative;border-radius:3px;margin-bottom:7px}
+.track i{display:block;height:100%;border-radius:2px;background:var(--accent)}
+.track i.fail{background:#b45534}.track b{display:block;position:absolute;height:17px;background:#1b3a47;top:-4px;width:2px}
+.change{font-size:14px;font-weight:650}.good{color:var(--accent)}.bad{color:var(--clay)}
+.note{border-left:4px solid var(--accent);padding:11px 15px;background:#eff7f6;font-size:15px}
+.shelf{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.shelf>*,.pair>*{min-width:0}.scroll{max-width:100%;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-size:13px;font-weight:650;color:var(--dim);background:#f3f6f7}
+td,th{text-align:right;white-space:nowrap;padding:9px;border-bottom:1px solid var(--line);line-height:1.5}
+td:first-child,th:first-child{text-align:left}
+td button{min-height:31px;display:inline-block;background:transparent;border-color:transparent;padding:3px 5px;text-align:left}
+tr.selected td{background:#e7f5f1}
+summary{cursor:pointer;color:var(--accent);font-weight:650;padding:12px 0}
+.bars{display:flex;height:16px;overflow:hidden;border-radius:3px;background:var(--bg)}
+.bars i:nth-child(1){background:#087a74}.bars i:nth-child(2){background:#c6d2d4}.bars i:nth-child(3){background:#ddac62}
+.unit{margin:14px 0}.together{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:5px}
+.pair{display:grid;grid-template-columns:45% 1fr;gap:20px}
+footer{padding:0 0 40px;display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:970px){.shelf,.pair{grid-template-columns:1fr;gap:12px}.compare{grid-template-columns:repeat(2,1fr);gap:18px}.metric:nth-child(2n){border:0}.right{margin-left:0}.picker{gap:8px}header .wrap{padding:20px 0}}
+@media(max-width:550px){body{font-size:15px}.wrap{width:94%}.compare{gap:16px 12px}.picker select{width:100%}.metric{padding-right:7px}.big{gap:4px;line-height:1.4}.small,small,.change{font-size:13px}.row{gap:6px}.tag{font-size:12px}.metric h3{font-size:16px;margin:0 0 6px}.track{margin:10px 0}.big strong{font-size:26px}header .wrap{padding:14px 0}td,th{font-size:13px;padding:7px}.picker button{padding:6px 9px}.picker label{display:none}}
+@media print{body{background:white;font-size:12px}.wrap{width:100%}header{background:white;color:var(--ink)}.sub,.brand,.mark,.mark span{color:var(--ink)}.right,footer{display:none}.compare{grid-template-columns:repeat(4,1fr)}section{box-shadow:none;break-inside:avoid}.scroll{overflow:visible}td,th{font-size:11px;padding:4px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><div class="mark">Mini<span>Fact</span></div><span class="tag">研究记录　/　2026.12</span></div>
+<h1>答对多少条，漏检多少条？</h1>
+<p class="sub">同一批声明，分开核对来源裁决、证据充分性和提取质量。所有弃答与无效输出都留在分母里。</p></div></header>
+<main class="wrap">
+<div class="picker"><label for="method">查看方法</label><select id="method" aria-label="选择要查看的核查方法"></select><div class="row right" id="quick"></div></div>
+<section id="home">
+<div class="kicker">01　独立新闻　/　400 条</div>
+<h2 id="headline"></h2><p class="small" id="methodNote"></p>
+<div id="numbers" class="compare" aria-live="polite"></div>
+<div class="note" id="message"></div>
+<p class="small">横线上的短竖标为绝对要求。准确率要高于 80%，其他三项均越低越好。假判真已包含在未检出中。未检出还包含证据不足和无效输出。</p>
+<div class="shelf">
+<div><h3>同题变化和不确定性</h3><div id="difference"></div></div>
+<div><h3>再看另外 200 条反例</h3><div id="risk"></div><p class="small">与平衡组不重合。全部为假，单列漏检。</p></div>
+</div>
+<details open><summary>全部方法的分项结果</summary>
+<p class="small">点方法名切换。分子都是题数。D 为同题基线，K 为预先指定的主候选，其他读法分别用于对照或补充分析。</p>
+<div class="scroll" id="all"></div></details>
+</section>
+<section>
+<div class="kicker">02　分辨材料缺口　/　原新闻中的 40 对</div>
+<h2>给更多材料，够不够回答？</h2>
+<div class="shelf"><div><div id="access"></div>
+<p class="small">深绿为可判支持或反驳，灰色为材料不足，黄色为有歧义。三次保留全部 80 条。核读为同一 Agent 所作，不能代替独立人审。</p></div><div>
+<h3 id="focusName"></h3><div class="scroll" id="grounded"></div><p class="small" id="why"></p></div></div>
+<p id="focus" class="note"></p>
+</section>
+<section>
+<div class="kicker">03　读懂原句　/　历史诊断</div><h2>找到原文和提全事实相差多少？</h2>
+<div class="pair"><div><h3>60 条已确认的英文原句</h3><div id="structure"></div><p class="small">Agent 预填后两人复核确认，本次由 Agent 对齐。位置按模型提出的引文计数，事实与限定各用自己的分母。</p></div>
+<div><h3>120 条新标注中的同判部分</h3><div class="scroll" id="review"></div><p class="small">91 条由两位中文核读者同判。其中 59 条与早期英文核读一致，进一步排除明显判词后余 37 条。其余 29 条分歧不作真值。各列显示吻合数，三列有重叠。</p></div></div>
+</section>
+<section>
+<div class="kicker">04　同题删除对照　/　200 篇有明确依据的科学文摘</div><h2>拿走关键句，比删掉其他句子影响更大吗？</h2>
+<div class="shelf"><div class="scroll" id="control"></div><div><h3>限定只能选两句</h3>
+<div id="selection"></div><p class="small">只有选全一套参考句才计入。推断打分和给模型的检索材料分开统计。</p></div></div>
+<p class="small">表内只对比每个方法在完整文摘上原本答对的题。两种处理删除相同数量的句子。转为不足说明判断受材料影响，不能断言剩下的材料一定无法判定。科学文摘只供机制诊断。</p>
+</section>
+<section>
+<div class="kicker">05　历史回查　/　上轮 Snopes 的同一批材料</div>
+<h2>把新流程放回旧题，会发生什么？</h2>
+<p>使用原来的 304 条平衡新闻与另外 577 条反例。上轮 A1 在 304 条上答对 234 条。点方法名可回到上方，查看它在新新闻上的结果。</p>
+<div class="scroll" id="oldResults"></div>
+<p id="oldChange" class="note"></p>
+<p class="small">D、C、A0 至 A2 沿用上轮记录。P、K、G 在同样的输入上重新生成。旧题已经看过，不能放进新题的分母。</p>
+</section>
+<section>
+<div class="kicker">06　事后推算　/　新新闻的 400 条主组</div>
+<h2>只从已有答案里选，最多可以检出多少反例？</h2>
+<p>假设可以先看所有正确答案，再为每组相同的模型输出选一次。相同组合必须选同一结论。这个限制只适用于不看原文、证据和分数的确定性规则。</p>
+<div class="shelf"><div>
+<label for="family">可以从哪些答案里选</label>
+<select id="family" style="display:block;max-width:100%;width:100%;margin:8px 0">
+<option value="controls">D、C 两项</option><option value="same_two">原两段的 12 项</option>
+<option value="including_archive" selected>再加上轮的 3 项，共 15 项</option>
+<option value="any_search_view">再加其他检索材料，共 51 项</option>
+</select>
+<label for="fpCap">允许最多误报 <strong id="capValue">37</strong> 条真例，共 200 条</label>
+<input id="fpCap" type="range" min="0" max="200" value="37" step="1" style="width:100%;accent-color:var(--accent);margin:14px 0 12px">
+<div class="row"><button type="button" id="atBaseline">同题 D 的上限</button><button type="button" id="atAbsolute">25% 绝对上限</button></div>
+</div><div aria-live="polite" id="upper"></div></div>
+<p id="explainLimit" class="note"></p>
+<p class="small">这里只限制真判假，观察反例未检出的最好情况。没有同时要求假判真、准确率或置信界达标。在给定限制下连这个理想情况都做不到，才可排除这种选择方案。上限不是可部署系统的成绩。</p>
+</section>
+<footer><a href="REPORT.md">完整报告</a><a href="scores.csv">下载分项表</a><a href="PROTOCOL.md">预先约定</a><a href="REPRODUCE.md">复算说明</a></footer>
+</main>
+<script id="payload" type="application/json">__NUMBERS__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),data=JSON.parse($('payload').textContent);
+const all=data.methods,baseline=all.D, names={
+ D:'3B 直判', C:'已有 4B 组合',K:'逐项生成',P:'直接生成',G:'严格检查引用',
+ V:'轮换选项',W:'轮换选项加清单',N:'整句推断',I:'独立逐项推断',
+ A0:'旧信号重新拟合',A1:'上轮引文评分',A2:'上轮明确引证',P2:'直接生成 · 宽解析',
+ K2:'逐项生成 · 宽解析',G2:'严格检查 · 宽解析'
+};
+const intro={
+ D:'Qwen2.5-3B-Instruct 读取相同声明和两段原始材料。衡量增益时使用它在当前样本的判决。',
+ C:'冻结的 Qwen3.5-4B 两种读数加自然语言推断信号。沿用原模型和阈值。',
+ K:'先从原句提取必要事实，再保留完整原句和两段证据，逐项生成判断与引用，最后给出整句结论。',
+ P:'与 K 使用同一个 4B 模型和相同材料，直接生成整句结论。',
+ G:'有完整支持链才给出支持。要明确判假，还需要能够定位到冲突项。',
+ V:'4B 分别在三种选项顺序下评分，按各类的平均对数概率选择答案。',
+ W:'读法同 V。增加只从原句产生的核对清单。',
+ N:'自然语言推断模型直接核对整句。',I:'同一推断模型逐条核查提取项。任何一项冲突则反驳，全部得到支持才支持。',
+ A0:'沿用上一轮在 Snopes 通用域对旧信号拟合的参数和阈值。',
+ A1:'沿用上一轮在 Snopes 得分最高的方法，加入各段引文的立场与依据评分。',
+ A2:'上一轮的查证对照，同时要求能指出同方向的依据。',
+ P2:'对 P 的同一份生成结果，额外接受只有一个类别字母的结尾。',
+ K2:'对 K 的同一份结果放宽格式限制。保留全部原始分母。',
+ G2:'对 G 放宽解析条件，再检验各条引用是否合规。'
+};
+const labels=['准确率','假判真','未检出','真判假'],sizes=[400,200,200,200],cap=[80,10,15,25];
+const keys=Object.keys(names);
+const fraction=(n,d)=>n+'/'+d;
+const decimal=x=>Number(x.toFixed(2)).toString();
+const percent=(n,d)=>decimal(100*n/d)+'%';
+const signed=x=>(x>0?'+':'')+decimal(x);
+const ci=it=>it.map(v=>signed(100*v)).join(' 至 ');
+const line=(left,right)=>'<div class="together"><span>'+left+'</span><b>'+right+'</b></div>';
+const track=(n,d,label)=>'<div class="unit">'+line(label,fraction(n,d))+'<div class="track"><i style="width:'+percent(n,d)+'"></i></div></div>';
+const button=(m,text,current)=>'<button type="button" data-code="'+m+'" aria-pressed="'+(current===m)+'">'+text+'</button>';
+const table=(heads,rows)=>'<table><thead><tr>'+heads.map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+
+ rows.map(r=>'<tr'+(r[0]===$('method').value?' class="selected"':'')+'>'+r.slice(1).map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const listing=(ids,m,fn)=>ids.map(k=>[k,button(k,k+'　'+names[k],m),...fn(k)]);
+function metric(m,i){
+ const v=all[m].main[i],d=sizes[i],diff=100*(v-baseline.main[i])/d,ok=i?v*100<=d*cap[i]:v*100>d*cap[i];
+ const tone=!diff?'':((i?diff<0:diff>0)?'good':'bad');
+ return '<div class="metric"><h3>'+labels[i]+'</h3><div class="big"><strong>'+percent(v,d)+'</strong><span>'+fraction(v,d)+'</span></div>'+
+ '<div class="track"><i class="'+(ok?'':'fail')+'" style="width:'+percent(v,d)+'"></i><b style="left:'+cap[i]+'%"></b></div>'+
+ '<div class="change '+tone+'">'+(m==='D'?'当前基线':'比 D '+signed(diff)+' 个百分点')+'</div><small>要求 '+(i?'≤ ':'&gt; ')+cap[i]+'%</small></div>';
+}
+function change(c){
+ return ['strict','missed'].map((k,i)=>{const v=c.risk[k];return line(labels[i+1]+' · 新增 / 消除',v.added+' / '+v.removed)+
+  '<p class="small">风险差的单侧 95% 上界 '+signed(100*v.upper)+' 个百分点</p>'}).join('');
+}
+function render(m){
+ archiveTable(m);
+ const a=all[m],bc=data.cis[m],rc=data.risks[m];
+ $('method').value=m;
+ $('quick').innerHTML=['D','C','K','A1'].map(k=>button(k,{D:'基线 D',C:'已有组合 C',K:'主候选 K',A1:'旧评分 A1'}[k],m)).join('');
+ $('headline').textContent=m+'　'+names[m]+' · '+(m==='D'?'同题基线':m==='K'?'预定主候选':'对照分析');
+ $('methodNote').textContent=intro[m]+' 200 条真例和 200 条反例各按来源裁决计分。';
+ $('numbers').innerHTML=[0,1,2,3].map(i=>metric(m,i)).join('');
+ $('message').textContent='400 条中有 '+a.skipped[0]+' 条判为证据不足，'+a.skipped[1]+' 条无效。'+(m==='D'?
+ '准确率目标严格高于 80%，至少需要答对 321 条。':
+ '如果每次改判都改对，要满足准确率、同题增益及三项风险的点估计要求，至少还需改对 '+a.floor+' 条。此下限未计入不确定性与人审。');
+ $('difference').innerHTML=bc?(line('改对 / 新增错误',bc.won+' / '+bc.lost)+line('准确率差 · 按配对',ci(bc.pair.accuracy))+
+ line('准确率差 · 按单条',ci(bc.row.accuracy))+'<p class="small">相对 D 的双侧 95% 区间，单位为百分点。来自 10,000 次配对重抽。</p>'+change(bc)):
+ '<p>其他方法都对照这一批 D 的判决。切换方法可以查看改对、新增错误、准确率差的区间及风险差上界。</p>';
+ $('risk').innerHTML=a.risk.map((n,i)=>line(labels[i+1],fraction(n,200)+' · '+percent(n,200))).join('')+(rc?change(rc):'');
+ $('all').innerHTML=table(['方法','答对 / 400','准确率','假判真 / 200','未检出 / 200','真判假 / 200','额外假判真 / 200','额外未检出 / 200'],
+   listing(keys,m,k=>{let t=all[k];return [t.main[0],percent(t.main[0],400),...t.main.slice(1),...t.risk]}));
+ $('focusName').textContent=m+' 在 80 条上的表现';
+ $('grounded').innerHTML=table(['材料','对上来源','且材料同向'],[['','原配两段',...a.before],['','定向补查后',...a.after]]);
+ $('why').textContent='补查后按来源裁决改对 '+a.changes[0]+' 条，改错 '+a.changes[1]+' 条。最后一列要求 Agent 读到的材料也指向同一结论。即便三者相同，也无法据此断言模型使用了这份依据。';
+ $('review').innerHTML=table(['读法','双人 / 91','三方 / 59','无判词 / 37'],listing(keys.filter(k=>data.nested[k]),m,k=>data.nested[k]));
+ $('control').innerHTML=table(['读法','原答对','删其他后转不足','删关键后转不足'],
+  listing(keys.filter(k=>data.control[k]),m,k=>data.control[k].slice(0,3)));
+}
+$('method').innerHTML=keys.map(k=>'<option value="'+k+'">'+k+'　'+names[k]+'</option>').join('');
+$('method').addEventListener('change',e=>render(e.target.value));
+document.addEventListener('click',e=>{
+ const el=e.target.closest('button[data-code]');
+ if(!el)return;
+ const choice=el.dataset.code;
+ const jump=!$('quick').contains(el);
+ render(choice);
+ if(jump){$('method').focus({preventScroll:true});window.scrollTo(0,0)}
+ else $('quick').querySelector('[data-code="'+choice+'"]').focus({preventScroll:true});
+});
+$('access').innerHTML=data.readings.map(([s,r,u,a],i)=>'<div class="unit">'+
+  line(['只看两段','看完原候选','原两段加外查'][i],'可判 '+(s+r)+' / 80')+
+  '<div class="bars">'+[s+r,u,a].map(n=>'<i style="width:'+percent(n,80)+'"></i>').join('')+'</div>'+
+  '<small>支持 '+s+'　反驳 '+r+'　不足 '+u+'　歧义 '+a+'</small></div>').join('');
+$('focus').textContent='每题核对一个重点，'+data.focus.single+' 条可在单项中找到，'+data.focus.split+' 条分散，'+data.focus.lost+
+' 条遗漏或错配。10 条能核实转述却不能认同其内容的例子中，把两问都答对的有 V '+data.both.V+' 条、W '+data.both.W+' 条。';
+$('structure').innerHTML=data.structure.map(([n,d],i)=>track(n,d,['找到对应的事实','独立表达','独立且保留完整条件','保留限定','可在原文逐字定位'][i])).join('');
+$('selection').innerHTML=['lex','diverse','target'].map((k,i)=>track(data.coverage[k],200,['词项相似度','另顾及未覆盖词','再加提取清单'][i])).join('')+
+ ['N','I'].map(k=>track(data.cited[k].full,200,names[k]+'排序')).join('')+
+ '<p class="small">在另一批 400 条新闻上，后两种词项策略选出的材料只有 '+data.extraction+' 条不同。</p>';
+const codeList=['D','C','A0','A1','A2','P','K','G'];
+function archiveTable(m){
+ $('oldResults').innerHTML=table(['方法','答对 / 304','准确率','假判真 / 152','未检出 / 152','真判假 / 152','额外假判真 / 577','额外未检出 / 577'],
+   listing(codeList,m,key=>{const [n,...rest]=data.archive[key];return [n,percent(n,304),...rest]}));
+}
+function showBound(){
+ const n=Number($('fpCap').value),key=$('family').value,group=data.bounds[key],point=group.selection_only;
+ const max=point.detections_by_fp[n],min=point.min_fp_for_miss_limit;
+ $('capValue').textContent=n;
+ $('atBaseline').setAttribute('aria-pressed',String(n===baseline.main[3]));
+ $('atAbsolute').setAttribute('aria-pressed',String(n===50));
+ $('upper').innerHTML=line('不同的答案组合',group.patterns+' 种')+
+   line('同一组合内同时有真、假的题数',group.mixed_cases+' / 400')+
+   (max===null?'<p class="bad">所有可选答案都判假的真例，已超过当前允许的误报数。</p>':
+     '<div class="unit">'+line('最多明确检出',fraction(max,200))+
+     '<div class="track"><i style="width:'+percent(max,200)+'"></i><b style="left:85%"></b></div></div>'+
+     line('最少漏检',(200-max)+' 条，目标 ≤30 条'))+
+   '<div class="small">竖线表示至少需要检出 170 条。</div>';
+ $('explainLimit').textContent=(min===null?'即使不限制误报，也无法检出 170 条反例。':
+   '要检出至少 170 条反例，这种选法至少会把 '+min+' 条真例判假。'+
+   (min>n?'目前设定的误报上限不够。':'在这两项限制下仍有理论空间，不能据此证明能做到。'))+
+   '有 '+group.singletons+' 个组合各只出现一次。';
+}
+$('fpCap').oninput=showBound;
+$('family').onchange=showBound;
+$('atBaseline').onclick=()=>{$('fpCap').value=baseline.main[3];showBound()};
+$('atAbsolute').onclick=()=>{$('fpCap').value=50;showBound()};
+$('oldChange').textContent='从 A1 到 K，旧错题里改对 '+data.oldShift[0]+' 条，之前正确又改错 '+data.oldShift[1]+
+    ' 条。前一轮 Agent 在 70 道旧错题里认为 54 条依据不足，K 在这 54 条里和来源相符 '+data.oldShift[2]+' 条。';
+showBound();
+render('K');
+</script></body></html>

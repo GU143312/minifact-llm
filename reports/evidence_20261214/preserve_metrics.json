@@ -1,0 +1,650 @@
+{
+  "main": {
+    "n": 400,
+    "affected": 0,
+    "classes": {},
+    "new_partial_skips": 0,
+    "changes": {
+      "T": {
+        "T": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "invalid": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      },
+      "F": {
+        "T": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "invalid": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "comparisons": {
+      "full": {
+        "before": {
+          "n": 400,
+          "supported": 200,
+          "refuted": 200,
+          "correct": 284,
+          "strict": 25,
+          "missed": 42,
+          "fp": 52,
+          "abstain": 39,
+          "invalid": 0,
+          "decided": 361
+        },
+        "after": {
+          "n": 400,
+          "supported": 200,
+          "refuted": 200,
+          "correct": 284,
+          "strict": 25,
+          "missed": 42,
+          "fp": 52,
+          "abstain": 39,
+          "invalid": 0,
+          "decided": 361
+        },
+        "pair": {
+          "wins": 0,
+          "losses": 0,
+          "net": 0,
+          "both_correct": 284,
+          "both_incorrect": 116,
+          "discordance": 0.0,
+          "risk_changes": {
+            "strict": {
+              "new": 0,
+              "removed": 0,
+              "net": 0,
+              "n": 200,
+              "new_risk_upper95_iid": 0.014867039231272083,
+              "net_upper95_iid": 0.018275340355136116,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            },
+            "missed": {
+              "new": 0,
+              "removed": 0,
+              "net": 0,
+              "n": 200,
+              "new_risk_upper95_iid": 0.014867039231272083,
+              "net_upper95_iid": 0.018275340355136116,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            },
+            "fp": {
+              "new": 0,
+              "removed": 0,
+              "net": 0,
+              "n": 200,
+              "new_risk_upper95_iid": 0.014867039231272083,
+              "net_upper95_iid": 0.018275340355136116,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            }
+          },
+          "change_count": 0,
+          "mcnemar_p_iid": 1.0,
+          "groups": 27,
+          "delta_ci95": {
+            "accuracy": [
+              0.0,
+              0.0
+            ],
+            "strict": [
+              0.0,
+              0.0
+            ],
+            "missed": [
+              0.0,
+              0.0
+            ],
+            "fp": [
+              0.0,
+              0.0
+            ]
+          },
+          "delta_ci95_per_row": {
+            "accuracy": [
+              0.0,
+              0.0
+            ],
+            "strict": [
+              0.0,
+              0.0
+            ],
+            "missed": [
+              0.0,
+              0.0
+            ],
+            "fp": [
+              0.0,
+              0.0
+            ]
+          },
+          "minimum_correct": 321,
+          "shortfall": 37,
+          "additional_for_5pp": 20
+        }
+      },
+      "raw": {
+        "before": {
+          "n": 400,
+          "supported": 200,
+          "refuted": 200,
+          "correct": 258,
+          "strict": 30,
+          "missed": 45,
+          "fp": 79,
+          "abstain": 33,
+          "invalid": 0,
+          "decided": 367
+        },
+        "after": {
+          "n": 400,
+          "supported": 200,
+          "refuted": 200,
+          "correct": 284,
+          "strict": 25,
+          "missed": 42,
+          "fp": 52,
+          "abstain": 39,
+          "invalid": 0,
+          "decided": 361
+        },
+        "pair": {
+          "wins": 40,
+          "losses": 14,
+          "net": 26,
+          "both_correct": 244,
+          "both_incorrect": 102,
+          "discordance": 0.135,
+          "risk_changes": {
+            "strict": {
+              "new": 4,
+              "removed": 9,
+              "net": -5,
+              "n": 200,
+              "new_risk_upper95_iid": 0.045180414994718754,
+              "net_upper95_iid": 0.02963318686289207,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            },
+            "missed": {
+              "new": 8,
+              "removed": 11,
+              "net": -3,
+              "n": 200,
+              "new_risk_upper95_iid": 0.0710141686160198,
+              "net_upper95_iid": 0.049519713674009536,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            },
+            "fp": {
+              "new": 2,
+              "removed": 29,
+              "net": -27,
+              "n": 200,
+              "new_risk_upper95_iid": 0.031142599414083764,
+              "net_upper95_iid": -0.06365395415796771,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": true
+            }
+          },
+          "change_count": 65,
+          "mcnemar_p_iid": 0.0005354355028570623,
+          "groups": 27,
+          "delta_ci95": {
+            "accuracy": [
+              -0.005780346820809248,
+              0.09398496240601503
+            ],
+            "strict": [
+              -0.04918032786885246,
+              0.0
+            ],
+            "missed": [
+              -0.04597701149425287,
+              0.026845637583892617
+            ],
+            "fp": [
+              -0.18120805369127516,
+              -0.07142857142857142
+            ]
+          },
+          "delta_ci95_per_row": {
+            "accuracy": [
+              0.03,
+              0.1
+            ],
+            "strict": [
+              -0.06,
+              0.01
+            ],
+            "missed": [
+              -0.06,
+              0.025
+            ],
+            "fp": [
+              -0.19,
+              -0.085
+            ]
+          },
+          "minimum_correct": 321,
+          "shortfall": 37,
+          "additional_for_5pp": 0
+        }
+      },
+      "D": {
+        "before": {
+          "n": 400,
+          "supported": 200,
+          "refuted": 200,
+          "correct": 119,
+          "strict": 12,
+          "missed": 117,
+          "fp": 57,
+          "abstain": 212,
+          "invalid": 0,
+          "decided": 188
+        },
+        "after": {
+          "n": 400,
+          "supported": 200,
+          "refuted": 200,
+          "correct": 284,
+          "strict": 25,
+          "missed": 42,
+          "fp": 52,
+          "abstain": 39,
+          "invalid": 0,
+          "decided": 361
+        },
+        "pair": {
+          "wins": 179,
+          "losses": 14,
+          "net": 165,
+          "both_correct": 105,
+          "both_incorrect": 102,
+          "discordance": 0.4825,
+          "risk_changes": {
+            "strict": {
+              "new": 20,
+              "removed": 7,
+              "net": 13,
+              "n": 200,
+              "new_risk_upper95_iid": 0.14198925159094505,
+              "net_upper95_iid": 0.13602726196933657,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            },
+            "missed": {
+              "new": 9,
+              "removed": 84,
+              "net": -75,
+              "n": 200,
+              "new_risk_upper95_iid": 0.07721097501733815,
+              "net_upper95_iid": -0.26704116971520153,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": true
+            },
+            "fp": {
+              "new": 28,
+              "removed": 33,
+              "net": -5,
+              "n": 200,
+              "new_risk_upper95_iid": 0.18687451947645192,
+              "net_upper95_iid": 0.07956214116156035,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            }
+          },
+          "change_count": 232,
+          "mcnemar_p_iid": 1.215756825443102e-37,
+          "groups": 27,
+          "delta_ci95": {
+            "accuracy": [
+              0.3086734693877551,
+              0.5034246575342466
+            ],
+            "strict": [
+              0.015151515151515152,
+              0.10975609756097561
+            ],
+            "missed": [
+              -0.44881889763779526,
+              -0.3076923076923077
+            ],
+            "fp": [
+              -0.15748031496062992,
+              0.1797752808988764
+            ]
+          },
+          "delta_ci95_per_row": {
+            "accuracy": [
+              0.36,
+              0.4675
+            ],
+            "strict": [
+              0.015,
+              0.115
+            ],
+            "missed": [
+              -0.455,
+              -0.295
+            ],
+            "fp": [
+              -0.105,
+              0.05
+            ]
+          },
+          "minimum_correct": 321,
+          "shortfall": 37,
+          "additional_for_5pp": 0
+        }
+      }
+    }
+  },
+  "extra": {
+    "n": 300,
+    "affected": 0,
+    "classes": {},
+    "new_partial_skips": 0,
+    "changes": {
+      "T": {
+        "T": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "invalid": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      },
+      "F": {
+        "T": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "invalid": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "comparisons": {
+      "full": {
+        "before": {
+          "n": 300,
+          "refuted": 300,
+          "strict": 61,
+          "missed": 91,
+          "abstain": 30,
+          "invalid": 0,
+          "decided": 270
+        },
+        "after": {
+          "n": 300,
+          "refuted": 300,
+          "strict": 61,
+          "missed": 91,
+          "abstain": 30,
+          "invalid": 0,
+          "decided": 270
+        },
+        "pair": {
+          "risk_changes": {
+            "strict": {
+              "new": 0,
+              "removed": 0,
+              "net": 0,
+              "n": 300,
+              "new_risk_upper95_iid": 0.00993608194445772,
+              "net_upper95_iid": 0.012220974694293396,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            },
+            "missed": {
+              "new": 0,
+              "removed": 0,
+              "net": 0,
+              "n": 300,
+              "new_risk_upper95_iid": 0.00993608194445772,
+              "net_upper95_iid": 0.012220974694293396,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            }
+          },
+          "groups": 27,
+          "change_count": 0,
+          "delta_ci95": {
+            "strict": [
+              0.0,
+              0.0
+            ],
+            "missed": [
+              0.0,
+              0.0
+            ]
+          },
+          "delta_ci95_per_row": {
+            "strict": [
+              0.0,
+              0.0
+            ],
+            "missed": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "raw": {
+        "before": {
+          "n": 300,
+          "refuted": 300,
+          "strict": 56,
+          "missed": 88,
+          "abstain": 32,
+          "invalid": 0,
+          "decided": 268
+        },
+        "after": {
+          "n": 300,
+          "refuted": 300,
+          "strict": 61,
+          "missed": 91,
+          "abstain": 30,
+          "invalid": 0,
+          "decided": 270
+        },
+        "pair": {
+          "risk_changes": {
+            "strict": {
+              "new": 18,
+              "removed": 13,
+              "net": 5,
+              "n": 300,
+              "new_risk_upper95_iid": 0.08767797610317091,
+              "net_upper95_iid": 0.0698984550673063,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            },
+            "missed": {
+              "new": 22,
+              "removed": 19,
+              "net": 3,
+              "n": 300,
+              "new_risk_upper95_iid": 0.10306146859026939,
+              "net_upper95_iid": 0.07036644468851994,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            }
+          },
+          "groups": 27,
+          "change_count": 48,
+          "delta_ci95": {
+            "strict": [
+              -0.021352313167259787,
+              0.052845528455284556
+            ],
+            "missed": [
+              -0.03139013452914798,
+              0.047058823529411764
+            ]
+          },
+          "delta_ci95_per_row": {
+            "strict": [
+              -0.016666666666666666,
+              0.05333333333333334
+            ],
+            "missed": [
+              -0.03,
+              0.05
+            ]
+          }
+        }
+      },
+      "D": {
+        "before": {
+          "n": 300,
+          "refuted": 300,
+          "strict": 21,
+          "missed": 166,
+          "abstain": 145,
+          "invalid": 0,
+          "decided": 155
+        },
+        "after": {
+          "n": 300,
+          "refuted": 300,
+          "strict": 61,
+          "missed": 91,
+          "abstain": 30,
+          "invalid": 0,
+          "decided": 270
+        },
+        "pair": {
+          "risk_changes": {
+            "strict": {
+              "new": 45,
+              "removed": 5,
+              "net": 40,
+              "n": 300,
+              "new_risk_upper95_iid": 0.18815179593392858,
+              "net_upper95_iid": 0.1900832353689219,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": false
+            },
+            "missed": {
+              "new": 21,
+              "removed": 96,
+              "net": -75,
+              "n": 300,
+              "new_risk_upper95_iid": 0.09923926099008934,
+              "net_upper95_iid": -0.16254434767811188,
+              "pointwise_guarantee": false,
+              "nonincrease_supported": true
+            }
+          },
+          "groups": 27,
+          "change_count": 144,
+          "delta_ci95": {
+            "strict": [
+              0.0778688524590164,
+              0.17940199335548174
+            ],
+            "missed": [
+              -0.33534743202416917,
+              -0.17543859649122806
+            ]
+          },
+          "delta_ci95_per_row": {
+            "strict": [
+              0.09,
+              0.18
+            ],
+            "missed": [
+              -0.31333333333333335,
+              -0.18666666666666668
+            ]
+          }
+        }
+      }
+    }
+  },
+  "direction_repeated": null,
+  "promoted": false
+}

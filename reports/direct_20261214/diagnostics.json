@@ -1,0 +1,156 @@
+{
+  "choice_sha256": "7b454dd0024811c0387fa3cb8903703bfeb4ba721a0c1bd19dd5de596c87040f",
+  "eligibility": false,
+  "dev": {
+    "av": {
+      "lexical": {
+        "statement": {
+          "n": 56,
+          "supported": 28,
+          "refuted": 28,
+          "correct": 28,
+          "strict": 13,
+          "missed": 13,
+          "fp": 15,
+          "abstain": 0,
+          "invalid": 0,
+          "decided": 56,
+          "vocabulary": 190
+        },
+        "evidence": {
+          "n": 56,
+          "supported": 28,
+          "refuted": 28,
+          "correct": 27,
+          "strict": 6,
+          "missed": 6,
+          "fp": 23,
+          "abstain": 0,
+          "invalid": 0,
+          "decided": 56,
+          "vocabulary": 747
+        }
+      },
+      "readers": {
+        "D": {
+          "n": 56,
+          "ties": {
+            "TRUE=UNKNOWN": 1,
+            "FALSE=UNKNOWN": 1
+          },
+          "D_fields": {
+            "invalid": 0,
+            "different": 2
+          },
+          "outside_labels_top": null,
+          "generated_binary_tokens": 44,
+          "mean_binary_label_logprob": -0.16240908809909757
+        },
+        "Q7": {
+          "n": 56,
+          "ties": {},
+          "D_fields": {},
+          "outside_labels_top": 0,
+          "generated_binary_tokens": 0,
+          "mean_binary_label_logprob": null
+        },
+        "Q4": {
+          "n": 56,
+          "ties": {},
+          "D_fields": {},
+          "outside_labels_top": 0,
+          "generated_binary_tokens": 0,
+          "mean_binary_label_logprob": null
+        },
+        "R4": {
+          "n": 56,
+          "ties": {
+            "TRUE=FALSE": 2
+          },
+          "D_fields": {},
+          "outside_labels_top": 0,
+          "generated_binary_tokens": 0,
+          "mean_binary_label_logprob": null
+        }
+      }
+    },
+    "liar": {
+      "lexical": {
+        "statement": {
+          "n": 320,
+          "supported": 160,
+          "refuted": 160,
+          "correct": 199,
+          "strict": 75,
+          "missed": 75,
+          "fp": 46,
+          "abstain": 0,
+          "invalid": 0,
+          "decided": 320,
+          "vocabulary": 1049
+        },
+        "evidence": {
+          "n": 320,
+          "supported": 160,
+          "refuted": 160,
+          "correct": 189,
+          "strict": 10,
+          "missed": 10,
+          "fp": 121,
+          "abstain": 0,
+          "invalid": 0,
+          "decided": 320,
+          "vocabulary": 4310
+        }
+      },
+      "readers": {
+        "D": {
+          "n": 320,
+          "ties": {
+            "FALSE=UNKNOWN": 8,
+            "TRUE=UNKNOWN": 2,
+            "TRUE=FALSE": 1
+          },
+          "D_fields": {
+            "invalid": 0,
+            "different": 11
+          },
+          "outside_labels_top": null,
+          "generated_binary_tokens": 243,
+          "mean_binary_label_logprob": -0.21478437748528412
+        },
+        "Q7": {
+          "n": 320,
+          "ties": {
+            "TRUE=UNKNOWN": 3,
+            "FALSE=UNKNOWN": 4
+          },
+          "D_fields": {},
+          "outside_labels_top": 0,
+          "generated_binary_tokens": 0,
+          "mean_binary_label_logprob": null
+        },
+        "Q4": {
+          "n": 320,
+          "ties": {
+            "TRUE=FALSE": 6
+          },
+          "D_fields": {},
+          "outside_labels_top": 0,
+          "generated_binary_tokens": 0,
+          "mean_binary_label_logprob": null
+        },
+        "R4": {
+          "n": 320,
+          "ties": {
+            "TRUE=FALSE": 16
+          },
+          "D_fields": {},
+          "outside_labels_top": 0,
+          "generated_binary_tokens": 0,
+          "mean_binary_label_logprob": null
+        }
+      }
+    }
+  }
+}

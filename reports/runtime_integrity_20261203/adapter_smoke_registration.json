@@ -1,0 +1,48 @@
+{
+  "created_at_utc": "2026-12-03T08:00:36.805442+00:00",
+  "source_hashes": {
+    "runtime_sdpa_math.py": "a6ae7b7cc66712d93181945007134320a61feb1e2e4f14fbb53c945886dd2bf0",
+    "scripts/runtime_math_smoke.py": "0a688f7047fa45c1b4189dce33cb16ae813043f1b7b5b2e746e69078da5022ef",
+    "tests/test_runtime_sdpa_math.py": "7d8d2b15235b9abb212681ff3fe4ae127f54ccad1fbb93b1e1031553b958af5c"
+  },
+  "confirmation_audit_sha256": "e391bebde5b4f15e9daef42dafe6afc8c774d90ef1191785c65e5cf54f61c250",
+  "models": {
+    "3b": {
+      "schema_version": 1,
+      "model_id": "Qwen/Qwen2.5-3B-Instruct",
+      "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "dtype": "bfloat16",
+      "attention_implementation": "eager",
+      "seed": 42,
+      "max_new_tokens": 16,
+      "do_sample": false,
+      "num_beams": 1,
+      "repetition_penalty": 1.0,
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "use_cache": true
+    },
+    "7b": {
+      "schema_version": 1,
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "dtype": "bfloat16",
+      "attention_implementation": "eager",
+      "seed": 42,
+      "max_new_tokens": 16,
+      "do_sample": false,
+      "num_beams": 1,
+      "repetition_penalty": 1.0,
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "use_cache": true
+    }
+  },
+  "sources": {
+    "3b": "On 14 June 2025, Neri stored 27 jars.",
+    "7b": "On 9 August 2028, Sela packed 304 cups."
+  },
+  "scope": "Two known-input integration checks of a reusable runtime, not additional held-out cases."
+}

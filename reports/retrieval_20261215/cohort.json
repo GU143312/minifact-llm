@@ -1,0 +1,74 @@
+{
+  "inputs": "90672e58d7d393019b17562421aa8a1998918e1a5f9f52bcc9fa11e5dc96683d",
+  "stats": {
+    "quantity": {
+      "english": 426740,
+      "unified": 423320,
+      "intersection": 423320,
+      "distinct": 426705,
+      "screen": {
+        "seen": 426740,
+        "kept": 387247,
+        "length": 19739,
+        "cue": 17932,
+        "historic_passage": 1768,
+        "duplicate": 54
+      },
+      "original_answers": 1408,
+      "matched_to_screened_pool": 1381
+    },
+    "climate": {
+      "raw": 1535,
+      "screen": {
+        "seen": 5240,
+        "kept": 5063,
+        "length": 41,
+        "cue": 132,
+        "historic_passage": 4
+      },
+      "rejected": {
+        "disputed": 154,
+        "unsafe": 9,
+        "same_claim": 15,
+        "claim_verdict_or_link": 48,
+        "similar_claim": 20,
+        "claim_length": 5,
+        "examples": 20,
+        "shared_passage": 2,
+        "within_climate": 83
+      },
+      "available": {
+        "SUPPORTED": 567,
+        "REFUTED": 196,
+        "NOT_ENOUGH_INFO": 416
+      },
+      "selected": {
+        "SUPPORTED": 196,
+        "NOT_ENOUGH_INFO": 160,
+        "REFUTED": 196
+      }
+    }
+  },
+  "code": {
+    "docs/RETRIEVAL_DESIGN.md": "35b79e98c1208f1a8ee365d47a983aa00f265d402efce184b750975b115daa04",
+    "retrieval_study/__init__.py": "658357645a19e21f56ea081106743b87ddf0000ce818eab729587611c5e06850",
+    "retrieval_study/core.py": "1225f5aeee9a0b6337b1df21745a4f145307a8e5547d628f2b877b45bbf6ef04",
+    "retrieval_study/prepare.py": "46768d6fc23199ffc74a6b15f8d9663a071515aab3455fdc6830b9c08d6f7e21"
+  },
+  "earlier": {
+    "evidence_study/base.py": "168c582167901a1fafcf9442bfa35d4bb28a4c545af08584d83ca879f17de0e5",
+    "evidence_study/numeric_data.py": "81c10b0f9c1955eb2d0e80fbc326015404618d831ffde222dc591156928104b8",
+    "evidence_study/__init__.py": "9e96ee028dea335a940dbdc7a15a9facba19d1ffbe450eb05dbb844bf7a2e700",
+    "docs/EVIDENCE_NUMBERS_DATA.md": "03d062cf69454b577469335f40db39885546e5697ca6a7b83ef5c378fe84ceb0",
+    "direct_study/overlap.py": "eb1243f9e1f156ed525246c005131c4506dda70e5161f8636c0240f5dbde97f5",
+    "direct_study/external.py": "58d32371aeb19d9b1abf6e85738114cf9649cb613cd02a49f7ae4dd4d68ed853",
+    "direct_study/cohorts.py": "ba24e2f2330af9699383be9793c0ebd6db7ba90ca0a73e02baef8db975196a95",
+    "scripts/select_news_structure_validation.py": "617aa6436640b544a53d89219d31315838a59be601df036dd9a4bb6471c64eab"
+  },
+  "sources": {
+    "final_english_corpus.json": "d3b140cb1210835ed08b13637ad249758d14448a03cf6b888fc1e3bc2978397f",
+    "corpus_evidence_unified.json": "f7234c06af05eb3c04106047fed381d7d78fff5855c90e57b488d670191b8a48",
+    "climate-fever-dataset-r1.jsonl": "8a4b9032d861be482ffb49dddfd283ffa6089e654f1e968040011882c5eb6e0b"
+  },
+  "prior": "df01e6317d40a5dd212b32e39c1748d0a304e96d916014acafe60a2f6545a608"
+}

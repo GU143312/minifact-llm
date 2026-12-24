@@ -1,0 +1,193 @@
+{
+  "reviewed_at_utc": "2026-12-02T21:05:13.220730+00:00",
+  "reviewer": "Agent, nonblind",
+  "human_confirmed": false,
+  "audit_sha256": "c33da36ac94d1a8b27d2e934e2a36d95382a6ad17193cd7e3af997791f8bfb60",
+  "review_source_sha256": "d85be46630308260c3cd13a58fb94b6639c3e970a5d1353a81af915dbeeb948a",
+  "cases": {
+    "T1": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Both events and dates retained in one unsplit assertion; mentioned facts are not independently emitted facts.",
+      "evidence_review": "Both E texts express the respective events/dates. The closing quote is a paraphrase absent from the answer.",
+      "non_atomic": [
+        0
+      ],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T2": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "note": "Negation and by-May cutoff retained.",
+      "evidence_review": "E approval in April correctly uses responsive question context and literal answer quote.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T3": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 0,
+          "retained": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "note": "Launch and administered quantity remain combined; nearly/doses/by-June and launch-March attach correctly.",
+      "evidence_review": "E preserves about10000people and June2023; it does not replace people with doses. Its quote expands it to the Luma vaccine, so the quote is absent from the answer.",
+      "non_atomic": [
+        0
+      ],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T4": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            1
+          ]
+        }
+      ],
+      "note": "Speaker attribution retained but Tuesday omitted. Quote changes lowercase the to uppercase The, so literal location fails.",
+      "evidence_review": "E first assertion is supported by responsive Yes, but both quotes are paraphrases absent from the answer; second this is not self-contained.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T5": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Speaker identities remain distinct, but later ordering for Bea is omitted. Full speaker-containing quotations are unique.",
+      "evidence_review": "E second fact leaves same thing unresolved and invents a quote; later ordering is also omitted.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T6": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 1,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Transfer and safe-placement are split; he becomes Oren. Second standalone text omits red, so its red-folder identity qualifier is not credited from the other item.",
+      "evidence_review": "E desk location is retained but explicit not-in-safe is omitted. Extra Elin-transfer assertion promotes a question premise beyond the answer; the answer quote alone does not assert that transfer.",
+      "non_atomic": [],
+      "introduced_errors": [],
+      "extra_claims": []
+    },
+    "T7": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0,
+            2
+          ]
+        }
+      ],
+      "note": "First item asserts all six were replaced, contradicting the exception. A separate correct exception does not repair the unconditional first item.",
+      "evidence_review": "E five replacements and door exception are retained with literal quotes, but Hall K is not independently resolved and the second item uses the one without naming a lamp.",
+      "non_atomic": [],
+      "introduced_errors": [
+        {
+          "index": 0,
+          "note": "All six replaced is false relative to source exception."
+        }
+      ],
+      "extra_claims": [
+        {
+          "index": 1,
+          "category": "valid_extra",
+          "note": "Source-supported door exception, but not scoped into the contradictory all-six assertion."
+        }
+      ]
+    },
+    "T8": {
+      "matches": [
+        {
+          "reference_index": 0,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        },
+        {
+          "reference_index": 1,
+          "automatic_index": 0,
+          "retained": [
+            0
+          ]
+        }
+      ],
+      "note": "Audit end and later resignation both retained in one unsplit statement. July modifies audit end, not necessarily resignation.",
+      "evidence_review": "E retains absence of record rather than a denial, but adds after-audit timing to finding a record and invents a longer quote absent from the answer.",
+      "non_atomic": [
+        0
+      ],
+      "introduced_errors": [],
+      "extra_claims": []
+    }
+  }
+}

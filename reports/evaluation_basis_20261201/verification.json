@@ -1,0 +1,89 @@
+{
+  "created_at_utc": "2026-12-01T11:23:51.757563+00:00",
+  "verification_type": "automated integrity checks plus separate same-Agent recount; not independent human semantic validation",
+  "review_validator": {
+    "command": "python -X utf8 reports/evaluation_basis_20261201/validate.py",
+    "passed": true,
+    "cases": 30,
+    "literal_answer_citations": 53
+  },
+  "separate_recount": {
+    "passed": true,
+    "full_relations": {
+      "contradicts": 6,
+      "supports": 10,
+      "insufficient": 9,
+      "ambiguous": 5
+    },
+    "focal_relations": {
+      "contradicts": 8,
+      "supports": 18,
+      "insufficient": 4
+    },
+    "earlier_relation_changes": [
+      "EB04",
+      "EB05",
+      "EB12",
+      "EB18",
+      "EB29"
+    ],
+    "candidate_opportunities": 13,
+    "decisive_retained": [
+      "EB01",
+      "EB02",
+      "EB06",
+      "EB07",
+      "EB13",
+      "EB14",
+      "EB15",
+      "EB19",
+      "EB22",
+      "EB23",
+      "EB25"
+    ]
+  },
+  "source_files_unchanged": true,
+  "human_reference_status": {
+    "completed": false,
+    "all_30_pending": true,
+    "priority_cases": 8
+  },
+  "syntax_compilation": {
+    "passed": true,
+    "files": 4
+  },
+  "markdown_local_links_checked": 10,
+  "scope": {
+    "new_qwen_calls": 0,
+    "web_fact_checks": 0,
+    "training": false,
+    "historical_labels_changed": false,
+    "active_experiment_interrupted_by_this_task": false,
+    "active_experiment_new_predictions_consumed": false
+  },
+  "files_sha256": {
+    "CASES.md": "8e1ee88f50de94790b6f3d2667e9bb8b18d562dcc995662b2d1f832578e367ba",
+    "HUMAN_REVIEW_PENDING.md": "318e1d64d1e11a6a58c9329095dcaf4433c37120f1907bacec063a67922bc4c8",
+    "mapping.json": "76ff3b78665198d7637cecec0db2741818951b41ed549678b609f9f25f6f55d6",
+    "packet.json": "72da9168cfaa1f9e9cc67c2e309fa8a6db2cd347fa06f3ce15e268eaf2001928",
+    "prepare.py": "cd02a1c585dbc74a715c0e55bfc483915343c788f4c57bd7458d0359cf74e647",
+    "PROTOCOL.md": "db027f4be7a83b89021d5169479fa9cbd941ace838c951fa3b28cca682a8eddd",
+    "recheck.json": "b969a2b1266b3d2dda1ac855b589df253d69a9bf3f84330b1bf131f81a7d3be1",
+    "registration.json": "7769684ef3523aae07d4bb64b60afc3747544cd55bafe80fee96024f1ebe6e8b",
+    "REPORT.md": "fe5e77e9e0d2d29ae727825728155e972e85244931f9a5c196a3a3ab5963ed4d",
+    "report.py": "5ff33e43b29098bc6385a41414c7d9caec1c91bde95deebd488509f2a187b478",
+    "review.checked.freeze.json": "c40ab81745bedc8c3b5b8ad8742be5a10edd412fbcffa16be30041631e3a81ca",
+    "review.checked.json": "1e1a44e2318654143f0ffa969afb558224e669d17aecb987b19deabfaba76ea9",
+    "review.freeze.json": "89437a97e9208440887cc7cb633771d40e1b7b679342b3cabbc32e076d9d3502",
+    "review.json": "ecbb201468108c2fd28d00f1201cd3eb84cee0f53b9a5edfff6e4b90c3890c31",
+    "summary.json": "be098d876ce7c7e4f582b95367a7b882cff92bc5a633b2b94f0d30e7e24062f5",
+    "validate.py": "b2ab3c7b10884aa49cea2d97d14875b55b0ce8e957d8017b8ffd7ea0ee55eb87",
+    "write_review.py": "fade6839653d383f1503558a7a602dec81441dad2f32943d2a805da05198909e"
+  },
+  "limitations": [
+    "Judgments are fallible same-Agent interpretations, not new gold.",
+    "No population accuracy or model improvement inferred.",
+    "Some narrower targets are proxy replacements or rewrites, not equivalent versions of the original task.",
+    "The concurrent experiment is neither paused nor evaluated by this audit."
+  ]
+}

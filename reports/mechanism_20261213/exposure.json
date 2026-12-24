@@ -1,0 +1,52 @@
+{
+  "upstream": {
+    "dev": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+    "train": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c"
+  },
+  "exclusion_ledger_sha256": "8cb9ef7f081996ad82dd89cfd7cb19b99ba9fdb12eefca8b4a91ca57acaafdb9",
+  "counts": {
+    "dev": {
+      "records": 500,
+      "known_or_buffered": 204,
+      "extra_text_or_article_matches": 95,
+      "upper_bound": 201,
+      "outside_ranked_pools": 176,
+      "binary_outside_pools": 140,
+      "by_nonexclusive_use": {
+        "phase3/dataset": 110,
+        "phase1_candidate": 80,
+        "phase1/dataset": 60,
+        "isolation_review": 25,
+        "structure_review": 37,
+        "phase3_exclusion": 19,
+        "isolation_preview_buffer": 1
+      }
+    },
+    "train": {
+      "records": 3068,
+      "known_or_buffered": 778,
+      "extra_text_or_article_matches": 904,
+      "upper_bound": 1386,
+      "outside_ranked_pools": 1155,
+      "binary_outside_pools": 945,
+      "by_nonexclusive_use": {
+        "news_event_exclusion": 20,
+        "next_eval_v1/dataset": 200,
+        "pipeline_repair_v1/test.dataset": 120,
+        "pipeline_candidate": 191,
+        "next_eval_v2/dataset": 200,
+        "isolation_review": 233,
+        "improvement/holdout_dataset": 80,
+        "pipeline_repair_v1/dev.dataset": 56,
+        "improvement/dev_dataset": 32,
+        "isolation_preview_buffer": 22
+      }
+    }
+  },
+  "reserved_preview_indices_inclusive": [
+    258,
+    280
+  ],
+  "remaining_independent_events": null,
+  "scope": "Record upper bounds only. No entity/time event adjudication or contamination guarantee."
+}

@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-12-01T10:08:06.745925+00:00",
+  "mode": "audit_only_no_model_calls",
+  "reviewer_type": "agent",
+  "independent_blind_review": false,
+  "packet_sha256": "6be4a9d8e49ff9c2ab518aae0a293d9d1e589c70246e37dad19454d2389ddfc9",
+  "mapping_sha256": "c2a3678d413683e54e7867c429c5edd8cee26a155978674853cc90142bd130b4",
+  "repository_bindings": {
+    "data/pipeline_repair_v1/test.inputs.json": "23ad9d774cdf35fa13dadf55fd7cf7dcfcc5a296fd6e3e4896b1c9587ad27da1",
+    "reports/layer_study_20261201/test.metrics.json": "339f5105472f89a193e0093ed738abe2fd7564fc2a96a04a2ea1d56227b332d3",
+    "scripts/evidence_audit.py": "5c607dc547f52eddcdc93250ddc3844369187e40f95ca2f631f02946da4f20d8",
+    "docs/EVIDENCE_AUDIT_PROTOCOL.md": "23ecec8fbddd80d977c83f637d51d9334e56cfed00f9e05c6af08194791917ba"
+  },
+  "cases": 120,
+  "review_dimensions": [
+    "entity",
+    "time",
+    "quantity_unit",
+    "negation",
+    "scope",
+    "attribution"
+  ],
+  "relations": [
+    "supports",
+    "contradicts",
+    "insufficient",
+    "ambiguous"
+  ]
+}

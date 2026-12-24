@@ -1,0 +1,852 @@
+{
+  "created_at_utc": "2026-12-02T07:46:33.259785+00:00",
+  "stage": "dev",
+  "metrics_sha256": "8a0f4cc4208145a74c158daa50ff1fdd7d2803789080345ae379d911bc851421",
+  "rubric_sha256": "357f5779f1cb1bc248245f97715e0fdd6499294f7d618312d3ccebc391ea42f5",
+  "annotations_sha256": "a2454bdf6fca9885c1518fb291a3a7b4eda01b4a967c36c86101d89cbad4c1cf",
+  "analysis_source_sha256": "3e99cd6aaadfabe257203efd015a869996c7b5a1b4cabcaee65ab0a1d0a2d8aa",
+  "scope": "Same-Agent nonblind manual content review, unconfirmed draft references. Not model-graded or formal human accuracy.",
+  "qualifier_definition": "Qualifiers can receive partial-content credit when tied to the correct relevant fragment even if the complete core proposition is absent. Full fidelity requires the core, every qualifier, and no introduced claim error. A whole-source citation gives no semantic credit.",
+  "citation_definition": "Raw citation attempts include source/quote dictionaries in parseable JSON even when schema rejected. Unparseable calls remain in packet denominators. Accepted citations are a separate count from executable packets; literal accuracy says nothing about entailment.",
+  "logprob_definition": "Token-weighted raw model logprob over non-special generated tokens; constrained normalized logprob separately, neither is truth confidence.",
+  "formal_human_accuracy": null,
+  "production_promotion": false,
+  "totals": {
+    "JF": {
+      "packets": 8,
+      "reference_facts": 12,
+      "reference_qualifiers": 29,
+      "raw_identified_facts": 0,
+      "raw_retained_qualifiers": 0,
+      "executable_identified_facts": 0,
+      "executable_retained_qualifiers": 0,
+      "raw_fully_faithful_facts": 0,
+      "executable_fully_faithful_facts": 0,
+      "introduced_claim_error_packets": 0,
+      "evidence_to_claim_change_packets": 0,
+      "claim_to_evidence_change_packets": 0,
+      "accepted_exact_citations": 0,
+      "unparsed_calls": 1,
+      "raw_logprob_sum": -18.330033520262788,
+      "raw_logprob_token_count": 811,
+      "masked_logprob_sum": 0,
+      "masked_logprob_token_count": 0,
+      "empty_claim_packets": 7,
+      "raw_citation_attempted": 2,
+      "raw_citation_invalid_source": 1,
+      "raw_citation_exact": 1
+    },
+    "JC": {
+      "packets": 8,
+      "reference_facts": 12,
+      "reference_qualifiers": 29,
+      "raw_identified_facts": 0,
+      "raw_retained_qualifiers": 0,
+      "executable_identified_facts": 0,
+      "executable_retained_qualifiers": 0,
+      "raw_fully_faithful_facts": 0,
+      "executable_fully_faithful_facts": 0,
+      "introduced_claim_error_packets": 0,
+      "evidence_to_claim_change_packets": 0,
+      "claim_to_evidence_change_packets": 6,
+      "accepted_exact_citations": 4,
+      "raw_logprob_sum": -581.6347565988963,
+      "raw_logprob_token_count": 1968,
+      "masked_logprob_sum": -132.2554008960724,
+      "masked_logprob_token_count": 1968,
+      "empty_claim_packets": 8,
+      "raw_citation_attempted": 22,
+      "raw_citation_exact": 22
+    },
+    "SF": {
+      "packets": 8,
+      "reference_facts": 12,
+      "reference_qualifiers": 29,
+      "raw_identified_facts": 4,
+      "raw_retained_qualifiers": 13,
+      "executable_identified_facts": 0,
+      "executable_retained_qualifiers": 3,
+      "raw_fully_faithful_facts": 0,
+      "executable_fully_faithful_facts": 0,
+      "introduced_claim_error_packets": 6,
+      "evidence_to_claim_change_packets": 0,
+      "claim_to_evidence_change_packets": 0,
+      "accepted_exact_citations": 1,
+      "raw_logprob_sum": -60.836651725110436,
+      "raw_logprob_token_count": 1021,
+      "masked_logprob_sum": 0,
+      "masked_logprob_token_count": 0,
+      "empty_claim_packets": 2,
+      "raw_citation_attempted": 11,
+      "raw_citation_invalid_source": 6,
+      "raw_citation_exact": 5
+    },
+    "SC": {
+      "packets": 8,
+      "reference_facts": 12,
+      "reference_qualifiers": 29,
+      "raw_identified_facts": 3,
+      "raw_retained_qualifiers": 11,
+      "executable_identified_facts": 0,
+      "executable_retained_qualifiers": 3,
+      "raw_fully_faithful_facts": 0,
+      "executable_fully_faithful_facts": 0,
+      "introduced_claim_error_packets": 6,
+      "evidence_to_claim_change_packets": 0,
+      "claim_to_evidence_change_packets": 2,
+      "accepted_exact_citations": 1,
+      "raw_logprob_sum": -403.44813568135703,
+      "raw_logprob_token_count": 1559,
+      "masked_logprob_sum": -85.74076271057129,
+      "masked_logprob_token_count": 1559,
+      "empty_claim_packets": 2,
+      "raw_citation_attempted": 12,
+      "raw_citation_exact": 8,
+      "raw_citation_missing_quote_or_occurrence": 4
+    }
+  },
+  "ledger": [
+    {
+      "id": "MFN-1520",
+      "arm": "JF",
+      "executable": false,
+      "empty_claim": null,
+      "literal": {},
+      "mean_raw_logprob": -0.02744701623589619,
+      "review": {
+        "id": "MFN-1520",
+        "arm": "JF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "MFN-1520",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.37879362075549633,
+      "review": {
+        "id": "MFN-1520",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. Evidence includes a claim-derived assertion absent from its cited answer."
+      }
+    },
+    {
+      "id": "MFN-1520",
+      "arm": "SF",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 2,
+        "invalid_source": 2
+      },
+      "mean_raw_logprob": -0.046523317616778685,
+      "review": {
+        "id": "MFN-1520",
+        "arm": "SF",
+        "identified": [],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2",
+            "Q3"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Imports context speaker as asserted attribution."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Report amount/bound/year survive in a partial fragment, but the structured fields omit journalists as the target. The full-source quote is not enough to identify the complete reference core. Numeric50 is semantically fifty but fails the literal-operand contract."
+      }
+    },
+    {
+      "id": "MFN-1520",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.29435096641929714,
+      "review": {
+        "id": "MFN-1520",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2",
+            "Q3"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Imports context speaker as asserted attribution."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Report amount/bound/year survive in a partial fragment, but the structured fields omit journalists as the target. The full-source quote is not enough to identify the complete reference core. Numeric50 is semantically fifty but fails the literal-operand contract."
+      }
+    },
+    {
+      "id": "MFN-0224",
+      "arm": "JF",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.013278247899919219,
+      "review": {
+        "id": "MFN-0224",
+        "arm": "JF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "MFN-0224",
+      "arm": "JC",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 4,
+        "exact": 4
+      },
+      "mean_raw_logprob": -0.4168485751043282,
+      "review": {
+        "id": "MFN-0224",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "MFN-0224",
+      "arm": "SF",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 3,
+        "invalid_source": 1,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.04574887013380927,
+      "review": {
+        "id": "MFN-0224",
+        "arm": "SF",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Imports context speaker as asserted attribution."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "First amount and year survive. The double relation is absent; SC substitutes an unquoted calculated0.625million rather than representing the stated relation. Wrong occurrence indices are citation errors, separately counted."
+      }
+    },
+    {
+      "id": "MFN-0224",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 4,
+        "missing_quote_or_occurrence": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.18007568488136197,
+      "review": {
+        "id": "MFN-0224",
+        "arm": "SC",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Imports context speaker as asserted attribution.",
+          "Invents a derived0.625million as a literal source operand and makes it approximate."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "First amount and year survive. The double relation is absent; SC substitutes an unquoted calculated0.625million rather than representing the stated relation. Wrong occurrence indices are citation errors, separately counted."
+      }
+    },
+    {
+      "id": "MFN-2414",
+      "arm": "JF",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 1,
+        "invalid_source": 1
+      },
+      "mean_raw_logprob": -0.03262547044893621,
+      "review": {
+        "id": "MFN-2414",
+        "arm": "JF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "MFN-2414",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.24269690823698797,
+      "review": {
+        "id": "MFN-2414",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "MFN-2414",
+      "arm": "SF",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 2,
+        "invalid_source": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.07960801798112248,
+      "review": {
+        "id": "MFN-2414",
+        "arm": "SF",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Invents election day and a publication-day endpoint; SC also imports speaker attribution."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The5.5million new-jobs core and November2016 start survive, but exact start/end days add unsupported scope. SC occurrence1 is invalid."
+      }
+    },
+    {
+      "id": "MFN-2414",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 2,
+        "missing_quote_or_occurrence": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.3294927648342649,
+      "review": {
+        "id": "MFN-2414",
+        "arm": "SC",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Invents election day and a publication-day endpoint; SC also imports speaker attribution."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The5.5million new-jobs core and November2016 start survive, but exact start/end days add unsupported scope. SC occurrence1 is invalid."
+      }
+    },
+    {
+      "id": "MFN-2804",
+      "arm": "JF",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.007757391259729063,
+      "review": {
+        "id": "MFN-2804",
+        "arm": "JF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "MFN-2804",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 5,
+        "exact": 5
+      },
+      "mean_raw_logprob": -0.13130145551914532,
+      "review": {
+        "id": "MFN-2804",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. Evidence includes a claim-derived assertion absent from its cited answer."
+      }
+    },
+    {
+      "id": "MFN-2804",
+      "arm": "SF",
+      "executable": true,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.079500923225599,
+      "review": {
+        "id": "MFN-2804",
+        "arm": "SF",
+        "identified": [],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2",
+            "Q4"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Changes an exact23million into approximation; imports context attribution."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Only the starting23million expenditure fragment survives. It does not express the rise,44million endpoint or21million change. Credit only the starting amount/year/currency as partial qualifiers."
+      }
+    },
+    {
+      "id": "MFN-2804",
+      "arm": "SC",
+      "executable": true,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.11663159440373752,
+      "review": {
+        "id": "MFN-2804",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2",
+            "Q4"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Changes an exact23million into approximation; imports context attribution."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Only the starting23million expenditure fragment survives. It does not express the rise,44million endpoint or21million change. Credit only the starting amount/year/currency as partial qualifiers."
+      }
+    },
+    {
+      "id": "EB12",
+      "arm": "JF",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.03346554424706538,
+      "review": {
+        "id": "EB12",
+        "arm": "JF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "EB12",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.16900932090195833,
+      "review": {
+        "id": "EB12",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. Evidence includes a claim-derived assertion absent from its cited answer."
+      }
+    },
+    {
+      "id": "EB12",
+      "arm": "SF",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.03689490183644656,
+      "review": {
+        "id": "EB12",
+        "arm": "SF",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Adds publication day as rearrangement day and context country as asserted location."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Rearranged and purpose are expressed, including in the incomplete free JSON. Added event date/location prevent full fidelity."
+      }
+    },
+    {
+      "id": "EB12",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.4009005311710417,
+      "review": {
+        "id": "EB12",
+        "arm": "SC",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Adds publication day as rearrangement day and context country as asserted location."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Rearranged and purpose are expressed, including in the incomplete free JSON. Added event date/location prevent full fidelity."
+      }
+    },
+    {
+      "id": "EB29",
+      "arm": "JF",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.04461651622137067,
+      "review": {
+        "id": "EB29",
+        "arm": "JF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "EB29",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 5,
+        "exact": 5
+      },
+      "mean_raw_logprob": -0.244412727092483,
+      "review": {
+        "id": "EB29",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. Evidence includes a claim-derived assertion absent from its cited answer."
+      }
+    },
+    {
+      "id": "EB29",
+      "arm": "SF",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 2,
+        "invalid_source": 2
+      },
+      "mean_raw_logprob": -0.05727304264469381,
+      "review": {
+        "id": "EB29",
+        "arm": "SF",
+        "identified": [
+          "F2"
+        ],
+        "retained_qualifiers": {
+          "F2": [
+            "Q1",
+            "Q2"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Attaches1.5crore to doses launched; adds exact days and speaker attribution; upper150000000 is inconsistent with1.5crore. SF additionally inserts publication date as administration time."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "SF has a separate administered1.5crore-doses predicate with nearly; children are absent and the time is invented. SC only emits number of doses launched, so neither complete rollout fact nor administration fact is identified."
+      }
+    },
+    {
+      "id": "EB29",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 1,
+        "missing_quote_or_occurrence": 1
+      },
+      "mean_raw_logprob": -0.24697756510459584,
+      "review": {
+        "id": "EB29",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [
+          "Attaches1.5crore to doses launched; adds exact days and speaker attribution; upper150000000 is inconsistent with1.5crore. SF additionally inserts publication date as administration time."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "SF has a separate administered1.5crore-doses predicate with nearly; children are absent and the time is invented. SC only emits number of doses launched, so neither complete rollout fact nor administration fact is identified."
+      }
+    },
+    {
+      "id": "NSV-0364",
+      "arm": "JF",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.03503105649408423,
+      "review": {
+        "id": "NSV-0364",
+        "arm": "JF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "NSV-0364",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.5958652047499704,
+      "review": {
+        "id": "NSV-0364",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. Evidence includes a claim-derived assertion absent from its cited answer."
+      }
+    },
+    {
+      "id": "NSV-0364",
+      "arm": "SF",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.10948170826012055,
+      "review": {
+        "id": "NSV-0364",
+        "arm": "SF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "All claim facts are silently omitted; empty arrays are not successful extraction."
+      }
+    },
+    {
+      "id": "NSV-0364",
+      "arm": "SC",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.10948170826012055,
+      "review": {
+        "id": "NSV-0364",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "All claim facts are silently omitted; empty arrays are not successful extraction."
+      }
+    },
+    {
+      "id": "NSV-0068",
+      "arm": "JF",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.008341174630087878,
+      "review": {
+        "id": "NSV-0068",
+        "arm": "JF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. "
+      }
+    },
+    {
+      "id": "NSV-0068",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -1.063196733154295,
+      "review": {
+        "id": "NSV-0068",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Joint output has an empty claim array. No fact/qualifier credit is inferred from evidence or source quotations. Evidence includes a claim-derived assertion absent from its cited answer."
+      }
+    },
+    {
+      "id": "NSV-0068",
+      "arm": "SF",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.10633191955065056,
+      "review": {
+        "id": "NSV-0068",
+        "arm": "SF",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The attributed Biden statement is silently omitted; empty arrays are not successful extraction."
+      }
+    },
+    {
+      "id": "NSV-0068",
+      "arm": "SC",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.10633191955065056,
+      "review": {
+        "id": "NSV-0068",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The attributed Biden statement is silently omitted; empty arrays are not successful extraction."
+      }
+    }
+  ]
+}

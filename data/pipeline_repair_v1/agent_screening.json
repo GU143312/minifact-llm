@@ -1,0 +1,2503 @@
+{
+  "schema_version": 1,
+  "reviewer_type": "agent",
+  "reviewer": "Codex Agent",
+  "status": "complete",
+  "completed_at_utc": "2026-11-29T16:57:27.035771+00:00",
+  "source_sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+  "history_sha256": {
+    "data/phase3/dataset.json": "8387c0ae6fb95fd0549c52ff890024fe8c7b50da4222c734ac242cd9fbd950d4",
+    "data/improvement/dev_dataset.json": "897e5c743275601382e9bc44812cf24171f6c2d10fd86e9d50f3c3034ee820d1",
+    "data/improvement/holdout_dataset.json": "4a8eb765c6522b6319e7ee82d086f5da7d7bc74b1aa724cb97f0a87b5052e4b9",
+    "data/next_eval_v1/dataset.json": "76d66498fca85c34eefe82cc218250b0b4a03e5cb8ab6b8fd89aaa5cbad8761f",
+    "data/next_eval_v2/dataset.json": "ea364f3cb6ccd00056b20581ee91b7ae4604299bcadf7cb67d968299ae5164a1"
+  },
+  "packet_sha256": "5f05f4857f8a31673410eeea03303de781e4fd36b17cc754ff92e9f3c96cdc10",
+  "review_basis": "Agent read all 191 candidate claims, dates, and three retrieved claim neighbors each; assigned event keys and conservative exclusions. No model results available.",
+  "limitations": "Agent semantic screening aided by top-three lexical neighbors. Does not guarantee absence of all event overlap or pretraining contamination. Candidate content was exposed for curation, not evaluated or tuned on. No human event review and no new truth adjudication. Evidence filtering remains the inherited deterministic projection.",
+  "items": [
+    {
+      "source_index": 307,
+      "text": "US Businesses that refuse any legal tender can be fined and sued.",
+      "decision": "include",
+      "event_key": "us-business-cash-refusal-law",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0053",
+        "MFN-0585",
+        "MFI-H-0022"
+      ]
+    },
+    {
+      "source_index": 800,
+      "text": "A satire website posted a story that AOC Proposed Ending Social Security Benefits After Age 75",
+      "decision": "include",
+      "event_key": "aoc-social-security-satire",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1332",
+        "MFN-0652",
+        "MF-P1-0018"
+      ]
+    },
+    {
+      "source_index": 2372,
+      "text": "Not all North Caroline teachers get a duty free lunch break.",
+      "decision": "include",
+      "event_key": "nc-teachers-lunch-break",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0008",
+        "MF-P1-0008",
+        "MFI-H-0001"
+      ]
+    },
+    {
+      "source_index": 772,
+      "text": "Gloves shouldn’t be worn in public because if you are wearing the same set of gloves all over town you are only spreading germs everywhere you go.",
+      "decision": "include",
+      "event_key": "public-glove-cross-contamination",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1788",
+        "MF-P1-0039",
+        "MFI-H-0026"
+      ]
+    },
+    {
+      "source_index": 2460,
+      "text": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+      "decision": "include",
+      "event_key": "nigeria-daily-waste-per-capita",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1808",
+        "MF-P3-C-0045",
+        "P-1513"
+      ]
+    },
+    {
+      "source_index": 302,
+      "text": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+      "decision": "include",
+      "event_key": "hancock-lockdown-start-statement",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0986",
+        "MFN-0522",
+        "MF-P1-0016"
+      ]
+    },
+    {
+      "source_index": 1961,
+      "text": "In 2017, The US had more arrests for marijuana possession  than for all other violent crimes combined.",
+      "decision": "exclude",
+      "event_key": "us-marijuana-arrests-2017",
+      "overlaps_history": true,
+      "reason": "Same 2017 marijuana-versus-violent-crime arrest assertion as historical MFN-2423.",
+      "reviewed_neighbor_ids": [
+        "MFN-2423",
+        "MF-P3-C-0005",
+        "P-1165"
+      ]
+    },
+    {
+      "source_index": 495,
+      "text": "Public Health England issued new guidance that encourages the public to consider taking vitamin D supplements during community lockdownds due to COVID19",
+      "decision": "include",
+      "event_key": "phe-vitamin-d-lockdown-advice",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0882",
+        "MFN-0113",
+        "P-0682"
+      ]
+    },
+    {
+      "source_index": 234,
+      "text": "Ghanan government presented inconsistent data about the Free Senior High School programme in the 2020 Mid-year review budget.",
+      "decision": "include",
+      "event_key": "ghana-free-shs-midyear-budget-2020",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1808",
+        "P-0653",
+        "MFN-0975"
+      ]
+    },
+    {
+      "source_index": 1330,
+      "text": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked via a WhatsApp account used by Saudi Crown Prince Mohammed bin Salman.",
+      "decision": "include",
+      "event_key": "bezos-phone-saudi-whatsapp-hack",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0024",
+        "MF-P3-C-0009",
+        "MFN-1931"
+      ]
+    },
+    {
+      "source_index": 1050,
+      "text": "Novel coronavirus could live up to 3 days, depending on the surface.",
+      "decision": "include",
+      "event_key": "coronavirus-surface-survival",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0036",
+        "MFN-1141",
+        "P-0199"
+      ]
+    },
+    {
+      "source_index": 2221,
+      "text": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+      "decision": "include",
+      "event_key": "biden-early-climate-legislation",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1332",
+        "MF-P1-0018",
+        "MF-P1-0037"
+      ]
+    },
+    {
+      "source_index": 2840,
+      "text": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+      "decision": "include",
+      "event_key": "pmsma-maternal-health-program",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2848",
+        "MF-P3-C-0044",
+        "MF-P1-0030"
+      ]
+    },
+    {
+      "source_index": 2295,
+      "text": "Hyderabad Police seized Rs 8 crore cash withdrawn from BJP’s bank account.",
+      "decision": "include",
+      "event_key": "hyderabad-bjp-cash-seizure",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1906",
+        "MFN-1381",
+        "MFN-0233"
+      ]
+    },
+    {
+      "source_index": 912,
+      "text": "LA County sheriff’s deputies arrested a surfer for violating the state’s stay-at-home order",
+      "decision": "include",
+      "event_key": "la-surfer-stay-home-arrest",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1131",
+        "MFI-D-0028",
+        "MFI-H-0022"
+      ]
+    },
+    {
+      "source_index": 108,
+      "text": "Tricolour to be hoisted for first time at Niagara Falls to mark 74th Indian Independence Day.",
+      "decision": "include",
+      "event_key": "niagara-india-independence-flag",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1735",
+        "MF-P3-C-0024",
+        "MFN-1561"
+      ]
+    },
+    {
+      "source_index": 2024,
+      "text": "Cory Booker has accepted over $400,000 from the pharmaceutical industry during his political career.",
+      "decision": "include",
+      "event_key": "booker-pharma-career-donations",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1484",
+        "MFI-D-0013",
+        "MFN-2019"
+      ]
+    },
+    {
+      "source_index": 1198,
+      "text": "Russian Academy of Sciences Takes Aim at Musk’s SpaceX Satellites",
+      "decision": "include",
+      "event_key": "russian-academy-starlink-objection",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0022",
+        "P-2100",
+        "MF-P3-C-0046"
+      ]
+    },
+    {
+      "source_index": 1468,
+      "text": "Police have launched a free ride scheme in LUDHIANA where any women who is alone & not able to find vehicle to get home between 10pm-6am can call helpline numbers (1091 & 7837018555) 24×7. PCR vehicle will drop her home Free of Cost.",
+      "decision": "include",
+      "event_key": "ludhiana-women-night-ride-scheme",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0008",
+        "MFN-0213",
+        "MFN-1572"
+      ]
+    },
+    {
+      "source_index": 1854,
+      "text": "Just like Omoyele Sowore, a Nigerian human rights activist, President Muhammadu Buhari called for a revolution in 2011.",
+      "decision": "include",
+      "event_key": "buhari-2011-revolution-call",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0014",
+        "MFI-D-0007",
+        "P-1188"
+      ]
+    },
+    {
+      "source_index": 1983,
+      "text": "Section 1325 of the U.S immigration law was \"put into place in 1929, by a segregationist\".",
+      "decision": "include",
+      "event_key": "section-1325-1929-enactment",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0623",
+        "MFI-D-0022",
+        "MFN-0440"
+      ]
+    },
+    {
+      "source_index": 1329,
+      "text": "The average Wisconsin resident’s tax burden is at its lowest level in nearly 50 years, while incomes continue to grow.",
+      "decision": "include",
+      "event_key": "wisconsin-tax-burden-trend",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0480",
+        "MFI-D-0001",
+        "P-2157"
+      ]
+    },
+    {
+      "source_index": 259,
+      "text": "Modi Govt Make 'Country Of Origin' Label Mandatory on Products For GeM Platform.",
+      "decision": "include",
+      "event_key": "gem-country-origin-label-rule",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0975",
+        "MFN-0484",
+        "P-0956"
+      ]
+    },
+    {
+      "source_index": 2157,
+      "text": "Wisconsin's prison population expanded and vacancy rates for correctional officers went from 2.9% to 15.2%\" over the last eight years.",
+      "decision": "include",
+      "event_key": "wisconsin-prisons-staff-vacancies",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0060",
+        "P-2445",
+        "P-2439"
+      ]
+    },
+    {
+      "source_index": 814,
+      "text": "New York is one of only 12 states in the USA where the average gallon of gas costs more than $2.00.",
+      "decision": "include",
+      "event_key": "new-york-gas-price-april-2020",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0025",
+        "MFI-H-0071",
+        "P-1569"
+      ]
+    },
+    {
+      "source_index": 441,
+      "text": "There were issues with polling places in Kentucky",
+      "decision": "include",
+      "event_key": "kentucky-polling-places-june-2020",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0466",
+        "MF-P3-C-0017",
+        "MFN-2423"
+      ]
+    },
+    {
+      "source_index": 1569,
+      "text": "Democrats in the USA have issued more subpoenas than they’ve passed bills.",
+      "decision": "include",
+      "event_key": "democrats-subpoenas-vs-bills",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0236",
+        "MFN-0158",
+        "MFN-1276"
+      ]
+    },
+    {
+      "source_index": 143,
+      "text": "Balbir Singh converted to Islam after he participated in the demolition of Babri Masjid",
+      "decision": "include",
+      "event_key": "balbir-singh-conversion",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1733",
+        "P-2233",
+        "MF-P3-C-0049"
+      ]
+    },
+    {
+      "source_index": 516,
+      "text": "The Boy Scouts are supporting Black Lives Matter and are required to earn a diversity badge.",
+      "decision": "include",
+      "event_key": "boy-scouts-diversity-badge",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0004",
+        "MFI-H-0023",
+        "MF-P1-0048"
+      ]
+    },
+    {
+      "source_index": 572,
+      "text": "National polls have never predicted who will be president from the democratic party in the US presidential elections.",
+      "decision": "include",
+      "event_key": "national-poll-prediction-history",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0008",
+        "MF-P1-0053",
+        "MF-P1-0041"
+      ]
+    },
+    {
+      "source_index": 2036,
+      "text": "The reason that they are separating these little children from their families is that they are using Section 1325 of that act, which criminalizes coming across the border to incarcerate the parents and then separate them. Some of us on this stage have called to end that section, to terminate it, some like Congressman O’Rourke have not.",
+      "decision": "include",
+      "event_key": "section-1325-family-separation-debate",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0030",
+        "MF-P1-0032",
+        "MFN-1549"
+      ]
+    },
+    {
+      "source_index": 231,
+      "text": "US healthcare workers still don't have enough PPE during the COVID-19 pandemic",
+      "decision": "include",
+      "event_key": "us-ppe-shortage-july-2020",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0690",
+        "MF-P3-C-0043",
+        "P-1185"
+      ]
+    },
+    {
+      "source_index": 1513,
+      "text": "Under the current system, people on a work, study or family visa in the UK incur average NHS costs of £625 per year.",
+      "decision": "include",
+      "event_key": "uk-visa-nhs-annual-cost",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0001",
+        "MFI-D-0024",
+        "MFN-1131"
+      ]
+    },
+    {
+      "source_index": 1910,
+      "text": "Rep. Ilhan Omar \"voted yes\" to \"provide further funding for the 9/11 First Responders Victims Fund",
+      "decision": "include",
+      "event_key": "omar-first-responder-fund-vote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1004",
+        "P-1127",
+        "P-2556"
+      ]
+    },
+    {
+      "source_index": 1771,
+      "text": "Sinn Féin MPs do not receive parliamentary salaries.",
+      "decision": "include",
+      "event_key": "sinn-fein-parliamentary-salaries",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0035",
+        "MFN-1258",
+        "MF-P1-0008"
+      ]
+    },
+    {
+      "source_index": 1139,
+      "text": "Trade agreements like NAFTA and permanent normal trade relations with China, which forced American workers to compete against people making pennies an hour, has resulted in the loss of 160,000 jobs in Michigan.",
+      "decision": "include",
+      "event_key": "michigan-nafta-china-job-losses",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0082",
+        "MF-P3-C-0023",
+        "MFI-H-0028"
+      ]
+    },
+    {
+      "source_index": 1822,
+      "text": "The UK has lost its measles free status just three years after the virus was eliminated.",
+      "decision": "include",
+      "event_key": "uk-measles-status-loss-2019",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0300",
+        "P-2439",
+        "P-2373"
+      ]
+    },
+    {
+      "source_index": 199,
+      "text": "3.8% of Wisconsin’s coronavirus funding has been spent.",
+      "decision": "include",
+      "event_key": "wisconsin-covid-fund-spending",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1127",
+        "MFN-1141",
+        "MFN-1390"
+      ]
+    },
+    {
+      "source_index": 880,
+      "text": "Other countries that reopened saw an increase in coronavirus infections.",
+      "decision": "include",
+      "event_key": "reopening-infection-increase",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0006",
+        "P-0951",
+        "MFN-0585"
+      ]
+    },
+    {
+      "source_index": 272,
+      "text": "Indiana woman charged for mail in voter fraud, delivered 400 ballots with Democrat box prechecked",
+      "decision": "include",
+      "event_key": "indiana-prechecked-ballot-case",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0086",
+        "MFI-D-0006",
+        "MFN-0529"
+      ]
+    },
+    {
+      "source_index": 2240,
+      "text": "There is more bacteria found in a mans beard than in a dogs fur.",
+      "decision": "include",
+      "event_key": "beard-dog-bacteria-study",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2423",
+        "MFN-0864",
+        "MFN-0017"
+      ]
+    },
+    {
+      "source_index": 873,
+      "text": "Africans living in China are being forced to sleep outside in the cold as Chinese nationals blame them for the rising number of new coronavirus cases in the country.",
+      "decision": "include",
+      "event_key": "africans-china-evictions-2020",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1064",
+        "P-0765",
+        "MFI-H-0055"
+      ]
+    },
+    {
+      "source_index": 757,
+      "text": "COVID-19 has created the highest level of unemployment in the US since the Great Depression.",
+      "decision": "include",
+      "event_key": "us-pandemic-unemployment-record",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0038",
+        "MFN-2414",
+        "MF-P1-0040"
+      ]
+    },
+    {
+      "source_index": 691,
+      "text": "Audio Clip hears Amy McGrath saying, “I am further left, I am more progressive than anybody in the state of Kentucky.”",
+      "decision": "include",
+      "event_key": "mcgrath-progressive-audio-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0236",
+        "P-2399",
+        "MFN-1276"
+      ]
+    },
+    {
+      "source_index": 2452,
+      "text": "West Virgina has fewer science, technology, engineering and math graduates than any neighbouring state.",
+      "decision": "include",
+      "event_key": "west-virginia-stem-graduates",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0236",
+        "MFI-H-0050",
+        "MF-P3-C-0035"
+      ]
+    },
+    {
+      "source_index": 198,
+      "text": "Ratneshwar temple leans at an angle higher than the Leaning Tower of Pisa.",
+      "decision": "include",
+      "event_key": "ratneshwar-temple-lean",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1808",
+        "MF-P1-0045",
+        "P-2399"
+      ]
+    },
+    {
+      "source_index": 1808,
+      "text": "PLATO SAID, ‘YOU CAN DISCOVER MORE ABOUT A PERSON IN AN HOUR OF PLAY THAN IN A YEAR OF CONVERSATION’?",
+      "decision": "include",
+      "event_key": "plato-play-conversation-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2460",
+        "MFN-0585",
+        "P-2240"
+      ]
+    },
+    {
+      "source_index": 2236,
+      "text": "Donald Trump said that there were very fine people on both sides of the violent protests in 2017, at Charlottesville.",
+      "decision": "exclude",
+      "event_key": "trump-charlottesville-fine-people",
+      "overlaps_history": true,
+      "reason": "Same Charlottesville fine-people quotation as historical MF-P3-C-0017.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0017",
+        "P-1612",
+        "MFN-2423"
+      ]
+    },
+    {
+      "source_index": 776,
+      "text": "The Irish Government's roadmap to ease Covid-19 restrictions will be set out in 5 phases. These phases will be on 3 week review process, the current phases would commence on the following dates:\nPhase 1 - 18th May\nPhase 2 - 8th June\nPhase 3 - 29th June\nPhase 4 - 20th July\nPhase 5 - 10th August",
+      "decision": "include",
+      "event_key": "ireland-five-phase-reopening",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0001",
+        "MF-P3-C-0006",
+        "MFN-0522"
+      ]
+    },
+    {
+      "source_index": 2457,
+      "text": "50% of Americans agree that Robert Mueller’s investigation is a Witch Hunt.",
+      "decision": "exclude",
+      "event_key": "mueller-investigation-witch-hunt-poll",
+      "overlaps_history": true,
+      "reason": "Conservatively exclude the Mueller investigation cluster already represented by MFI-H-0060 and MFN-2434/2827.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0060",
+        "MFN-2827",
+        "MFN-2434"
+      ]
+    },
+    {
+      "source_index": 450,
+      "text": "In June 2020, 46 US states had gyms/fitness centers open, while North Carolina was one of four states that did not.",
+      "decision": "include",
+      "event_key": "us-gym-reopening-june-2020",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0023",
+        "MFN-1876",
+        "MFI-H-0048"
+      ]
+    },
+    {
+      "source_index": 963,
+      "text": "Alcohol weakens the immune system, making it difficult for the body to fight infections such as Covid-19.",
+      "decision": "include",
+      "event_key": "alcohol-immune-response",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0523",
+        "P-0956",
+        "MFN-0139"
+      ]
+    },
+    {
+      "source_index": 1909,
+      "text": "19th century writer and feminist Margaret Fuller said: Today a reader, tomorrow a leader.",
+      "decision": "include",
+      "event_key": "margaret-fuller-reader-leader-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0019",
+        "P-2937",
+        "P-2061"
+      ]
+    },
+    {
+      "source_index": 2022,
+      "text": "HPV vaccine does reduce viral transmission, helping with eventual cervical cancer elimination",
+      "decision": "include",
+      "event_key": "hpv-vaccine-transmission",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2486",
+        "MFI-H-0036",
+        "MFN-1567"
+      ]
+    },
+    {
+      "source_index": 1819,
+      "text": "President Trump wanted the USA to buy Greenland from Denmark.",
+      "decision": "include",
+      "event_key": "trump-greenland-purchase",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0524",
+        "MFN-0818",
+        "MF-P3-C-0022"
+      ]
+    },
+    {
+      "source_index": 2556,
+      "text": "Farm credit target raised to 11 lakh crore rupees for 2018-19",
+      "decision": "include",
+      "event_key": "india-farm-credit-target-2018",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0069",
+        "MFN-2838",
+        "MFI-D-0024"
+      ]
+    },
+    {
+      "source_index": 147,
+      "text": "The GOP lawyer who helped Kanye West get on the ballot in Wisconsin USA is actively working for Donald Trump's campaign.",
+      "decision": "exclude",
+      "event_key": "kanye-wisconsin-ballot-campaign",
+      "overlaps_history": true,
+      "reason": "Conservatively exclude the Kanye 2020 presidential-campaign event already represented by MFN-0373.",
+      "reviewed_neighbor_ids": [
+        "MFN-0373",
+        "MFN-1914",
+        "MFN-0524"
+      ]
+    },
+    {
+      "source_index": 1724,
+      "text": "Pretty Little Thing products may contain chemicals that can cause cancer, birth defects or other reproductive harm.",
+      "decision": "include",
+      "event_key": "pretty-little-thing-warning-label",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1567",
+        "MFN-2862",
+        "MF-P1-0051"
+      ]
+    },
+    {
+      "source_index": 2284,
+      "text": "Special Trains from Hyderabad were provided to facilitate people going to Andhra Pradesh for the AP Elections, in 2019.",
+      "decision": "include",
+      "event_key": "hyderabad-ap-election-trains-2019",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0011",
+        "MF-P1-0008",
+        "MFN-0017"
+      ]
+    },
+    {
+      "source_index": 2039,
+      "text": "\"The wealthiest three families now own more wealth than the bottom half of the country.\"",
+      "decision": "exclude",
+      "event_key": "three-wealthiest-bottom-half-comparison",
+      "overlaps_history": true,
+      "reason": "Same extreme-wealth-versus-bottom-half comparison as historical MFN-1276; conservative exclusion despite families/people wording.",
+      "reviewed_neighbor_ids": [
+        "MFN-1276",
+        "MFN-2423",
+        "P-2399"
+      ]
+    },
+    {
+      "source_index": 682,
+      "text": "There is a correlation between vitamin D deficiencies and higher COVID-19 mortality rates",
+      "decision": "exclude",
+      "event_key": "vitamin-d-covid-severity",
+      "overlaps_history": true,
+      "reason": "Vitamin-D/COVID severity relationship overlaps historical MFN-0113; do not separate by stronger causal wording.",
+      "reviewed_neighbor_ids": [
+        "MFN-0113",
+        "MFN-2476",
+        "MFN-2409"
+      ]
+    },
+    {
+      "source_index": 14,
+      "text": "President Muhammadu Buhari sign a new Police bill to allow officers arrest without a warrant",
+      "decision": "include",
+      "event_key": "buhari-police-bill-arrest-power",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0007",
+        "P-1854",
+        "MFI-H-0051"
+      ]
+    },
+    {
+      "source_index": 2859,
+      "text": "Nearly 1.5 crore doses of Rotavirus vaccine launched in India in March 2016 have been administered to India's children.",
+      "decision": "include",
+      "event_key": "india-rotavirus-vaccine-doses",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2718",
+        "MFN-2414",
+        "MFN-2486"
+      ]
+    },
+    {
+      "source_index": 783,
+      "text": "Seating arrangement in Sudarshan 35mm cinema has been rearranged to suit physical distancing norms",
+      "decision": "include",
+      "event_key": "sudarshan-cinema-distancing",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1141",
+        "P-2074",
+        "MFI-H-0052"
+      ]
+    },
+    {
+      "source_index": 1058,
+      "text": "A recent survey found that Filipinos have rated President Rodrigo Duterte as the most loving, caring, solid and decisive among the five highest government officials in the Philippines.",
+      "decision": "include",
+      "event_key": "duterte-survey-ratings",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0007",
+        "MFN-2228",
+        "MFI-H-0075"
+      ]
+    },
+    {
+      "source_index": 2100,
+      "text": "The growth of the Russian economy in the decade from 1999 to 2008 averaged 6.9%",
+      "decision": "include",
+      "event_key": "russia-gdp-growth-1999-2008",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0359",
+        "MFN-1572",
+        "MFN-1222"
+      ]
+    },
+    {
+      "source_index": 666,
+      "text": "Raffia Arshad is the first hijab-wearing court judge to be appointed in the UK.",
+      "decision": "include",
+      "event_key": "raffia-arshad-judge-appointment",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0029",
+        "MFI-H-0041",
+        "MF-P1-0037"
+      ]
+    },
+    {
+      "source_index": 1952,
+      "text": "Metropolitan police officers took part in the pride parade.",
+      "decision": "include",
+      "event_key": "metropolitan-police-pride-2019",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0233",
+        "MFN-1572",
+        "MFN-1258"
+      ]
+    },
+    {
+      "source_index": 2776,
+      "text": "On 11th January 2019 Wisconsin  property taxes are lower than they were in 2010.",
+      "decision": "exclude",
+      "event_key": "wisconsin-tax-burden-trend",
+      "overlaps_history": false,
+      "reason": "Conservatively group with candidate 1329 Wisconsin tax-burden trend; retain the earlier-ranked candidate.",
+      "reviewed_neighbor_ids": [
+        "MFN-0017",
+        "MFN-1258",
+        "P-1569"
+      ]
+    },
+    {
+      "source_index": 2718,
+      "text": "More than 12.5 crore Soil Health Cards have been distributed in India.",
+      "decision": "include",
+      "event_key": "india-soil-health-cards",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2859",
+        "MFN-2414",
+        "P-1569"
+      ]
+    },
+    {
+      "source_index": 2877,
+      "text": "Indian Bollywood actor Akshay Kumar is an honorary citizen of Canada.",
+      "decision": "include",
+      "event_key": "akshay-kumar-canadian-citizenship",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0976",
+        "MF-P3-C-0044",
+        "P-1368"
+      ]
+    },
+    {
+      "source_index": 2439,
+      "text": "America’s life expectancy has declined for the last three years in a row, the first time in a hundred years, because of surges in suicides and drug overdoses.",
+      "decision": "include",
+      "event_key": "us-life-expectancy-three-year-decline",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0075",
+        "P-2445",
+        "MFI-H-0052"
+      ]
+    },
+    {
+      "source_index": 2108,
+      "text": "The U.S. women’s soccer team bring in more revenue but get paid less than the men",
+      "decision": "include",
+      "event_key": "us-soccer-revenue-pay-comparison",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0799",
+        "MFN-1486",
+        "P-1483"
+      ]
+    },
+    {
+      "source_index": 2886,
+      "text": "Trump delivers some headway toward health care price transparency",
+      "decision": "include",
+      "event_key": "trump-healthcare-price-transparency",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0818",
+        "MFN-0789",
+        "MFN-1690"
+      ]
+    },
+    {
+      "source_index": 2293,
+      "text": "Like every budget passed by the Senate since Dan Patrick has been lieutenant governor, Senate Bill 1 is within the spending limit set by the Texas Constitution.",
+      "decision": "include",
+      "event_key": "texas-sb1-spending-limit",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0042",
+        "MFN-1390",
+        "MFI-H-0001"
+      ]
+    },
+    {
+      "source_index": 271,
+      "text": "US Home Health workers receive low pay, Limited benefits and 40% of them are on SNAP or Medicaid.",
+      "decision": "include",
+      "event_key": "us-home-health-workers-benefits",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0031",
+        "MFI-D-0019",
+        "P-1401"
+      ]
+    },
+    {
+      "source_index": 1607,
+      "text": "Trump has sent 14,000 troops to Middle East since May.",
+      "decision": "include",
+      "event_key": "us-middle-east-troop-deployment-2019",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0612",
+        "MFI-D-0016",
+        "MFN-0611"
+      ]
+    },
+    {
+      "source_index": 1064,
+      "text": "A 103-year-old Chinese grandmother has made a full recovery from Covid-19 after being treated for 6 days in Wuhan, China",
+      "decision": "include",
+      "event_key": "wuhan-103-year-old-recovery",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0049",
+        "MFN-0434",
+        "P-0765"
+      ]
+    },
+    {
+      "source_index": 1219,
+      "text": "The majority of hunters and the majority of Trump voters now want universal background checks on gun buyers.",
+      "decision": "include",
+      "event_key": "gun-background-check-poll",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1956",
+        "MFN-0809",
+        "MFI-H-0054"
+      ]
+    },
+    {
+      "source_index": 1401,
+      "text": "Mayor Bloomberg helped lower the number of people without health insurance in New York, by 40 percent.",
+      "decision": "include",
+      "event_key": "bloomberg-uninsured-rate",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1222",
+        "MFN-1162",
+        "MFI-H-0071"
+      ]
+    },
+    {
+      "source_index": 1851,
+      "text": "Plane crashes resumed after FFK’s tenure as Minister of Aviation.",
+      "decision": "include",
+      "event_key": "nigeria-ffk-aviation-crashes",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2222",
+        "MF-P3-C-0043",
+        "MF-P3-C-0022"
+      ]
+    },
+    {
+      "source_index": 612,
+      "text": "Bird e-scooters are shutting down service in the Middle East, and scrapping as many as 10,000 scooters.",
+      "decision": "include",
+      "event_key": "bird-middle-east-withdrawal",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1607",
+        "MFN-0870",
+        "MF-P3-C-0035"
+      ]
+    },
+    {
+      "source_index": 845,
+      "text": "Being long term unemployed for a year or over nearly halves your chances of ever getting back into employment.",
+      "decision": "include",
+      "event_key": "long-term-unemployment-reemployment",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1729",
+        "MFN-1131",
+        "MFI-D-0029"
+      ]
+    },
+    {
+      "source_index": 2192,
+      "text": "Kirsten Gillibrand in 2005 ran on Medicare for all.",
+      "decision": "include",
+      "event_key": "gillibrand-2005-medicare-position",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2456",
+        "P-1961",
+        "P-0303"
+      ]
+    },
+    {
+      "source_index": 2154,
+      "text": "Kenyan health minister Sicily Kariuki claimed the Kenyan government  increased the health sector budget by more than 30% between 2017 and 2019.",
+      "decision": "include",
+      "event_key": "kenya-health-budget-2017-2019",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0030",
+        "MFN-0017",
+        "MFI-H-0050"
+      ]
+    },
+    {
+      "source_index": 1489,
+      "text": "Only 3 out of 12 regions are net contributors to the UK Treasury",
+      "decision": "include",
+      "event_key": "uk-regional-treasury-contributions",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1017",
+        "P-0814",
+        "MF-P3-C-0042"
+      ]
+    },
+    {
+      "source_index": 2308,
+      "text": "Joe Manchin was the only member of the Senate who has consistently voted against efforts to use the 'nuclear option' to change the rules of the Senate.",
+      "decision": "include",
+      "event_key": "manchin-senate-nuclear-option",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2221",
+        "P-1317",
+        "MFI-H-0042"
+      ]
+    },
+    {
+      "source_index": 623,
+      "text": "An elephant was 'fed' a pineapple laced with firecrackers and the incident took place in Kerala's Malappuram district.",
+      "decision": "include",
+      "event_key": "kerala-elephant-firecracker-death",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1983",
+        "MFN-0123",
+        "MFN-1787"
+      ]
+    },
+    {
+      "source_index": 136,
+      "text": "Donald Trump's payroll tax deferral could leave American workers liable for thousands of dollars during tax season and could potentially leave programs like Social Security and Medicare weakened.",
+      "decision": "include",
+      "event_key": "trump-payroll-tax-deferral-2020",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1086",
+        "MFI-H-0080",
+        "MFN-0082"
+      ]
+    },
+    {
+      "source_index": 431,
+      "text": "The average family in America forks over more of their hard-earned income to their local hospital than to the IRS.",
+      "decision": "include",
+      "event_key": "us-hospital-cost-vs-tax",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0814",
+        "MFI-H-0071",
+        "P-1513"
+      ]
+    },
+    {
+      "source_index": 1962,
+      "text": "Moscow, Russia, metro allows free rides to commuters for 30 squats",
+      "decision": "include",
+      "event_key": "moscow-squats-metro-tickets",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0066",
+        "MFI-H-0007",
+        "MFN-2501"
+      ]
+    },
+    {
+      "source_index": 1165,
+      "text": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+      "decision": "include",
+      "event_key": "trump-california-primary-votes-2020",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0027",
+        "P-1961",
+        "MFN-2423"
+      ]
+    },
+    {
+      "source_index": 1255,
+      "text": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+      "decision": "include",
+      "event_key": "ehelepola-school-conversion",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2074",
+        "P-0956",
+        "MFN-2073"
+      ]
+    },
+    {
+      "source_index": 2255,
+      "text": "The South African Government have recently built 4 million houses.",
+      "decision": "include",
+      "event_key": "south-africa-housing-total",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0060",
+        "MFI-H-0075",
+        "MFI-D-0015"
+      ]
+    },
+    {
+      "source_index": 439,
+      "text": "In the Indian marketplace, Livfavir, manufactured by Livealth Biopharma, is cheaper than Glenmark's Fabiflu.",
+      "decision": "include",
+      "event_key": "livfavir-fabiflu-price-comparison",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1368",
+        "MF-P1-0043",
+        "MFN-0017"
+      ]
+    },
+    {
+      "source_index": 2469,
+      "text": "Joe biden said The Trump budget cuts $845 billion, almost a trillion dollar cut in Medicare.",
+      "decision": "include",
+      "event_key": "biden-trump-medicare-budget-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1332",
+        "MFN-0440",
+        "MFN-1872"
+      ]
+    },
+    {
+      "source_index": 2382,
+      "text": "Donald trump claims Mexico only this week started to detain thousands of Central Americans at its southern border.",
+      "decision": "include",
+      "event_key": "mexico-southern-border-detentions-2019",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0026",
+        "MFN-0818",
+        "MFN-0885"
+      ]
+    },
+    {
+      "source_index": 1254,
+      "text": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+      "decision": "include",
+      "event_key": "garlic-water-coronavirus-cure",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1321",
+        "P-0199",
+        "MFN-0965"
+      ]
+    },
+    {
+      "source_index": 620,
+      "text": "The Instagram algorithm is merging #BlackOutTuesday posts with the #BlackLivesMatter hashtag.",
+      "decision": "include",
+      "event_key": "instagram-blackout-hashtag-merging",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1914",
+        "P-1165",
+        "MFN-1858"
+      ]
+    },
+    {
+      "source_index": 766,
+      "text": "NASCAR ELIMINATED PRE-RACE PRAYERS, MILITARY FLYOVERS AND NATIONAL ANTHEM PERFORMANCES",
+      "decision": "include",
+      "event_key": "nascar-prerace-ceremonies",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0020",
+        "MFI-H-0022",
+        "MF-P1-0006"
+      ]
+    },
+    {
+      "source_index": 907,
+      "text": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+      "decision": "include",
+      "event_key": "vandana-tiwari-death-allegation",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0003",
+        "MFI-H-0006",
+        "P-0757"
+      ]
+    },
+    {
+      "source_index": 2115,
+      "text": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+      "decision": "include",
+      "event_key": "biden-seal-families-leak",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1872",
+        "P-1317",
+        "P-2221"
+      ]
+    },
+    {
+      "source_index": 2797,
+      "text": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+      "decision": "include",
+      "event_key": "yale-library-fire-oxygen-system",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0021",
+        "P-2828",
+        "MFI-D-0004"
+      ]
+    },
+    {
+      "source_index": 1004,
+      "text": "No Democrats voted for the coronavirus stimulus measures.",
+      "decision": "include",
+      "event_key": "us-coronavirus-stimulus-vote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0765",
+        "MFN-0901",
+        "MFN-2440"
+      ]
+    },
+    {
+      "source_index": 1358,
+      "text": "Former U.S President Barack Obama said \"He's low risk\" in reference to ISIS leader Abu Bakr al-Baghdadi before he was released from U.S custody.",
+      "decision": "include",
+      "event_key": "obama-baghdadi-custody-release-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1343",
+        "MFN-1581",
+        "P-2937"
+      ]
+    },
+    {
+      "source_index": 629,
+      "text": "US President Trump sent out a tweet claiming that he and Vice President Pence were escorted to the secret White House bunker, and that former President Obama had left it dirty and unsupplied.",
+      "decision": "include",
+      "event_key": "trump-white-house-bunker-tweet",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0039",
+        "MFN-1872",
+        "MFN-0648"
+      ]
+    },
+    {
+      "source_index": 806,
+      "text": "Trader Joe's are giving away a chance to get a $250 coupon.",
+      "decision": "include",
+      "event_key": "trader-joes-coupon-giveaway",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0524",
+        "MFN-0976",
+        "P-0036"
+      ]
+    },
+    {
+      "source_index": 966,
+      "text": "Barack Obama has urged Africans to reject  Covid-19 vaccines.",
+      "decision": "include",
+      "event_key": "obama-africa-vaccine-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1343",
+        "MF-P1-0040",
+        "MFI-H-0003"
+      ]
+    },
+    {
+      "source_index": 2899,
+      "text": "Thomas Jefferson third president of the United States drafted the Declaration of Independence on hemp paper.",
+      "decision": "include",
+      "event_key": "jefferson-declaration-hemp-paper",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2798",
+        "MFN-0373",
+        "MFN-0524"
+      ]
+    },
+    {
+      "source_index": 1368,
+      "text": "Indian Oil is now owned by the Adani group.",
+      "decision": "include",
+      "event_key": "indian-oil-adani-ownership",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0439",
+        "MFN-2786",
+        "MFI-D-0007"
+      ]
+    },
+    {
+      "source_index": 980,
+      "text": "COVID-19 is transmitted through fruits and vegetables in Hong Kong",
+      "decision": "include",
+      "event_key": "hong-kong-produce-covid-transmission",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0682",
+        "P-0523",
+        "MFN-0434"
+      ]
+    },
+    {
+      "source_index": 1568,
+      "text": "United States Republican Matt Gaetz has had numerous DUIs and his dad, a Florida State senator, got him off each time,",
+      "decision": "include",
+      "event_key": "gaetz-dui-allegation",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-D-0010",
+        "MFN-0524",
+        "MFN-1727"
+      ]
+    },
+    {
+      "source_index": 1185,
+      "text": "The Canadian Army was deployed in Montreal to keep the peace during the Covid-19 pandemic.",
+      "decision": "include",
+      "event_key": "montreal-army-deployment",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0231",
+        "MFN-1079",
+        "MF-P3-C-0006"
+      ]
+    },
+    {
+      "source_index": 2177,
+      "text": "Ukrainian President Petro Poroshenko is preparing for a third round of presidential elections.",
+      "decision": "include",
+      "event_key": "poroshenko-third-election-round",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0373",
+        "P-0572",
+        "MFN-0918"
+      ]
+    },
+    {
+      "source_index": 2274,
+      "text": "Barack Obama wrote \"If the political winds should shift, I will side with the muslims\" in his book titled \"Audacity of Hope\".",
+      "decision": "include",
+      "event_key": "obama-audacity-muslims-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0082",
+        "MFN-1079",
+        "P-2024"
+      ]
+    },
+    {
+      "source_index": 200,
+      "text": "Ghislaine Maxwell tested positive for Covid-19 in jail.",
+      "decision": "include",
+      "event_key": "maxwell-jail-covid-test",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0303",
+        "P-1184",
+        "MF-P1-0020"
+      ]
+    },
+    {
+      "source_index": 313,
+      "text": "Vaccines were responsible for 50 million deaths during the Spanish flu pandemic in 1918.",
+      "decision": "exclude",
+      "event_key": "spanish-flu-mortality-cause",
+      "overlaps_history": true,
+      "reason": "1918 pandemic mortality causation overlaps historical MF-P1-0012; conservative event exclusion.",
+      "reviewed_neighbor_ids": [
+        "P-0036",
+        "MF-P1-0012",
+        "MF-P3-C-0006"
+      ]
+    },
+    {
+      "source_index": 2373,
+      "text": "The UAE has banned three-month tourist visas for Nigerians",
+      "decision": "include",
+      "event_key": "uae-nigerian-tourist-visas",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1822",
+        "MFN-1441",
+        "P-2439"
+      ]
+    },
+    {
+      "source_index": 2399,
+      "text": "The House of Commons has little more than 635 employees.",
+      "decision": "include",
+      "event_key": "commons-employee-count",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2821",
+        "MFN-1276",
+        "MFN-2146"
+      ]
+    },
+    {
+      "source_index": 2961,
+      "text": "Patanjali CEO, Acharya Balkrishna, never claimed that its Coronil kit was a cure for COVID-19.",
+      "decision": "exclude",
+      "event_key": "coronil-cure-denial-date-conflict",
+      "overlaps_history": false,
+      "reason": "Upstream date 1920 conflicts with the COVID-19 event. Do not silently repair the date.",
+      "reviewed_neighbor_ids": [
+        "P-0302",
+        "P-0675",
+        "MFI-H-0018"
+      ]
+    },
+    {
+      "source_index": 101,
+      "text": "UK Prime Minister Boris Johnson apologised for colonial rule in India.",
+      "decision": "include",
+      "event_key": "johnson-india-colonial-apology",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0444",
+        "P-2275",
+        "MF-P3-C-0022"
+      ]
+    },
+    {
+      "source_index": 2061,
+      "text": "Margaret Hello was phone inventor Alexander Graham Bell’s girlfriend",
+      "decision": "include",
+      "event_key": "bell-margaret-hello-story",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0080",
+        "P-1909",
+        "P-0779"
+      ]
+    },
+    {
+      "source_index": 1184,
+      "text": "Pope Francis and two aides have tested positive for Coronavirus.",
+      "decision": "include",
+      "event_key": "pope-coronavirus-test",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0200",
+        "P-0303",
+        "MFN-0901"
+      ]
+    },
+    {
+      "source_index": 2436,
+      "text": "An estimated 1 million people marched for a People's vote on Saturday 23rd March.",
+      "decision": "include",
+      "event_key": "peoples-vote-march-march-2019",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1612",
+        "MFI-H-0068",
+        "MF-P1-0038"
+      ]
+    },
+    {
+      "source_index": 779,
+      "text": "COVIDsafe app “hidden” rules could allow workplaces and supermarkets to bar people who haven’t installed the program on their phone.",
+      "decision": "include",
+      "event_key": "covidsafe-app-access-rules",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1050",
+        "MFN-1717",
+        "MFN-2501"
+      ]
+    },
+    {
+      "source_index": 1946,
+      "text": "British prime minister Winston Churchill once said, \"A pessimist sees the difficulty in every opportunity; an optimist sees the opportunity in every difficulty\"",
+      "decision": "include",
+      "event_key": "churchill-pessimist-optimist-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0444",
+        "P-1728",
+        "MF-P3-C-0022"
+      ]
+    },
+    {
+      "source_index": 1005,
+      "text": "Extinction Rebellion issued a flyer that reads: “Corona is the cure, humans are the disease” .",
+      "decision": "include",
+      "event_key": "extinction-rebellion-corona-flyer",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2961",
+        "MFN-1717",
+        "MFI-H-0013"
+      ]
+    },
+    {
+      "source_index": 675,
+      "text": "Russia exposes Covid-19 with Scientific Data as a Hoax, says its a Fake Pandemic",
+      "decision": "include",
+      "event_key": "russia-pandemic-hoax-allegation",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1188",
+        "MF-P1-0006",
+        "P-0956"
+      ]
+    },
+    {
+      "source_index": 1127,
+      "text": "The first case of coronavirus in Milwaukee County, Wisconsin, had been declared as of March 11, 2020.",
+      "decision": "include",
+      "event_key": "milwaukee-first-coronavirus-case",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0021",
+        "P-0199",
+        "MFI-H-0037"
+      ]
+    },
+    {
+      "source_index": 2018,
+      "text": "Smallpox Treatment MR-VAC Is A Slow Poison For Children",
+      "decision": "include",
+      "event_key": "mr-vac-poison-allegation",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2486",
+        "P-2177",
+        "MFN-0243"
+      ]
+    },
+    {
+      "source_index": 1274,
+      "text": "Two racist black thugs in Brunswick, Georgia, shot a white baby in the face for fun.",
+      "decision": "include",
+      "event_key": "brunswick-baby-shooting",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0556",
+        "MFI-H-0026",
+        "P-0992"
+      ]
+    },
+    {
+      "source_index": 1188,
+      "text": "US President Donald Trump called COVID-19 a hoax.",
+      "decision": "include",
+      "event_key": "trump-coronavirus-hoax-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0818",
+        "P-0675",
+        "MF-P1-0040"
+      ]
+    },
+    {
+      "source_index": 1729,
+      "text": "Luxembourg benefits the most from being in the EU, getting back 3,304% of what it pays in.",
+      "decision": "include",
+      "event_key": "luxembourg-eu-budget-returns",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0845",
+        "MF-P3-C-0049",
+        "P-0765"
+      ]
+    },
+    {
+      "source_index": 2937,
+      "text": "The quote \"If your actions inspire others to dream more, learn more, do more and become more, you are a leader.” Was said by former US president John Quincy Adams.",
+      "decision": "include",
+      "event_key": "adams-leadership-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0225",
+        "P-1358",
+        "MFN-2146"
+      ]
+    },
+    {
+      "source_index": 1097,
+      "text": "Harvard University admitted that the degrees held by former first lady Michelle Obama are fakes",
+      "decision": "include",
+      "event_key": "michelle-obama-harvard-degrees",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0030",
+        "MFN-0943",
+        "MFN-1690"
+      ]
+    },
+    {
+      "source_index": 1343,
+      "text": "Barack Obama had $3 million before running for president and $40 million after.",
+      "decision": "include",
+      "event_key": "obama-personal-wealth",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0082",
+        "P-1358",
+        "P-0966"
+      ]
+    },
+    {
+      "source_index": 337,
+      "text": "Sarah Sachin Pilot attacks Gehlot in a tweet saying that even \"big magicians\" will start sweating when they turn to Delhi.",
+      "decision": "include",
+      "event_key": "sara-pilot-gehlot-tweet",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0522",
+        "P-0907",
+        "MF-P3-C-0039"
+      ]
+    },
+    {
+      "source_index": 1017,
+      "text": "There are 2 million illegal immigrants in the UK.",
+      "decision": "include",
+      "event_key": "uk-undocumented-population",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1612",
+        "P-2275",
+        "MFN-1761"
+      ]
+    },
+    {
+      "source_index": 2049,
+      "text": "Former Kenyan election commissioner Roselyn Akombe has died.",
+      "decision": "include",
+      "event_key": "roselyn-akombe-death-rumor",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0116",
+        "MFI-H-0075",
+        "MF-P3-C-0049"
+      ]
+    },
+    {
+      "source_index": 956,
+      "text": "WHO ranked Sri Lanka as the fifth best country for COVID-19 pandemic response.",
+      "decision": "include",
+      "event_key": "sri-lanka-who-pandemic-ranking",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2074",
+        "P-0675",
+        "MF-P1-0006"
+      ]
+    },
+    {
+      "source_index": 483,
+      "text": "PLA released names of 56 Chinese soldiers who died in Galwan Valley face-off",
+      "decision": "exclude",
+      "event_key": "galwan-clash-aftermath",
+      "overlaps_history": true,
+      "reason": "Same Galwan-clash aftermath already represented by MFI-H-0019 and MFN-0485.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0019",
+        "MFN-0485",
+        "MF-P1-0056"
+      ]
+    },
+    {
+      "source_index": 86,
+      "text": "In the US, envelopes used for mail-in ballots in general elections reveal the party affiliation of the voter allowing postal workers to toss votes.",
+      "decision": "include",
+      "event_key": "mail-ballot-envelope-party-cue",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0272",
+        "MFI-D-0006",
+        "P-0572"
+      ]
+    },
+    {
+      "source_index": 635,
+      "text": "Democratic Michigan governor Gretchen Whitmer is the niece of billionaire investor George Soros.",
+      "decision": "include",
+      "event_key": "whitmer-soros-family-relation",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0741",
+        "P-1483",
+        "P-0647"
+      ]
+    },
+    {
+      "source_index": 1499,
+      "text": "Nigel Farage stated Nearly two-thirds of British businesses do not make a profit of over £10,000 but are subjected to corporation tax.",
+      "decision": "include",
+      "event_key": "farage-business-tax-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0026",
+        "MFN-2309",
+        "MFN-0870"
+      ]
+    },
+    {
+      "source_index": 444,
+      "text": "British Prime Minister Boris Johnson, speaking in the British Parliament, stated that no country currently has a functioning track and trace app for countering Covid-19.",
+      "decision": "include",
+      "event_key": "johnson-track-trace-app-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0101",
+        "P-1946",
+        "P-1728"
+      ]
+    },
+    {
+      "source_index": 2047,
+      "text": "Kenyan Singer Ringtone Apoko found dead in a waste bin in Karen, Kenya.",
+      "decision": "include",
+      "event_key": "ringtone-apoko-death-rumor",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2240",
+        "MFN-2476",
+        "P-2460"
+      ]
+    },
+    {
+      "source_index": 2155,
+      "text": "Chris Jacobs is a \"Never-Trumper\", i.e. someone who does not support Donald Trump",
+      "decision": "include",
+      "event_key": "chris-jacobs-trump-position",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1836",
+        "MFI-H-0026",
+        "MF-P1-0027"
+      ]
+    },
+    {
+      "source_index": 2445,
+      "text": "United States G.D.P is above 3 percent for the first time in fourteen years but the press took odd months and said it was 2.9.",
+      "decision": "include",
+      "event_key": "us-gdp-three-percent-claim",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0025",
+        "MFI-H-0060",
+        "P-2157"
+      ]
+    },
+    {
+      "source_index": 952,
+      "text": "COVID-19 testing kits imported by Britain supplied by China are contaminated with coronavirus.",
+      "decision": "include",
+      "event_key": "uk-covid-test-kits-contamination",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0434",
+        "MF-P1-0035",
+        "MFN-0799"
+      ]
+    },
+    {
+      "source_index": 778,
+      "text": "5G plays a part in this ‘plandemic’” The cases of COVID-19 are “directly related to electromagnetic radiation exposure by 5G",
+      "decision": "include",
+      "event_key": "covid-5g-causation",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0006",
+        "MFI-D-0003",
+        "MFN-0434"
+      ]
+    },
+    {
+      "source_index": 1728,
+      "text": "Australian Prime Minister Scott Morrison has given himself a pay rise.",
+      "decision": "include",
+      "event_key": "morrison-pay-rise",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2222",
+        "MF-P3-C-0034",
+        "P-2275"
+      ]
+    },
+    {
+      "source_index": 687,
+      "text": "Dr. Anthony Fauci played a role in creating the new coronavirus.",
+      "decision": "exclude",
+      "event_key": "coronavirus-lab-origin-allegations",
+      "overlaps_history": true,
+      "reason": "Conservatively exclude the SARS-CoV-2 lab-manufacture allegation cluster already represented in historical claims.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0012",
+        "MFN-0588",
+        "MFN-0886"
+      ]
+    },
+    {
+      "source_index": 2882,
+      "text": "The Swedish Parliament banned Mandatory Vaccinations Over Serious Health Concerns in May 2017.",
+      "decision": "include",
+      "event_key": "sweden-mandatory-vaccine-law",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0992",
+        "P-2154",
+        "MFN-0720"
+      ]
+    },
+    {
+      "source_index": 2296,
+      "text": "William Shakespeare wrote “I always feel happy, you know why? Because I don’t expect anything from anyone. Expectations always hurt. Life is short, so love your life, be happy. And keep smiling. Just live for yourself and before you speak, listen. Before you write, think. Before you spend, earn. Before you pray, forgive. Before you hurt, feel. Before you quit, try. Before you die, live.”",
+      "decision": "include",
+      "event_key": "shakespeare-expectations-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1788",
+        "MF-P3-C-0048",
+        "MFI-D-0020"
+      ]
+    },
+    {
+      "source_index": 1733,
+      "text": "Hunter Biden made millions of dollars from a deal made in China. The deal put $1.5 billion into a fund after one quick meeting in China which he flew into on Air Force Two.",
+      "decision": "include",
+      "event_key": "hunter-biden-china-fund-deal",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0055",
+        "MFN-1381",
+        "P-1064"
+      ]
+    },
+    {
+      "source_index": 2828,
+      "text": "Flu shots are killing elderly citizens in record numbers.",
+      "decision": "include",
+      "event_key": "flu-shot-elderly-death-allegation",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0429",
+        "P-0861",
+        "P-2797"
+      ]
+    },
+    {
+      "source_index": 1317,
+      "text": "U.S. President Joe Biden has lowered the age of consent.",
+      "decision": "exclude",
+      "event_key": "biden-presidency-date-conflict",
+      "overlaps_history": false,
+      "reason": "Upstream January 2020 date conflicts with the attribution to President Biden. Do not silently repair metadata.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0033",
+        "MFN-0440",
+        "MF-P3-C-0005"
+      ]
+    },
+    {
+      "source_index": 765,
+      "text": "$3 trillion for federal coronavirus stimulus packages is \"being borrowed basically from China.\"",
+      "decision": "exclude",
+      "event_key": "us-coronavirus-stimulus-financing",
+      "overlaps_history": false,
+      "reason": "Same 2020 US coronavirus stimulus legislative package as candidate 1004; retain the earlier-ranked candidate.",
+      "reviewed_neighbor_ids": [
+        "P-1004",
+        "P-1729",
+        "P-1064"
+      ]
+    },
+    {
+      "source_index": 2275,
+      "text": "Canadian Prime Minister begs Nigerian President for one million immigrants",
+      "decision": "include",
+      "event_key": "canada-nigeria-migration-request",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2222",
+        "P-1017",
+        "P-0101"
+      ]
+    },
+    {
+      "source_index": 953,
+      "text": "Bill Withers left $2 Million estate to trump Re-election Campaign.",
+      "decision": "include",
+      "event_key": "bill-withers-trump-estate",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0002",
+        "MFN-2414",
+        "P-1017"
+      ]
+    },
+    {
+      "source_index": 647,
+      "text": "Former Minneapolis Police Officer Derek Chauvin, who is accused in the death of George Floyd has committed suicide in prison.",
+      "decision": "exclude",
+      "event_key": "chauvin-george-floyd-case-aftermath",
+      "overlaps_history": true,
+      "reason": "Same Chauvin/George Floyd criminal-case aftermath already represented by historical MFN-0529.",
+      "reviewed_neighbor_ids": [
+        "MFN-0529",
+        "MFI-H-0004",
+        "MFI-D-0012"
+      ]
+    },
+    {
+      "source_index": 246,
+      "text": "Federal High Court has restrained Godwin Obaseki, the incumbent Edo state governor, from participating in the Peoples’ Democratic Party’s gubernatorial primaries in the state.",
+      "decision": "include",
+      "event_key": "obaseki-pdp-primary-court-order",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0038",
+        "P-0572",
+        "MF-P3-C-0029"
+      ]
+    },
+    {
+      "source_index": 260,
+      "text": "Joe Biden owns island next to sex offender Jeffrey Epstein’s hideaway.",
+      "decision": "include",
+      "event_key": "biden-epstein-neighbor-island",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0024",
+        "P-1317",
+        "MFN-1332"
+      ]
+    },
+    {
+      "source_index": 1483,
+      "text": "Soros and Clinton paid women to accuse Trump of sexual attacks.",
+      "decision": "include",
+      "event_key": "soros-clinton-trump-accusers",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2108",
+        "MFN-1520",
+        "MFN-0466"
+      ]
+    },
+    {
+      "source_index": 203,
+      "text": "The Philippines, during the Marcos dictatorship, developed a missile system before China did.",
+      "decision": "include",
+      "event_key": "philippines-marcos-missile-program",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1292",
+        "P-0303",
+        "MF-P1-0009"
+      ]
+    },
+    {
+      "source_index": 861,
+      "text": "The seasonal flu killed 80,000 people in the United States in 2018-2019",
+      "decision": "exclude",
+      "event_key": "seasonal-flu-mortality-statistics",
+      "overlaps_history": true,
+      "reason": "Conservative exclusion of overlapping seasonal-flu mortality statistics already represented by MFN-0920.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0047",
+        "MFN-0920",
+        "MFN-2798"
+      ]
+    },
+    {
+      "source_index": 351,
+      "text": "The World Health Organization (WHO) is advertising home-based jobs to \"fight coronavirus\" and says no experience is necessary.",
+      "decision": "include",
+      "event_key": "who-remote-job-advertisement",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0056",
+        "MFN-0345",
+        "MFN-1057"
+      ]
+    },
+    {
+      "source_index": 1633,
+      "text": "Union Jack flags in London have replaced EU flags outside parliament ahead of the opening of parliament by the Queen.",
+      "decision": "include",
+      "event_key": "london-parliament-flags-2019",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0061",
+        "MFN-2726",
+        "MF-P3-C-0003"
+      ]
+    },
+    {
+      "source_index": 384,
+      "text": "Dr VK Srinivas, Vice President of Bharat Biotech photographed having the first COVID-19 vaccine developed by Bharat Biotech.",
+      "decision": "exclude",
+      "event_key": "bharat-biotech-vaccine-photograph",
+      "overlaps_history": false,
+      "reason": "Claim explicitly depends on a photograph despite passing the legacy lexical filter; exclude visual-dependent evidence.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0018",
+        "MF-P3-C-0041",
+        "MF-P3-C-0015"
+      ]
+    },
+    {
+      "source_index": 992,
+      "text": "Coronavirus caused the serious birth defect of a stillborn baby in Rajasthan, India.",
+      "decision": "include",
+      "event_key": "rajasthan-stillbirth-coronavirus",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1274",
+        "MFN-0720",
+        "P-0687"
+      ]
+    },
+    {
+      "source_index": 1195,
+      "text": "Mike Pence moved decisively when confronted with a disturbing HIV outbreak in a rural Indiana county in 2014-15 when he was governor of the state.",
+      "decision": "include",
+      "event_key": "pence-indiana-hiv-response",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFI-H-0076",
+        "MFN-0123",
+        "P-0912"
+      ]
+    },
+    {
+      "source_index": 2233,
+      "text": "Sadhvi Pragya said Manohar Parrikar died of cancer because he allowed the consumption of beef in Goa",
+      "decision": "include",
+      "event_key": "pragya-parrikar-beef-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0576",
+        "MFN-2862",
+        "MFI-H-0039"
+      ]
+    },
+    {
+      "source_index": 36,
+      "text": "If one gets the Spanish flu you have a 50% chance of dying",
+      "decision": "exclude",
+      "event_key": "spanish-flu-mortality-rate",
+      "overlaps_history": true,
+      "reason": "Same historical Spanish-flu mortality event as historical MF-P1-0012; conservative exclusion.",
+      "reviewed_neighbor_ids": [
+        "P-0313",
+        "MFN-0975",
+        "MFN-0225"
+      ]
+    },
+    {
+      "source_index": 831,
+      "text": "Actor Aamir Khan distributed 1kg packets of flour containing Rs 15,000 in the sums of Mumbai.",
+      "decision": "include",
+      "event_key": "aamir-khan-flour-cash-giveaway",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-2920",
+        "MF-P1-0031",
+        "P-2718"
+      ]
+    },
+    {
+      "source_index": 744,
+      "text": "Toni Gonzaga said she would leave the ABS-CBN network immediately if she got paid higher.",
+      "decision": "include",
+      "event_key": "toni-gonzaga-network-pay-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0698",
+        "MFI-H-0061",
+        "P-0198"
+      ]
+    },
+    {
+      "source_index": 1012,
+      "text": "Italy has apparently discovered that the microorganism which causes COVID-19 is a bacteria and not a Virus. This bacteria is responsible for blood clotting and hindering the transport of oxygen throughout the body.",
+      "decision": "include",
+      "event_key": "italy-covid-bacteria-allegation",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0444",
+        "MFI-H-0035",
+        "MF-P1-0020"
+      ]
+    },
+    {
+      "source_index": 303,
+      "text": "All workers at Gardenia, a bread-manufacturing factory in the Philippines, had tested positive for COVID-19.",
+      "decision": "include",
+      "event_key": "gardenia-factory-covid-tests",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0200",
+        "MF-P1-0020",
+        "P-1184"
+      ]
+    },
+    {
+      "source_index": 176,
+      "text": "A married couple in Florida, Tito and Amanda Watts, was arrested for selling fake golden tickets to heaven to hundreds of people.",
+      "decision": "include",
+      "event_key": "florida-golden-heaven-tickets",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1087",
+        "MFN-0943",
+        "MFN-0556"
+      ]
+    },
+    {
+      "source_index": 1612,
+      "text": "German TV said there were 2.2 million people at the People’s Vote march on Saturday 19 October.",
+      "decision": "include",
+      "event_key": "peoples-vote-march-october-2019",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-2436",
+        "P-2236",
+        "P-1017"
+      ]
+    },
+    {
+      "source_index": 1384,
+      "text": "Ratan Tata has stated that Tata Group will not recruit students from Jawaharlal Nehru University.",
+      "decision": "include",
+      "event_key": "tata-jnu-recruitment-quote",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1097",
+        "MF-P1-0011",
+        "P-0444"
+      ]
+    },
+    {
+      "source_index": 680,
+      "text": "The Scientific Advisory Group for Emergencies said that the 1st of June 2020 was too soon to reopen UK schools.",
+      "decision": "include",
+      "event_key": "sage-june-school-reopening",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0484",
+        "MFN-0194",
+        "P-0450"
+      ]
+    },
+    {
+      "source_index": 574,
+      "text": "Walmart Tweeted \"We wont be Rebuilding Walmarts in Cities without police\"",
+      "decision": "include",
+      "event_key": "walmart-policing-tweet",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P3-C-0027",
+        "P-0014",
+        "MFN-0017"
+      ]
+    },
+    {
+      "source_index": 523,
+      "text": "Mexico is leaving the most difficult stage of the COVID-19 pandemic and I consider the worst is over.",
+      "decision": "include",
+      "event_key": "mexico-pandemic-peak-claim",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0047",
+        "MFN-0611",
+        "MF-P1-0006"
+      ]
+    },
+    {
+      "source_index": 773,
+      "text": "A PPE shipment was destroyed at the Port of Dover after illegal immigrants were found travelling alongside it",
+      "decision": "include",
+      "event_key": "dover-ppe-shipment-destruction",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-1017",
+        "MFI-H-0010",
+        "MFN-0648"
+      ]
+    },
+    {
+      "source_index": 1439,
+      "text": "China produces ninety percent of global carbon emissions.",
+      "decision": "include",
+      "event_key": "china-carbon-emissions-share",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0480",
+        "MF-P3-C-0014",
+        "MFN-1448"
+      ]
+    },
+    {
+      "source_index": 653,
+      "text": "INDIA’S GOVERNMENT BANNED PEOPLE FROM POSTING ABOUT COVID-19 ON SOCIAL MEDIA",
+      "decision": "include",
+      "event_key": "india-covid-social-media-ban",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MF-P1-0040",
+        "MFI-H-0014",
+        "MFN-0328"
+      ]
+    },
+    {
+      "source_index": 951,
+      "text": "The WHO published a 4step lockdown procedure that countries need to follow to control Coronavirus.",
+      "decision": "include",
+      "event_key": "who-four-step-lockdown-rule",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0880",
+        "MFI-H-0070",
+        "P-0302"
+      ]
+    },
+    {
+      "source_index": 2714,
+      "text": "Trump tweeted on February 6, 2019 that he was “extremely happy with the leadership of President Ramaphosa, he is a great deal! Business community is happy too! And don’t make mistakes by voting useless leadership on this coming election!!”",
+      "decision": "include",
+      "event_key": "trump-ramaphosa-endorsement-tweet",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1581",
+        "MFI-H-0024",
+        "MFN-2432"
+      ]
+    },
+    {
+      "source_index": 2894,
+      "text": "U.S. birth certificates are federal bank notes valued between $650,000 and $750,000.",
+      "decision": "include",
+      "event_key": "us-birth-certificate-bank-note",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-1441",
+        "MFN-0920",
+        "MFN-1572"
+      ]
+    },
+    {
+      "source_index": 2074,
+      "text": "Sri Lanka has been ranked in the top four most corrupt nations in the world",
+      "decision": "include",
+      "event_key": "sri-lanka-corruption-ranking",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "P-0956",
+        "MFN-0052",
+        "MFI-H-0002"
+      ]
+    },
+    {
+      "source_index": 1038,
+      "text": "MPs in the UK have awarded themselves a £10,000 bonus to cover ‘expenses’ during the Covid-19 crisis.",
+      "decision": "include",
+      "event_key": "uk-mp-covid-expenses",
+      "overlaps_history": false,
+      "reason": "Agent reviewed this concrete assertion and its three retrieved neighbors; no same concrete incident/assertion identified. Topic/person overlap alone is not an event match.",
+      "reviewed_neighbor_ids": [
+        "MFN-0882",
+        "P-1185",
+        "MFN-1258"
+      ]
+    }
+  ]
+}

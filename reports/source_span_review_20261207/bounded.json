@@ -1,0 +1,503 @@
+{
+  "format": "minifact-source-span-review-v1",
+  "review_instruction": "Use the original claim, question and answer for judgment. Check each optional rewrite for names, negation, attribution and dates. Leave unresolved reference or scope pending review.",
+  "cases": [
+    {
+      "id": "G1",
+      "judgment_input": {
+        "claim": {
+          "text": "On Friday, the technician said, \"The lift is safe.\"",
+          "units": [
+            {
+              "id": "S1",
+              "text": "On Friday, the technician said, \"The lift is safe.\"",
+              "start_idx": 0,
+              "end_idx": 51
+            }
+          ]
+        },
+        "question": "What did the technician say on Friday?",
+        "answer": {
+          "text": "On Friday, the technician said that the lift was safe.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "On Friday, the technician said that the lift was safe.",
+              "start_idx": 0,
+              "end_idx": 54
+            }
+          ]
+        }
+      },
+      "auxiliary_rewrites": {
+        "claim": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "The technician said the lift is safe on Friday",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "On Friday, the technician said, \"The lift is safe.\"",
+                  "start_idx": 0,
+                  "end_idx": 51
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        },
+        "evidence": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "On Friday, the technician said that the lift was safe. S1",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "On Friday, the technician said that the lift was safe.",
+                  "start_idx": 0,
+                  "end_idx": 54
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "G2",
+      "judgment_input": {
+        "claim": {
+          "text": "All three cameras in Zone H were checked on Tuesday except the camera near the exit.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "All three cameras in Zone H were checked on Tuesday except the camera near the exit.",
+              "start_idx": 0,
+              "end_idx": 84
+            }
+          ]
+        },
+        "question": "Which cameras in Zone H were checked on Tuesday?",
+        "answer": {
+          "text": "Zone H has exactly three cameras. The two cameras not near the exit were checked on Tuesday; the exit camera was not checked.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "Zone H has exactly three cameras.",
+              "start_idx": 0,
+              "end_idx": 33
+            },
+            {
+              "id": "S2",
+              "text": "The two cameras not near the exit were checked on Tuesday; the exit camera was not checked.",
+              "start_idx": 34,
+              "end_idx": 125
+            }
+          ]
+        }
+      },
+      "auxiliary_rewrites": {
+        "claim": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "The camera near the exit in Zone H was not checked on Tuesday, All three cameras in Zone H were checked on Tuesday except the camera near the exit. Source_id: S1",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "All three cameras in Zone H were checked on Tuesday except the camera near the exit.",
+                  "start_idx": 0,
+                  "end_idx": 84
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        },
+        "evidence": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "The two cameras not near the exit were checked on Tuesday",
+              "cited_source_spans": [
+                {
+                  "id": "S2",
+                  "text": "The two cameras not near the exit were checked on Tuesday; the exit camera was not checked.",
+                  "start_idx": 34,
+                  "end_idx": 125
+                }
+              ],
+              "review_status": "pending_review"
+            },
+            {
+              "rewrite": "Zone H has exactly three cameras",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "Zone H has exactly three cameras.",
+                  "start_idx": 0,
+                  "end_idx": 33
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "G3",
+      "judgment_input": {
+        "claim": {
+          "text": "Evi received an orange folder from Mato and then stored it in a chest.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "Evi received an orange folder from Mato and then stored it in a chest.",
+              "start_idx": 0,
+              "end_idx": 70
+            }
+          ]
+        },
+        "question": "What did Evi receive from Mato, and where was it subsequently stored?",
+        "answer": {
+          "text": "Evi received an orange folder from Mato, then stored that folder in a chest.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "Evi received an orange folder from Mato, then stored that folder in a chest.",
+              "start_idx": 0,
+              "end_idx": 76
+            }
+          ]
+        }
+      },
+      "auxiliary_rewrites": {
+        "claim": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "Evi received an orange folder from Mato",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "Evi received an orange folder from Mato and then stored it in a chest.",
+                  "start_idx": 0,
+                  "end_idx": 70
+                }
+              ],
+              "review_status": "pending_review"
+            },
+            {
+              "rewrite": "Evi stored the folder in a chest",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "Evi received an orange folder from Mato and then stored it in a chest.",
+                  "start_idx": 0,
+                  "end_idx": 70
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        },
+        "evidence": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "Evi received an orange folder from Mato",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "Evi received an orange folder from Mato, then stored that folder in a chest.",
+                  "start_idx": 0,
+                  "end_idx": 76
+                }
+              ],
+              "review_status": "pending_review"
+            },
+            {
+              "rewrite": "that folder was stored in a chest",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "Evi received an orange folder from Mato, then stored that folder in a chest.",
+                  "start_idx": 0,
+                  "end_idx": 76
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "G4",
+      "judgment_input": {
+        "claim": {
+          "text": "No record of Reva visiting the depot on Sunday was found.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "No record of Reva visiting the depot on Sunday was found.",
+              "start_idx": 0,
+              "end_idx": 57
+            }
+          ]
+        },
+        "question": "What is known about Reva visiting the depot on Sunday?",
+        "answer": {
+          "text": "No record of Reva visiting the depot on Sunday was found. This does not establish whether Reva visited.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "No record of Reva visiting the depot on Sunday was found.",
+              "start_idx": 0,
+              "end_idx": 57
+            },
+            {
+              "id": "S2",
+              "text": "This does not establish whether Reva visited.",
+              "start_idx": 58,
+              "end_idx": 103
+            }
+          ]
+        }
+      },
+      "auxiliary_rewrites": {
+        "claim": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "Reva did not visit the depot on Sunday, as no record exists for that day's visitation. S1",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "No record of Reva visiting the depot on Sunday was found.",
+                  "start_idx": 0,
+                  "end_idx": 57
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        },
+        "evidence": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "No record of Reva visiting the depot on Sunday was found. This does not establish whether Reva visited",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "No record of Reva visiting the depot on Sunday was found.",
+                  "start_idx": 0,
+                  "end_idx": 57
+                },
+                {
+                  "id": "S2",
+                  "text": "This does not establish whether Reva visited.",
+                  "start_idx": 58,
+                  "end_idx": 103
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "G5",
+      "judgment_input": {
+        "claim": {
+          "text": "Leno said, \"The cabin is empty.\" Later, Davi said, \"The cabin is empty.\"",
+          "units": [
+            {
+              "id": "S1",
+              "text": "Leno said, \"The cabin is empty.\"",
+              "start_idx": 0,
+              "end_idx": 32
+            },
+            {
+              "id": "S2",
+              "text": "Later, Davi said, \"The cabin is empty.\"",
+              "start_idx": 33,
+              "end_idx": 72
+            }
+          ]
+        },
+        "question": "What did Leno and Davi say about the cabin?",
+        "answer": {
+          "text": "Leno said that the cabin was empty. Later, Davi said that the cabin was occupied and did not say that it was empty.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "Leno said that the cabin was empty.",
+              "start_idx": 0,
+              "end_idx": 35
+            },
+            {
+              "id": "S2",
+              "text": "Later, Davi said that the cabin was occupied and did not say that it was empty.",
+              "start_idx": 36,
+              "end_idx": 115
+            }
+          ]
+        }
+      },
+      "auxiliary_rewrites": {
+        "claim": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "Lennox Leno said the cabin is empty",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "Leno said, \"The cabin is empty.\"",
+                  "start_idx": 0,
+                  "end_idx": 32
+                }
+              ],
+              "review_status": "pending_review"
+            },
+            {
+              "rewrite": "Davion Davi said the cabin is empty",
+              "cited_source_spans": [
+                {
+                  "id": "S2",
+                  "text": "Later, Davi said, \"The cabin is empty.\"",
+                  "start_idx": 33,
+                  "end_idx": 72
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        },
+        "evidence": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "Leno said the cabin was empty. Source_ids: S1",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "Leno said that the cabin was empty.",
+                  "start_idx": 0,
+                  "end_idx": 35
+                }
+              ],
+              "review_status": "pending_review"
+            },
+            {
+              "rewrite": "Davi said the cabin was occupied. Source_ids: S2",
+              "cited_source_spans": [
+                {
+                  "id": "S2",
+                  "text": "Later, Davi said that the cabin was occupied and did not say that it was empty.",
+                  "start_idx": 36,
+                  "end_idx": 115
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "G6",
+      "judgment_input": {
+        "claim": {
+          "text": "After the inspection ended in February 2023, Zora departed.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "After the inspection ended in February 2023, Zora departed.",
+              "start_idx": 0,
+              "end_idx": 59
+            }
+          ]
+        },
+        "question": "When did the inspection end, and what is known about Zora departing?",
+        "answer": {
+          "text": "The inspection ended in February 2023. Zora departed, but the departure date and its order relative to the inspection are unknown.",
+          "units": [
+            {
+              "id": "S1",
+              "text": "The inspection ended in February 2023.",
+              "start_idx": 0,
+              "end_idx": 38
+            },
+            {
+              "id": "S2",
+              "text": "Zora departed, but the departure date and its order relative to the inspection are unknown.",
+              "start_idx": 39,
+              "end_idx": 130
+            }
+          ]
+        }
+      },
+      "auxiliary_rewrites": {
+        "claim": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "Zora left in February 2023 after the inspection ended, possibly due to unforeseen circumstances or job changes not specified here.",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "After the inspection ended in February 2023, Zora departed.",
+                  "start_idx": 0,
+                  "end_idx": 59
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        },
+        "evidence": {
+          "status": "available",
+          "proposals": [
+            {
+              "rewrite": "The inspection ended in February 2023, source_id: S1",
+              "cited_source_spans": [
+                {
+                  "id": "S1",
+                  "text": "The inspection ended in February 2023.",
+                  "start_idx": 0,
+                  "end_idx": 38
+                }
+              ],
+              "review_status": "pending_review"
+            },
+            {
+              "rewrite": "Zora departed, but the departure date and its order relative to the inspection are unknown, source_id: S2",
+              "cited_source_spans": [
+                {
+                  "id": "S2",
+                  "text": "Zora departed, but the departure date and its order relative to the inspection are unknown.",
+                  "start_idx": 39,
+                  "end_idx": 130
+                }
+              ],
+              "review_status": "pending_review"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "inputs": {
+    "cases_sha256": "e0d45e6f5977f0aec9c9ba7e38f3f203e67050104b09f9f8b4f5a8f74bf99cef",
+    "audit_sha256": "e5c3faccd6d9ac07ce8389e30012851ff11ac8bb48998b207130e2f9ad2ab8c1",
+    "extraction_arm": "bounded"
+  }
+}

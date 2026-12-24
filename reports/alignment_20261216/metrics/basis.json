@@ -1,0 +1,2357 @@
+{
+  "previous": {
+    "all": {
+      "n": 60,
+      "relation": {
+        "NOT_ENOUGH_INFO": 48,
+        "SUPPORTED": 7,
+        "AMBIGUOUS": 2,
+        "REFUTED": 3
+      },
+      "gaps": {
+        "quotation": 10,
+        "assertion": 8,
+        "scope": 16,
+        "medium": 7,
+        "missing": 7
+      },
+      "adequate": 10,
+      "opposite": 0
+    },
+    "positive": {
+      "n": 30,
+      "relation": {
+        "NOT_ENOUGH_INFO": 22,
+        "SUPPORTED": 7,
+        "AMBIGUOUS": 1
+      },
+      "gaps": {
+        "scope": 9,
+        "medium": 3,
+        "quotation": 6,
+        "missing": 4
+      },
+      "adequate": 7,
+      "opposite": 0
+    },
+    "negative": {
+      "n": 30,
+      "relation": {
+        "NOT_ENOUGH_INFO": 26,
+        "AMBIGUOUS": 1,
+        "REFUTED": 3
+      },
+      "gaps": {
+        "quotation": 4,
+        "assertion": 8,
+        "scope": 7,
+        "missing": 3,
+        "medium": 4
+      },
+      "adequate": 3,
+      "opposite": 0
+    },
+    "optimistic": 12,
+    "more_for_accuracy": 37,
+    "more_for_detection": 22,
+    "methods": {
+      "D": {
+        "t_to_f": {
+          "n": 4,
+          "relation": {
+            "NOT_ENOUGH_INFO": 4
+          },
+          "gaps": {
+            "missing": 1,
+            "quotation": 1,
+            "medium": 1,
+            "scope": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "t_to_t": {
+          "n": 15,
+          "relation": {
+            "NOT_ENOUGH_INFO": 11,
+            "SUPPORTED": 4
+          },
+          "gaps": {
+            "scope": 5,
+            "quotation": 4,
+            "missing": 2
+          },
+          "adequate": 4,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 11,
+          "relation": {
+            "NOT_ENOUGH_INFO": 7,
+            "SUPPORTED": 3,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "medium": 2,
+            "scope": 3,
+            "quotation": 1,
+            "missing": 1
+          },
+          "adequate": 3,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 12,
+          "relation": {
+            "NOT_ENOUGH_INFO": 11,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "quotation": 2,
+            "assertion": 5,
+            "medium": 2,
+            "scope": 2
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_f": {
+          "n": 13,
+          "relation": {
+            "NOT_ENOUGH_INFO": 12,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "quotation": 2,
+            "scope": 3,
+            "missing": 3,
+            "medium": 2,
+            "assertion": 2
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 17,
+          "relation": {
+            "NOT_ENOUGH_INFO": 14,
+            "AMBIGUOUS": 1,
+            "REFUTED": 2
+          },
+          "gaps": {
+            "quotation": 2,
+            "assertion": 6,
+            "scope": 4,
+            "medium": 2
+          },
+          "adequate": 2,
+          "opposite": 0
+        },
+        "f_other": {
+          "n": 5,
+          "relation": {
+            "NOT_ENOUGH_INFO": 3,
+            "REFUTED": 2
+          },
+          "gaps": {
+            "scope": 2,
+            "assertion": 1
+          },
+          "adequate": 2,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 10,
+          "relation": {
+            "NOT_ENOUGH_INFO": 10
+          },
+          "gaps": {
+            "medium": 2,
+            "scope": 5,
+            "assertion": 1,
+            "quotation": 1,
+            "missing": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "C": {
+        "t_to_f": {
+          "n": 5,
+          "relation": {
+            "NOT_ENOUGH_INFO": 5
+          },
+          "gaps": {
+            "scope": 2,
+            "missing": 1,
+            "medium": 1,
+            "quotation": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "t_to_t": {
+          "n": 23,
+          "relation": {
+            "NOT_ENOUGH_INFO": 15,
+            "SUPPORTED": 7,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "scope": 6,
+            "medium": 1,
+            "quotation": 5,
+            "missing": 3
+          },
+          "adequate": 7,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 2,
+          "relation": {
+            "NOT_ENOUGH_INFO": 2
+          },
+          "gaps": {
+            "scope": 1,
+            "medium": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 11,
+          "relation": {
+            "NOT_ENOUGH_INFO": 11
+          },
+          "gaps": {
+            "quotation": 1,
+            "assertion": 6,
+            "scope": 3,
+            "missing": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_f": {
+          "n": 18,
+          "relation": {
+            "AMBIGUOUS": 1,
+            "NOT_ENOUGH_INFO": 14,
+            "REFUTED": 3
+          },
+          "gaps": {
+            "quotation": 3,
+            "scope": 3,
+            "missing": 2,
+            "medium": 4,
+            "assertion": 2
+          },
+          "adequate": 3,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 12,
+          "relation": {
+            "NOT_ENOUGH_INFO": 12
+          },
+          "gaps": {
+            "quotation": 1,
+            "assertion": 6,
+            "scope": 4,
+            "missing": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_other": {
+          "n": 1,
+          "relation": {
+            "NOT_ENOUGH_INFO": 1
+          },
+          "gaps": {
+            "scope": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 3,
+          "relation": {
+            "NOT_ENOUGH_INFO": 3
+          },
+          "gaps": {
+            "scope": 2,
+            "medium": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "adapt": {
+        "t_to_f": {
+          "n": 5,
+          "relation": {
+            "NOT_ENOUGH_INFO": 5
+          },
+          "gaps": {
+            "medium": 1,
+            "scope": 2,
+            "quotation": 2
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "t_to_t": {
+          "n": 25,
+          "relation": {
+            "NOT_ENOUGH_INFO": 17,
+            "SUPPORTED": 7,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "scope": 7,
+            "quotation": 4,
+            "missing": 4,
+            "medium": 2
+          },
+          "adequate": 7,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 6,
+          "relation": {
+            "NOT_ENOUGH_INFO": 6
+          },
+          "gaps": {
+            "assertion": 2,
+            "scope": 2,
+            "medium": 1,
+            "quotation": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_f": {
+          "n": 24,
+          "relation": {
+            "NOT_ENOUGH_INFO": 20,
+            "AMBIGUOUS": 1,
+            "REFUTED": 3
+          },
+          "gaps": {
+            "quotation": 3,
+            "scope": 5,
+            "missing": 3,
+            "assertion": 6,
+            "medium": 3
+          },
+          "adequate": 3,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 6,
+          "relation": {
+            "NOT_ENOUGH_INFO": 6
+          },
+          "gaps": {
+            "assertion": 2,
+            "scope": 2,
+            "medium": 1,
+            "quotation": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "score": {
+        "t_to_f": {
+          "n": 6,
+          "relation": {
+            "NOT_ENOUGH_INFO": 5,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "medium": 1,
+            "scope": 2,
+            "quotation": 2
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "t_to_t": {
+          "n": 24,
+          "relation": {
+            "NOT_ENOUGH_INFO": 17,
+            "SUPPORTED": 6,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "scope": 7,
+            "quotation": 4,
+            "missing": 4,
+            "medium": 2
+          },
+          "adequate": 6,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 7,
+          "relation": {
+            "NOT_ENOUGH_INFO": 7
+          },
+          "gaps": {
+            "assertion": 2,
+            "scope": 2,
+            "medium": 2,
+            "quotation": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_f": {
+          "n": 23,
+          "relation": {
+            "NOT_ENOUGH_INFO": 19,
+            "AMBIGUOUS": 1,
+            "REFUTED": 3
+          },
+          "gaps": {
+            "quotation": 3,
+            "scope": 5,
+            "missing": 3,
+            "assertion": 6,
+            "medium": 2
+          },
+          "adequate": 3,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 7,
+          "relation": {
+            "NOT_ENOUGH_INFO": 7
+          },
+          "gaps": {
+            "assertion": 2,
+            "scope": 2,
+            "medium": 2,
+            "quotation": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "local": {
+        "t_to_f": {
+          "n": 4,
+          "relation": {
+            "NOT_ENOUGH_INFO": 4
+          },
+          "gaps": {
+            "quotation": 2,
+            "missing": 1,
+            "scope": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "t_to_t": {
+          "n": 18,
+          "relation": {
+            "NOT_ENOUGH_INFO": 11,
+            "SUPPORTED": 6,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "scope": 7,
+            "medium": 3,
+            "missing": 1
+          },
+          "adequate": 6,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 8,
+          "relation": {
+            "NOT_ENOUGH_INFO": 7,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "quotation": 4,
+            "missing": 2,
+            "scope": 1
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 15,
+          "relation": {
+            "NOT_ENOUGH_INFO": 14,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "quotation": 2,
+            "assertion": 6,
+            "scope": 2,
+            "medium": 2,
+            "missing": 2
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "f_to_f": {
+          "n": 6,
+          "relation": {
+            "AMBIGUOUS": 1,
+            "NOT_ENOUGH_INFO": 3,
+            "REFUTED": 2
+          },
+          "gaps": {
+            "missing": 1,
+            "assertion": 1,
+            "scope": 1
+          },
+          "adequate": 2,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 24,
+          "relation": {
+            "NOT_ENOUGH_INFO": 23,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "quotation": 4,
+            "assertion": 7,
+            "scope": 6,
+            "medium": 4,
+            "missing": 2
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "f_other": {
+          "n": 9,
+          "relation": {
+            "NOT_ENOUGH_INFO": 9
+          },
+          "gaps": {
+            "scope": 4,
+            "medium": 2,
+            "quotation": 2,
+            "assertion": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 16,
+          "relation": {
+            "NOT_ENOUGH_INFO": 16
+          },
+          "gaps": {
+            "scope": 5,
+            "medium": 2,
+            "quotation": 6,
+            "assertion": 1,
+            "missing": 2
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "verify": {
+        "t_to_f": {
+          "n": 1,
+          "relation": {
+            "NOT_ENOUGH_INFO": 1
+          },
+          "gaps": {
+            "missing": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "t_to_t": {
+          "n": 25,
+          "relation": {
+            "NOT_ENOUGH_INFO": 18,
+            "SUPPORTED": 6,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "scope": 9,
+            "medium": 3,
+            "quotation": 6
+          },
+          "adequate": 6,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 4,
+          "relation": {
+            "SUPPORTED": 1,
+            "NOT_ENOUGH_INFO": 3
+          },
+          "gaps": {
+            "missing": 3
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 17,
+          "relation": {
+            "NOT_ENOUGH_INFO": 17
+          },
+          "gaps": {
+            "quotation": 3,
+            "assertion": 7,
+            "scope": 3,
+            "medium": 3,
+            "missing": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_f": {
+          "n": 2,
+          "relation": {
+            "NOT_ENOUGH_INFO": 1,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "medium": 1
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 28,
+          "relation": {
+            "NOT_ENOUGH_INFO": 25,
+            "AMBIGUOUS": 1,
+            "REFUTED": 2
+          },
+          "gaps": {
+            "quotation": 4,
+            "assertion": 8,
+            "scope": 7,
+            "missing": 3,
+            "medium": 3
+          },
+          "adequate": 2,
+          "opposite": 0
+        },
+        "f_other": {
+          "n": 11,
+          "relation": {
+            "AMBIGUOUS": 1,
+            "NOT_ENOUGH_INFO": 8,
+            "REFUTED": 2
+          },
+          "gaps": {
+            "quotation": 1,
+            "scope": 4,
+            "missing": 2,
+            "assertion": 1
+          },
+          "adequate": 2,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 11,
+          "relation": {
+            "NOT_ENOUGH_INFO": 11
+          },
+          "gaps": {
+            "quotation": 1,
+            "scope": 4,
+            "missing": 5,
+            "assertion": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      }
+    }
+  },
+  "followup": {
+    "all": {
+      "n": 244,
+      "relation": {
+        "NOT_ENOUGH_INFO": 192,
+        "SUPPORTED": 29,
+        "AMBIGUOUS": 9,
+        "REFUTED": 14
+      },
+      "gaps": {
+        "medium": 23,
+        "quotation": 28,
+        "scope": 114,
+        "missing": 17,
+        "assertion": 10
+      },
+      "adequate": 39,
+      "opposite": 4
+    },
+    "positive": {
+      "n": 122,
+      "relation": {
+        "NOT_ENOUGH_INFO": 93,
+        "SUPPORTED": 26,
+        "AMBIGUOUS": 2,
+        "REFUTED": 1
+      },
+      "gaps": {
+        "quotation": 12,
+        "scope": 63,
+        "medium": 10,
+        "missing": 7,
+        "assertion": 1
+      },
+      "adequate": 26,
+      "opposite": 1
+    },
+    "negative": {
+      "n": 122,
+      "relation": {
+        "NOT_ENOUGH_INFO": 99,
+        "AMBIGUOUS": 7,
+        "SUPPORTED": 3,
+        "REFUTED": 13
+      },
+      "gaps": {
+        "medium": 13,
+        "missing": 10,
+        "scope": 51,
+        "assertion": 9,
+        "quotation": 16
+      },
+      "adequate": 13,
+      "opposite": 3
+    },
+    "optimistic": 48,
+    "more_for_accuracy": 148,
+    "more_for_detection": 84,
+    "methods": {
+      "D": {
+        "t_to_f": {
+          "n": 19,
+          "relation": {
+            "NOT_ENOUGH_INFO": 15,
+            "SUPPORTED": 3,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "medium": 6,
+            "quotation": 1,
+            "scope": 8
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 55,
+          "relation": {
+            "NOT_ENOUGH_INFO": 37,
+            "SUPPORTED": 16,
+            "AMBIGUOUS": 2
+          },
+          "gaps": {
+            "quotation": 9,
+            "scope": 25,
+            "missing": 3
+          },
+          "adequate": 16,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 48,
+          "relation": {
+            "NOT_ENOUGH_INFO": 41,
+            "SUPPORTED": 7
+          },
+          "gaps": {
+            "scope": 30,
+            "missing": 4,
+            "quotation": 2,
+            "assertion": 1,
+            "medium": 4
+          },
+          "adequate": 7,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 44,
+          "relation": {
+            "NOT_ENOUGH_INFO": 37,
+            "SUPPORTED": 3,
+            "REFUTED": 3,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "scope": 19,
+            "assertion": 6,
+            "medium": 6,
+            "quotation": 6
+          },
+          "adequate": 3,
+          "opposite": 3
+        },
+        "f_to_f": {
+          "n": 39,
+          "relation": {
+            "NOT_ENOUGH_INFO": 33,
+            "AMBIGUOUS": 3,
+            "REFUTED": 3
+          },
+          "gaps": {
+            "medium": 4,
+            "missing": 4,
+            "scope": 15,
+            "quotation": 7,
+            "assertion": 3
+          },
+          "adequate": 3,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 83,
+          "relation": {
+            "NOT_ENOUGH_INFO": 66,
+            "SUPPORTED": 3,
+            "REFUTED": 10,
+            "AMBIGUOUS": 4
+          },
+          "gaps": {
+            "medium": 9,
+            "scope": 36,
+            "assertion": 6,
+            "missing": 6,
+            "quotation": 9
+          },
+          "adequate": 10,
+          "opposite": 3
+        },
+        "f_other": {
+          "n": 39,
+          "relation": {
+            "NOT_ENOUGH_INFO": 29,
+            "REFUTED": 7,
+            "AMBIGUOUS": 3
+          },
+          "gaps": {
+            "medium": 3,
+            "scope": 17,
+            "missing": 6,
+            "quotation": 3
+          },
+          "adequate": 7,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 70,
+          "relation": {
+            "NOT_ENOUGH_INFO": 70
+          },
+          "gaps": {
+            "medium": 7,
+            "scope": 47,
+            "missing": 10,
+            "quotation": 5,
+            "assertion": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "C": {
+        "t_to_f": {
+          "n": 36,
+          "relation": {
+            "NOT_ENOUGH_INFO": 34,
+            "AMBIGUOUS": 1,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "scope": 19,
+            "missing": 6,
+            "quotation": 3,
+            "assertion": 1,
+            "medium": 5
+          },
+          "adequate": 0,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 79,
+          "relation": {
+            "NOT_ENOUGH_INFO": 52,
+            "SUPPORTED": 26,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "quotation": 9,
+            "scope": 37,
+            "medium": 5,
+            "missing": 1
+          },
+          "adequate": 26,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 7,
+          "relation": {
+            "NOT_ENOUGH_INFO": 7
+          },
+          "gaps": {
+            "scope": 7
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 50,
+          "relation": {
+            "NOT_ENOUGH_INFO": 40,
+            "SUPPORTED": 3,
+            "REFUTED": 3,
+            "AMBIGUOUS": 4
+          },
+          "gaps": {
+            "scope": 22,
+            "assertion": 6,
+            "medium": 6,
+            "quotation": 6
+          },
+          "adequate": 3,
+          "opposite": 3
+        },
+        "f_to_f": {
+          "n": 67,
+          "relation": {
+            "NOT_ENOUGH_INFO": 56,
+            "AMBIGUOUS": 2,
+            "REFUTED": 9
+          },
+          "gaps": {
+            "medium": 7,
+            "missing": 9,
+            "scope": 27,
+            "assertion": 3,
+            "quotation": 10
+          },
+          "adequate": 9,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 55,
+          "relation": {
+            "NOT_ENOUGH_INFO": 43,
+            "SUPPORTED": 3,
+            "REFUTED": 4,
+            "AMBIGUOUS": 5
+          },
+          "gaps": {
+            "scope": 24,
+            "assertion": 6,
+            "medium": 6,
+            "quotation": 6,
+            "missing": 1
+          },
+          "adequate": 4,
+          "opposite": 3
+        },
+        "f_other": {
+          "n": 5,
+          "relation": {
+            "NOT_ENOUGH_INFO": 3,
+            "AMBIGUOUS": 1,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "scope": 2,
+            "missing": 1
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 10,
+          "relation": {
+            "NOT_ENOUGH_INFO": 10
+          },
+          "gaps": {
+            "scope": 9,
+            "missing": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "adapt": {
+        "t_to_f": {
+          "n": 35,
+          "relation": {
+            "NOT_ENOUGH_INFO": 28,
+            "AMBIGUOUS": 1,
+            "SUPPORTED": 5,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "scope": 16,
+            "missing": 3,
+            "medium": 2,
+            "quotation": 6,
+            "assertion": 1
+          },
+          "adequate": 5,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 87,
+          "relation": {
+            "NOT_ENOUGH_INFO": 65,
+            "SUPPORTED": 21,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "quotation": 6,
+            "scope": 47,
+            "medium": 8,
+            "missing": 4
+          },
+          "adequate": 21,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 27,
+          "relation": {
+            "NOT_ENOUGH_INFO": 20,
+            "REFUTED": 3,
+            "AMBIGUOUS": 3,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "scope": 12,
+            "missing": 3,
+            "quotation": 1,
+            "medium": 4
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "f_to_f": {
+          "n": 95,
+          "relation": {
+            "NOT_ENOUGH_INFO": 79,
+            "AMBIGUOUS": 4,
+            "SUPPORTED": 2,
+            "REFUTED": 10
+          },
+          "gaps": {
+            "medium": 9,
+            "missing": 7,
+            "scope": 39,
+            "assertion": 9,
+            "quotation": 15
+          },
+          "adequate": 10,
+          "opposite": 2
+        },
+        "f_missed": {
+          "n": 27,
+          "relation": {
+            "NOT_ENOUGH_INFO": 20,
+            "REFUTED": 3,
+            "AMBIGUOUS": 3,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "scope": 12,
+            "missing": 3,
+            "quotation": 1,
+            "medium": 4
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "f_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "score": {
+        "t_to_f": {
+          "n": 33,
+          "relation": {
+            "NOT_ENOUGH_INFO": 26,
+            "AMBIGUOUS": 1,
+            "SUPPORTED": 5,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "scope": 18,
+            "missing": 2,
+            "medium": 2,
+            "quotation": 3,
+            "assertion": 1
+          },
+          "adequate": 5,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 89,
+          "relation": {
+            "NOT_ENOUGH_INFO": 67,
+            "SUPPORTED": 21,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "quotation": 9,
+            "scope": 45,
+            "medium": 8,
+            "missing": 5
+          },
+          "adequate": 21,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 24,
+          "relation": {
+            "NOT_ENOUGH_INFO": 16,
+            "REFUTED": 3,
+            "AMBIGUOUS": 4,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "scope": 9,
+            "missing": 3,
+            "quotation": 1,
+            "medium": 3
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "f_to_f": {
+          "n": 98,
+          "relation": {
+            "NOT_ENOUGH_INFO": 83,
+            "AMBIGUOUS": 3,
+            "SUPPORTED": 2,
+            "REFUTED": 10
+          },
+          "gaps": {
+            "medium": 10,
+            "missing": 7,
+            "scope": 42,
+            "assertion": 9,
+            "quotation": 15
+          },
+          "adequate": 10,
+          "opposite": 2
+        },
+        "f_missed": {
+          "n": 24,
+          "relation": {
+            "NOT_ENOUGH_INFO": 16,
+            "REFUTED": 3,
+            "AMBIGUOUS": 4,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "scope": 9,
+            "missing": 3,
+            "quotation": 1,
+            "medium": 3
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "f_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "local": {
+        "t_to_f": {
+          "n": 22,
+          "relation": {
+            "NOT_ENOUGH_INFO": 16,
+            "SUPPORTED": 5,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "medium": 2,
+            "scope": 11,
+            "missing": 3
+          },
+          "adequate": 5,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 54,
+          "relation": {
+            "NOT_ENOUGH_INFO": 31,
+            "SUPPORTED": 21,
+            "AMBIGUOUS": 2
+          },
+          "gaps": {
+            "scope": 22,
+            "missing": 1,
+            "medium": 5,
+            "quotation": 2,
+            "assertion": 1
+          },
+          "adequate": 21,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 46,
+          "relation": {
+            "NOT_ENOUGH_INFO": 46
+          },
+          "gaps": {
+            "quotation": 10,
+            "scope": 30,
+            "missing": 3,
+            "medium": 3
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 56,
+          "relation": {
+            "NOT_ENOUGH_INFO": 46,
+            "SUPPORTED": 3,
+            "REFUTED": 4,
+            "AMBIGUOUS": 3
+          },
+          "gaps": {
+            "medium": 6,
+            "scope": 20,
+            "missing": 1,
+            "assertion": 8,
+            "quotation": 11
+          },
+          "adequate": 4,
+          "opposite": 3
+        },
+        "f_to_f": {
+          "n": 26,
+          "relation": {
+            "NOT_ENOUGH_INFO": 18,
+            "AMBIGUOUS": 3,
+            "REFUTED": 5
+          },
+          "gaps": {
+            "missing": 5,
+            "medium": 3,
+            "scope": 9,
+            "assertion": 1
+          },
+          "adequate": 5,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 96,
+          "relation": {
+            "NOT_ENOUGH_INFO": 81,
+            "SUPPORTED": 3,
+            "REFUTED": 8,
+            "AMBIGUOUS": 4
+          },
+          "gaps": {
+            "medium": 10,
+            "scope": 42,
+            "missing": 5,
+            "assertion": 8,
+            "quotation": 16
+          },
+          "adequate": 8,
+          "opposite": 3
+        },
+        "f_other": {
+          "n": 40,
+          "relation": {
+            "NOT_ENOUGH_INFO": 35,
+            "REFUTED": 4,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "medium": 4,
+            "scope": 22,
+            "missing": 4,
+            "quotation": 5
+          },
+          "adequate": 4,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 81,
+          "relation": {
+            "NOT_ENOUGH_INFO": 81
+          },
+          "gaps": {
+            "medium": 7,
+            "quotation": 15,
+            "scope": 52,
+            "missing": 7
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "verify": {
+        "t_to_f": {
+          "n": 3,
+          "relation": {
+            "AMBIGUOUS": 1,
+            "NOT_ENOUGH_INFO": 2
+          },
+          "gaps": {
+            "medium": 1,
+            "scope": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "t_to_t": {
+          "n": 79,
+          "relation": {
+            "NOT_ENOUGH_INFO": 53,
+            "SUPPORTED": 24,
+            "AMBIGUOUS": 1,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "quotation": 9,
+            "scope": 40,
+            "medium": 3,
+            "assertion": 1
+          },
+          "adequate": 24,
+          "opposite": 1
+        },
+        "t_other": {
+          "n": 40,
+          "relation": {
+            "NOT_ENOUGH_INFO": 38,
+            "SUPPORTED": 2
+          },
+          "gaps": {
+            "scope": 22,
+            "medium": 6,
+            "missing": 7,
+            "quotation": 3
+          },
+          "adequate": 2,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 53,
+          "relation": {
+            "NOT_ENOUGH_INFO": 44,
+            "SUPPORTED": 3,
+            "AMBIGUOUS": 4,
+            "REFUTED": 2
+          },
+          "gaps": {
+            "scope": 21,
+            "assertion": 7,
+            "quotation": 12,
+            "medium": 4
+          },
+          "adequate": 2,
+          "opposite": 3
+        },
+        "f_to_f": {
+          "n": 9,
+          "relation": {
+            "NOT_ENOUGH_INFO": 5,
+            "REFUTED": 4
+          },
+          "gaps": {
+            "scope": 3,
+            "missing": 1,
+            "quotation": 1
+          },
+          "adequate": 4,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 113,
+          "relation": {
+            "NOT_ENOUGH_INFO": 94,
+            "AMBIGUOUS": 7,
+            "SUPPORTED": 3,
+            "REFUTED": 9
+          },
+          "gaps": {
+            "medium": 13,
+            "missing": 9,
+            "scope": 48,
+            "assertion": 9,
+            "quotation": 15
+          },
+          "adequate": 9,
+          "opposite": 3
+        },
+        "f_other": {
+          "n": 60,
+          "relation": {
+            "NOT_ENOUGH_INFO": 50,
+            "AMBIGUOUS": 3,
+            "REFUTED": 7
+          },
+          "gaps": {
+            "medium": 9,
+            "missing": 9,
+            "scope": 27,
+            "quotation": 3,
+            "assertion": 2
+          },
+          "adequate": 7,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 88,
+          "relation": {
+            "NOT_ENOUGH_INFO": 88
+          },
+          "gaps": {
+            "medium": 15,
+            "scope": 49,
+            "missing": 16,
+            "quotation": 6,
+            "assertion": 2
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      }
+    }
+  },
+  "combined": {
+    "all": {
+      "n": 304,
+      "relation": {
+        "NOT_ENOUGH_INFO": 240,
+        "SUPPORTED": 36,
+        "AMBIGUOUS": 11,
+        "REFUTED": 17
+      },
+      "gaps": {
+        "quotation": 38,
+        "assertion": 18,
+        "scope": 130,
+        "medium": 30,
+        "missing": 24
+      },
+      "adequate": 49,
+      "opposite": 4
+    },
+    "positive": {
+      "n": 152,
+      "relation": {
+        "NOT_ENOUGH_INFO": 115,
+        "SUPPORTED": 33,
+        "AMBIGUOUS": 3,
+        "REFUTED": 1
+      },
+      "gaps": {
+        "scope": 72,
+        "medium": 13,
+        "quotation": 18,
+        "missing": 11,
+        "assertion": 1
+      },
+      "adequate": 33,
+      "opposite": 1
+    },
+    "negative": {
+      "n": 152,
+      "relation": {
+        "NOT_ENOUGH_INFO": 125,
+        "AMBIGUOUS": 8,
+        "REFUTED": 16,
+        "SUPPORTED": 3
+      },
+      "gaps": {
+        "quotation": 20,
+        "assertion": 17,
+        "scope": 58,
+        "missing": 13,
+        "medium": 17
+      },
+      "adequate": 16,
+      "opposite": 3
+    },
+    "optimistic": 60,
+    "more_for_accuracy": 184,
+    "more_for_detection": 106,
+    "methods": {
+      "D": {
+        "t_to_f": {
+          "n": 23,
+          "relation": {
+            "NOT_ENOUGH_INFO": 19,
+            "SUPPORTED": 3,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "missing": 1,
+            "quotation": 2,
+            "medium": 7,
+            "scope": 9
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 70,
+          "relation": {
+            "NOT_ENOUGH_INFO": 48,
+            "SUPPORTED": 20,
+            "AMBIGUOUS": 2
+          },
+          "gaps": {
+            "scope": 30,
+            "quotation": 13,
+            "missing": 5
+          },
+          "adequate": 20,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 59,
+          "relation": {
+            "NOT_ENOUGH_INFO": 48,
+            "SUPPORTED": 10,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "medium": 6,
+            "scope": 33,
+            "quotation": 3,
+            "missing": 5,
+            "assertion": 1
+          },
+          "adequate": 10,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 56,
+          "relation": {
+            "NOT_ENOUGH_INFO": 48,
+            "AMBIGUOUS": 2,
+            "SUPPORTED": 3,
+            "REFUTED": 3
+          },
+          "gaps": {
+            "quotation": 8,
+            "assertion": 11,
+            "medium": 8,
+            "scope": 21
+          },
+          "adequate": 3,
+          "opposite": 3
+        },
+        "f_to_f": {
+          "n": 52,
+          "relation": {
+            "NOT_ENOUGH_INFO": 45,
+            "REFUTED": 4,
+            "AMBIGUOUS": 3
+          },
+          "gaps": {
+            "quotation": 9,
+            "scope": 18,
+            "missing": 7,
+            "medium": 6,
+            "assertion": 5
+          },
+          "adequate": 4,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 100,
+          "relation": {
+            "NOT_ENOUGH_INFO": 80,
+            "AMBIGUOUS": 5,
+            "REFUTED": 12,
+            "SUPPORTED": 3
+          },
+          "gaps": {
+            "quotation": 11,
+            "assertion": 12,
+            "scope": 40,
+            "medium": 11,
+            "missing": 6
+          },
+          "adequate": 12,
+          "opposite": 3
+        },
+        "f_other": {
+          "n": 44,
+          "relation": {
+            "NOT_ENOUGH_INFO": 32,
+            "REFUTED": 9,
+            "AMBIGUOUS": 3
+          },
+          "gaps": {
+            "scope": 19,
+            "assertion": 1,
+            "medium": 3,
+            "missing": 6,
+            "quotation": 3
+          },
+          "adequate": 9,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 80,
+          "relation": {
+            "NOT_ENOUGH_INFO": 80
+          },
+          "gaps": {
+            "medium": 9,
+            "scope": 52,
+            "assertion": 2,
+            "quotation": 6,
+            "missing": 11
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "C": {
+        "t_to_f": {
+          "n": 41,
+          "relation": {
+            "NOT_ENOUGH_INFO": 39,
+            "AMBIGUOUS": 1,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "scope": 21,
+            "missing": 7,
+            "medium": 6,
+            "quotation": 4,
+            "assertion": 1
+          },
+          "adequate": 0,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 102,
+          "relation": {
+            "NOT_ENOUGH_INFO": 67,
+            "SUPPORTED": 33,
+            "AMBIGUOUS": 2
+          },
+          "gaps": {
+            "scope": 43,
+            "medium": 6,
+            "quotation": 14,
+            "missing": 4
+          },
+          "adequate": 33,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 9,
+          "relation": {
+            "NOT_ENOUGH_INFO": 9
+          },
+          "gaps": {
+            "scope": 8,
+            "medium": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 61,
+          "relation": {
+            "NOT_ENOUGH_INFO": 51,
+            "SUPPORTED": 3,
+            "REFUTED": 3,
+            "AMBIGUOUS": 4
+          },
+          "gaps": {
+            "quotation": 7,
+            "assertion": 12,
+            "scope": 25,
+            "missing": 1,
+            "medium": 6
+          },
+          "adequate": 3,
+          "opposite": 3
+        },
+        "f_to_f": {
+          "n": 85,
+          "relation": {
+            "AMBIGUOUS": 3,
+            "NOT_ENOUGH_INFO": 70,
+            "REFUTED": 12
+          },
+          "gaps": {
+            "quotation": 13,
+            "scope": 30,
+            "missing": 11,
+            "medium": 11,
+            "assertion": 5
+          },
+          "adequate": 12,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 67,
+          "relation": {
+            "NOT_ENOUGH_INFO": 55,
+            "SUPPORTED": 3,
+            "REFUTED": 4,
+            "AMBIGUOUS": 5
+          },
+          "gaps": {
+            "quotation": 7,
+            "assertion": 12,
+            "scope": 28,
+            "missing": 2,
+            "medium": 6
+          },
+          "adequate": 4,
+          "opposite": 3
+        },
+        "f_other": {
+          "n": 6,
+          "relation": {
+            "NOT_ENOUGH_INFO": 4,
+            "AMBIGUOUS": 1,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "scope": 3,
+            "missing": 1
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 13,
+          "relation": {
+            "NOT_ENOUGH_INFO": 13
+          },
+          "gaps": {
+            "scope": 11,
+            "medium": 1,
+            "missing": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "adapt": {
+        "t_to_f": {
+          "n": 40,
+          "relation": {
+            "NOT_ENOUGH_INFO": 33,
+            "AMBIGUOUS": 1,
+            "SUPPORTED": 5,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "medium": 3,
+            "scope": 18,
+            "quotation": 8,
+            "missing": 3,
+            "assertion": 1
+          },
+          "adequate": 5,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 112,
+          "relation": {
+            "NOT_ENOUGH_INFO": 82,
+            "SUPPORTED": 28,
+            "AMBIGUOUS": 2
+          },
+          "gaps": {
+            "scope": 54,
+            "quotation": 10,
+            "missing": 8,
+            "medium": 10
+          },
+          "adequate": 28,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 33,
+          "relation": {
+            "NOT_ENOUGH_INFO": 26,
+            "REFUTED": 3,
+            "AMBIGUOUS": 3,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "assertion": 2,
+            "scope": 14,
+            "medium": 5,
+            "quotation": 2,
+            "missing": 3
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "f_to_f": {
+          "n": 119,
+          "relation": {
+            "NOT_ENOUGH_INFO": 99,
+            "AMBIGUOUS": 5,
+            "REFUTED": 13,
+            "SUPPORTED": 2
+          },
+          "gaps": {
+            "quotation": 18,
+            "scope": 44,
+            "missing": 10,
+            "assertion": 15,
+            "medium": 12
+          },
+          "adequate": 13,
+          "opposite": 2
+        },
+        "f_missed": {
+          "n": 33,
+          "relation": {
+            "NOT_ENOUGH_INFO": 26,
+            "REFUTED": 3,
+            "AMBIGUOUS": 3,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "assertion": 2,
+            "scope": 14,
+            "medium": 5,
+            "quotation": 2,
+            "missing": 3
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "f_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "score": {
+        "t_to_f": {
+          "n": 39,
+          "relation": {
+            "NOT_ENOUGH_INFO": 31,
+            "SUPPORTED": 6,
+            "AMBIGUOUS": 1,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "medium": 3,
+            "scope": 20,
+            "quotation": 5,
+            "missing": 2,
+            "assertion": 1
+          },
+          "adequate": 6,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 113,
+          "relation": {
+            "NOT_ENOUGH_INFO": 84,
+            "SUPPORTED": 27,
+            "AMBIGUOUS": 2
+          },
+          "gaps": {
+            "scope": 52,
+            "quotation": 13,
+            "missing": 9,
+            "medium": 10
+          },
+          "adequate": 27,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 31,
+          "relation": {
+            "NOT_ENOUGH_INFO": 23,
+            "REFUTED": 3,
+            "AMBIGUOUS": 4,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "assertion": 2,
+            "scope": 11,
+            "medium": 5,
+            "quotation": 2,
+            "missing": 3
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "f_to_f": {
+          "n": 121,
+          "relation": {
+            "NOT_ENOUGH_INFO": 102,
+            "AMBIGUOUS": 4,
+            "REFUTED": 13,
+            "SUPPORTED": 2
+          },
+          "gaps": {
+            "quotation": 18,
+            "scope": 47,
+            "missing": 10,
+            "assertion": 15,
+            "medium": 12
+          },
+          "adequate": 13,
+          "opposite": 2
+        },
+        "f_missed": {
+          "n": 31,
+          "relation": {
+            "NOT_ENOUGH_INFO": 23,
+            "REFUTED": 3,
+            "AMBIGUOUS": 4,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "assertion": 2,
+            "scope": 11,
+            "medium": 5,
+            "quotation": 2,
+            "missing": 3
+          },
+          "adequate": 3,
+          "opposite": 1
+        },
+        "f_other": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 0,
+          "relation": {},
+          "gaps": {},
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "local": {
+        "t_to_f": {
+          "n": 26,
+          "relation": {
+            "NOT_ENOUGH_INFO": 20,
+            "SUPPORTED": 5,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "quotation": 2,
+            "missing": 4,
+            "scope": 12,
+            "medium": 2
+          },
+          "adequate": 5,
+          "opposite": 1
+        },
+        "t_to_t": {
+          "n": 72,
+          "relation": {
+            "NOT_ENOUGH_INFO": 42,
+            "SUPPORTED": 27,
+            "AMBIGUOUS": 3
+          },
+          "gaps": {
+            "scope": 29,
+            "medium": 8,
+            "missing": 2,
+            "quotation": 2,
+            "assertion": 1
+          },
+          "adequate": 27,
+          "opposite": 0
+        },
+        "t_other": {
+          "n": 54,
+          "relation": {
+            "NOT_ENOUGH_INFO": 53,
+            "SUPPORTED": 1
+          },
+          "gaps": {
+            "quotation": 14,
+            "missing": 5,
+            "scope": 31,
+            "medium": 3
+          },
+          "adequate": 1,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 71,
+          "relation": {
+            "NOT_ENOUGH_INFO": 60,
+            "REFUTED": 5,
+            "SUPPORTED": 3,
+            "AMBIGUOUS": 3
+          },
+          "gaps": {
+            "quotation": 13,
+            "assertion": 14,
+            "scope": 22,
+            "medium": 8,
+            "missing": 3
+          },
+          "adequate": 5,
+          "opposite": 3
+        },
+        "f_to_f": {
+          "n": 32,
+          "relation": {
+            "AMBIGUOUS": 4,
+            "NOT_ENOUGH_INFO": 21,
+            "REFUTED": 7
+          },
+          "gaps": {
+            "missing": 6,
+            "assertion": 2,
+            "scope": 10,
+            "medium": 3
+          },
+          "adequate": 7,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 120,
+          "relation": {
+            "NOT_ENOUGH_INFO": 104,
+            "REFUTED": 9,
+            "SUPPORTED": 3,
+            "AMBIGUOUS": 4
+          },
+          "gaps": {
+            "quotation": 20,
+            "assertion": 15,
+            "scope": 48,
+            "medium": 14,
+            "missing": 7
+          },
+          "adequate": 9,
+          "opposite": 3
+        },
+        "f_other": {
+          "n": 49,
+          "relation": {
+            "NOT_ENOUGH_INFO": 44,
+            "REFUTED": 4,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "scope": 26,
+            "medium": 6,
+            "quotation": 7,
+            "assertion": 1,
+            "missing": 4
+          },
+          "adequate": 4,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 97,
+          "relation": {
+            "NOT_ENOUGH_INFO": 97
+          },
+          "gaps": {
+            "scope": 57,
+            "medium": 9,
+            "quotation": 21,
+            "assertion": 1,
+            "missing": 9
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      },
+      "verify": {
+        "t_to_f": {
+          "n": 4,
+          "relation": {
+            "NOT_ENOUGH_INFO": 3,
+            "AMBIGUOUS": 1
+          },
+          "gaps": {
+            "missing": 1,
+            "medium": 1,
+            "scope": 1
+          },
+          "adequate": 0,
+          "opposite": 0
+        },
+        "t_to_t": {
+          "n": 104,
+          "relation": {
+            "NOT_ENOUGH_INFO": 71,
+            "SUPPORTED": 30,
+            "AMBIGUOUS": 2,
+            "REFUTED": 1
+          },
+          "gaps": {
+            "scope": 49,
+            "medium": 6,
+            "quotation": 15,
+            "assertion": 1
+          },
+          "adequate": 30,
+          "opposite": 1
+        },
+        "t_other": {
+          "n": 44,
+          "relation": {
+            "SUPPORTED": 3,
+            "NOT_ENOUGH_INFO": 41
+          },
+          "gaps": {
+            "missing": 10,
+            "scope": 22,
+            "medium": 6,
+            "quotation": 3
+          },
+          "adequate": 3,
+          "opposite": 0
+        },
+        "f_to_t": {
+          "n": 70,
+          "relation": {
+            "NOT_ENOUGH_INFO": 61,
+            "SUPPORTED": 3,
+            "AMBIGUOUS": 4,
+            "REFUTED": 2
+          },
+          "gaps": {
+            "quotation": 15,
+            "assertion": 14,
+            "scope": 24,
+            "medium": 7,
+            "missing": 1
+          },
+          "adequate": 2,
+          "opposite": 3
+        },
+        "f_to_f": {
+          "n": 11,
+          "relation": {
+            "NOT_ENOUGH_INFO": 6,
+            "REFUTED": 5
+          },
+          "gaps": {
+            "medium": 1,
+            "scope": 3,
+            "missing": 1,
+            "quotation": 1
+          },
+          "adequate": 5,
+          "opposite": 0
+        },
+        "f_missed": {
+          "n": 141,
+          "relation": {
+            "NOT_ENOUGH_INFO": 119,
+            "AMBIGUOUS": 8,
+            "REFUTED": 11,
+            "SUPPORTED": 3
+          },
+          "gaps": {
+            "quotation": 19,
+            "assertion": 17,
+            "scope": 55,
+            "missing": 12,
+            "medium": 16
+          },
+          "adequate": 11,
+          "opposite": 3
+        },
+        "f_other": {
+          "n": 71,
+          "relation": {
+            "AMBIGUOUS": 4,
+            "NOT_ENOUGH_INFO": 58,
+            "REFUTED": 9
+          },
+          "gaps": {
+            "quotation": 4,
+            "scope": 31,
+            "missing": 11,
+            "assertion": 3,
+            "medium": 9
+          },
+          "adequate": 9,
+          "opposite": 0
+        },
+        "unresolved": {
+          "n": 99,
+          "relation": {
+            "NOT_ENOUGH_INFO": 99
+          },
+          "gaps": {
+            "quotation": 7,
+            "scope": 53,
+            "missing": 21,
+            "assertion": 3,
+            "medium": 15
+          },
+          "adequate": 0,
+          "opposite": 0
+        }
+      }
+    }
+  },
+  "citations": {
+    "all": {
+      "n": 144,
+      "both": 13,
+      "only_excerpt": 3,
+      "only_full": 18,
+      "neither": 110,
+      "basis_agreement": 115
+    },
+    "identical": {
+      "n": 50,
+      "both": 4,
+      "only_excerpt": 1,
+      "only_full": 1,
+      "neither": 44,
+      "basis_agreement": 46
+    },
+    "extended": {
+      "n": 94,
+      "both": 9,
+      "only_excerpt": 2,
+      "only_full": 17,
+      "neither": 66,
+      "basis_agreement": 69
+    },
+    "false_approvals": {
+      "n": 53,
+      "both": 1,
+      "only_excerpt": 0,
+      "only_full": 2,
+      "neither": 50,
+      "basis_agreement": 46
+    }
+  }
+}

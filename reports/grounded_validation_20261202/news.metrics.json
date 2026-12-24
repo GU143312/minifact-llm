@@ -1,0 +1,2031 @@
+{
+  "registration_sha256": "8a6ba5fe9b1db01d8fdbb3c4667b1206f36f0c761628cebb7ec2b7603b5540ae",
+  "run_sha256": "e27c0e504477c6f5582ec32806d2b229062025a01794d2542d4259fac232479b",
+  "actual_generation_records_replayed": 200,
+  "scope": "Exposed 200 news packets; inherited truth is not strict evidence-relation gold",
+  "routes": {
+    "model_fallback": 200
+  },
+  "prediction_counts": {
+    "unresolved": 32,
+    "contradicts": 72,
+    "supports": 96
+  },
+  "truth_relation_cross_tab": {
+    "REFUTED -> NOT_ENOUGH_INFO": 23,
+    "REFUTED -> REFUTED": 63,
+    "SUPPORTED -> SUPPORTED": 82,
+    "SUPPORTED -> REFUTED": 9,
+    "REFUTED -> SUPPORTED": 14,
+    "SUPPORTED -> NOT_ENOUGH_INFO": 9
+  },
+  "hybrid_changed_baseline": 0,
+  "formal_relation_accuracy": null,
+  "original_fact_recall": null,
+  "original_qualifier_retention": null,
+  "original_claim_spans": null,
+  "reason_metrics_unavailable": "No new claim extraction; final human evidence-relation adjudication/output alignment absent",
+  "ledger": [
+    {
+      "id": "MFN-0781",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 439,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0886",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 443,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0178",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 269,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2146",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 273,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0720",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 467,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1690",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 404,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2867",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 257,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0588",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 231,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2920",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 312,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1520",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 227,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0294",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 255,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2476",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 302,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0332",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 317,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2065",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 330,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1108",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 326,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2848",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 376,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1079",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 208,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0411",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 197,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0373",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 235,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0363",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 439,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1668",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 224,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2228",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 327,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0522",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 330,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1907",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 195,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0580",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 334,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2838",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 230,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1311",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 219,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0930",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 264,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1615",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 360,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1321",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 377,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0072",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 554,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1572",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 348,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0082",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 507,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2423",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 306,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0975",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 205,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1736",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 325,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1809",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 317,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2118",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 297,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1421",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 353,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1567",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 242,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1768",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 199,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1429",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 221,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1141",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 187,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1276",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 236,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0789",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 298,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0882",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 266,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1057",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 648,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1370",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 267,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1390",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 221,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2787",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 350,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0775",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 211,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1788",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 337,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2485",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 353,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2213",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 246,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1581",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 249,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0485",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 438,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0096",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 188,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0888",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 263,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0556",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 244,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1748",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 243,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0224",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 253,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1914",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 199,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2795",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 223,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0965",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 238,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1484",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 222,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0434",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 315,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2786",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 257,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0524",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 318,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1222",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 395,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2237",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 225,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0213",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 222,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2048",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 233,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2414",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 220,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0717",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 304,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1837",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 338,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0214",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 322,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0184",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 332,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2409",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 189,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0116",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 250,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2019",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 233,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0359",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 223,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0943",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 248,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0870",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 276,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0300",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 491,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0986",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 231,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0585",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 366,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0225",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 211,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0860",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 227,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1350",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 185,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2212",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 291,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0243",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 337,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1841",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 923,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2222",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 193,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1906",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 283,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2821",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 902,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2121",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 380,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0611",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 396,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0345",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 260,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2437",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 360,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2432",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 244,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1549",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 412,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1510",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 730,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1770",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 209,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0449",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 255,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2138",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 360,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0918",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 218,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0659",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 278,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2814",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 635,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2771",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 257,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0328",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 221,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0484",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 257,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1292",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 361,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0139",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 684,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1956",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 264,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0718",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 450,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1836",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 263,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1074",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 227,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0818",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 213,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2798",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 329,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1561",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 317,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0017",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 351,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0809",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 403,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0467",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 278,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0878",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 432,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1131",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 232,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2844",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 436,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1858",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 457,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2456",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 262,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2070",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 249,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1087",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 735,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0233",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 530,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0480",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 499,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1258",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 613,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0708",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 298,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0209",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 267,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1735",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 314,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0799",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 621,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1153",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 425,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0194",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 230,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0113",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 473,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1381",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 277,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1162",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 266,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2103",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 785,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0211",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 189,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0698",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 213,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1096",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 286,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0648",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 252,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1872",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 244,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1453",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 253,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0690",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 236,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1404",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 298,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2199",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 292,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1727",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 268,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1359",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 362,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2862",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 247,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1761",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 186,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0734",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 278,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0429",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 240,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1448",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 335,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1216",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 239,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0576",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 226,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0935",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 211,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1681",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 335,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0741",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 415,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2486",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 377,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0976",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 233,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1787",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 261,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0920",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 285,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2247",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 285,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2883",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 206,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0158",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 334,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0633",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 315,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1441",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 267,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1486",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 220,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0590",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 297,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1931",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 273,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0334",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 598,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2309",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 228,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1521",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 198,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-2120",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 362,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0864",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 413,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2726",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 227,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0236",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 394,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0424",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 210,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1236",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 190,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0978",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 450,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2832",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 241,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1519",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 235,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1320",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 425,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1473",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 292,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1832",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 267,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1876",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 271,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2895",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 258,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-0440",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 305,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    },
+    {
+      "id": "MFN-1125",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 264,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-1332",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "supports",
+      "hybrid_relation": "supports",
+      "route": "model_fallback",
+      "prompt_token_count": 584,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-0446",
+      "inherited_binary_truth_label": "REFUTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 236,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2079",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "unresolved",
+      "hybrid_relation": "unresolved",
+      "route": "model_fallback",
+      "prompt_token_count": 269,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2804",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 427,
+      "parser_status": "out_of_scope",
+      "parser_reason": "requires_one_complete_QA"
+    },
+    {
+      "id": "MFN-2078",
+      "inherited_binary_truth_label": "SUPPORTED",
+      "baseline_relation": "contradicts",
+      "hybrid_relation": "contradicts",
+      "route": "model_fallback",
+      "prompt_token_count": 248,
+      "parser_status": "out_of_scope",
+      "parser_reason": "unrecognized_full_record"
+    }
+  ],
+  "production_promotion": false
+}

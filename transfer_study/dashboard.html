@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>MiniFact · 时间外推与证据变化</title>
+<style>
+:root{color-scheme:light;--ink:#142f43;--muted:#496379;--line:#d6e1e8;--blue:#244c80;--teal:#00695e;--bad:#a13817;--paper:#f2f6f8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.65 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+header{background:var(--ink);color:white;padding:22px 0 24px}header p{color:#d9e9f5;margin:0}.wrap{width:min(1136px,calc(100% - 46px));margin:auto}.brand{font-weight:700;letter-spacing:.14em;color:#83ded6;font-size:13px}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,4.5vw,34px);line-height:1.35;margin:8px 0}
+h2{font-size:19px;line-height:1.45}.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+button,select,input{color:var(--ink);background:#fff;border:1px solid #b0c2ce;border-radius:8px;padding:9px 12px;font:inherit;max-width:100%;min-height:42px}
+select,button{cursor:pointer}button:enabled:hover{border-color:var(--teal);box-shadow:0 1px 5px #1234}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #de860b;outline-offset:2px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 13px}nav button{text-align:left;font-weight:700;font-size:16px}
+nav span{display:block;font-size:13px;font-weight:400}nav button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+section{border:1px solid var(--line);background:#fff;border-radius:14px;margin-top:14px;padding:20px 23px}.muted,small,footer{color:var(--muted);font-size:14px}
+#note{flex:1;min-width:min(100%,360px)}#info{font-size:15px}.values{display:grid;grid-template-columns:repeat(3,1fr);margin:16px 0;gap:12px}
+.values>div{padding:13px 16px;background:#f3f6fa;border-radius:9px;min-width:0}.values>div:last-child{background:#ecf7f4}.values b{display:block;font-size:clamp(22px,3vw,32px);line-height:1.5;overflow-wrap:anywhere}.bar{background:#dce4e9;height:7px;margin:7px 0;border-radius:5px;overflow:hidden}.bar div{background:var(--blue);height:100%}.bar div.alt{background:var(--teal)}
+.good{color:var(--teal)}.bad{color:var(--bad)}.fact{background:#edf4fa;padding:10px 14px;border-left:4px solid #53779a;margin-top:13px;border-radius:4px}
+table{width:100%;border-collapse:collapse;text-align:left;margin:10px 0;font-size:14px}th{background:#f1f5f8}td,th{white-space:nowrap;padding:9px 12px;border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:none}
+.scroll{overflow:auto;max-width:100%}td:nth-child(1){font-weight:600}td.code{font:14px ui-monospace,Consolas,monospace;color:#32465a}
+#compare{font-weight:600}#details button{padding:7px 12px}#details .toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0 8px}
+#search{width:166px}#pager{display:flex;align-items:center;gap:15px}#legend{margin:10px 0}#cost{margin-top:8px}
+footer{padding:18px 0 36px}strong{font-weight:700}#compareLabel{font-size:14px;color:var(--muted)}
+@media(max-width:760px){.wrap{width:calc(100% - 26px)}section{padding:14px}nav{grid-template-columns:1fr 1fr;gap:7px}nav button{font-size:15px}.values{grid-template-columns:1fr 1fr;gap:8px}.values>div{padding:10px}.values>div:last-child{grid-column:1/-1}#cost,small,.muted{font-size:13px}.row{gap:8px}td,th{padding:8px}#compare{width:100%}#compareLabel{width:100%}#details .toolbar>*{width:100%}#search{width:100%}#pager{justify-content:space-between;width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand">MINIFACT　/　2026.12.14</div>
+<h1>换一批新闻，改判还可靠吗？</h1>
+<p>780 条较晚新闻，另有 300 对材料检验能否识别关键变化。所有结果来自同一次封存。</p>
+</div></header>
+<main class="wrap">
+<nav aria-label="分组" id="views"></nav>
+<div class="row"><p id="note" class="muted"></p>
+<label id="compareLabel">选择同题对照　<select id="compare">
+<option value="S_vs_D">新方案 S 和 3B 直判 D</option>
+<option value="S_vs_C">新方案 S 和上一方案 C</option>
+<option value="C_vs_D">上一方案 C 和 3B 直判 D</option>
+</select></label></div>
+<section aria-live="polite" aria-atomic="true">
+<h2 id="measure"></h2><div class="values" id="cards"></div>
+<p id="info"></p><p class="muted" id="cost"></p></section>
+<section><h2 id="second"></h2><p id="explain" class="muted"></p>
+<div class="scroll"><table id="breakdown"></table></div><div id="warning" class="fact"></div></section>
+<section id="details">
+<div class="row"><h2>查看具体改判</h2><span class="muted" id="count" aria-live="polite"></span></div>
+<div class="toolbar"><select id="filter" aria-label="筛选改判"></select><select id="kind" aria-label="筛选子类"></select>
+<input id="search" aria-label="检索编号" placeholder="按匿名编号检索" type="search" maxlength="16"></div>
+<div class="scroll"><table id="records"></table></div>
+<div class="row"><span id="interpret" class="muted"></span>
+<div id="pager"><button id="back">上一页</button><span id="pos"></span><button id="next">下一页</button></div></div>
+</section>
+<footer><strong>如何理解这三个方法</strong>
+<p id="legend">D 是 Qwen2.5-3B 直接判定。C 加入两次 4B 阅读、文本推断和外部分类器。S 是本轮开发选定的唯一新方案。比较只用于研究，保留原有默认方法。</p>
+<p>核查稿可能残留措辞线索。材料对来自 VitaminC 真实修订，一对的两次作答互不传递。页面离线计算和筛选，只展示匿名记录。</p></footer>
+</main>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),data=JSON.parse(el('data').textContent);
+const F='REFUTED',T='SUPPORTED',U='NOT_ENOUGH_INFO',title={D:'3B 直判 D',C:'上一方案 C',S:'本轮方案 S'};
+const names={SUPPORTED:'真',REFUTED:'假',NOT_ENOUGH_INFO:'弃答',null:'无效'},kinds={numeric:'仅数字变化',other:'其他变化',missing:'证据不足',media:'有媒体线索',nonmedia:'无媒体线索'};
+const views={time:['较晚新闻','380 条 · 真假各半','同年份和同类媒体线索的真、假陈述数量相同。弃答与无效都算失分。'],
+risk:['额外反例','400 条 · 只看漏检','只有反例。不能计算整体准确率和误报率，也不能并入较晚新闻主组。'],
+reversal:['支持变反驳','200 对 · 修改关键事实','两份材料对应同一句话。两边都答对才算一对命中，按对计算区间。'],
+absence:['支持变不足','100 对 · 缺少必要信息','只有在这一组的第二份材料上，明确回答证据不足才算答对。无效输出仍然失分。']};
+let panel='time',page=0,rows=[],filtered=[],left='D',right='S',pairs=false;
+const per=12, pct=x=>(100*x).toFixed(1)+'%', pp=x=>(x>0?'+':'')+(100*x).toFixed(1), ci=x=>pp(x[0])+' 至 '+pp(x[1]);
+const txt=(id,v)=>el(id).textContent=v;
+function node(tag,s,cl=''){const n=document.createElement(tag);if(s!=null)n.textContent=s;if(cl)n.className=cl;return n}
+function choices(id,opts){let x=el(id);x.replaceChildren();for(const [k,t] of opts)x.add(new Option(t,k))}
+function badge(label,top,line,cls,ratio=null,alt=false){
+ const box=node('div');box.append(node('span',label,'muted'),node('b',top,cls));
+ if(ratio!==null){const bar=node('div',null,'bar'),fill=node('div',null,alt?'alt':'');fill.style.width=ratio*100+'%';bar.append(fill);box.append(bar)}
+ box.append(node('small',line));el('cards').append(box)
+}
+function table(id,head,items){
+ const box=el(id),h=node('thead'),line=node('tr');for(const t of head)line.append(node('th',t));h.append(line);
+ const body=node('tbody');for(const cells of items){const row=node('tr');for(const cell of cells){const td=node('td');if(Array.isArray(cell)){td.textContent=cell[0];td.className=cell[1]}else td.textContent=cell;row.append(td)}body.append(row)}
+ box.replaceChildren(h,body)
+}
+function green(v){return v>0?'good':v<0?'bad':''}
+function metricCards(a,b,n,interval,higher){
+ const d=(b-a)/n;
+ badge(title[left],pct(a/n),a+' / '+n,'',a/n);
+ badge(title[right],pct(b/n),b+' / '+n,'',b/n,true);
+ badge('变化（百分点）',pp(d),'配对 95% 区间　'+ci(interval),green(higher?d:-d))
+}
+function news(s,ref){
+ const q=s[ref],d=q.before,c=q.after,p=q.pair,full=panel==='time';
+ if(full){
+  txt('measure','全样本准确率　越高越好');metricCards(d.correct,c.correct,d.n,p.delta_ci95.accuracy,true);
+  txt('info','改对 '+p.wins+' 条，改错 '+p.losses+' 条。超过 80% 至少需答对 305 条。弃答 '+d.abstain+' → '+c.abstain+' 条。')
+ }else{
+  txt('measure','把假新闻判真的比例　越低越好');metricCards(d.strict,c.strict,d.n,p.delta_ci95.strict,false);
+  txt('info','漏检还需检查没有被判假的全部新闻。弃答 '+d.abstain+' → '+c.abstain+' 条。')
+ }
+ txt('second','分开核对风险');txt('explain','越低越好。风险变化与区间用百分点表示，新增与挽回按同一条新闻计算。');
+ const items=[],labels={strict:'假判真',missed:'含弃答未检出',fp:'真判假'},caps={strict:.10,missed:.15,fp:.25};
+ for(const k of full?['strict','missed','fp']:['strict','missed']){
+  const r=p.risk_changes[k],n=r.n,fmt=m=>m[k]+'/'+n+' · '+pct(m[k]/n);
+  items.push([labels[k],fmt(d),fmt(c),[pp(r.net/n),green(-r.net)],r.new+' / '+r.removed,ci(p.delta_ci95[k]),['≤'+Math.round(caps[k]*100)+'%',c[k]/n<=caps[k]?'good':'bad']])
+ }
+ table('breakdown',['风险',left,right,'变化','新增 / 挽回','配对 95% 区间','绝对上限'],items);
+ let ok=q.robust_nonincrease;
+ txt('warning','两项漏检的净变化单侧 95% 上界分别是 '+pp(p.risk_changes.strict.net_upper95_iid)+' 和 '+pp(p.risk_changes.missed.net_upper95_iid)+' 个百分点。'+
+ (ok.strict&&ok.missed?'本组两项均有不升的证据，仍要看其他组和人工核查。':'考虑上界与分组敏感性，仍无法排除漏检风险上升。'))
+}
+function contrast(s,ref){
+ const d=s.methods[left],c=s.methods[right],p=s.comparisons[ref],n=s.n,absence=panel==='absence';
+ txt('measure','两份材料都答对的比例　越高越好');metricCards(d.both,c.both,n,p.ci95,true);
+ txt('info','新增整对命中 '+p.wins+' 对，丢失原有命中 '+p.losses+' 对。每对只有证据正文不同。');
+ txt('second','分开看两边作答');txt('explain','每列按这一边的全部材料计算，未作答也保留。');
+ const fields=[['支持侧答对','support_correct',1],['支持侧判假','support_false',-1],[absence?'缺证据时弃答':'反驳侧判假','changed_correct',1],
+ [absence?'缺证据时判真':'反驳侧判真','changed_true',-1],[absence?'缺证据时判假':'反驳侧弃答',absence?'changed_false':'changed_unknown',-1],['两边都判真','same_true',-1]];
+ table('breakdown',['情形',left,right,'变化（百分点）'],fields.map(([t,k,sign])=>[t,d[k]+' / '+n,c[k]+' / '+n,[pp((c[k]-d[k])/n),green(sign*(c[k]-d[k]))]]));
+ txt('warning',absence?'这个任务检查模型能否在支持信息缺失后停止判真。缺证据也不能直接判假。':
+ ['numeric','other'].map(k=>kinds[k]+'，整对答对 '+data.scores.by_change[k].methods[left].both+' → '+data.scores.by_change[k].methods[right].both+' / 100').join('。')+'。')
+}
+function rebuild(){
+ const ref=el('compare').value;[right,left]=ref.split('_vs_');page=0;
+ for(const b of el('views').children)b.setAttribute('aria-pressed',String(b.dataset.key===panel));
+ txt('note',views[panel][2]);el('cards').replaceChildren();
+ pairs=['reversal','absence'].includes(panel);
+ const score=data.scores[panel];if(pairs)contrast(score,ref);else news(score,ref);
+ const res=data.scores.resources[panel],t=m=>(res.costs[m].seconds/res.n).toFixed(2);
+ txt('cost','模型调用约 '+t(left)+' → '+t(right)+' 秒 / 次输入，不含加载与训练。');
+ const source=data.rows.filter(r=>r.panel===panel);
+ if(pairs){
+  const grouped=new Map();for(const r of source){if(!grouped.has(r.event))grouped.set(r.event,{});grouped.get(r.event)[r.truth===T?'a':'b']=r}
+  rows=Array.from(grouped.values()).map(({a,b})=>({key:a.event,a,b,kind:a.kind}));
+ }else rows=source.map(r=>({key:r.case,a:r,kind:r.medium==='media'?'media':'nonmedia'}));
+ const base=[['all','全部'],['win',pairs?'新增整对命中':'改对'],['loss',pairs?'丢失整对命中':'改错'],['up','新出现的假判真'],['down','挽回的假判真']];
+ if(pairs&&panel==='absence')base.splice(3,2,['yes','缺证据仍判真'],['no','缺证据判假']);
+ if(!pairs)base.push(['guess','从弃答到明确判决']);
+ choices('filter',base);choices('kind',[['all','全部子类'],...Array.from(new Set(rows.map(x=>x.kind))).sort().map(k=>[k,kinds[k]])]);
+ el('search').value='';txt('interpret',pairs?'每格按支持侧 / 改动侧排列。':'同一匿名编号可在逐题 CSV 中核对。');
+ list()
+}
+function qualified(x){
+ const y=el('filter').value,m=el('kind').value;
+ if(m!=='all'&&m!==x.kind||!x.key.includes(el('search').value.trim().toLowerCase()))return false;
+ const a=x.a,b=x.b||a,ok=v=>a[v]===a.truth&&b[v]===b.truth;
+ return y==='all'||y==='win'&&!ok(left)&&ok(right)||y==='loss'&&ok(left)&&!ok(right)||
+ y==='up'&&b.truth===F&&b[left]!==T&&b[right]===T||y==='down'&&b.truth===F&&b[left]===T&&b[right]!==T||
+ y==='yes'&&b[right]===T||y==='no'&&b[right]===F||y==='guess'&&a[left]===U&&[T,F].includes(a[right])
+}
+function list(){
+ filtered=rows.filter(qualified);const total=Math.ceil(filtered.length/per);page=Math.max(0,Math.min(total-1,page));
+ const chunk=filtered.slice(page*per,(page+1)*per);
+ const name=(x,v)=>pairs?[names[x.a[v]]+' / '+names[x.b[v]],x.a[v]===T&&x.b[v]===x.b.truth?'good':'bad']:[names[x.a[v]],x.a[v]===x.a.truth?'good':'bad'];
+ table('records',[pairs?'材料对编号':'新闻编号','子类','参考',left,right],chunk.map(x=>[[x.key,'code'],kinds[x.kind],pairs?(panel==='absence'?'真 / 不足':'真 / 假'):names[x.a.truth],name(x,left),name(x,right)]));
+ txt('count',filtered.length+' / '+rows.length+(pairs?' 对':' 条'));txt('pos',(total?page+1:0)+' / '+total);
+ el('back').disabled=!page;el('next').disabled=page+1>=total;
+}
+for(const [key,[label,n]] of Object.entries(views)){const b=node('button',label);b.dataset.key=key;b.append(node('span',n));b.onclick=()=>{panel=key;rebuild()};el('views').append(b)}
+el('compare').onchange=rebuild;for(const id of ['filter','kind','search'])el(id).addEventListener(id==='search'?'input':'change',()=>{page=0;list()});
+el('back').onclick=()=>{page--;list()};el('next').onclick=()=>{page++;list()};rebuild()
+</script>
+</body>
+</html>

@@ -1,0 +1,679 @@
+{
+  "predictions_lock": "295107c359cb9591d39b02540e3bd4650a77ff96794dfcd945020c4607cb65ff",
+  "winner": "Q4+R4+NLI_state/fallback",
+  "panels": {
+    "av": {
+      "D": {
+        "n": 200,
+        "supported": 100,
+        "refuted": 100,
+        "correct": 146,
+        "strict": 12,
+        "missed": 28,
+        "fp": 14,
+        "abstain": 28,
+        "invalid": 0,
+        "decided": 172
+      },
+      "candidate": {
+        "n": 200,
+        "supported": 100,
+        "refuted": 100,
+        "correct": 181,
+        "strict": 3,
+        "missed": 6,
+        "fp": 11,
+        "abstain": 5,
+        "invalid": 0,
+        "decided": 195
+      },
+      "pair": {
+        "wins": 37,
+        "losses": 2,
+        "net": 35,
+        "both_correct": 144,
+        "both_incorrect": 17,
+        "discordance": 0.195,
+        "risk_changes": {
+          "strict": {
+            "new": 0,
+            "removed": 9,
+            "net": -9,
+            "n": 100,
+            "new_risk_upper95_iid": 0.029513049607039932,
+            "net_upper95_iid": -0.005766902983215694,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": true
+          },
+          "missed": {
+            "new": 0,
+            "removed": 22,
+            "net": -22,
+            "n": 100,
+            "new_risk_upper95_iid": 0.029513049607039932,
+            "net_upper95_iid": -0.10708688410463796,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": true
+          },
+          "fp": {
+            "new": 3,
+            "removed": 6,
+            "net": -3,
+            "n": 100,
+            "new_risk_upper95_iid": 0.0757107937498301,
+            "net_upper95_iid": 0.06284116690296382,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": false
+          }
+        },
+        "change_count": 40,
+        "mcnemar_p_iid": 2.841261448338628e-09,
+        "groups": 197,
+        "delta_ci95": {
+          "accuracy": [
+            0.11940298507462686,
+            0.23232323232323232
+          ],
+          "strict": [
+            -0.15,
+            -0.04
+          ],
+          "missed": [
+            -0.3,
+            -0.14
+          ],
+          "fp": [
+            -0.09,
+            0.030303030303030304
+          ]
+        },
+        "delta_ci95_per_row": {
+          "accuracy": [
+            0.12,
+            0.23
+          ],
+          "strict": [
+            -0.15,
+            -0.04
+          ],
+          "missed": [
+            -0.3,
+            -0.14
+          ],
+          "fp": [
+            -0.09,
+            0.03
+          ]
+        },
+        "minimum_correct": 161,
+        "shortfall": 0,
+        "additional_for_5pp": 0
+      },
+      "checks": {
+        "accuracy_gt80": true,
+        "improvement_ge5": true,
+        "positive_lower_bound": true,
+        "false_positive_le25": true,
+        "strict_le10": true,
+        "missed_le15": true,
+        "strict_not_higher": true,
+        "missed_not_higher": true,
+        "fp_not_higher": true,
+        "strict_uncertainty": true,
+        "missed_uncertainty": true
+      },
+      "all_numerical": true,
+      "costs": {
+        "D": {
+          "calls": 200,
+          "seconds": 95.56613950384781,
+          "generated": 400,
+          "tokens": 72324,
+          "peak_bytes": 5353669120
+        },
+        "candidate": {
+          "calls": 1078,
+          "seconds": 431.3868508050218,
+          "generated": 400,
+          "tokens": 266847,
+          "peak_bytes": 5353669120
+        }
+      },
+      "bridge": {
+        "matches": 200,
+        "identical_verdict": 200,
+        "prior_sha256": "f69f85e61006ca898a0331fe9f1d4c009febc0def87850595938e872e165b616"
+      }
+    },
+    "liar": {
+      "D": {
+        "n": 380,
+        "supported": 190,
+        "refuted": 190,
+        "correct": 234,
+        "strict": 24,
+        "missed": 66,
+        "fp": 37,
+        "abstain": 85,
+        "invalid": 0,
+        "decided": 295
+      },
+      "candidate": {
+        "n": 380,
+        "supported": 190,
+        "refuted": 190,
+        "correct": 318,
+        "strict": 22,
+        "missed": 24,
+        "fp": 32,
+        "abstain": 8,
+        "invalid": 0,
+        "decided": 372
+      },
+      "pair": {
+        "wins": 95,
+        "losses": 11,
+        "net": 84,
+        "both_correct": 223,
+        "both_incorrect": 51,
+        "discordance": 0.2789473684210526,
+        "risk_changes": {
+          "strict": {
+            "new": 14,
+            "removed": 16,
+            "net": -2,
+            "n": 190,
+            "new_risk_upper95_iid": 0.11279330645633541,
+            "net_upper95_iid": 0.07163959553739474,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": false
+          },
+          "missed": {
+            "new": 6,
+            "removed": 48,
+            "net": -42,
+            "n": 190,
+            "new_risk_upper95_iid": 0.06137318286099752,
+            "net_upper95_iid": -0.12506067355428052,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": true
+          },
+          "fp": {
+            "new": 17,
+            "removed": 22,
+            "net": -5,
+            "n": 190,
+            "new_risk_upper95_iid": 0.13118604905850648,
+            "net_upper95_iid": 0.06538555550593683,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": false
+          }
+        },
+        "change_count": 126,
+        "mcnemar_p_iid": 7.727370135207909e-18,
+        "groups": 380,
+        "delta_ci95": {
+          "accuracy": [
+            0.1736842105263158,
+            0.2710526315789474
+          ],
+          "strict": [
+            -0.06842105263157895,
+            0.042105263157894736
+          ],
+          "missed": [
+            -0.2894736842105263,
+            -0.15263157894736842
+          ],
+          "fp": [
+            -0.08947368421052632,
+            0.03684210526315789
+          ]
+        },
+        "delta_ci95_per_row": {
+          "accuracy": [
+            0.1736842105263158,
+            0.2710526315789474
+          ],
+          "strict": [
+            -0.06842105263157895,
+            0.042105263157894736
+          ],
+          "missed": [
+            -0.2894736842105263,
+            -0.15263157894736842
+          ],
+          "fp": [
+            -0.08947368421052632,
+            0.03684210526315789
+          ]
+        },
+        "minimum_correct": 305,
+        "shortfall": 0,
+        "additional_for_5pp": 0
+      },
+      "checks": {
+        "accuracy_gt80": true,
+        "improvement_ge5": true,
+        "positive_lower_bound": true,
+        "false_positive_le25": true,
+        "strict_le10": false,
+        "missed_le15": true,
+        "strict_not_higher": true,
+        "missed_not_higher": true,
+        "fp_not_higher": true,
+        "strict_uncertainty": false,
+        "missed_uncertainty": true
+      },
+      "all_numerical": false,
+      "costs": {
+        "D": {
+          "calls": 380,
+          "seconds": 173.1398910987191,
+          "generated": 760,
+          "tokens": 115662,
+          "peak_bytes": 5221613056
+        },
+        "candidate": {
+          "calls": 1520,
+          "seconds": 768.9851413979195,
+          "generated": 760,
+          "tokens": 397088,
+          "peak_bytes": 5221613056
+        }
+      },
+      "strata": {
+        "test": {
+          "D": {
+            "n": 192,
+            "supported": 104,
+            "refuted": 88,
+            "correct": 124,
+            "strict": 12,
+            "missed": 29,
+            "fp": 15,
+            "abstain": 41,
+            "invalid": 0,
+            "decided": 151
+          },
+          "candidate": {
+            "n": 192,
+            "supported": 104,
+            "refuted": 88,
+            "correct": 158,
+            "strict": 11,
+            "missed": 12,
+            "fp": 17,
+            "abstain": 6,
+            "invalid": 0,
+            "decided": 186
+          }
+        },
+        "val": {
+          "D": {
+            "n": 188,
+            "supported": 86,
+            "refuted": 102,
+            "correct": 110,
+            "strict": 12,
+            "missed": 37,
+            "fp": 22,
+            "abstain": 44,
+            "invalid": 0,
+            "decided": 144
+          },
+          "candidate": {
+            "n": 188,
+            "supported": 86,
+            "refuted": 102,
+            "correct": 160,
+            "strict": 11,
+            "missed": 12,
+            "fp": 15,
+            "abstain": 2,
+            "invalid": 0,
+            "decided": 186
+          }
+        }
+      }
+    },
+    "av_risk": {
+      "D": {
+        "n": 180,
+        "refuted": 180,
+        "strict": 27,
+        "missed": 54,
+        "abstain": 27,
+        "invalid": 0,
+        "decided": 153
+      },
+      "candidate": {
+        "n": 180,
+        "refuted": 180,
+        "strict": 10,
+        "missed": 11,
+        "abstain": 1,
+        "invalid": 0,
+        "decided": 179
+      },
+      "pair": {
+        "risk_changes": {
+          "strict": {
+            "new": 5,
+            "removed": 22,
+            "net": -17,
+            "n": 180,
+            "new_risk_upper95_iid": 0.05751495372913513,
+            "net_upper95_iid": -0.014574243683556865,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": true
+          },
+          "missed": {
+            "new": 3,
+            "removed": 46,
+            "net": -43,
+            "n": 180,
+            "new_risk_upper95_iid": 0.04251002239935214,
+            "net_upper95_iid": -0.14564424656695918,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": true
+          }
+        },
+        "groups": 178,
+        "change_count": 51,
+        "delta_ci95": {
+          "strict": [
+            -0.15168539325842698,
+            -0.03910614525139665
+          ],
+          "missed": [
+            -0.3076923076923077,
+            -0.17318435754189945
+          ]
+        },
+        "delta_ci95_per_row": {
+          "strict": [
+            -0.15,
+            -0.03888888888888889
+          ],
+          "missed": [
+            -0.3055555555555556,
+            -0.17222222222222222
+          ]
+        }
+      },
+      "checks": {
+        "strict_le10": true,
+        "missed_le15": true,
+        "strict_not_higher": true,
+        "missed_not_higher": true,
+        "strict_uncertainty": true,
+        "missed_uncertainty": true
+      },
+      "all_numerical": true,
+      "costs": {
+        "D": {
+          "calls": 180,
+          "seconds": 84.72403379715979,
+          "generated": 360,
+          "tokens": 61243,
+          "peak_bytes": 5277025280
+        },
+        "candidate": {
+          "calls": 1009,
+          "seconds": 384.4626927017234,
+          "generated": 360,
+          "tokens": 225963,
+          "peak_bytes": 5277025280
+        }
+      }
+    },
+    "quantemp": {
+      "D": {
+        "n": 200,
+        "supported": 100,
+        "refuted": 100,
+        "correct": 57,
+        "strict": 7,
+        "missed": 55,
+        "fp": 28,
+        "abstain": 108,
+        "invalid": 0,
+        "decided": 92
+      },
+      "candidate": {
+        "n": 200,
+        "supported": 100,
+        "refuted": 100,
+        "correct": 128,
+        "strict": 22,
+        "missed": 27,
+        "fp": 38,
+        "abstain": 12,
+        "invalid": 0,
+        "decided": 188
+      },
+      "pair": {
+        "wins": 75,
+        "losses": 4,
+        "net": 71,
+        "both_correct": 53,
+        "both_incorrect": 68,
+        "discordance": 0.395,
+        "risk_changes": {
+          "strict": {
+            "new": 18,
+            "removed": 3,
+            "net": 15,
+            "n": 100,
+            "new_risk_upper95_iid": 0.2551448808894622,
+            "net_upper95_iid": 0.26324711442850557,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": false
+          },
+          "missed": {
+            "new": 4,
+            "removed": 32,
+            "net": -28,
+            "n": 100,
+            "new_risk_upper95_iid": 0.08919625015887983,
+            "net_upper95_iid": -0.13096276004891694,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": true
+          },
+          "fp": {
+            "new": 23,
+            "removed": 13,
+            "net": 10,
+            "n": 100,
+            "new_risk_upper95_iid": 0.30983361699732914,
+            "net_upper95_iid": 0.2537856865896737,
+            "pointwise_guarantee": false,
+            "nonincrease_supported": false
+          }
+        },
+        "change_count": 116,
+        "mcnemar_p_iid": 5.2434681244715905e-18,
+        "groups": 200,
+        "delta_ci95": {
+          "accuracy": [
+            0.285,
+            0.425
+          ],
+          "strict": [
+            0.07,
+            0.23
+          ],
+          "missed": [
+            -0.39,
+            -0.18
+          ],
+          "fp": [
+            -0.02,
+            0.22
+          ]
+        },
+        "delta_ci95_per_row": {
+          "accuracy": [
+            0.285,
+            0.425
+          ],
+          "strict": [
+            0.07,
+            0.23
+          ],
+          "missed": [
+            -0.39,
+            -0.18
+          ],
+          "fp": [
+            -0.02,
+            0.22
+          ]
+        },
+        "minimum_correct": 161,
+        "shortfall": 33,
+        "additional_for_5pp": 0
+      },
+      "checks": {
+        "accuracy_gt80": false,
+        "improvement_ge5": true,
+        "positive_lower_bound": true,
+        "false_positive_le25": false,
+        "strict_le10": false,
+        "missed_le15": false,
+        "strict_not_higher": false,
+        "missed_not_higher": true,
+        "fp_not_higher": false,
+        "strict_uncertainty": false,
+        "missed_uncertainty": true
+      },
+      "all_numerical": false,
+      "costs": {
+        "D": {
+          "calls": 200,
+          "seconds": 98.89903970528394,
+          "generated": 400,
+          "tokens": 82364,
+          "peak_bytes": 5248474112
+        },
+        "candidate": {
+          "calls": 1400,
+          "seconds": 457.04961629910395,
+          "generated": 400,
+          "tokens": 324442,
+          "peak_bytes": 5248474112
+        }
+      },
+      "strata": {
+        "comparison": {
+          "D": {
+            "n": 19,
+            "supported": 10,
+            "refuted": 9,
+            "correct": 3,
+            "strict": 2,
+            "missed": 7,
+            "fp": 1,
+            "abstain": 13,
+            "invalid": 0,
+            "decided": 6
+          },
+          "candidate": {
+            "n": 19,
+            "supported": 10,
+            "refuted": 9,
+            "correct": 11,
+            "strict": 3,
+            "missed": 3,
+            "fp": 5,
+            "abstain": 0,
+            "invalid": 0,
+            "decided": 19
+          }
+        },
+        "interval": {
+          "D": {
+            "n": 22,
+            "supported": 7,
+            "refuted": 15,
+            "correct": 6,
+            "strict": 1,
+            "missed": 9,
+            "fp": 2,
+            "abstain": 13,
+            "invalid": 0,
+            "decided": 9
+          },
+          "candidate": {
+            "n": 22,
+            "supported": 7,
+            "refuted": 15,
+            "correct": 16,
+            "strict": 1,
+            "missed": 2,
+            "fp": 3,
+            "abstain": 2,
+            "invalid": 0,
+            "decided": 20
+          }
+        },
+        "statistical": {
+          "D": {
+            "n": 85,
+            "supported": 45,
+            "refuted": 40,
+            "correct": 25,
+            "strict": 1,
+            "missed": 20,
+            "fp": 10,
+            "abstain": 49,
+            "invalid": 0,
+            "decided": 36
+          },
+          "candidate": {
+            "n": 85,
+            "supported": 45,
+            "refuted": 40,
+            "correct": 58,
+            "strict": 5,
+            "missed": 6,
+            "fp": 18,
+            "abstain": 4,
+            "invalid": 0,
+            "decided": 81
+          }
+        },
+        "temporal": {
+          "D": {
+            "n": 74,
+            "supported": 38,
+            "refuted": 36,
+            "correct": 23,
+            "strict": 3,
+            "missed": 19,
+            "fp": 15,
+            "abstain": 33,
+            "invalid": 0,
+            "decided": 41
+          },
+          "candidate": {
+            "n": 74,
+            "supported": 38,
+            "refuted": 36,
+            "correct": 43,
+            "strict": 13,
+            "missed": 16,
+            "fp": 12,
+            "abstain": 6,
+            "invalid": 0,
+            "decided": 68
+          }
+        }
+      }
+    }
+  },
+  "semantic_review": "pending",
+  "promotion": false,
+  "utc": "2026-12-13T21:53:34.972176+00:00"
+}

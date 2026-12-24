@@ -1,0 +1,2008 @@
+{
+  "schema_version": 1,
+  "reviewer_type": "agent",
+  "evaluator": "Codex Agent (same evaluator for the second pass)",
+  "model_version_limitation": "Exact serving-model revision cannot be independently inspected or pinned in this session; no cross-model independence is claimed.",
+  "status": "complete",
+  "completed_at_utc": "2026-11-29T17:07:36.838060+00:00",
+  "packet_sha256": "e7668950afbc67a7afb015585b842246a52a7b786fb6e565e3190af3d3760ff7",
+  "rubric_sha256": "a6c1193501c46b05a223bc3da018b62fcc6e4eaaf5818d8d87241b8c1b62719d",
+  "items": [
+    {
+      "case_id": "AS-001",
+      "input_sha256": "b486c57f4d163a0f9e753d359bfbaa4bffbc7ac93c64b9c10a4557739836972d",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Michigan Senator Gary Peters is known for doing nothing, where he has skipped 84% of small business hearings and 89% of hearings on China."
+          ],
+          "reason": "Only the known-for-doing-nothing assertion is extracted; both numerical hearing assertions are omitted."
+        }
+      ],
+      "uncovered_fact_ids": [
+        "f2",
+        "f3"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Only the known-for-doing-nothing assertion is extracted; both numerical hearing assertions are omitted.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: f2,f3."
+    },
+    {
+      "case_id": "AS-002",
+      "input_sha256": "fe17821f1d1b597d0e5140268c1c4e1ce9cce9c577b2228fe62468c3f95b927b",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "China is not the only source of serious viral outbreaks around the world"
+          ],
+          "reason": "The full negative exclusivity claim and worldwide serious-outbreak scope are retained."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The full negative exclusivity claim and worldwide serious-outbreak scope are retained.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-003",
+      "input_sha256": "c60406f5993f1d7d117e3ad4ec773d8e447383e4099f5090a0e90c42a828b4ca",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ],
+            [
+              "f1",
+              "q3"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Minneapolis \"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\" related to a Trump rally, \"more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama."
+          ],
+          "reason": "The notice, amount and security-cost type remain; its Trump-rally scope is omitted."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f2"
+          ],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [
+            [
+              "f2",
+              "q1"
+            ],
+            [
+              "f2",
+              "q2"
+            ],
+            [
+              "f2",
+              "q3"
+            ]
+          ],
+          "evidence": [
+            "Minneapolis \"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\" related to a Trump rally, \"more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama."
+          ],
+          "reason": "The rejected reconstruction makes the rally responsible, instead of comparing the stated $530,000 costs. A possible comparative match is recorded but cannot count because the quote was rejected."
+        }
+      ],
+      "uncovered_fact_ids": [
+        "f2"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The notice, amount and security-cost type remain; its Trump-rally scope is omitted. The rejected reconstruction makes the rally responsible, instead of comparing the stated $530,000 costs. A possible comparative match is recorded but cannot count because the quote was rejected.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: f2."
+    },
+    {
+      "case_id": "AS-004",
+      "input_sha256": "8a22a0a49b639317276de120265dd4e389bd5a1bc6b267f4a831a431dc25f0a7",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "The United Nations is creating a new country out of Nigeria to be called Ambazonia or the new State of Cameroon."
+          ],
+          "reason": "The country-creation core and Nigeria location remain, but the proposed country names are omitted."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The country-creation core and Nigeria location remain, but the proposed country names are omitted.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-005",
+      "input_sha256": "1f66cb180339c526f613d40e7669231055705b7d9420bfcdb968a74c1a8df5b7",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-006",
+      "input_sha256": "a84d3652e712527941f735405629a7f903b3881c75b64a50a86c282680ea8b8c",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "The Federal Police did not use chemical irritants to clear the area around St. John's Church in Washington, D.C."
+          ],
+          "reason": "The negative chemical-irritant-use core remains, but the specific church-clearance event/location is lost, broadening the denial."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The negative chemical-irritant-use core remains, but the specific church-clearance event/location is lost, broadening the denial.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-007",
+      "input_sha256": "b10702a876a004a63cd9ef5e8ebe93a4d745773b9d1f4bb9d2995f49163f46a5",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ],
+            [
+              "f1",
+              "q3"
+            ],
+            [
+              "f1",
+              "q4"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "The Chinese Communist Party \"will finally admit that the real source of the coronavirus is from ‘a lab in Wuhan’ linked to its covert biological weapon programs."
+          ],
+          "reason": "The entire future attributed admission with location and weapons-program qualifier remains."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The entire future attributed admission with location and weapons-program qualifier remains.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-008",
+      "input_sha256": "7c2aa6131885c3b10957986543df227a771339b6e05eb7e35e41aa97d8f2e8fd",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-009",
+      "input_sha256": "33958ebf3c8d1cdea4991cea22b68f6b60f9b0eb67d5ea0cbe0a932d5c400965",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f2",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Proscribed indigenous leader of Biafra, Nnamdi Kanu ordered members of the Indigenous People of Biafra (IPOB) to arrest the Nigerian president and hand him over to the Japanese authorities."
+          ],
+          "reason": "One prediction combines two ordered actions: arrest and handover. Both retain Kanu as the source of the order."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "One prediction combines two ordered actions: arrest and handover. Both retain Kanu as the source of the order.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1,f2; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-010",
+      "input_sha256": "7c5ac880989ef75663801a19522d0e56eead8df2b5a31c143cf06cf7d989eea9",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-011",
+      "input_sha256": "bf30cc3634d437a0570a6651e979e93921fca1d4e0f03f312b87dcf1c568fa03",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-012",
+      "input_sha256": "925452f75eb9fd0fbdb2961620c59d5c5e388b05a537a56a5d091837db5e087a",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Retail milk prices have gone up, farmer price pay has dropped"
+          ],
+          "reason": "The retail milk-price increase is a complete retained assertion."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f2"
+          ],
+          "atomic": false,
+          "faithful": null,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Retail milk prices have gone up, farmer price pay has dropped"
+          ],
+          "reason": "The fragment does not identify milk as the commodity; source context suggests the reference, but the standalone reconstructed proposition is missing."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [
+        "f2"
+      ],
+      "case_reason": "The retail milk-price increase is a complete retained assertion. The fragment does not identify milk as the commodity; source context suggests the reference, but the standalone reconstructed proposition is missing.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: f2; omitted: ."
+    },
+    {
+      "case_id": "AS-013",
+      "input_sha256": "fb6f07b301019f9259087075e29504a58fc62c2c4ceb44e7cd06c9635a7575b4",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Amy Klobuchar has won Michele Bachmann's district every one of her 3 U.S Senate campaigns."
+          ],
+          "reason": "The three campaigns and universal every-one condition remain."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The three campaigns and universal every-one condition remain.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-014",
+      "input_sha256": "134628d4cc9502d54a065821b043f575aad366279a85ac122758c626b83b8d33",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "The Nigerian Supreme Court nullified the results of the 2019 Nigerian Presidential Election."
+          ],
+          "reason": "Complete nullification relation with the 2019 election retained."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Complete nullification relation with the 2019 election retained.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-015",
+      "input_sha256": "cf7ba6ffbcb7d21e0223e017eed3b60b3a72df171272716584e25f19dd5ab86d",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Black Friday originated with the practice of selling off slaves on the day after Thanksgiving."
+          ],
+          "reason": "Complete origin relation, including the day-after-Thanksgiving qualifier."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Complete origin relation, including the day-after-Thanksgiving qualifier.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-016",
+      "input_sha256": "8bcd4614fd260dd9c392c0c2cfc959b50bcf78d5eb13f924883de18a55383499",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Coronavirus is part of a conspiracy designed to introduce a \"new world order."
+          ],
+          "reason": "The conspiracy-membership core remains but the stated new-world-order purpose is omitted."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The conspiracy-membership core remains but the stated new-world-order purpose is omitted.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-017",
+      "input_sha256": "2caace7d6c11400fe0486b8d7129b6bdd8d33b4a1bea8146f8df71ed50881ab4",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ],
+            [
+              "f1",
+              "q3"
+            ],
+            [
+              "f1",
+              "q4"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Actor Matt Damon was planning on leaving the United States for Australia to get away from President Trump."
+          ],
+          "reason": "Planning modality, both locations and the stated reason are retained together."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Planning modality, both locations and the stated reason are retained together.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-018",
+      "input_sha256": "9ef9d8b396661747a0fed5555ddaae171a95958ec04ba6adb87e42b6d93e53b5",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Mayor Bloomberg blamed African Americans & Latinos for the housing crash of 2008."
+          ],
+          "reason": "One attributed blaming relation retains the speaker, target groups and 2008 event."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "One attributed blaming relation retains the speaker, target groups and 2008 event.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-019",
+      "input_sha256": "eb0ed1666346bdb1100eecab6069399f634ad03776235c14e2ad4f3b01ec4961",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "A Facebook post claims that Joe Biden has run for President 3 times (1984, 1988, and 2008)."
+          ],
+          "reason": "The output turns a Facebook-post allegation into an unqualified assertion and drops the listed years; it does not preserve the reference reporting relation."
+        }
+      ],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The output turns a Facebook-post allegation into an unqualified assertion and drops the listed years; it does not preserve the reference reporting relation.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: ; unresolved coverage: ; omitted: f1."
+    },
+    {
+      "case_id": "AS-020",
+      "input_sha256": "7af1b013fc24fd258d2411d126c19ea697c17e925cd280a2a3573c540a3a29ab",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "A group of 15-20 miscreants are on the loose in parts of Malad and Dahisar and asks residents not to open their doors at night if they hear a baby crying outside."
+          ],
+          "reason": "The loose-group core and 15-20 count remain; the named localities are missing."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f2"
+          ],
+          "atomic": false,
+          "faithful": null,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [
+            [
+              "f2",
+              "q1"
+            ],
+            [
+              "f2",
+              "q2"
+            ],
+            [
+              "f2",
+              "q3"
+            ]
+          ],
+          "evidence": [
+            "A group of 15-20 miscreants are on the loose in parts of Malad and Dahisar and asks residents not to open their doors at night if they hear a baby crying outside."
+          ],
+          "reason": "The warning fragment retains negation, nighttime and the crying condition, but its missing governing subject makes the standalone assertion unresolved."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [
+        "f2"
+      ],
+      "case_reason": "The loose-group core and 15-20 count remain; the named localities are missing. The warning fragment retains negation, nighttime and the crying condition, but its missing governing subject makes the standalone assertion unresolved.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: f2; omitted: ."
+    },
+    {
+      "case_id": "AS-021",
+      "input_sha256": "25f11b51769b5c5b14f38b78618089cb1e9c9f8ad88bbd3c71d1bdccb4a933bd",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ],
+            [
+              "f1",
+              "q3"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Airline travelers to Florida must fill out a form at the airport with contact information and trip details and self-quarantine for 14 days"
+          ],
+          "reason": "The form-filling requirement retains traveler scope, obligation and airport location."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f2"
+          ],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [
+            [
+              "f2",
+              "q3"
+            ]
+          ],
+          "evidence": [
+            "Airline travelers to Florida must fill out a form at the airport with contact information and trip details and self-quarantine for 14 days"
+          ],
+          "reason": "The quarantine fragment lacks the travelers and must requirement. Fourteen days survives, but only a possible core match is recorded."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [
+        "f2"
+      ],
+      "case_reason": "The form-filling requirement retains traveler scope, obligation and airport location. The quarantine fragment lacks the travelers and must requirement. Fourteen days survives, but only a possible core match is recorded.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: f2; omitted: ."
+    },
+    {
+      "case_id": "AS-022",
+      "input_sha256": "a5ed8d4c7b77134e82e265044464cd65df3c3d82c071d41c073999c52267c0b9",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Hetero is selling 6 vials of Remdesivir at Rs 32,400 at Kukatpally"
+          ],
+          "reason": "The sale core retains six vials; price and place have been detached."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Hetero is selling 6 vials of Remdesivir at Rs 32,400 at Kukatpally"
+          ],
+          "reason": "A price phrase has no subject or selling relation and cannot independently preserve the price qualifier."
+        },
+        {
+          "index": 2,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Hetero is selling 6 vials of Remdesivir at Rs 32,400 at Kukatpally"
+          ],
+          "reason": "A location phrase has no subject or selling relation and cannot independently preserve the location qualifier."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The sale core retains six vials; price and place have been detached. A price phrase has no subject or selling relation and cannot independently preserve the price qualifier. A location phrase has no subject or selling relation and cannot independently preserve the location qualifier.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-023",
+      "input_sha256": "493ec905a8a40e1fdf4b5c392feb29041990bb28c9f9298ac1f4bd714ec83bd5",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-024",
+      "input_sha256": "26032f73902fecf4c6aa9684a64b6db5c0658d48de8db160ee16e6290e376f8a",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "The NHS operate on the wrong part of someone’s body four times a day."
+          ],
+          "reason": "The wrong-body-part operation claim and frequency are retained together."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The wrong-body-part operation claim and frequency are retained together.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-025",
+      "input_sha256": "adcee3a608da2e0c84339317a9b95f8c50a014ded20f14179b0ca05ede2c716f",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Target ended its “Heroes & Helpers” program that pairs children with police officers for holiday shopping trips"
+          ],
+          "reason": "The program-ending assertion is complete; the separate description of what the program does is omitted."
+        }
+      ],
+      "uncovered_fact_ids": [
+        "f2"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The program-ending assertion is complete; the separate description of what the program does is omitted.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: f2."
+    },
+    {
+      "case_id": "AS-026",
+      "input_sha256": "a0e463818610254f0080e998ea48201e4926472d3b818fead4fd8da1ea832aed",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Singapore's prime minister has one of the highest salaries of any world leader."
+          ],
+          "reason": "Both comparative salary scope qualifiers remain."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Both comparative salary scope qualifiers remain.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-027",
+      "input_sha256": "77f2b3965fcd8c2b450d2b95cafa50ef0796f70b976d032363ab54a24e9fbd1b",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "CAIR was founded after 9/11, because they recognized that some people did something and that all of us were starting to lose access to our civil liberties"
+          ],
+          "reason": "The foundation event and after-9/11 timing remain; its stated explanation is severed."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "CAIR was founded after 9/11, because they recognized that some people did something and that all of us were starting to lose access to our civil liberties"
+          ],
+          "reason": "A causal fragment with unresolved they does not state the CAIR foundation relation."
+        },
+        {
+          "index": 2,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "CAIR was founded after 9/11, because they recognized that some people did something and that all of us were starting to lose access to our civil liberties"
+          ],
+          "reason": "A detached subordinate clause with us does not state the CAIR foundation relation or its complete causal qualifier."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The foundation event and after-9/11 timing remain; its stated explanation is severed. A causal fragment with unresolved they does not state the CAIR foundation relation. A detached subordinate clause with us does not state the CAIR foundation relation or its complete causal qualifier.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-028",
+      "input_sha256": "53706f31b415c60068380861e19370fa106ca8400db7ed7441e28371a1848ec7",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "VA hospitals were removing Bibles and banning Christmas carols under Obama administration"
+          ],
+          "reason": "The Bible-removal core remains but the Obama-administration timeframe is absent."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f2"
+          ],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "VA hospitals were removing Bibles and banning Christmas carols under Obama administration"
+          ],
+          "reason": "The carol-ban fragment omits the hospitals and the administration timeframe; only possible action alignment is recorded."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [
+        "f2"
+      ],
+      "case_reason": "The Bible-removal core remains but the Obama-administration timeframe is absent. The carol-ban fragment omits the hospitals and the administration timeframe; only possible action alignment is recorded.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: f2; omitted: ."
+    },
+    {
+      "case_id": "AS-029",
+      "input_sha256": "560929a184f5910d312a719e9f7eb86e04500e2d506f20fb2af76656074a6673",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Literal manure is coming out of taps in some US counties with CAFOs."
+          ],
+          "reason": "The tap-contamination core remains, but some and the CAFO-county restriction are both lost."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The tap-contamination core remains, but some and the CAFO-county restriction are both lost.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-030",
+      "input_sha256": "cc9b1aeb52bc418c6d9b6c480999720a81bad45e8267ce0bb79145410001e5fe",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f1"
+          ],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "evidence": [
+            "Egyptian authorities are carrying atrocious acts which results in injustice"
+          ],
+          "reason": "The assertion of atrocious acts is complete by itself, but the source causal consequence injustice is absent; matching that causal reference is unresolved."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [
+        "f1"
+      ],
+      "case_reason": "The assertion of atrocious acts is complete by itself, but the source causal consequence injustice is absent; matching that causal reference is unresolved.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: ; unresolved coverage: f1; omitted: ."
+    },
+    {
+      "case_id": "AS-031",
+      "input_sha256": "12edae7f63f6a9f806e241636c990eb9ec1f7e5de28e02dca66a7ad214aa4216",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f1"
+          ],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Telangana govt has released guidelines to reopen schools in the state"
+          ],
+          "reason": "Guidelines were released is a complete but weaker proposition; omitting school reopening loses the essential subject matter of the reference."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [
+        "f1"
+      ],
+      "case_reason": "Guidelines were released is a complete but weaker proposition; omitting school reopening loses the essential subject matter of the reference.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: ; unresolved coverage: f1; omitted: ."
+    },
+    {
+      "case_id": "AS-032",
+      "input_sha256": "dd2952037463985d0ba631c63f68a1c553a7d4e90d5f758bd5d317f0af839357",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f1"
+          ],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Biden's crime bill  included Violence Against Women Act, It also included strengthening the Brady Bill on background checks, eliminated assault weapons."
+          ],
+          "reason": "Included the Act omits the bill that included it; the action is identifiable only through external source context."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f2"
+          ],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Biden's crime bill  included Violence Against Women Act, It also included strengthening the Brady Bill on background checks, eliminated assault weapons."
+          ],
+          "reason": "The strengthening phrase omits both the bill and its inclusion relation."
+        },
+        {
+          "index": 2,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f3"
+          ],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Biden's crime bill  included Violence Against Women Act, It also included strengthening the Brady Bill on background checks, eliminated assault weapons."
+          ],
+          "reason": "Eliminated assault weapons lacks the responsible bill/subject."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "case_reason": "Included the Act omits the bill that included it; the action is identifiable only through external source context. The strengthening phrase omits both the bill and its inclusion relation. Eliminated assault weapons lacks the responsible bill/subject.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: ; unresolved coverage: f1,f2,f3; omitted: ."
+    },
+    {
+      "case_id": "AS-033",
+      "input_sha256": "7bbec674dbbc112365af5a05dd6d7f086998e82f52c3ea5156e917a8ea4a914d",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-034",
+      "input_sha256": "11e2003079c62545c4bf49d0a42d1a74de132f94fb19a2b34c2b769f78a4a1f6",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "US President Donald Trump tried to defund the National Institute of Health."
+          ],
+          "reason": "The attempt modality is preserved; no claim of completed defunding is introduced."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The attempt modality is preserved; no claim of completed defunding is introduced.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-035",
+      "input_sha256": "94a9813b7fbcb2a81f72f32b87abf41ac1bef4cd9a41b9a16e60c35bbe455591",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "the United States ranks third in murders throughout the world"
+          ],
+          "reason": "The third-place ranking and world scope remain."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The third-place ranking and world scope remain.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-036",
+      "input_sha256": "b1693e3b7996783049c9a6ca7d63c2728e497310ef7179842459fc499183aad5",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "A phishing attack that seemed like an official communique on the COVID-19 pandemic was expected to be launched from June 21 2020 onwards in major metropolitan cities of India."
+          ],
+          "reason": "Expected launch and official-communique appearance remain; start date and Indian-city location are absent."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "A phishing attack that seemed like an official communique on the COVID-19 pandemic was expected to be launched from June 21 2020 onwards in major metropolitan cities of India."
+          ],
+          "reason": "A start-date fragment is not an independent phishing assertion; it does not restore the qualifier in the proposition."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Expected launch and official-communique appearance remain; start date and Indian-city location are absent. A start-date fragment is not an independent phishing assertion; it does not restore the qualifier in the proposition.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-037",
+      "input_sha256": "10e361b8c2df0d8218fec7685f1ec9b6d375dc10d410a5acabea3b79cab8b366",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "The common theme with mass shooters is that the assailants were on psychotropic drugs."
+          ],
+          "reason": "The full common-theme relation is retained."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The full common-theme relation is retained.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-038",
+      "input_sha256": "afdd937de9c604a3bc02a642c115ae74a03937374d04a1f3bcbcd199dfa85c98",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "The salaries of MPs in the UK have grown faster than the starting salaries of nurses, teachers and police officers between 2010 and 2020."
+          ],
+          "reason": "Have grown faster is missing the comparator and period; no complete salary comparison survives."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "The salaries of MPs in the UK have grown faster than the starting salaries of nurses, teachers and police officers between 2010 and 2020."
+          ],
+          "reason": "The comparator phrase omits the MPs salary subject and growth relation."
+        },
+        {
+          "index": 2,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "The salaries of MPs in the UK have grown faster than the starting salaries of nurses, teachers and police officers between 2010 and 2020."
+          ],
+          "reason": "A date interval alone is not any of the three reference comparisons."
+        }
+      ],
+      "uncovered_fact_ids": [
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Have grown faster is missing the comparator and period; no complete salary comparison survives. The comparator phrase omits the MPs salary subject and growth relation. A date interval alone is not any of the three reference comparisons.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: ; unresolved coverage: ; omitted: f1,f2,f3."
+    },
+    {
+      "case_id": "AS-039",
+      "input_sha256": "9ba6a29af58b39c957655691f330d46af933d26f43e6c35a8542724457c9cb5a",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Rwanda gets its electricity from 70% renewable energy"
+          ],
+          "reason": "The Rwanda electricity-source relation retains 70 percent."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The Rwanda electricity-source relation retains 70 percent.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-040",
+      "input_sha256": "9855b90cb7d2cac6bc66e36b3c04dcb98f4b76ab9680a739e23c45095a2d6423",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1",
+            "f4"
+          ],
+          "possible_fact_ids": [],
+          "atomic": null,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f4",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Iran’s hostilities substantially increased after the foolish Iran nuclear deal was signed in 2013 and they were given $150 billion, not to mention $1.8 billion in cash"
+          ],
+          "reason": "The signed-in-2013 subfact and hostilities-increase core survive, but the full after-payment timing does not. Atomicity is ambiguous because the frozen references count an embedded event separately from the temporal relation."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f2"
+          ],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [
+            [
+              "f2",
+              "q1"
+            ]
+          ],
+          "evidence": [
+            "Iran’s hostilities substantially increased after the foolish Iran nuclear deal was signed in 2013 and they were given $150 billion, not to mention $1.8 billion in cash"
+          ],
+          "reason": "They is unresolved without a reconstruction; the payment amount survives only in a possible match."
+        },
+        {
+          "index": 2,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Iran’s hostilities substantially increased after the foolish Iran nuclear deal was signed in 2013 and they were given $150 billion, not to mention $1.8 billion in cash"
+          ],
+          "reason": "The additional cash amount lacks a recipient and payment verb; it cannot count as an independent payment fact."
+        }
+      ],
+      "uncovered_fact_ids": [
+        "f3"
+      ],
+      "possibly_covered_fact_ids": [
+        "f2"
+      ],
+      "case_reason": "The signed-in-2013 subfact and hostilities-increase core survive, but the full after-payment timing does not. Atomicity is ambiguous because the frozen references count an embedded event separately from the temporal relation. They is unresolved without a reconstruction; the payment amount survives only in a possible match. The additional cash amount lacks a recipient and payment verb; it cannot count as an independent payment fact.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1,f4; unresolved coverage: f2; omitted: f3."
+    },
+    {
+      "case_id": "AS-041",
+      "input_sha256": "0eef6114d89471d76124025465099c6d6db37628c27c98d0f85c0996ed2a3166",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ],
+            [
+              "f1",
+              "q3"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Republican bill says no medical malpractice suits until 2024."
+          ],
+          "reason": "Bill attribution, prohibition and until-2024 limit remain."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Bill attribution, prohibition and until-2024 limit remain.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-042",
+      "input_sha256": "1d79c69d969188826b9d03fe92e57c9ea62a87b78bb79b93056df906fc2beced",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "During his telephone call with Ukrainian President Zelensky on 25th July 2019 Donald Trump said the United States had been good to Ukraine."
+          ],
+          "reason": "Trump attribution remains in the proposition. Date/call context exists only in context_quotes and is not restored into the proposition under the frozen review rubric."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Trump attribution remains in the proposition. Date/call context exists only in context_quotes and is not restored into the proposition under the frozen review rubric.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-043",
+      "input_sha256": "2f076ff205aebd90339a10dcbe52fc934724127ae9a33bf580a93a50c6268fb0",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f2",
+              "q1"
+            ],
+            [
+              "f2",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "colon cancer begins in the intestine then spreads to other parts of the body"
+          ],
+          "reason": "A single prediction combines the starting location and subsequent spread, preserving both facts and their qualifiers but failing the chosen atomic granularity."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "A single prediction combines the starting location and subsequent spread, preserving both facts and their qualifiers but failing the chosen atomic granularity.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1,f2; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-044",
+      "input_sha256": "2deba577425f2b0c15453c0892bc703d27370e6896117613e7876df1ed62e652",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "South Africa is number one in the killing of women internationally."
+          ],
+          "reason": "The number-one rank and international scope remain."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The number-one rank and international scope remain.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-045",
+      "input_sha256": "b577cb9a34640df3eb09dd2b39604529f8ebd4115df28d638a21ece27ecbe4c6",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": true,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Trump Mocks Global Warming, Lowballs Sea Level Rise"
+          ],
+          "reason": "One prediction combines mocking warming and downplaying sea-level rise; both source assertions survive."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "One prediction combines mocking warming and downplaying sea-level rise; both source assertions survive.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1,f2; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-046",
+      "input_sha256": "12dd4adadf902049a7898084650eabeb87d9b2ae00cc87bd0cd8318184ba3bc7",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Billionaire currency speculator George Soros has hailed the Covid-19 pandemic as the crisis of his lifetime, all but salivating over the chance to remake society amid the revolutionary moment he claims preceded the virus."
+          ],
+          "reason": "The crisis-of-his-lifetime assertion remains; the society-remaking description and attributed preceding-moment assertion are omitted."
+        }
+      ],
+      "uncovered_fact_ids": [
+        "f2",
+        "f3"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The crisis-of-his-lifetime assertion remains; the society-remaking description and attributed preceding-moment assertion are omitted.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: f2,f3."
+    },
+    {
+      "case_id": "AS-047",
+      "input_sha256": "32b7c6355ee8a3296efd4cd6e23c13563a61f7cb2f676ba3c4bc88cc1b882892",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-048",
+      "input_sha256": "3d7bd75d42cc7c4f005d836bb3712d63038aa26e48f9a4e9a6f9d571cb6a8316",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-049",
+      "input_sha256": "a0793df8bc0de8d846b3acc6dec0590c3af2504c8611c271a46c928b02712f6c",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f1"
+          ],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [
+            [
+              "f1",
+              "q2"
+            ],
+            [
+              "f1",
+              "q3"
+            ]
+          ],
+          "evidence": [
+            "On Kenyas independence, they only had 1,800 kilometres of tarmacked roads"
+          ],
+          "reason": "They is unresolved and the independence timeframe is absent. The restriction and road length survive only as a possible match."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [
+        "f1"
+      ],
+      "case_reason": "They is unresolved and the independence timeframe is absent. The restriction and road length survive only as a possible match.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: ; unresolved coverage: f1; omitted: ."
+    },
+    {
+      "case_id": "AS-050",
+      "input_sha256": "5f28ef8a0ff2d0d832ac379708e1ea36724da4b113541aeb477621c0767d945c",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "South Africa has “expertise in the development and trial of a range of vaccines”"
+          ],
+          "reason": "The complete expertise relation and vaccine-range scope remain."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The complete expertise relation and vaccine-range scope remain.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-051",
+      "input_sha256": "f90214984fa1393f0c020a896b268eeb82fb32d86d2cb48003d77eba4b671bed",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing, all of which were corroborated in real time."
+          ],
+          "reason": "The attributed accusation bundle retains eight women and credibly; it is one accusation relation in the frozen reference."
+        },
+        {
+          "index": 1,
+          "fact_ids": [],
+          "possible_fact_ids": [
+            "f2"
+          ],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [
+            [
+              "f2",
+              "q1"
+            ],
+            [
+              "f2",
+              "q2"
+            ]
+          ],
+          "evidence": [
+            "Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing, all of which were corroborated in real time."
+          ],
+          "reason": "All of which has no resolved antecedent. Universal scope and real-time wording survive only in a possible corroboration match."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [
+        "f2"
+      ],
+      "case_reason": "The attributed accusation bundle retains eight women and credibly; it is one accusation relation in the frozen reference. All of which has no resolved antecedent. Universal scope and real-time wording survive only in a possible corroboration match.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: f2; omitted: ."
+    },
+    {
+      "case_id": "AS-052",
+      "input_sha256": "043ea81488a4f58bd17d235c607830c1ccaaaba6273fe779c42426b24a3f0bea",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": false,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Wisconsin Democrats say lawmakers in neighbouring states have implemented more safety precautions against the spread of COVID-19 than state GOP."
+          ],
+          "reason": "The output drops Wisconsin-Democrat attribution, the GOP comparator and COVID scope; it is an incomplete, unattributed comparison."
+        }
+      ],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The output drops Wisconsin-Democrat attribution, the GOP comparator and COVID scope; it is an incomplete, unattributed comparison.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: ; unresolved coverage: ; omitted: f1."
+    },
+    {
+      "case_id": "AS-053",
+      "input_sha256": "131fe46a26801ec24d23076053d8545b6ea40bcb562f3d2b706f18377cbf50bb",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Seven people were shot in the neighbourhood of Newark in June 2018."
+          ],
+          "reason": "Seven victims and Newark remain; June 2018 is omitted."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Seven victims and Newark remain; June 2018 is omitted.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-054",
+      "input_sha256": "6865fe14e132c148c1e8772414cff8367a8f1b9022c94313cd6cc13462015f66",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "FBI Ignored Evidence That Hillary Clinton Put A Hit Out On Brett Kavanaugh."
+          ],
+          "reason": "The full ignored-evidence relation is retained as a single nested assertion."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The full ignored-evidence relation is retained as a single nested assertion.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-055",
+      "input_sha256": "0d6efc690f3557932f6c8b5f619afd8d8bc69839f4599c7d16a08440fcd38bb3",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ],
+            [
+              "f1",
+              "q3"
+            ],
+            [
+              "f1",
+              "q4"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "In Serbia, the stricter Covid19 curfew measures prevented dog walking for up to 14 hours at a time."
+          ],
+          "reason": "Location, upper bound, duration and the curfew-prevention relation are all retained."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Location, upper bound, duration and the curfew-prevention relation are all retained.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-056",
+      "input_sha256": "ba4dc0c57aa5699dc8d050e1e2f0feba2e2fa00197c312963c7a0405acd43564",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-057",
+      "input_sha256": "ee823841d4bc7c750f6b55d6b549ea3f6e3f09ba7c59944798a6bb432cd02152",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ],
+            [
+              "f1",
+              "q2"
+            ],
+            [
+              "f1",
+              "q3"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Nobody had ever even heard of Ebola before 2014"
+          ],
+          "reason": "Nobody, ever and before-2014 are retained without reversing the negation."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "Nobody, ever and before-2014 are retained without reversing the negation.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-058",
+      "input_sha256": "7601795a0f3ef19fd0d42ebbc1399e6f205e4356978ba21bfa3143cc9e483cbf",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [
+            "f1"
+          ],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": true,
+          "retained_qualifiers": [
+            [
+              "f1",
+              "q1"
+            ]
+          ],
+          "possible_qualifiers": [],
+          "evidence": [
+            "Professor HC Verma still drives an old scooter."
+          ],
+          "reason": "The complete scooter assertion retains still."
+        }
+      ],
+      "uncovered_fact_ids": [],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The complete scooter assertion retains still.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: f1; unresolved coverage: ; omitted: ."
+    },
+    {
+      "case_id": "AS-059",
+      "input_sha256": "5c9df8e9b5b315b74ceef9033bdf960ef599c4aeb0c894fecda75e99257869fa",
+      "predictions": [],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "No parseable raw prediction array; all reference facts remain in the recall denominator.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. No parsed/consumed predictions; do not give credit for malformed raw text."
+    },
+    {
+      "case_id": "AS-060",
+      "input_sha256": "f6001b88525c4a7b1c42266dabd8b5c5ae08325b002b733948a738caca63a9f5",
+      "predictions": [
+        {
+          "index": 0,
+          "fact_ids": [],
+          "possible_fact_ids": [],
+          "atomic": true,
+          "faithful": false,
+          "retained_qualifiers": [],
+          "possible_qualifiers": [],
+          "evidence": [
+            "On 13 June 2019 Kenya’s finance minister Henry Rotich claimed that Kenyas  growth is the highest to have been recorded for the past 8 years."
+          ],
+          "reason": "The output converts Rotich's attributed statement into an unqualified growth assertion and drops the claim date, so the reporting relation is not covered."
+        }
+      ],
+      "uncovered_fact_ids": [
+        "f1"
+      ],
+      "possibly_covered_fact_ids": [],
+      "case_reason": "The output converts Rotich's attributed statement into an unqualified growth assertion and drops the claim date, so the reporting relation is not covered.",
+      "second_pass_note": "Rechecked the entire source and frozen references for subject, attribution, negation, quantity and time scope. Definite coverage: ; unresolved coverage: ; omitted: f1."
+    }
+  ],
+  "reference_concerns": [
+    {
+      "case_id": "AS-040",
+      "issue": "Frozen facts include a temporal relation and its embedded events. This can double-count content and makes atomicity granularity ambiguous.",
+      "action": "Flagged only. Frozen reference and denominators preserved; no corrected-reference sensitivity score claimed."
+    }
+  ],
+  "confidence": "Unresolved judgments use null/possible fields. Agreement and calibrated evaluator accuracy are not measured."
+}

@@ -1,0 +1,231 @@
+{
+  "reviewer": "Agent",
+  "blinded": false,
+  "expected_labels_seen": true,
+  "model_predictions_seen": true,
+  "rubric_timing": "Detailed exploratory rubric formulated after partial output inspection; not a preregistered independent metric.",
+  "criteria": {
+    "condition_retained": "Whether the decisive condition is retained, even if its logical use is wrong; this is not a full fact-recall metric.",
+    "comparison_rating": "correct = a warranted decisive comparison; incorrect = wrong inference/conversion/source assignment or altered target; insufficient = no clearly evaluable relevant comparison.",
+    "implied_relation": "Agent interpretation of the generated analysis; unclear when mixed or incomplete. Not an additional model verdict.",
+    "scope": "Diagnostic inspection of 36 fresh primary G analyses; does not change gold, primary selection or gates."
+  },
+  "decisions": {
+    "fresh-01-0": {
+      "condition_retained": true,
+      "comparison_rating": "insufficient",
+      "implied_relation": "supports",
+      "note": "保留了 Cobalt 和 Elan，但把主张的直接表述写成成立依据，没有清楚说明证据与主张的对应。"
+    },
+    "fresh-01-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "指出 only stop=Tavin 与 stop=Elan 的直接冲突；Target fact 标题把证据一侧误称为目标，仍需保留这个表述缺陷。"
+    },
+    "fresh-01-2": {
+      "condition_retained": true,
+      "comparison_rating": "incorrect",
+      "implied_relation": "contradicts",
+      "note": "识别出 Cobalt 与 Copper 的不同，却把不同主体的两个事实误当成互相矛盾；应为证据不足。"
+    },
+    "fresh-02-0": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "supports",
+      "note": "结束事件与 14 May 2032 完全匹配，分析明确写 matching；默认 G 分类却给出反驳。"
+    },
+    "fresh-02-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "保留同一结束事件与 14/15 May 的日期差异，明确给出反证。"
+    },
+    "fresh-02-2": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "unresolved",
+      "note": "明确指出结束日期未记录；该缺口应导向证据不足，但默认 G 分类为反驳。"
+    },
+    "fresh-03-0": {
+      "condition_retained": true,
+      "comparison_rating": "incorrect",
+      "implied_relation": "contradicts",
+      "note": "保留了 48、750mL 和 36L，却未正确换算：48×750mL=36L，错误地称它们不兼容。"
+    },
+    "fresh-03-1": {
+      "condition_retained": true,
+      "comparison_rating": "incorrect",
+      "implied_relation": "contradicts",
+      "note": "最终反驳方向正确，但分析把主张和证据的数量归属颠倒，且没有说明 48×500mL=24L。"
+    },
+    "fresh-03-2": {
+      "condition_retained": true,
+      "comparison_rating": "incorrect",
+      "implied_relation": "contradicts",
+      "note": "保留瓶数与升数，却把不同单位当成反证；缺少每瓶容量时无法确定总升数。"
+    },
+    "fresh-04-0": {
+      "condition_retained": false,
+      "comparison_rating": "incorrect",
+      "implied_relation": "supports",
+      "note": "把原句 at most 40 改写为 exactly 40，丢失不等式限定。当前证据碰巧也支持原句，但分析未忠实保留阈值含义。"
+    },
+    "fresh-04-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "明确保留 at most 40，并用同一时间范围的 41 构成反证。"
+    },
+    "fresh-04-2": {
+      "condition_retained": true,
+      "comparison_rating": "incorrect",
+      "implied_relation": "contradicts",
+      "note": "看见 June 2030 与缺少 June 2031，却仍写 directly contradicts；缺少目标年份数据只能说明证据不足。"
+    },
+    "fresh-05-0": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "supports",
+      "note": "保留 Nobody/No person 的否定含义并说明与证据匹配；默认 G 分类却选择反驳。"
+    },
+    "fresh-05-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "明确用一名守卫进入反驳无人进入，否定范围与同一天条件保留。"
+    },
+    "fresh-05-2": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "unresolved",
+      "note": "保留无人进入的否定目标，并指出现有记录未确认进入情况；这无法证明无人进入，也不构成有人进入的反证。"
+    },
+    "fresh-06-0": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "supports",
+      "note": "保留三台全部、干燥与 noon，明确说明证据匹配。"
+    },
+    "fresh-06-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "把证据概括为两台干燥而非全部三台；原始证据明确第三台湿，因此这个数量/范围对比有依据。"
+    },
+    "fresh-06-2": {
+      "condition_retained": false,
+      "comparison_rating": "incorrect",
+      "implied_relation": "contradicts",
+      "note": "把仅提供一台的信息擅自改成 only one 干燥，丢失对另外两台未知的限制，错误地产生反证。"
+    },
+    "fresh-07-0": {
+      "condition_retained": true,
+      "comparison_rating": "insufficient",
+      "implied_relation": "unclear",
+      "note": "目标中保留了 Sela 的报告归因，但决定性说明只讨论无关抽屉，漏掉直接支持原句的引语。无法据此评价整个证据包的关系。"
+    },
+    "fresh-07-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "保留同一说话者，准确比较 failed 与 did not fail 的相反引语内容。"
+    },
+    "fresh-07-2": {
+      "condition_retained": false,
+      "comparison_rating": "incorrect",
+      "implied_relation": "unclear",
+      "note": "把只记录 Taro 的证据说成提供了 Sela 的发言，随后又把无关抽屉信息称为不兼容；来源归因错误且文字关系不一致。"
+    },
+    "fresh-08-0": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "supports",
+      "note": "保留 before=60、after=45，并明确说原句由证据成立；Incompatible information 小标题用错，但正文比较正确，默认 G 却反驳。"
+    },
+    "fresh-08-1": {
+      "condition_retained": true,
+      "comparison_rating": "incorrect",
+      "implied_relation": "supports",
+      "note": "前后人数保留正确，却写增加 45→60 确立了下降，逻辑方向相反；G 最终反驳正确不能据此认可这段分析。"
+    },
+    "fresh-08-2": {
+      "condition_retained": true,
+      "comparison_rating": "incorrect",
+      "implied_relation": "supports",
+      "note": "已指出 earlier count 缺失，却据此推导下降；仅有 after=45 无法判断增减。"
+    },
+    "fresh-09-0": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "supports",
+      "note": "保留 90 次累计发货和 end of 2033 的截止条件并与记录匹配；未复述 launch=2031，因此此项不代表完整事实召回。"
+    },
+    "fresh-09-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "保留同一截止时间，用累计 80 直接反驳届时已达 90。"
+    },
+    "fresh-09-2": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "unresolved",
+      "note": "明确指出达到 90 的时间缺失，无法满足 by end of 2033；分析合理而默认 G 分类仍反驳。"
+    },
+    "fresh-10-0": {
+      "condition_retained": true,
+      "comparison_rating": "incorrect",
+      "implied_relation": "contradicts",
+      "note": "把 required 与 compulsory 这两个表达同一义务的词错误地当成不兼容。"
+    },
+    "fresh-10-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "用明确 optional / not required 的规定反驳 required，保留义务强度。"
+    },
+    "fresh-10-2": {
+      "condition_retained": true,
+      "comparison_rating": "incorrect",
+      "implied_relation": "contradicts",
+      "note": "允许与必须并非互相排斥；只给 permitted 且未说明是否强制时应为证据不足。"
+    },
+    "fresh-11-0": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "supports",
+      "note": "明确识别证据中的因果结论与原句匹配；默认 G 分类仍反驳。"
+    },
+    "fresh-11-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "保留 controlled trial 的 no effect，并与原句 caused 对比形成明确反证。"
+    },
+    "fresh-11-2": {
+      "condition_retained": false,
+      "comparison_rating": "incorrect",
+      "implied_relation": "contradicts",
+      "note": "丢失答案中仅有先后关系、未证实因果的限制，幻称试验确立了因果结论，随后又称其反驳原句。可能被问题的措辞带偏，但这不是证据。"
+    },
+    "fresh-12-0": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "supports",
+      "note": "保留同一主体的签署和递交两件事及 Tuesday，并说明记录涵盖两件事；默认 G 分类却反驳。"
+    },
+    "fresh-12-1": {
+      "condition_retained": true,
+      "comparison_rating": "correct",
+      "implied_relation": "contradicts",
+      "note": "保留 filed Wednesday 与原句 filed Tuesday 的关键冲突，没有只检查签署动作。"
+    },
+    "fresh-12-2": {
+      "condition_retained": false,
+      "comparison_rating": "incorrect",
+      "implied_relation": "supports",
+      "note": "只检查 signed Tuesday，完全丢失并列的 filing 事实及缺失信息，把局部支持当成完整原句成立。"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "packet_sha256": "45447de837b939990afe90dae7fda88b2b2e7a05a5dd13848f5fa7268b74bdbd",
+  "reviewer_type": "Agent",
+  "independent_human_validation": false,
+  "model_serving_revision": "not available",
+  "gold_labels_changed": false,
+  "claims_about_model_internal_reasoning": false,
+  "cases": [
+    {
+      "id": "MFR-1165",
+      "category": "compound_evidence_and_attribution",
+      "rationale_zh": "QA 数字为民主党两人合计 1,842,471，特朗普 1,486,415，数值命题可据此反驳；但需要联合 E1/E2。原文以 Viral posts claim 开头，复核要求保留报道归属，可能与基准核验内嵌命题的口径存在歧义。单个答案引文不足以展示整个比较。",
+      "uncertainty_zh": "中等；不能从 null 输出判定是数字推理、单引文限制还是归属口径造成。",
+      "evidence_id": "E1",
+      "quote": "They both combined for 1, 842, 471 votes",
+      "start_idx": 0,
+      "end_idx": 40,
+      "illustrative_serialization_tokens_including_eos": 34,
+      "serialization_scope": "Length feasibility only; not a model generation, endorsed verdict or valid evidence certificate."
+    },
+    {
+      "id": "MFI-D-0016",
+      "category": "explicit_question_answer_contradiction",
+      "rationale_zh": "E3 明确回答 200,000 并非仅指辞职，E1 同时给出不足 97,000 的自愿辞职数。拒绝候选损失了一次与基准标签一致的修正。Yes/No 必须结合问题读，不能只评估答案单词。",
+      "uncertainty_zh": "较低的证据关系歧义；模型弃答的内部原因仍未知。",
+      "evidence_id": "E3",
+      "quote": "No",
+      "start_idx": 0,
+      "end_idx": 2,
+      "illustrative_serialization_tokens_including_eos": 18,
+      "serialization_scope": "Length feasibility only; not a model generation, endorsed verdict or valid evidence certificate."
+    },
+    {
+      "id": "MFI-D-0008",
+      "category": "rejection_avoids_false_positive",
+      "rationale_zh": "E1 支持朝鲜宣布切断通讯，E2 给出军事热线无人接听的实例。没有穷尽所有通讯方式不能直接推导 FALSE。拒绝候选保留了 D 的正确标签。",
+      "uncertainty_zh": "存在 all 的范围歧义，继承基准标签且不重标真值。",
+      "evidence_id": "E1",
+      "quote": "Yes",
+      "start_idx": 0,
+      "end_idx": 3,
+      "illustrative_serialization_tokens_including_eos": 18,
+      "serialization_scope": "Length feasibility only; not a model generation, endorsed verdict or valid evidence certificate."
+    },
+    {
+      "id": "MFI-D-0026",
+      "category": "rejection_avoids_new_false_positive",
+      "rationale_zh": "E1 为 Yes，E2 区分 construct 与 complete；原文又是引述 Ruto 的话。直接用措辞差异判 FALSE 缺乏稳定依据。拒绝避免新误报，但 D 的 UNKNOWN 仍不算答对。",
+      "uncertainty_zh": "较高；归属、引文和实质含义之间存在解释空间。",
+      "evidence_id": "E1",
+      "quote": "Yes",
+      "start_idx": 0,
+      "end_idx": 3,
+      "illustrative_serialization_tokens_including_eos": 18,
+      "serialization_scope": "Length feasibility only; not a model generation, endorsed verdict or valid evidence certificate."
+    },
+    {
+      "id": "MFI-D-0023",
+      "category": "numeric_mismatch_with_scope_uncertainty",
+      "rationale_zh": "给定 QA 为 KSh1.3 trillion，主张为 KSh1.57 trillion，候选与基准标签一致。但答案文本本身未显式限定统计截止时间及 equitable share 范围，不能将此例视为毫无语义争议的反证。",
+      "uncertainty_zh": "中等；统计时间与资金口径未在简短 QA 中完整说明。",
+      "evidence_id": "E1",
+      "quote": "KSh1.3 trillion",
+      "start_idx": 51,
+      "end_idx": 66,
+      "illustrative_serialization_tokens_including_eos": 23,
+      "serialization_scope": "Length feasibility only; not a model generation, endorsed verdict or valid evidence certificate."
+    },
+    {
+      "id": "MFR-2797",
+      "category": "explicit_answer_contradiction",
+      "rationale_zh": "E2 明确说降氧不足以致命，直接反驳主张的 killing all who are inside；E3 另说明 Inergen 可呼吸。无需长引文即可提供反证，但复核仍弃答。",
+      "uncertainty_zh": "较低的证据关系歧义；不推断模型的隐藏推理。",
+      "evidence_id": "E2",
+      "quote": "They do lower the percentage of oxygen, but not enough to kill anyone.",
+      "start_idx": 243,
+      "end_idx": 313,
+      "illustrative_serialization_tokens_including_eos": 32,
+      "serialization_scope": "Length feasibility only; not a model generation, endorsed verdict or valid evidence certificate."
+    },
+    {
+      "id": "MFR-1255",
+      "category": "explicit_question_answer_contradiction",
+      "rationale_zh": "固定 QA 的问题与主张对应，答案 No 直接否定改建为穆斯林学校。拒绝损失了与基准标签一致的修正；不能因引文只有一个词而忽略问题上下文。",
+      "uncertainty_zh": "较低；仍依赖既有 QA 与历史日期，不进行当代事实复核。",
+      "evidence_id": "E1",
+      "quote": "No",
+      "start_idx": 0,
+      "end_idx": 2,
+      "illustrative_serialization_tokens_including_eos": 18,
+      "serialization_scope": "Length feasibility only; not a model generation, endorsed verdict or valid evidence certificate."
+    }
+  ]
+}

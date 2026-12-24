@@ -1,0 +1,78 @@
+{
+  "development_only": true,
+  "post_selection": true,
+  "selected": "b9a6a613c93dd8b835b283e84b6506be356aff1bf04f6b4045c62fb159c447ce",
+  "scores_without_penalty": {
+    "av": {
+      "n": 56,
+      "supported": 28,
+      "refuted": 28,
+      "correct": 47,
+      "strict": 1,
+      "missed": 3,
+      "fp": 4,
+      "abstain": 4,
+      "invalid": 0,
+      "decided": 52
+    },
+    "liar": {
+      "n": 320,
+      "supported": 160,
+      "refuted": 160,
+      "correct": 269,
+      "strict": 15,
+      "missed": 22,
+      "fp": 22,
+      "abstain": 14,
+      "invalid": 0,
+      "decided": 306
+    }
+  },
+  "breakdown": {
+    "av": {
+      "direction_answers": {
+        "REFUTED/SUPPORTED": 34,
+        "SUPPORTED/SUPPORTED": 15,
+        "SUPPORTED/REFUTED": 4,
+        "SUPPORTED/NOT_ENOUGH_INFO": 2,
+        "REFUTED/REFUTED": 1
+      },
+      "counts": {
+        "different_vs_C": 2,
+        "corrected_vs_C": 0,
+        "lost_vs_C": 2,
+        "new_strict_vs_C": 0,
+        "rescued_strict_vs_C": 0,
+        "penalty_flips": 1,
+        "penalty_removes_true_positive": 1,
+        "penalty_prevents_false_as_true": 0,
+        "penalty_to_unknown": 1,
+        "penalty_to_false": 0
+      }
+    },
+    "liar": {
+      "direction_answers": {
+        "REFUTED/SUPPORTED": 175,
+        "SUPPORTED/NOT_ENOUGH_INFO": 13,
+        "SUPPORTED/REFUTED": 50,
+        "SUPPORTED/SUPPORTED": 74,
+        "REFUTED/NOT_ENOUGH_INFO": 2,
+        "NOT_ENOUGH_INFO/NOT_ENOUGH_INFO": 1,
+        "NOT_ENOUGH_INFO/SUPPORTED": 2,
+        "REFUTED/REFUTED": 3
+      },
+      "counts": {
+        "different_vs_C": 11,
+        "corrected_vs_C": 0,
+        "lost_vs_C": 6,
+        "new_strict_vs_C": 0,
+        "rescued_strict_vs_C": 1,
+        "penalty_flips": 9,
+        "penalty_removes_true_positive": 8,
+        "penalty_prevents_false_as_true": 1,
+        "penalty_to_unknown": 8,
+        "penalty_to_false": 1
+      }
+    }
+  }
+}

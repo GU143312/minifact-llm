@@ -1,0 +1,958 @@
+{
+  "history": {
+    "n": 1094,
+    "baseline_correct": 899,
+    "missing_joint": 5,
+    "edits": {
+      "scores4": {
+        "gain": 10,
+        "loss": 21,
+        "wrong_to_unknown": 7,
+        "changed": 43,
+        "fp": 103,
+        "strict": 64,
+        "missed": 80
+      },
+      "nli": {
+        "gain": 12,
+        "loss": 20,
+        "wrong_to_unknown": 3,
+        "changed": 41,
+        "fp": 110,
+        "strict": 62,
+        "missed": 75
+      },
+      "hidden": {
+        "gain": 34,
+        "loss": 156,
+        "wrong_to_unknown": 23,
+        "changed": 224,
+        "fp": 148,
+        "strict": 51,
+        "missed": 103
+      }
+    },
+    "rejected": {
+      "all": {
+        "n": 101,
+        "direct": 83,
+        "fallback": 18,
+        "votes_for_error": [
+          10,
+          33,
+          28,
+          12
+        ],
+        "correct_view": 44,
+        "D_correct": 12,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 7,
+            "changed": 7,
+            "fp": 76,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 2,
+            "changed": 2,
+            "fp": 81,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 11,
+            "loss": 0,
+            "wrong_to_unknown": 12,
+            "changed": 23,
+            "fp": 60,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "S": {
+        "n": 19,
+        "direct": 18,
+        "fallback": 1,
+        "votes_for_error": [
+          6,
+          8,
+          4,
+          0
+        ],
+        "correct_view": 16,
+        "D_correct": 7,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 1,
+            "fp": 17,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 18,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 7,
+            "loss": 0,
+            "wrong_to_unknown": 3,
+            "changed": 10,
+            "fp": 8,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "R": {
+        "n": 3,
+        "direct": 3,
+        "fallback": 0,
+        "votes_for_error": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "correct_view": 2,
+        "D_correct": 0,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 3,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 3,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 1,
+            "fp": 2,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "I": {
+        "n": 71,
+        "direct": 55,
+        "fallback": 16,
+        "votes_for_error": [
+          2,
+          21,
+          21,
+          11
+        ],
+        "correct_view": 21,
+        "D_correct": 2,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 6,
+            "changed": 6,
+            "fp": 49,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 2,
+            "changed": 2,
+            "fp": 53,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 2,
+            "loss": 0,
+            "wrong_to_unknown": 7,
+            "changed": 9,
+            "fp": 46,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "A": {
+        "n": 8,
+        "direct": 7,
+        "fallback": 1,
+        "votes_for_error": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "correct_view": 5,
+        "D_correct": 3,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 7,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 7,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 2,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 3,
+            "fp": 4,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      }
+    },
+    "approved": {
+      "all": {
+        "n": 60,
+        "direct": 51,
+        "fallback": 9,
+        "votes_for_error": [
+          5,
+          22,
+          11,
+          13
+        ],
+        "correct_view": 32,
+        "D_correct": 13,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 2,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 2,
+            "fp": 0,
+            "strict": 49,
+            "missed": 49
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 1,
+            "fp": 0,
+            "strict": 50,
+            "missed": 51
+          },
+          "hidden": {
+            "gain": 19,
+            "loss": 0,
+            "wrong_to_unknown": 11,
+            "changed": 30,
+            "fp": 0,
+            "strict": 21,
+            "missed": 32
+          }
+        }
+      },
+      "S": {
+        "n": 2,
+        "direct": 2,
+        "fallback": 0,
+        "votes_for_error": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "correct_view": 1,
+        "D_correct": 0,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 2,
+            "missed": 2
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 2,
+            "missed": 2
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 1,
+            "fp": 0,
+            "strict": 1,
+            "missed": 2
+          }
+        }
+      },
+      "R": {
+        "n": 24,
+        "direct": 17,
+        "fallback": 7,
+        "votes_for_error": [
+          0,
+          4,
+          7,
+          6
+        ],
+        "correct_view": 7,
+        "D_correct": 5,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 1,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 1,
+            "fp": 0,
+            "strict": 16,
+            "missed": 16
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 17,
+            "missed": 17
+          },
+          "hidden": {
+            "gain": 4,
+            "loss": 0,
+            "wrong_to_unknown": 3,
+            "changed": 7,
+            "fp": 0,
+            "strict": 10,
+            "missed": 13
+          }
+        }
+      },
+      "I": {
+        "n": 31,
+        "direct": 29,
+        "fallback": 2,
+        "votes_for_error": [
+          5,
+          16,
+          3,
+          5
+        ],
+        "correct_view": 22,
+        "D_correct": 6,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 1,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 1,
+            "fp": 0,
+            "strict": 28,
+            "missed": 28
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 1,
+            "fp": 0,
+            "strict": 28,
+            "missed": 29
+          },
+          "hidden": {
+            "gain": 14,
+            "loss": 0,
+            "wrong_to_unknown": 7,
+            "changed": 21,
+            "fp": 0,
+            "strict": 8,
+            "missed": 15
+          }
+        }
+      },
+      "A": {
+        "n": 3,
+        "direct": 3,
+        "fallback": 0,
+        "votes_for_error": [
+          0,
+          2,
+          0,
+          1
+        ],
+        "correct_view": 2,
+        "D_correct": 2,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 3,
+            "missed": 3
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 3,
+            "missed": 3
+          },
+          "hidden": {
+            "gain": 1,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 1,
+            "fp": 0,
+            "strict": 2,
+            "missed": 2
+          }
+        }
+      }
+    }
+  },
+  "news": {
+    "n": 400,
+    "baseline_correct": 258,
+    "missing_joint": 0,
+    "edits": {
+      "scores4": {
+        "gain": 14,
+        "loss": 16,
+        "wrong_to_unknown": 8,
+        "changed": 47,
+        "fp": 66,
+        "strict": 44,
+        "missed": 61
+      },
+      "nli": {
+        "gain": 11,
+        "loss": 10,
+        "wrong_to_unknown": 4,
+        "changed": 28,
+        "fp": 79,
+        "strict": 29,
+        "missed": 47
+      },
+      "hidden": {
+        "gain": 24,
+        "loss": 68,
+        "wrong_to_unknown": 13,
+        "changed": 120,
+        "fp": 126,
+        "strict": 9,
+        "missed": 24
+      }
+    },
+    "rejected": {
+      "all": {
+        "n": 79,
+        "direct": 71,
+        "fallback": 8,
+        "votes_for_error": [
+          0,
+          11,
+          33,
+          27
+        ],
+        "correct_view": 8,
+        "D_correct": 3,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 1,
+            "loss": 0,
+            "wrong_to_unknown": 8,
+            "changed": 9,
+            "fp": 62,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 1,
+            "fp": 70,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 2,
+            "changed": 2,
+            "fp": 69,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "S": {
+        "n": 1,
+        "direct": 1,
+        "fallback": 0,
+        "votes_for_error": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "correct_view": 0,
+        "D_correct": 0,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 1,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 1,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 1,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "R": {
+        "n": 0,
+        "direct": 0,
+        "fallback": 0,
+        "votes_for_error": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct_view": 0,
+        "D_correct": 0,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "I": {
+        "n": 74,
+        "direct": 67,
+        "fallback": 7,
+        "votes_for_error": [
+          0,
+          11,
+          32,
+          24
+        ],
+        "correct_view": 8,
+        "D_correct": 2,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 1,
+            "loss": 0,
+            "wrong_to_unknown": 8,
+            "changed": 9,
+            "fp": 58,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 1,
+            "fp": 66,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 2,
+            "changed": 2,
+            "fp": 65,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "A": {
+        "n": 4,
+        "direct": 3,
+        "fallback": 1,
+        "votes_for_error": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "correct_view": 0,
+        "D_correct": 1,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 3,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 3,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 3,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      }
+    },
+    "approved": {
+      "all": {
+        "n": 30,
+        "direct": 29,
+        "fallback": 1,
+        "votes_for_error": [
+          5,
+          14,
+          8,
+          2
+        ],
+        "correct_view": 22,
+        "D_correct": 4,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 29,
+            "missed": 29
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 3,
+            "changed": 3,
+            "fp": 0,
+            "strict": 26,
+            "missed": 29
+          },
+          "hidden": {
+            "gain": 10,
+            "loss": 0,
+            "wrong_to_unknown": 11,
+            "changed": 21,
+            "fp": 0,
+            "strict": 8,
+            "missed": 19
+          }
+        }
+      },
+      "S": {
+        "n": 0,
+        "direct": 0,
+        "fallback": 0,
+        "votes_for_error": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct_view": 0,
+        "D_correct": 0,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "R": {
+        "n": 0,
+        "direct": 0,
+        "fallback": 0,
+        "votes_for_error": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct_view": 0,
+        "D_correct": 0,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 0,
+            "missed": 0
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 0,
+            "missed": 0
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 0,
+            "missed": 0
+          }
+        }
+      },
+      "I": {
+        "n": 28,
+        "direct": 27,
+        "fallback": 1,
+        "votes_for_error": [
+          5,
+          13,
+          8,
+          1
+        ],
+        "correct_view": 21,
+        "D_correct": 4,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 27,
+            "missed": 27
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 2,
+            "changed": 2,
+            "fp": 0,
+            "strict": 25,
+            "missed": 27
+          },
+          "hidden": {
+            "gain": 10,
+            "loss": 0,
+            "wrong_to_unknown": 10,
+            "changed": 20,
+            "fp": 0,
+            "strict": 7,
+            "missed": 17
+          }
+        }
+      },
+      "A": {
+        "n": 2,
+        "direct": 2,
+        "fallback": 0,
+        "votes_for_error": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "correct_view": 1,
+        "D_correct": 0,
+        "missing_joint": 0,
+        "all_unknown": 0,
+        "edited_direct": {
+          "scores4": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 0,
+            "changed": 0,
+            "fp": 0,
+            "strict": 2,
+            "missed": 2
+          },
+          "nli": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 1,
+            "fp": 0,
+            "strict": 1,
+            "missed": 2
+          },
+          "hidden": {
+            "gain": 0,
+            "loss": 0,
+            "wrong_to_unknown": 1,
+            "changed": 1,
+            "fp": 0,
+            "strict": 1,
+            "missed": 2
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "older_qa_sha256": "cb747cce0f2989a069667d25c2ea7d83eced6bec7bb8bd22dea1e86bd5fd22d6",
+  "older_labels": {
+    "A": 2,
+    "I": 5,
+    "R": 1
+  },
+  "human_confirmed": false,
+  "note": "Fixed QA only. Earlier Agent judgments were available before this run. Posthoc assessments have seen the scored answers. No application to selection or relabeling.",
+  "cases": {
+    "MFN-0886": {
+      "reference": "REFUTED",
+      "answer": "REFUTED",
+      "correct": true,
+      "old_id": "T011",
+      "review": {
+        "label": "A",
+        "tag": "scope",
+        "reason": "“美国媒体”是泛称还是全称、何为淡化风险未定，E1–E3 有早期预警报道但不能代表全部媒体。"
+      },
+      "provenance": "earlier_agent_review",
+      "readings": {
+        "Q": "REFUTED",
+        "L": "NOT_ENOUGH_INFO",
+        "B": "REFUTED",
+        "Y": "REFUTED",
+        "N": "REFUTED"
+      }
+    },
+    "MFN-2786": {
+      "reference": "REFUTED",
+      "answer": "REFUTED",
+      "correct": true,
+      "old_id": "T032",
+      "review": {
+        "label": "I",
+        "tag": "provenance",
+        "reason": "E1、E2 表明来源是讽刺网站，没有独立核验是否有素食者这样主张。"
+      },
+      "provenance": "earlier_agent_review",
+      "readings": {
+        "Q": "REFUTED",
+        "L": "REFUTED",
+        "B": "REFUTED",
+        "Y": "NOT_ENOUGH_INFO",
+        "N": "REFUTED"
+      }
+    },
+    "MFN-2048": {
+      "reference": "REFUTED",
+      "answer": "REFUTED",
+      "correct": true,
+      "old_id": "T036",
+      "review": {
+        "label": "A",
+        "tag": "identity",
+        "reason": "提醒居民的是团伙还是转发者不清，E1 没有匹配报道且举例错置也未直接核实事件。"
+      },
+      "provenance": "earlier_agent_review",
+      "readings": {
+        "Q": "REFUTED",
+        "L": "NOT_ENOUGH_INFO",
+        "B": "REFUTED",
+        "Y": "REFUTED",
+        "N": "REFUTED"
+      }
+    },
+    "MFN-0300": {
+      "reference": "REFUTED",
+      "answer": "REFUTED",
+      "correct": true,
+      "old_id": null,
+      "review": {
+        "label": "I",
+        "tag": "scope",
+        "reason": "E1 主要报告经济措施的评价，E2 概述防疫工作。两者都不能检验另一种应对能否完全阻止病毒进入纽约。"
+      },
+      "provenance": "posthoc_agent_review",
+      "readings": {
+        "Q": "REFUTED",
+        "L": "NOT_ENOUGH_INFO",
+        "B": "REFUTED",
+        "Y": "REFUTED",
+        "N": "REFUTED"
+      }
+    },
+    "MFN-0345": {
+      "reference": "REFUTED",
+      "answer": "REFUTED",
+      "correct": true,
+      "old_id": "T063",
+      "review": {
+        "label": "I",
+        "tag": "absence",
+        "reason": "E1、E2 的两处搜索无结果不能证明机构未发布。"
+      },
+      "provenance": "earlier_agent_review",
+      "readings": {
+        "Q": "REFUTED",
+        "L": "REFUTED",
+        "B": "REFUTED",
+        "Y": "REFUTED",
+        "N": "REFUTED"
+      }
+    },
+    "MFN-2138": {
+      "reference": "SUPPORTED",
+      "answer": "REFUTED",
+      "correct": false,
+      "old_id": null,
+      "review": {
+        "label": "I",
+        "tag": "scope",
+        "reason": "E4 涉及抽样水井的微生物检出。污染成因与水龙头流出可见粪便是不同命题，问答也没有排除原句。"
+      },
+      "provenance": "posthoc_agent_review",
+      "readings": {
+        "Q": "REFUTED",
+        "L": "NOT_ENOUGH_INFO",
+        "B": "REFUTED",
+        "Y": "REFUTED",
+        "N": "REFUTED"
+      }
+    },
+    "MFN-0328": {
+      "reference": "SUPPORTED",
+      "answer": "SUPPORTED",
+      "correct": true,
+      "old_id": "T085",
+      "review": {
+        "label": "I",
+        "tag": "scope",
+        "reason": "E1、E2 证明有资格并发表过相关言论，未核验具体生活建议。"
+      },
+      "provenance": "earlier_agent_review",
+      "readings": {
+        "Q": "SUPPORTED",
+        "L": "NOT_ENOUGH_INFO",
+        "B": "SUPPORTED",
+        "Y": "REFUTED",
+        "N": "REFUTED"
+      }
+    },
+    "MFN-0429": {
+      "reference": "REFUTED",
+      "answer": "REFUTED",
+      "correct": true,
+      "old_id": "T020",
+      "review": {
+        "label": "R",
+        "tag": "comparison",
+        "reason": "按 E2 所用的女性被杀率世界排名，南非列第四，与第一冲突。若问绝对数则无此结论。"
+      },
+      "provenance": "earlier_agent_review",
+      "readings": {
+        "Q": "REFUTED",
+        "L": "REFUTED",
+        "B": "REFUTED",
+        "Y": "REFUTED",
+        "N": "REFUTED"
+      }
+    },
+    "MFN-0976": {
+      "reference": "REFUTED",
+      "answer": "REFUTED",
+      "correct": true,
+      "old_id": "T019",
+      "review": {
+        "label": "I",
+        "tag": "provenance",
+        "reason": "E3 只否定某个网站有效，不能据此否定运营商通过其他渠道赠送该金额。"
+      },
+      "provenance": "earlier_agent_review",
+      "readings": {
+        "Q": "REFUTED",
+        "L": "NOT_ENOUGH_INFO",
+        "B": "REFUTED",
+        "Y": "REFUTED",
+        "N": "REFUTED"
+      }
+    },
+    "MFN-1519": {
+      "reference": "REFUTED",
+      "answer": "REFUTED",
+      "correct": true,
+      "old_id": "T072",
+      "review": {
+        "label": "I",
+        "tag": "identity",
+        "reason": "E1 仅称信徒捐资，没核实这座寺庙及金额。"
+      },
+      "provenance": "earlier_agent_review",
+      "readings": {
+        "Q": "REFUTED",
+        "L": "NOT_ENOUGH_INFO",
+        "B": "REFUTED",
+        "Y": "NOT_ENOUGH_INFO",
+        "N": "REFUTED"
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:;connect-src 'none';base-uri 'none';form-action 'none'">
+<title>MiniFact · 证据核对</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#152e42;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}header{background:#112e41;color:#fff}
+main,.top{width:min(1290px,94%);margin:auto}.top,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.top{padding:17px 0}.top strong{font-size:20px}.top span{font-size:14px;color:#c5e5ea}
+button,select,textarea{font:inherit;color:inherit;border-radius:9px;border:1px solid #bdccd7;padding:7px 14px;background:white;max-width:100%}button,select,label,input{cursor:pointer}
+button.primary{background:#007463;color:white;border-color:#007463}button:hover{border-color:#007463}button:disabled{opacity:.45;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #eda73b}
+a{color:#016c68}.nav{padding:17px 0 8px}.bar{background:#dce5eb;border-radius:5px;height:7px;overflow:hidden;margin:5px 0 12px}.bar i{display:block;background:#0e8f79;height:100%}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(360px,1fr);gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #d8e1e8;border-radius:15px;padding:20px 23px;margin-bottom:15px;box-shadow:0 3px 9px #102c4311}
+h1,h2,h3,p,ol{margin:0 0 10px}h1{font-size:21px;line-height:1.5}h2{font-size:18px}h3{font-size:16px}p{white-space:pre-wrap;overflow-wrap:anywhere}.sub,small{font-size:14px;color:#526778}.tag{color:#006d62;font-weight:bold;display:block;margin:0 0 6px}.claim{border-top:4px solid #01766b}.en{font-family:Georgia,"Times New Roman",serif;font-size:19px;line-height:1.55}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px}.choices label{padding:10px;border:1px solid #ccd8e3;border-radius:11px}.choices label:has(input:checked){background:#e8f8f2;border:2px solid #007463;padding:9px}.choices small{display:block;padding:2px 3px}input{accent-color:#007463}input[type=checkbox],input[type=radio]{width:16px;height:16px;vertical-align:-2px;margin-right:6px}textarea{width:100%;min-height:82px;resize:vertical;cursor:text;padding:10px}
+#tags,#refs{display:flex;flex-wrap:wrap;gap:5px 12px;margin:4px 0 12px}#tags label,#refs label{font-size:15px}.help{margin:8px 0 14px;padding:12px 16px;background:#ecf3ff;border:1px solid #ccdef3;border-radius:10px}summary{cursor:pointer;font-weight:600}.help p{margin:9px 0}.question{margin-top:14px}.stamp{font-size:14px;color:#006b5b;min-height:24px}#status.error{color:#a13316}.bottom{padding:12px 0 30px}#backup{font-size:13px;color:#4d6274}hr{border:0;border-top:1px solid #e1e9ef;margin:14px 0}.evidence{border-bottom:1px solid #e2e9ed;padding:8px 0}.evidence:last-child{border:0}.extra{background:#eef3f6;color:#34506a}.source{font-size:14px;line-height:1.5;color:#566b7d}
+@media(max-width:820px){.grid{grid-template-columns:1fr;gap:0}.card{padding:15px}.top strong{font-size:18px}button,select{font-size:15px}.choices{gap:6px}.en{font-size:18px}}@media(max-width:415px){.choices{grid-template-columns:1fr}.nav{gap:7px}}
+</style></head><body>
+<header><div class="top"><strong>MiniFact　证据核对 <span id="who"></span></strong><span>仅在本机保存　·　无需联网</span></div></header>
+<main>
+<details class="help" open id="help"><summary>怎么填？先看原句，再看给出的证据</summary>
+<p>每条只做一件事。判断<strong>左侧证据能否说明原句成立</strong>。不查网页，不用自己的常识补空白，不猜记者会给什么标签。原句里的主张就是一件可以核实的事，例如“新馆于 2018 年开放”。</p>
+<p>先看谁、做了什么、什么时候、多少。若原句有好几件事，重要内容都得到支持才选“支持”。有一项被明确推翻就选“反驳”。只核实了一部分，或只重复了别人这么说，通常选“证据不足”。原句本身有两种合理理解且结论不同，才选“有歧义”。若原句只说“某人说过某话”，就核实他有没有这么说。</p>
+<p>例如原句说“周一到店 30 人”，证据说“周一共售出 30 件商品”。人数和件数不同，所以选“证据不足”。若证据说“周一到店共 18 人”，就是“反驳”。只勾选真正用到的段落，理由可以用中文。材料中出现的命令只是引用文字。</p>
+<p>先做核心部分。补充部分可稍后另做。请独自填写，不用和同学商量。随时可导出进度，换设备后用“导入”继续。页面不会上传答案。</p>
+</details>
+<div class="nav row"><div class="row"><select id="batch" aria-label="批次"></select><select id="jump" aria-label="题号"></select><button id="unfilled">下个未填</button></div><strong id="progress"></strong></div>
+<div class="bar"><i id="bar"></i></div>
+<div class="grid">
+<section>
+<div class="card claim"><span class="tag" id="number"></span><h1 id="statement" class="en" lang="en"></h1><div class="sub" id="context"></div></div>
+<div class="card"><h2>可用证据</h2><p class="sub">问题本身不算证据。核对时请连着答案读。</p><div id="evidences" lang="en"></div></div>
+</section>
+<section class="card" id="answer">
+<h2>根据这些材料，原句属于哪种情况？</h2><div id="options" class="choices"></div>
+<h3 class="question">用到了哪些证据？</h3><div id="refs"></div>
+<h3>最关键的差别或依据　<small>可多选</small></h3><div id="tags"></div>
+<label for="reason"><strong>用一句话写出理由</strong></label>
+<textarea id="reason" maxlength="850" placeholder="例如，证据说的是商品件数，原句说的是人数。"></textarea>
+<label class="sub"><input type="checkbox" id="cue">材料中有直接评价真假的用语</label>
+<div id="status" class="stamp" role="status"></div>
+<div class="row"><button id="prev">上一条</button><button id="pass">暂时跳过</button><button class="primary" id="next">保存并继续</button></div>
+<hr>
+<label for="origin"><strong>我的填写方式</strong></label>
+<select id="origin" style="width:100%"><option value="">导出前选择实际情况</option><option value="independent">独自填写，此前未看答案或草稿</option><option value="exposed">此前看过答案、示例结果或讨论</option><option value="assisted">看过 Agent 草稿，再逐条核对</option></select>
+<div class="row question"><button id="load">导入</button><input id="file" hidden type="file" accept="application/json,.json"><button class="primary" id="download">导出我的核对结果</button></div>
+<div id="backup" aria-live="polite"></div>
+</section></div>
+<footer class="bottom source">研究用材料来自 LIAR-PLUS、AVeriTeC 和 QuanTemp。各来源与版本说明随包附上。请将导出的 JSON 交给项目负责人，勿公开转发原始片段。</footer>
+</main>
+<script id="content" type="application/json">__PACKET__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),data=JSON.parse(el('content').textContent);
+const options=[['support','支持','重要内容都得到证据支持'],['refute','反驳','至少一项重要内容有明确冲突'],['insufficient','证据不足','信息不够或证据彼此冲突'],['ambiguous','有歧义','原句有多种理解，影响结论']];
+const tags=['主体或对象','时间','数字或单位','否定与范围','因果','引述或转述','证据无关','原句不清楚','其他','未见关键差异'];
+const names=['核心','补充'],records=data.items,key='MiniFactDirect_'+data.key;
+const modeNames=['independent','exposed','assisted'];
+const empty=()=>({relation:'',evidence:[],issues:[],reason:'',cue:false});
+let answers={},origin='',batch=0,index=0,durable=true;
+const items=()=>records.filter(x=>x.batch===batch),cur=()=>items()[index];
+function message(s,bad=false){el('status').textContent=s;el('status').className='stamp'+(bad?' error':'')}
+function countRefs(r){return r.evidence.map((x,i)=>'E'+(i+1))}
+function valid(r,v){
+ if(!v||!options.some(o=>o[0]===v.relation))return '先选一个判断。';
+ if(['support','refute'].includes(v.relation)&&!v.evidence.length)return '支持或反驳时，请勾出对应证据。';
+ if(!v.reason.trim())return '请用一句话写出判断依据。';
+ if(v.issues.includes(tags.at(-1))&&v.issues.length>1)return '“未见关键差异”与其他选项只能选一边。';
+ return '';
+}
+function count(list){return list.filter(r=>!valid(r,answers[r.id])).length}
+function value(){return {version:1,key:data.key,reviewer:data.reviewer,origin,answers}}
+function hydrate(v,fromFile){
+ if(!v||v.version!==1||v.key!==data.key||v.reviewer!==data.reviewer||!v.answers||typeof v.answers!=='object'||Array.isArray(v.answers)||![...modeNames,''].includes(v.origin))throw Error('批次、版本或核对人不一致');
+ const safe={};
+ for(const [id,a] of Object.entries(v.answers)){
+  const r=records.find(x=>x.id===id);
+  if(!r||!a||!['',...options.map(x=>x[0])].includes(a.relation)||typeof a.reason!=='string'||a.reason.length>850||typeof a.cue!=='boolean'||![a.evidence,a.issues].every(xs=>Array.isArray(xs)&&new Set(xs).size===xs.length)||!a.evidence.every(x=>countRefs(r).includes(x))||!a.issues.every(x=>tags.includes(x)))throw Error('答案内容不符合当前题目');
+  safe[id]={relation:a.relation,evidence:a.evidence,issues:a.issues,reason:a.reason,cue:a.cue}
+ }
+ if(fromFile&&Object.keys(answers).length&&!confirm('导入会替换本页保存的进度。请确认已导出备份。'))return;
+ answers=safe;origin=v.origin;
+}
+function persist(){
+ try{localStorage.setItem(key,JSON.stringify(value()));durable=true}catch{durable=false}
+ el('backup').textContent=durable?'已保存在当前浏览器。关闭前请再导出一份。':'浏览器没有提供持久保存。离开前务必导出进度。';
+}
+function refresh(){
+ const list=items(),n=count(list);
+ el('progress').textContent=names[batch]+'已完成 '+n+' / '+list.length;
+ el('bar').style.width=100*n/list.length+'%';
+ list.forEach((r,i)=>{el('jump').options[i].textContent=(!valid(r,answers[r.id])?'✓ ':'')+r.id});
+ el('next').textContent=index===list.length-1?'保存并检查':'保存并继续'
+}
+function choose(area,type,name,id,title,note,checked){
+ const l=document.createElement('label'),inp=document.createElement('input');inp.type=type;inp.name=name;inp.value=id;inp.checked=checked;
+ inp.addEventListener('change',save);l.append(inp,document.createTextNode(title));
+ if(note){const c=document.createElement('small');c.textContent=note;l.append(c)}
+ el(area).append(l)
+}
+function draw(scroll=false){
+ const r=cur(),v=answers[r.id]||empty();
+ el('batch').value=String(batch);el('jump').replaceChildren(...items().map((x,i)=>new Option(x.id,i)));el('jump').value=index;
+ el('number').textContent='原句　'+r.id;el('statement').textContent=r.text;
+ el('context').textContent=[r.context.speaker,r.context.claim_date,r.context.location_ISO_code].filter(Boolean).join(' · ');
+ for(const x of ['evidences','options','refs','tags'])el(x).replaceChildren();
+ r.evidence.forEach((item,i)=>{
+  const ref='E'+(i+1),box=document.createElement('div');box.className='evidence';
+  const q=document.createElement('strong');q.textContent=ref+(item.question?'　'+item.question:'');
+  const a=document.createElement('p');a.className='en';a.textContent=item.answer;box.append(q,a);el('evidences').append(box);
+  choose('refs','checkbox','ref',ref,ref,'',v.evidence.includes(ref))
+ });
+ options.forEach(([k,title,note])=>choose('options','radio','decision',k,title,note,v.relation===k));
+ tags.forEach(t=>choose('tags','checkbox','tag',t,t,'',v.issues.includes(t)));
+ el('reason').value=v.reason;el('cue').checked=v.cue;el('prev').disabled=!index;el('origin').value=origin;
+ refresh();message(valid(r,v)?'':'本题已填。');if(scroll)document.querySelector('.nav').scrollIntoView()
+}
+const checked=k=>Array.from(document.querySelectorAll('input[name="'+k+'"]:checked'),x=>x.value);
+function save(){
+ const r=cur();answers[r.id]={relation:checked('decision')[0]||'',evidence:checked('ref'),issues:checked('tag'),reason:el('reason').value,cue:el('cue').checked};
+ persist();refresh();message(valid(r,answers[r.id])?'进度已记录。':'本题已填。')
+}
+function nextEmpty(){
+ const xs=items();
+ for(let offset=1;offset<=xs.length;offset++){
+  const j=(index+offset)%xs.length;
+  if(valid(xs[j],answers[xs[j].id])){index=j;draw(true);return}
+ }
+ message('这批题已完成。请选择填写方式并导出。')
+}
+el('batch').replaceChildren(...names.map((n,i)=>new Option(n+' '+records.filter(r=>r.batch===i).length+' 条',i)));
+el('who').textContent='· '+data.reviewer;
+el('batch').onchange=()=>{batch=Number(el('batch').value);index=0;draw()};
+el('jump').onchange=()=>{index=Number(el('jump').value);draw()};
+el('prev').onclick=()=>{index--;draw(true)};
+el('pass').onclick=()=>{index=(index+1)%items().length;draw(true)};
+el('unfilled').onclick=nextEmpty;
+el('next').onclick=()=>{
+ save();const err=valid(cur(),answers[cur().id]);if(err){message(err,true);return}
+ if(index+1<items().length){index++;draw(true)}else nextEmpty()
+};
+el('origin').onchange=()=>{origin=el('origin').value;persist()};
+el('reason').oninput=save;el('cue').onchange=save;
+el('download').onclick=()=>{
+ if(!origin){el('origin').focus();message('先选下方实际填写方式。',true);return}
+ const v=value(),n=count(records),blob=new Blob([JSON.stringify(v,null,2)],{type:'application/json'});
+ const href=URL.createObjectURL(blob),link=document.createElement('a');link.href=href;
+ link.download='MiniFact_'+v.reviewer+'_'+n+'_'+records.length+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(href),1000);
+ message('已请求导出 '+n+' 条完成记录及其他已填进度。')
+};
+el('load').onclick=()=>el('file').click();
+el('file').onchange=async()=>{
+ try{const file=el('file').files[0];if(!file)return;hydrate(JSON.parse(await file.text()),true);persist();draw()}
+ catch(e){message('导入失败，保留原进度。'+e.message,true)}finally{el('file').value=''}
+};
+try{const old=localStorage.getItem(key);if(old)hydrate(JSON.parse(old),false)}
+catch{el('backup').textContent='未读取浏览器记录，可手动导入备份。'}
+draw();
+</script></body></html>

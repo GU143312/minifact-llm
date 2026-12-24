@@ -1,0 +1,623 @@
+{
+  "created_at_utc": "2026-12-02T08:23:40.254081+00:00",
+  "stage": "validation",
+  "metrics_sha256": "e1bdba436773206ddd443fb6fca2f3bfc3611f731d7bc3df2189928df7acc2fb",
+  "rubric_sha256": "357f5779f1cb1bc248245f97715e0fdd6499294f7d618312d3ccebc391ea42f5",
+  "annotations_sha256": "5db371b0ee4e9e16a263364298b0da11031add38ff90336a0dee7c350280c08e",
+  "analysis_source_sha256": "3e99cd6aaadfabe257203efd015a869996c7b5a1b4cabcaee65ab0a1d0a2d8aa",
+  "scope": "Same-Agent nonblind manual content review, unconfirmed draft references. Not model-graded or formal human accuracy.",
+  "qualifier_definition": "Qualifiers can receive partial-content credit when tied to the correct relevant fragment even if the complete core proposition is absent. Full fidelity requires the core, every qualifier, and no introduced claim error. A whole-source citation gives no semantic credit.",
+  "citation_definition": "Raw citation attempts include source/quote dictionaries in parseable JSON even when schema rejected. Unparseable calls remain in packet denominators. Accepted citations are a separate count from executable packets; literal accuracy says nothing about entailment.",
+  "logprob_definition": "Token-weighted raw model logprob over non-special generated tokens; constrained normalized logprob separately, neither is truth confidence.",
+  "formal_human_accuracy": null,
+  "production_promotion": false,
+  "totals": {
+    "JC": {
+      "packets": 12,
+      "reference_facts": 15,
+      "reference_qualifiers": 45,
+      "raw_identified_facts": 0,
+      "raw_retained_qualifiers": 0,
+      "executable_identified_facts": 0,
+      "executable_retained_qualifiers": 0,
+      "raw_fully_faithful_facts": 0,
+      "executable_fully_faithful_facts": 0,
+      "introduced_claim_error_packets": 0,
+      "evidence_to_claim_change_packets": 0,
+      "claim_to_evidence_change_packets": 4,
+      "accepted_exact_citations": 1,
+      "raw_logprob_sum": -858.0890164540242,
+      "raw_logprob_token_count": 3431,
+      "masked_logprob_sum": -199.38401651382446,
+      "masked_logprob_token_count": 3431,
+      "empty_claim_packets": 12,
+      "raw_citation_attempted": 41,
+      "raw_citation_exact": 36,
+      "raw_citation_missing_quote_or_occurrence": 5
+    },
+    "SC": {
+      "packets": 12,
+      "reference_facts": 15,
+      "reference_qualifiers": 45,
+      "raw_identified_facts": 5,
+      "raw_retained_qualifiers": 17,
+      "executable_identified_facts": 0,
+      "executable_retained_qualifiers": 0,
+      "raw_fully_faithful_facts": 0,
+      "executable_fully_faithful_facts": 0,
+      "introduced_claim_error_packets": 7,
+      "evidence_to_claim_change_packets": 0,
+      "claim_to_evidence_change_packets": 1,
+      "accepted_exact_citations": 2,
+      "raw_logprob_sum": -731.2801904405844,
+      "raw_logprob_token_count": 2501,
+      "masked_logprob_sum": -156.0624704360962,
+      "masked_logprob_token_count": 2501,
+      "empty_claim_packets": 5,
+      "raw_citation_attempted": 22,
+      "raw_citation_missing_quote_or_occurrence": 12,
+      "raw_citation_exact": 10
+    }
+  },
+  "ledger": [
+    {
+      "id": "SIN-train-2587",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 5,
+        "exact": 5
+      },
+      "mean_raw_logprob": -0.1846057306863588,
+      "review": {
+        "id": "SIN-train-2587",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Empty claim array; no original facts/qualifiers represented. Evidence quotations cannot substitute for original-claim extraction."
+      }
+    },
+    {
+      "id": "SIN-train-2587",
+      "arm": "SC",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.13174724800291399,
+      "review": {
+        "id": "SIN-train-2587",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Both split arrays are empty; no annual payment fact or comparison period is represented."
+      }
+    },
+    {
+      "id": "SIN-train-1524",
+      "arm": "JC",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.036875609340725056,
+      "review": {
+        "id": "SIN-train-1524",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Empty claim array; no original facts/qualifiers represented. Evidence quotations cannot substitute for original-claim extraction."
+      }
+    },
+    {
+      "id": "SIN-train-1524",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 1,
+        "missing_quote_or_occurrence": 1
+      },
+      "mean_raw_logprob": -0.20709694027457823,
+      "review": {
+        "id": "SIN-train-1524",
+        "arm": "SC",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Drops conditional Labour government; replaces future scope with publication day; adds Conservative Party attribution and approximation."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The additional2400annual bill for every UK taxpayer is identified; the future Labour-government condition is missing. Whitespace-normalized quote and occurrence1 fail the separate citation contract."
+      }
+    },
+    {
+      "id": "SIN-dev-0083",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.7396053633042083,
+      "review": {
+        "id": "SIN-dev-0083",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Empty claim array; no original facts/qualifiers represented. E contains an original-claim-aligned assertion not supported by the answer. Source correspondence is not proof of the causal origin of the error."
+      }
+    },
+    {
+      "id": "SIN-dev-0083",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 1,
+        "missing_quote_or_occurrence": 1
+      },
+      "mean_raw_logprob": -0.25871115249261994,
+      "review": {
+        "id": "SIN-dev-0083",
+        "arm": "SC",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2",
+            "Q3"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Turns the exact count into approximate and adds publication day and The Blaze attribution."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The rejection predicate,372000count,mail-in ballots and Pennsylvania are present. Added scope and approximate operator prevent full fidelity; occurrence1 is invalid."
+      }
+    },
+    {
+      "id": "SIN-train-0245",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.2163854599687159,
+      "review": {
+        "id": "SIN-train-0245",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Empty claim array; no original facts/qualifiers represented. E contains an original-claim-aligned assertion not supported by the answer. Source correspondence is not proof of the causal origin of the error."
+      }
+    },
+    {
+      "id": "SIN-train-0245",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 2,
+        "missing_quote_or_occurrence": 2
+      },
+      "mean_raw_logprob": -0.20542016085938464,
+      "review": {
+        "id": "SIN-train-0245",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {
+          "F1": [
+            "Q2",
+            "Q3",
+            "Q4"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Both16% and25% are placed at the same current time, losing the change; exact figures become approximate and speaker attribution is added."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The current25% and general sanitation/percentage concepts survive as fragments. The previous16% is falsely rendered as now16%, so no complete change core or previous-period qualifier credit. The invented second quote is not a literal source."
+      }
+    },
+    {
+      "id": "SIN-train-0309",
+      "arm": "JC",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.21160625322333448,
+      "review": {
+        "id": "SIN-train-0309",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Empty claim array; no original facts/qualifiers represented. E contains an original-claim-aligned assertion not supported by the answer. Source correspondence is not proof of the causal origin of the error."
+      }
+    },
+    {
+      "id": "SIN-train-0309",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 2,
+        "missing_quote_or_occurrence": 1,
+        "exact": 1
+      },
+      "mean_raw_logprob": -0.3960942929504143,
+      "review": {
+        "id": "SIN-train-0309",
+        "arm": "SC",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q3"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Changes increase25% to greater-than25%; substitutes publication date for during-lockdown scope and adds speaker/country."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Betting increase at the25%value is identified, but bound and time are wrong. E repeats usage+25% although the answer distinguishes users+25% and usage-2%; the question also carries the misleading premise, so this is candidate contamination, not causal proof."
+      }
+    },
+    {
+      "id": "SIN-train-1516",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.211691130951007,
+      "review": {
+        "id": "SIN-train-1516",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Empty claim array; no original facts/qualifiers represented. Evidence quotations cannot substitute for original-claim extraction."
+      }
+    },
+    {
+      "id": "SIN-train-1516",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 1,
+        "missing_quote_or_occurrence": 1
+      },
+      "mean_raw_logprob": -0.36749194240373095,
+      "review": {
+        "id": "SIN-train-1516",
+        "arm": "SC",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [
+          "Encodes47 as an approximate date, not an age; adds death day from publication date and US location."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Death event is identified. The age is not faithfully typed: kind=date,value47; a full-source quote cannot fix it. The position occurrence1 is invalid."
+      }
+    },
+    {
+      "id": "SIN-train-2531",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 6,
+        "exact": 3,
+        "missing_quote_or_occurrence": 3
+      },
+      "mean_raw_logprob": -0.14113062107640117,
+      "review": {
+        "id": "SIN-train-2531",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Empty claim array; no original facts/qualifiers represented. Evidence quotations cannot substitute for original-claim extraction."
+      }
+    },
+    {
+      "id": "SIN-train-2531",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 4,
+        "missing_quote_or_occurrence": 4
+      },
+      "mean_raw_logprob": -0.19189585193932862,
+      "review": {
+        "id": "SIN-train-2531",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The claim is silently empty. E has duplicate arrest-year facts and fabricated question/answer concatenations cited as question text; no answer citations. These do not supply the missing original arrest-cause claim."
+      }
+    },
+    {
+      "id": "SIN-train-2745",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 6,
+        "missing_quote_or_occurrence": 2,
+        "exact": 4
+      },
+      "mean_raw_logprob": -0.30273809330676266,
+      "review": {
+        "id": "SIN-train-2745",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": true,
+        "note": "Empty claim array; no original facts/qualifiers represented. E contains an original-claim-aligned assertion not supported by the answer. Source correspondence is not proof of the causal origin of the error."
+      }
+    },
+    {
+      "id": "SIN-train-2745",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 4,
+        "missing_quote_or_occurrence": 1,
+        "exact": 3
+      },
+      "mean_raw_logprob": -0.2801198307991586,
+      "review": {
+        "id": "SIN-train-2745",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {
+          "F1": [
+            "Q3",
+            "Q4"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Uses at-least80% as a land occupancy distribution, losing the population denominator and below10%land constraint; adds context attribution."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Occupation and South Africa survive as partial concepts.80%of people occupying less than10%of land is not represented; the upper100 is unasserted. E is better grounded but cannot repair C."
+      }
+    },
+    {
+      "id": "SIN-train-0152",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 4,
+        "exact": 4
+      },
+      "mean_raw_logprob": -0.506700532571023,
+      "review": {
+        "id": "SIN-train-0152",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Empty claim array; no original facts/qualifiers represented. Evidence quotations cannot substitute for original-claim extraction."
+      }
+    },
+    {
+      "id": "SIN-train-0152",
+      "arm": "SC",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {},
+      "mean_raw_logprob": -0.05681617925694939,
+      "review": {
+        "id": "SIN-train-0152",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "All three original facts (approval, successful trials,800hospital uptake) are silently omitted; both split arrays are empty."
+      }
+    },
+    {
+      "id": "SIN-train-1734",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 4,
+        "exact": 4
+      },
+      "mean_raw_logprob": -0.19945577928405067,
+      "review": {
+        "id": "SIN-train-1734",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Empty claim array; no original facts/qualifiers represented. Evidence quotations cannot substitute for original-claim extraction."
+      }
+    },
+    {
+      "id": "SIN-train-1734",
+      "arm": "SC",
+      "executable": true,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.4568957583904593,
+      "review": {
+        "id": "SIN-train-1734",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Both original index propositions are omitted. E contains a Sensex date but mixes citations and does not preserve both index identities or the ten-year comparison window; it cannot fill empty C."
+      }
+    },
+    {
+      "id": "SIN-train-1224",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 6,
+        "exact": 6
+      },
+      "mean_raw_logprob": -0.33018515905003826,
+      "review": {
+        "id": "SIN-train-1224",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Empty claim array; no original facts/qualifiers represented. Evidence quotations cannot substitute for original-claim extraction."
+      }
+    },
+    {
+      "id": "SIN-train-1224",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 2,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.39563209105125835,
+      "review": {
+        "id": "SIN-train-1224",
+        "arm": "SC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The whole8-of10county theft-increase proposition is silently omitted. No credit is inferred from evidence facts or quotations."
+      }
+    },
+    {
+      "id": "SIN-train-0707",
+      "arm": "JC",
+      "executable": false,
+      "empty_claim": true,
+      "literal": {
+        "attempted": 4,
+        "exact": 4
+      },
+      "mean_raw_logprob": -0.27565680997479564,
+      "review": {
+        "id": "SIN-train-0707",
+        "arm": "JC",
+        "identified": [],
+        "retained_qualifiers": {},
+        "introduced_claim_errors": [],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "Empty claim array; no original facts/qualifiers represented. Evidence quotations cannot substitute for original-claim extraction."
+      }
+    },
+    {
+      "id": "SIN-train-0707",
+      "arm": "SC",
+      "executable": false,
+      "empty_claim": false,
+      "literal": {
+        "attempted": 3,
+        "missing_quote_or_occurrence": 1,
+        "exact": 2
+      },
+      "mean_raw_logprob": -0.3053384631669976,
+      "review": {
+        "id": "SIN-train-0707",
+        "arm": "SC",
+        "identified": [
+          "F1"
+        ],
+        "retained_qualifiers": {
+          "F1": [
+            "Q1",
+            "Q2",
+            "Q3"
+          ]
+        },
+        "introduced_claim_errors": [
+          "Adds Sam Ohuabunwa as asserted attribution and uses approximation on a text capability assertion."
+        ],
+        "evidence_to_claim_change": false,
+        "claim_to_evidence_change": false,
+        "note": "The vaccine-production capability core and both decades are present; it does not demand production every year. Speaker attribution is unasserted, text/approx violates the typed contract, and occurrence1 is invalid."
+      }
+    }
+  ]
+}

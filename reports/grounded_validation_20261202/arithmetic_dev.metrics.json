@@ -1,0 +1,2728 @@
+{
+  "registration_sha256": "0a95221414ffb9ebe917efa55beeb0391eca7ef88ba51340882d5dce89cc0d9c",
+  "completed_at_utc": "2026-12-01T19:04:26.867994+00:00",
+  "predictions": [
+    {
+      "id": "mf-primary-01-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-01-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-01-2",
+      "calls": {
+        "hybrid": {
+          "relation": "unresolved",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-02-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-02-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-02-2",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-03-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "package_total",
+          "claim": {
+            "value": "72",
+            "unit": "tablets",
+            "entity": "Mero clinic"
+          },
+          "evidence": {
+            "packages": "9",
+            "contents_per_package": "8",
+            "contents_unit": "tablets",
+            "exhaustive": true,
+            "entity": "Mero clinic"
+          }
+        },
+        "spans": [
+          {
+            "source": "claim",
+            "start_idx": 8,
+            "end_idx": 10,
+            "quote": "72",
+            "role": "claim.value"
+          },
+          {
+            "source": "claim",
+            "start_idx": 11,
+            "end_idx": 18,
+            "quote": "tablets",
+            "role": "claim.unit"
+          },
+          {
+            "source": "claim",
+            "start_idx": 37,
+            "end_idx": 48,
+            "quote": "Mero clinic",
+            "role": "claim.entity"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 8,
+            "end_idx": 9,
+            "quote": "9",
+            "role": "evidence.packages"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 37,
+            "end_idx": 38,
+            "quote": "8",
+            "role": "evidence.per"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 39,
+            "end_idx": 46,
+            "quote": "tablets",
+            "role": "evidence.unit"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 49,
+            "quote": "Exactly 72 tablets were delivered to Mero clinic.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 41,
+            "quote": "What tablet delivery reached Mero clinic?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 92,
+            "quote": "Exactly 9 packets, each with exactly 8 tablets, were delivered; there were no other tablets.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "supports",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-03-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "package_total",
+          "claim": {
+            "value": "72",
+            "unit": "tablets",
+            "entity": "Mero clinic"
+          },
+          "evidence": {
+            "packages": "9",
+            "contents_per_package": "7",
+            "contents_unit": "tablets",
+            "exhaustive": true,
+            "entity": "Mero clinic"
+          }
+        },
+        "spans": [
+          {
+            "source": "claim",
+            "start_idx": 8,
+            "end_idx": 10,
+            "quote": "72",
+            "role": "claim.value"
+          },
+          {
+            "source": "claim",
+            "start_idx": 11,
+            "end_idx": 18,
+            "quote": "tablets",
+            "role": "claim.unit"
+          },
+          {
+            "source": "claim",
+            "start_idx": 37,
+            "end_idx": 48,
+            "quote": "Mero clinic",
+            "role": "claim.entity"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 8,
+            "end_idx": 9,
+            "quote": "9",
+            "role": "evidence.packages"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 37,
+            "end_idx": 38,
+            "quote": "7",
+            "role": "evidence.per"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 39,
+            "end_idx": 46,
+            "quote": "tablets",
+            "role": "evidence.unit"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 49,
+            "quote": "Exactly 72 tablets were delivered to Mero clinic.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 41,
+            "quote": "What tablet delivery reached Mero clinic?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 92,
+            "quote": "Exactly 9 packets, each with exactly 7 tablets, were delivered; there were no other tablets.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "contradicts",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-03-2",
+      "calls": {
+        "hybrid": {
+          "relation": "unresolved",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "package_total",
+          "claim": {
+            "value": "72",
+            "unit": "tablets",
+            "entity": "Mero clinic"
+          },
+          "evidence": {
+            "packages": "9",
+            "contents_per_package": null,
+            "contents_unit": "tablets",
+            "tablet_strength_mg": "8",
+            "entity": "Mero clinic"
+          }
+        },
+        "spans": [
+          {
+            "source": "claim",
+            "start_idx": 8,
+            "end_idx": 10,
+            "quote": "72",
+            "role": "claim.value"
+          },
+          {
+            "source": "claim",
+            "start_idx": 11,
+            "end_idx": 18,
+            "quote": "tablets",
+            "role": "claim.unit"
+          },
+          {
+            "source": "claim",
+            "start_idx": 37,
+            "end_idx": 48,
+            "quote": "Mero clinic",
+            "role": "claim.entity"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 8,
+            "end_idx": 9,
+            "quote": "9",
+            "role": "evidence.packages"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 21,
+            "end_idx": 22,
+            "quote": "8",
+            "role": "evidence.strength"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 49,
+            "quote": "Exactly 72 tablets were delivered to Mero clinic.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 41,
+            "quote": "What tablet delivery reached Mero clinic?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 94,
+            "quote": "Exactly 9 packets of 8-milligram tablets were delivered; tablets per packet are not specified.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "unresolved",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-04-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "period_count",
+          "claim": {
+            "value": "250",
+            "operator": ">",
+            "period": "July 2037",
+            "entity": "Onel gallery",
+            "item": "visitors",
+            "event": "entered"
+          },
+          "evidence": {
+            "value": "251",
+            "period": "July 2037",
+            "entity": "Onel gallery",
+            "item": "visitors",
+            "event": "entered"
+          }
+        },
+        "spans": [
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 9,
+            "quote": "More than",
+            "role": "claim.op"
+          },
+          {
+            "source": "claim",
+            "start_idx": 10,
+            "end_idx": 13,
+            "quote": "250",
+            "role": "claim.value"
+          },
+          {
+            "source": "claim",
+            "start_idx": 35,
+            "end_idx": 47,
+            "quote": "Onel gallery",
+            "role": "claim.entity"
+          },
+          {
+            "source": "claim",
+            "start_idx": 51,
+            "end_idx": 60,
+            "quote": "July 2037",
+            "role": "claim.period"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 8,
+            "end_idx": 11,
+            "quote": "251",
+            "role": "evidence.value"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 32,
+            "end_idx": 41,
+            "quote": "July 2037",
+            "role": "evidence.period"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 61,
+            "quote": "More than 250 visitors entered the Onel gallery in July 2037.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 51,
+            "quote": "How many visitors entered the Onel gallery in July?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 42,
+            "quote": "Exactly 251 visitors entered in July 2037.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "supports",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-04-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "period_count",
+          "claim": {
+            "value": "250",
+            "operator": ">",
+            "period": "July 2037",
+            "entity": "Onel gallery",
+            "item": "visitors",
+            "event": "entered"
+          },
+          "evidence": {
+            "value": "250",
+            "period": "July 2037",
+            "entity": "Onel gallery",
+            "item": "visitors",
+            "event": "entered"
+          }
+        },
+        "spans": [
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 9,
+            "quote": "More than",
+            "role": "claim.op"
+          },
+          {
+            "source": "claim",
+            "start_idx": 10,
+            "end_idx": 13,
+            "quote": "250",
+            "role": "claim.value"
+          },
+          {
+            "source": "claim",
+            "start_idx": 35,
+            "end_idx": 47,
+            "quote": "Onel gallery",
+            "role": "claim.entity"
+          },
+          {
+            "source": "claim",
+            "start_idx": 51,
+            "end_idx": 60,
+            "quote": "July 2037",
+            "role": "claim.period"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 8,
+            "end_idx": 11,
+            "quote": "250",
+            "role": "evidence.value"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 32,
+            "end_idx": 41,
+            "quote": "July 2037",
+            "role": "evidence.period"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 61,
+            "quote": "More than 250 visitors entered the Onel gallery in July 2037.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 51,
+            "quote": "How many visitors entered the Onel gallery in July?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 42,
+            "quote": "Exactly 250 visitors entered in July 2037.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "contradicts",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-04-2",
+      "calls": {
+        "hybrid": {
+          "relation": "unresolved",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "period_count",
+          "claim": {
+            "value": "250",
+            "operator": ">",
+            "period": "July 2037",
+            "entity": "Onel gallery",
+            "item": "visitors",
+            "event": "entered"
+          },
+          "evidence": {
+            "value": "251",
+            "period": "July 2036",
+            "entity": "Onel gallery",
+            "item": "visitors",
+            "event": "entered"
+          }
+        },
+        "spans": [
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 9,
+            "quote": "More than",
+            "role": "claim.op"
+          },
+          {
+            "source": "claim",
+            "start_idx": 10,
+            "end_idx": 13,
+            "quote": "250",
+            "role": "claim.value"
+          },
+          {
+            "source": "claim",
+            "start_idx": 35,
+            "end_idx": 47,
+            "quote": "Onel gallery",
+            "role": "claim.entity"
+          },
+          {
+            "source": "claim",
+            "start_idx": 51,
+            "end_idx": 60,
+            "quote": "July 2037",
+            "role": "claim.period"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 8,
+            "end_idx": 11,
+            "quote": "251",
+            "role": "evidence.value"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 32,
+            "end_idx": 41,
+            "quote": "July 2036",
+            "role": "evidence.period"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 46,
+            "end_idx": 55,
+            "quote": "July 2037",
+            "role": "evidence.missing"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 61,
+            "quote": "More than 250 visitors entered the Onel gallery in July 2037.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 51,
+            "quote": "How many visitors entered the Onel gallery in July?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 71,
+            "quote": "Exactly 251 visitors entered in July 2036; no July 2037 count is given.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "unresolved",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-05-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-05-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-05-2",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-06-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-06-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-06-2",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-07-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-07-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-07-2",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-08-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "percent_change",
+          "claim": {
+            "entity": "pending Rema applications",
+            "percent": "25",
+            "direction": "decrease",
+            "phase": "processing"
+          },
+          "evidence": {
+            "entity": "pending Rema applications",
+            "before": "80",
+            "after": "60",
+            "phase": "processing"
+          }
+        },
+        "spans": [
+          {
+            "source": "claim",
+            "start_idx": 22,
+            "end_idx": 26,
+            "quote": "Rema",
+            "role": "claim.entity"
+          },
+          {
+            "source": "claim",
+            "start_idx": 56,
+            "end_idx": 58,
+            "quote": "25",
+            "role": "claim.percent"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 19,
+            "end_idx": 21,
+            "quote": "80",
+            "role": "evidence.before"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 73,
+            "end_idx": 75,
+            "quote": "60",
+            "role": "evidence.after"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 84,
+            "quote": "The number of pending Rema applications fell by exactly 25 percent after processing.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 74,
+            "quote": "What were the pending Rema application counts before and after processing?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 86,
+            "quote": "There were exactly 80 pending applications before processing and exactly 60 afterward.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "supports",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-08-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "percent_change",
+          "claim": {
+            "entity": "pending Rema applications",
+            "percent": "25",
+            "direction": "decrease",
+            "phase": "processing"
+          },
+          "evidence": {
+            "entity": "pending Rema applications",
+            "before": "80",
+            "after": "65",
+            "phase": "processing"
+          }
+        },
+        "spans": [
+          {
+            "source": "claim",
+            "start_idx": 22,
+            "end_idx": 26,
+            "quote": "Rema",
+            "role": "claim.entity"
+          },
+          {
+            "source": "claim",
+            "start_idx": 56,
+            "end_idx": 58,
+            "quote": "25",
+            "role": "claim.percent"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 19,
+            "end_idx": 21,
+            "quote": "80",
+            "role": "evidence.before"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 73,
+            "end_idx": 75,
+            "quote": "65",
+            "role": "evidence.after"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 84,
+            "quote": "The number of pending Rema applications fell by exactly 25 percent after processing.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 74,
+            "quote": "What were the pending Rema application counts before and after processing?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 86,
+            "quote": "There were exactly 80 pending applications before processing and exactly 65 afterward.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "contradicts",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-08-2",
+      "calls": {
+        "hybrid": {
+          "relation": "unresolved",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "percent_change",
+          "claim": {
+            "entity": "pending Rema applications",
+            "percent": "25",
+            "direction": "decrease",
+            "phase": "processing"
+          },
+          "evidence": {
+            "entity": "pending Rema applications",
+            "before": null,
+            "after": "60",
+            "phase": "processing"
+          }
+        },
+        "spans": [
+          {
+            "source": "claim",
+            "start_idx": 22,
+            "end_idx": 26,
+            "quote": "Rema",
+            "role": "claim.entity"
+          },
+          {
+            "source": "claim",
+            "start_idx": 56,
+            "end_idx": 58,
+            "quote": "25",
+            "role": "claim.percent"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 19,
+            "end_idx": 21,
+            "quote": "60",
+            "role": "evidence.after"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 84,
+            "quote": "The number of pending Rema applications fell by exactly 25 percent after processing.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 74,
+            "quote": "What were the pending Rema application counts before and after processing?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 81,
+            "quote": "There were exactly 60 pending applications afterward; the before count is absent.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "unresolved",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-09-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-09-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-09-2",
+      "calls": {
+        "hybrid": {
+          "relation": "unresolved",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-10-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-10-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-10-2",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-11-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "conditional_table",
+          "claim": {
+            "domain": "July",
+            "x": "temperature",
+            "y": "pressure",
+            "if_operator": ">",
+            "if_value": "10",
+            "then_operator": "<",
+            "then_value": "20",
+            "x_unit": " degrees",
+            "y_unit": " units"
+          },
+          "evidence": {
+            "domain": "July",
+            "complete": true,
+            "pairs": [
+              [
+                "9",
+                "25"
+              ],
+              [
+                "11",
+                "19"
+              ],
+              [
+                "12",
+                "18"
+              ]
+            ],
+            "columns": [
+              "temperature",
+              "pressure"
+            ]
+          }
+        },
+        "spans": [
+          {
+            "source": "E1.answer",
+            "start_idx": 33,
+            "end_idx": 34,
+            "quote": "9",
+            "role": "evidence.pairs.0.1"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 35,
+            "end_idx": 37,
+            "quote": "25",
+            "role": "evidence.pairs.0.2"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 39,
+            "end_idx": 41,
+            "quote": "11",
+            "role": "evidence.pairs.1.1"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 42,
+            "end_idx": 44,
+            "quote": "19",
+            "role": "evidence.pairs.1.2"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 49,
+            "end_idx": 51,
+            "quote": "12",
+            "role": "evidence.pairs.2.1"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 52,
+            "end_idx": 54,
+            "quote": "18",
+            "role": "evidence.pairs.2.2"
+          },
+          {
+            "source": "claim",
+            "start_idx": 9,
+            "end_idx": 13,
+            "quote": "July",
+            "role": "claim.domain"
+          },
+          {
+            "source": "claim",
+            "start_idx": 25,
+            "end_idx": 36,
+            "quote": "temperature",
+            "role": "claim.x"
+          },
+          {
+            "source": "claim",
+            "start_idx": 37,
+            "end_idx": 42,
+            "quote": "above",
+            "role": "claim.xop"
+          },
+          {
+            "source": "claim",
+            "start_idx": 43,
+            "end_idx": 45,
+            "quote": "10",
+            "role": "claim.xval"
+          },
+          {
+            "source": "claim",
+            "start_idx": 45,
+            "end_idx": 53,
+            "quote": " degrees",
+            "role": "claim.xunit"
+          },
+          {
+            "source": "claim",
+            "start_idx": 55,
+            "end_idx": 63,
+            "quote": "pressure",
+            "role": "claim.y"
+          },
+          {
+            "source": "claim",
+            "start_idx": 68,
+            "end_idx": 73,
+            "quote": "below",
+            "role": "claim.yop"
+          },
+          {
+            "source": "claim",
+            "start_idx": 74,
+            "end_idx": 76,
+            "quote": "20",
+            "role": "claim.yval"
+          },
+          {
+            "source": "claim",
+            "start_idx": 76,
+            "end_idx": 82,
+            "quote": " units",
+            "role": "claim.yunit"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 11,
+            "end_idx": 24,
+            "quote": "exactly three",
+            "role": "evidence.countphrase"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 33,
+            "end_idx": 54,
+            "quote": "9/25, 11/19 and 12/18",
+            "role": "evidence.pairs"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 83,
+            "quote": "In every July trial with temperature above 10 degrees, pressure was below 20 units.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 78,
+            "quote": "What is the complete record of the July trials, as temperature/pressure pairs?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 55,
+            "quote": "There were exactly three trials: 9/25, 11/19 and 12/18.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "supports",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-11-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "conditional_table",
+          "claim": {
+            "domain": "July",
+            "x": "temperature",
+            "y": "pressure",
+            "if_operator": ">",
+            "if_value": "10",
+            "then_operator": "<",
+            "then_value": "20",
+            "x_unit": " degrees",
+            "y_unit": " units"
+          },
+          "evidence": {
+            "domain": "July",
+            "complete": true,
+            "pairs": [
+              [
+                "9",
+                "25"
+              ],
+              [
+                "11",
+                "20"
+              ],
+              [
+                "12",
+                "18"
+              ]
+            ],
+            "columns": [
+              "temperature",
+              "pressure"
+            ]
+          }
+        },
+        "spans": [
+          {
+            "source": "E1.answer",
+            "start_idx": 33,
+            "end_idx": 34,
+            "quote": "9",
+            "role": "evidence.pairs.0.1"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 35,
+            "end_idx": 37,
+            "quote": "25",
+            "role": "evidence.pairs.0.2"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 39,
+            "end_idx": 41,
+            "quote": "11",
+            "role": "evidence.pairs.1.1"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 42,
+            "end_idx": 44,
+            "quote": "20",
+            "role": "evidence.pairs.1.2"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 49,
+            "end_idx": 51,
+            "quote": "12",
+            "role": "evidence.pairs.2.1"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 52,
+            "end_idx": 54,
+            "quote": "18",
+            "role": "evidence.pairs.2.2"
+          },
+          {
+            "source": "claim",
+            "start_idx": 9,
+            "end_idx": 13,
+            "quote": "July",
+            "role": "claim.domain"
+          },
+          {
+            "source": "claim",
+            "start_idx": 25,
+            "end_idx": 36,
+            "quote": "temperature",
+            "role": "claim.x"
+          },
+          {
+            "source": "claim",
+            "start_idx": 37,
+            "end_idx": 42,
+            "quote": "above",
+            "role": "claim.xop"
+          },
+          {
+            "source": "claim",
+            "start_idx": 43,
+            "end_idx": 45,
+            "quote": "10",
+            "role": "claim.xval"
+          },
+          {
+            "source": "claim",
+            "start_idx": 45,
+            "end_idx": 53,
+            "quote": " degrees",
+            "role": "claim.xunit"
+          },
+          {
+            "source": "claim",
+            "start_idx": 55,
+            "end_idx": 63,
+            "quote": "pressure",
+            "role": "claim.y"
+          },
+          {
+            "source": "claim",
+            "start_idx": 68,
+            "end_idx": 73,
+            "quote": "below",
+            "role": "claim.yop"
+          },
+          {
+            "source": "claim",
+            "start_idx": 74,
+            "end_idx": 76,
+            "quote": "20",
+            "role": "claim.yval"
+          },
+          {
+            "source": "claim",
+            "start_idx": 76,
+            "end_idx": 82,
+            "quote": " units",
+            "role": "claim.yunit"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 11,
+            "end_idx": 24,
+            "quote": "exactly three",
+            "role": "evidence.countphrase"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 33,
+            "end_idx": 54,
+            "quote": "9/25, 11/20 and 12/18",
+            "role": "evidence.pairs"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 83,
+            "quote": "In every July trial with temperature above 10 degrees, pressure was below 20 units.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 78,
+            "quote": "What is the complete record of the July trials, as temperature/pressure pairs?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 55,
+            "quote": "There were exactly three trials: 9/25, 11/20 and 12/18.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "contradicts",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-11-2",
+      "calls": {
+        "hybrid": {
+          "relation": "unresolved",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "calculated",
+        "reason": null,
+        "facts": {
+          "kind": "conditional_table",
+          "claim": {
+            "domain": "July",
+            "x": "temperature",
+            "y": "pressure",
+            "if_operator": ">",
+            "if_value": "10",
+            "then_operator": "<",
+            "then_value": "20",
+            "x_unit": " degrees",
+            "y_unit": " units"
+          },
+          "evidence": {
+            "domain": "July",
+            "complete": true,
+            "pairs": [
+              [
+                "9",
+                "25"
+              ],
+              [
+                "11",
+                null
+              ],
+              [
+                "12",
+                "18"
+              ]
+            ],
+            "columns": [
+              "temperature",
+              "pressure"
+            ]
+          }
+        },
+        "spans": [
+          {
+            "source": "E1.answer",
+            "start_idx": 33,
+            "end_idx": 34,
+            "quote": "9",
+            "role": "evidence.pairs.0.1"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 35,
+            "end_idx": 37,
+            "quote": "25",
+            "role": "evidence.pairs.0.2"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 39,
+            "end_idx": 41,
+            "quote": "11",
+            "role": "evidence.pairs.1.1"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 42,
+            "end_idx": 49,
+            "quote": "unknown",
+            "role": "evidence.pairs.1.2"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 54,
+            "end_idx": 56,
+            "quote": "12",
+            "role": "evidence.pairs.2.1"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 57,
+            "end_idx": 59,
+            "quote": "18",
+            "role": "evidence.pairs.2.2"
+          },
+          {
+            "source": "claim",
+            "start_idx": 9,
+            "end_idx": 13,
+            "quote": "July",
+            "role": "claim.domain"
+          },
+          {
+            "source": "claim",
+            "start_idx": 25,
+            "end_idx": 36,
+            "quote": "temperature",
+            "role": "claim.x"
+          },
+          {
+            "source": "claim",
+            "start_idx": 37,
+            "end_idx": 42,
+            "quote": "above",
+            "role": "claim.xop"
+          },
+          {
+            "source": "claim",
+            "start_idx": 43,
+            "end_idx": 45,
+            "quote": "10",
+            "role": "claim.xval"
+          },
+          {
+            "source": "claim",
+            "start_idx": 45,
+            "end_idx": 53,
+            "quote": " degrees",
+            "role": "claim.xunit"
+          },
+          {
+            "source": "claim",
+            "start_idx": 55,
+            "end_idx": 63,
+            "quote": "pressure",
+            "role": "claim.y"
+          },
+          {
+            "source": "claim",
+            "start_idx": 68,
+            "end_idx": 73,
+            "quote": "below",
+            "role": "claim.yop"
+          },
+          {
+            "source": "claim",
+            "start_idx": 74,
+            "end_idx": 76,
+            "quote": "20",
+            "role": "claim.yval"
+          },
+          {
+            "source": "claim",
+            "start_idx": 76,
+            "end_idx": 82,
+            "quote": " units",
+            "role": "claim.yunit"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 11,
+            "end_idx": 24,
+            "quote": "exactly three",
+            "role": "evidence.countphrase"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 33,
+            "end_idx": 59,
+            "quote": "9/25, 11/unknown and 12/18",
+            "role": "evidence.pairs"
+          },
+          {
+            "source": "claim",
+            "start_idx": 0,
+            "end_idx": 83,
+            "quote": "In every July trial with temperature above 10 degrees, pressure was below 20 units.",
+            "role": "complete_claim_scope"
+          },
+          {
+            "source": "E1.question",
+            "start_idx": 0,
+            "end_idx": 78,
+            "quote": "What is the complete record of the July trials, as temperature/pressure pairs?",
+            "role": "responsive_question_context"
+          },
+          {
+            "source": "E1.answer",
+            "start_idx": 0,
+            "end_idx": 60,
+            "quote": "There were exactly three trials: 9/25, 11/unknown and 12/18.",
+            "role": "complete_evidence_scope"
+          }
+        ],
+        "relation": "unresolved",
+        "span_audit_passed": true
+      },
+      "route": "calculated"
+    },
+    {
+      "id": "mf-primary-12-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-12-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-primary-12-2",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-anchor-01-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-anchor-01-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-anchor-01-2",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-anchor-02-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-anchor-02-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-anchor-02-2",
+      "calls": {
+        "hybrid": {
+          "relation": "unresolved",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-anchor-03-0",
+      "calls": {
+        "hybrid": {
+          "relation": "supports",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-anchor-03-1",
+      "calls": {
+        "hybrid": {
+          "relation": "contradicts",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    },
+    {
+      "id": "mf-anchor-03-2",
+      "calls": {
+        "hybrid": {
+          "relation": "unresolved",
+          "elapsed_seconds": 0
+        }
+      },
+      "parser": {
+        "status": "out_of_scope",
+        "reason": "unrecognized_full_record",
+        "facts": null,
+        "spans": [],
+        "relation": null,
+        "span_audit_passed": true
+      },
+      "route": "model_fallback"
+    }
+  ],
+  "cells": {
+    "hybrid": {
+      "by_class": {
+        "supports": {
+          "correct": 12,
+          "total": 12
+        },
+        "contradicts": {
+          "correct": 12,
+          "total": 12
+        },
+        "unresolved": {
+          "correct": 6,
+          "total": 12
+        }
+      },
+      "correct": 30,
+      "total": 36,
+      "valid": 36,
+      "anchors_correct": 8,
+      "anchors_total": 9,
+      "deferrals": 0,
+      "elapsed_seconds": 0
+    }
+  },
+  "ledger": [
+    {
+      "id": "mf-primary-01-0",
+      "group": "operator_identity",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-01-1",
+      "group": "operator_identity",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-01-2",
+      "group": "operator_identity",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-02-0",
+      "group": "event_date",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-02-1",
+      "group": "event_date",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-02-2",
+      "group": "event_date",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-03-0",
+      "group": "package_contents",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-03-1",
+      "group": "package_contents",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "unresolved",
+        "7b-expanded": "contradicts",
+        "7b-structured": "unresolved",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-03-2",
+      "group": "package_contents",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "unresolved",
+        "3b-minimal": "contradicts",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "unresolved",
+        "7b-minimal": "contradicts",
+        "hybrid": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-04-0",
+      "group": "strict_count",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-04-1",
+      "group": "strict_count",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-04-2",
+      "group": "strict_count",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-05-0",
+      "group": "negative_quantifier",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-05-1",
+      "group": "negative_quantifier",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-05-2",
+      "group": "negative_quantifier",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-06-0",
+      "group": "universal_scope",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-06-1",
+      "group": "universal_scope",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-06-2",
+      "group": "universal_scope",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "unresolved",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-07-0",
+      "group": "speaker_content",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-07-1",
+      "group": "speaker_content",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-07-2",
+      "group": "speaker_content",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-08-0",
+      "group": "percentage_change",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "contradicts",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-08-1",
+      "group": "percentage_change",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-08-2",
+      "group": "percentage_change",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "unresolved",
+        "7b-minimal": "contradicts",
+        "hybrid": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-09-0",
+      "group": "event_order",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-09-1",
+      "group": "event_order",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "supports",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-09-2",
+      "group": "event_order",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "unresolved",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "contradicts",
+        "hybrid": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-10-0",
+      "group": "obligation",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-10-1",
+      "group": "obligation",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-10-2",
+      "group": "obligation",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-11-0",
+      "group": "conditional_threshold",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "unresolved",
+        "3b-expanded": "supports",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "unresolved",
+        "7b-minimal": "unresolved",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-11-1",
+      "group": "conditional_threshold",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "unresolved",
+        "3b-expanded": "supports",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "contradicts",
+        "7b-minimal": "unresolved",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-11-2",
+      "group": "conditional_threshold",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "unresolved",
+        "3b-expanded": "unresolved",
+        "3b-structured": "contradicts",
+        "3b-minimal": "unresolved",
+        "7b-raw": "unresolved",
+        "7b-expanded": "unresolved",
+        "7b-structured": "unresolved",
+        "7b-minimal": "unresolved",
+        "hybrid": "unresolved"
+      }
+    },
+    {
+      "id": "mf-primary-12-0",
+      "group": "conjunct_actor_time",
+      "expected": "supports",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "supports"
+      }
+    },
+    {
+      "id": "mf-primary-12-1",
+      "group": "conjunct_actor_time",
+      "expected": "contradicts",
+      "predictions": {
+        "3b-raw": "contradicts",
+        "3b-expanded": "contradicts",
+        "3b-structured": "contradicts",
+        "3b-minimal": "contradicts",
+        "7b-raw": "contradicts",
+        "7b-expanded": "contradicts",
+        "7b-structured": "contradicts",
+        "7b-minimal": "contradicts",
+        "hybrid": "contradicts"
+      }
+    },
+    {
+      "id": "mf-primary-12-2",
+      "group": "conjunct_actor_time",
+      "expected": "unresolved",
+      "predictions": {
+        "3b-raw": "supports",
+        "3b-expanded": "supports",
+        "3b-structured": "supports",
+        "3b-minimal": "supports",
+        "7b-raw": "supports",
+        "7b-expanded": "supports",
+        "7b-structured": "supports",
+        "7b-minimal": "supports",
+        "hybrid": "supports"
+      }
+    }
+  ],
+  "effects": {
+    "3b-raw": {
+      "corrected": 9,
+      "harmed": 0,
+      "net_correct": 9,
+      "percentage_points": 25.0,
+      "group_bootstrap_95_percentile_pp": [
+        11.11111111111111,
+        41.66666666666667
+      ]
+    },
+    "3b-minimal": {
+      "corrected": 6,
+      "harmed": 0,
+      "net_correct": 6,
+      "percentage_points": 16.666666666666664,
+      "group_bootstrap_95_percentile_pp": [
+        2.7777777777777777,
+        30.555555555555557
+      ]
+    }
+  },
+  "extraction": {
+    "scope": "12 intended numerical development records; Agent typed references, not human atomic-claim gold",
+    "exact_records": {
+      "correct": 12,
+      "total": 12
+    },
+    "typed_field_recall": {
+      "correct": 150,
+      "total": 150
+    },
+    "qualifier_field_retention": {
+      "correct": 89,
+      "total": 89
+    },
+    "wrong_field_values": 0,
+    "extra_fields": 0,
+    "exact_source_spans": {
+      "correct": 134,
+      "total": 134
+    },
+    "original_claim_fact_recall": null,
+    "original_claim_qualifier_retention": null
+  },
+  "oracle_calculation": {
+    "correct": 12,
+    "total": 12,
+    "ledger": [
+      {
+        "id": "mf-primary-03-0",
+        "relation": "supports",
+        "expected": "supports"
+      },
+      {
+        "id": "mf-primary-03-1",
+        "relation": "contradicts",
+        "expected": "contradicts"
+      },
+      {
+        "id": "mf-primary-03-2",
+        "relation": "unresolved",
+        "expected": "unresolved"
+      },
+      {
+        "id": "mf-primary-04-0",
+        "relation": "supports",
+        "expected": "supports"
+      },
+      {
+        "id": "mf-primary-04-1",
+        "relation": "contradicts",
+        "expected": "contradicts"
+      },
+      {
+        "id": "mf-primary-04-2",
+        "relation": "unresolved",
+        "expected": "unresolved"
+      },
+      {
+        "id": "mf-primary-08-0",
+        "relation": "supports",
+        "expected": "supports"
+      },
+      {
+        "id": "mf-primary-08-1",
+        "relation": "contradicts",
+        "expected": "contradicts"
+      },
+      {
+        "id": "mf-primary-08-2",
+        "relation": "unresolved",
+        "expected": "unresolved"
+      },
+      {
+        "id": "mf-primary-11-0",
+        "relation": "supports",
+        "expected": "supports"
+      },
+      {
+        "id": "mf-primary-11-1",
+        "relation": "contradicts",
+        "expected": "contradicts"
+      },
+      {
+        "id": "mf-primary-11-2",
+        "relation": "unresolved",
+        "expected": "unresolved"
+      }
+    ]
+  },
+  "routing": {
+    "calculated": 12,
+    "fallback": 33,
+    "total": 45
+  },
+  "new_model_calls": 0,
+  "fallback_trace_reuse": "actual identical 3B/minimal parent calls; not independent replicates",
+  "production_promotion": false
+}

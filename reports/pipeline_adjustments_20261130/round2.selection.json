@@ -1,0 +1,24 @@
+{
+  "created_at_utc": "2026-11-29T19:59:11.553653+00:00",
+  "adjustment": 2,
+  "run_sha256": "473e66e708174b56b08de49acb1e364f1808d678c4e7c8574ed4d61e43a35061",
+  "freeze_sha256": "65e397a27174e357b3e8ead2d1a8e2de786cd88275ffd87fe3ad11223d430846",
+  "metrics_sha256": "9b1684955d74a4f51ca8876a2d94237ad9db110d966210a98c3b596b3c143b9f",
+  "selected_arm": null,
+  "checks": {
+    "P1": {
+      "accuracy_strictly_above_D": false,
+      "false_negative_rate": true,
+      "missed_error_rate_including_abstentions": true,
+      "false_positive_rate": true
+    },
+    "P2": {
+      "accuracy_strictly_above_D": false,
+      "false_negative_rate": true,
+      "missed_error_rate_including_abstentions": true,
+      "false_positive_rate": true
+    }
+  },
+  "test_may_run": false,
+  "rule": "Strictly higher dev accuracy; no increase in each risk. Tie: accuracy, generated tokens, elapsed time, arm name."
+}

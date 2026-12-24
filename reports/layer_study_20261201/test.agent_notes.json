@@ -1,0 +1,38 @@
+{
+  "created_at_utc": "2026-12-01T09:41:47.506182+00:00",
+  "reviewer_type": "agent",
+  "evaluator": "Codex Agent, same current task session",
+  "model_version_limitation": "Exact serving revision unavailable; not independent human or model review.",
+  "packet_sha256": "920a50d411f322f4c4b7cb59fe7433ee5ee4c98b4072a5baee51c686d9efdc78",
+  "test_run_sha256": "ce1f9279f0af89db3e9c4b8015824014ea113feba679ab5626ad083ca8ee85d8",
+  "scope": "Post-run qualitative explanation of all 3 invoked H reviews. No retuning, new semantic acceptance or relabeling.",
+  "items": [
+    {
+      "id": "MFR-1005",
+      "input_sha256": "72a6f81e1306471bc62b74af1423953b4ec0187954156f7f484b0569d57a6f03",
+      "inherited_label": "REFUTED",
+      "selected_citation_sufficiency": "not_selected",
+      "available_full_qa_sufficiency": "uncertain",
+      "reason": "FALSE 提议命中继承 REFUTED，但复核未批准。QA 有官方分支否认账号管理和运动代表性，对转述归属有实质性相关信息；是否足以覆盖整个组织的发行归属仍有范围不确定。不能仅凭基准标签把拒绝都称作语义错误。",
+      "second_pass_note": "逐条重查完整原句、日期/主体/单位、全体 QA、实际引用和最终 D/H 标签；未改标签或提示。"
+    },
+    {
+      "id": "MFR-2859",
+      "input_sha256": "7f09c05832b43713fc90528e0bdd4a6148d6f9a2a28a1930d4bee1af75dacfbd",
+      "inherited_label": "SUPPORTED",
+      "selected_citation_sufficiency": "insufficient",
+      "available_full_qa_sufficiency": "uncertain",
+      "reason": "唯一批准把 UNKNOWN 改为 FALSE，继承标签是 SUPPORTED。E3 引用字面准确，但约 1.41 crore 儿童（2018 年 2 月）与近 1.5 crore 剂次（2018 年 5 月陈述）有约数、计量单位及时间差，不能直接当成矛盾。九个邦也不直接否定“印度的儿童”，原句未声称每个邦都覆盖。E2 支持 2016 年 3 月推出。全部 QA 能提供相关支持，但剂次/儿童口径未完全解释，所以不把命中标签或 Agent 判断当作完美证据真值。",
+      "second_pass_note": "逐条重查完整原句、日期/主体/单位、全体 QA、实际引用和最终 D/H 标签；未改标签或提示。"
+    },
+    {
+      "id": "MFR-2445",
+      "input_sha256": "8fa6c6661b47f4355321a4451d0fa24a5deb7d3e09e24d78d9f808c1bded7f70",
+      "inherited_label": "REFUTED",
+      "selected_citation_sufficiency": "not_selected",
+      "available_full_qa_sufficiency": "sufficient",
+      "reason": "FALSE 提议命中继承 REFUTED，但复核未批准，最后沿用 D 的 TRUE。E1 明确 2.9% 是 2017 至 2018 年度实质 GDP 增长，能反驳原句关于媒体挑选零散月份的说法；不必单靠它裁定所有 GDP 口径或十四年历史。原句含多个断言，完整逐字引用不等于已拆成独立主张。",
+      "second_pass_note": "逐条重查完整原句、日期/主体/单位、全体 QA、实际引用和最终 D/H 标签；未改标签或提示。"
+    }
+  ]
+}

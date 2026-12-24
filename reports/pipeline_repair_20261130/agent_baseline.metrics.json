@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "study_type": "agent_semantic_assessment",
+  "agent_semantic_metrics": {
+    "E": {
+      "counts": {
+        "samples": 60,
+        "gold_facts": 81,
+        "gold_qualifiers": 154,
+        "raw_predictions": 67,
+        "atomic_predictions": 43,
+        "uncertain_atomic_predictions": 1,
+        "faithful_predictions": 29,
+        "uncertain_faithful_predictions": 2,
+        "accepted_predictions": 66,
+        "accepted_atomic_predictions": 42,
+        "accepted_faithful_predictions": 29,
+        "exact_positions": 66,
+        "definitely_covered_facts": 46,
+        "possibly_covered_facts": 12,
+        "definitely_retained_qualifiers": 64,
+        "possibly_retained_qualifiers": 10,
+        "matched_fact_qualifiers": 81,
+        "possibly_matched_fact_qualifiers": 15,
+        "samples_without_consumed_predictions": 10,
+        "samples_with_unresolved_judgments": 10
+      },
+      "fact_recall": {
+        "definite": 46,
+        "uncertain": 12,
+        "denominator": 81,
+        "lower": 0.5679012345679012,
+        "upper": 0.7160493827160493
+      },
+      "atomicity": {
+        "definite": 43,
+        "uncertain": 1,
+        "denominator": 67,
+        "lower": 0.6417910447761194,
+        "upper": 0.6567164179104478
+      },
+      "faithfulness": {
+        "definite": 29,
+        "uncertain": 2,
+        "denominator": 67,
+        "lower": 0.43283582089552236,
+        "upper": 0.4626865671641791
+      },
+      "end_to_end_qualifier_retention": {
+        "definite": 64,
+        "uncertain": 10,
+        "denominator": 154,
+        "lower": 0.4155844155844156,
+        "upper": 0.4805194805194805
+      },
+      "position_precision": 1.0,
+      "conditional_qualifier_retention": {
+        "definite_numerator": 64,
+        "definite_denominator": 81,
+        "possible_additional_denominator": 15,
+        "on_definite_matches": 0.7901234567901234,
+        "conservative_lower": 0.6666666666666666,
+        "conservative_upper": 0.9135802469135802
+      }
+    },
+    "F": {
+      "counts": {
+        "samples": 60,
+        "gold_facts": 81,
+        "gold_qualifiers": 154,
+        "raw_predictions": 67,
+        "atomic_predictions": 43,
+        "uncertain_atomic_predictions": 1,
+        "faithful_predictions": 29,
+        "uncertain_faithful_predictions": 2,
+        "accepted_predictions": 66,
+        "accepted_atomic_predictions": 42,
+        "accepted_faithful_predictions": 29,
+        "exact_positions": 66,
+        "definitely_covered_facts": 46,
+        "possibly_covered_facts": 12,
+        "definitely_retained_qualifiers": 64,
+        "possibly_retained_qualifiers": 10,
+        "matched_fact_qualifiers": 81,
+        "possibly_matched_fact_qualifiers": 15,
+        "samples_without_consumed_predictions": 10,
+        "samples_with_unresolved_judgments": 10
+      },
+      "fact_recall": {
+        "definite": 46,
+        "uncertain": 12,
+        "denominator": 81,
+        "lower": 0.5679012345679012,
+        "upper": 0.7160493827160493
+      },
+      "atomicity": {
+        "definite": 43,
+        "uncertain": 1,
+        "denominator": 67,
+        "lower": 0.6417910447761194,
+        "upper": 0.6567164179104478
+      },
+      "faithfulness": {
+        "definite": 29,
+        "uncertain": 2,
+        "denominator": 67,
+        "lower": 0.43283582089552236,
+        "upper": 0.4626865671641791
+      },
+      "end_to_end_qualifier_retention": {
+        "definite": 64,
+        "uncertain": 10,
+        "denominator": 154,
+        "lower": 0.4155844155844156,
+        "upper": 0.4805194805194805
+      },
+      "position_precision": 1.0,
+      "conditional_qualifier_retention": {
+        "definite_numerator": 64,
+        "definite_denominator": 81,
+        "possible_additional_denominator": 15,
+        "on_definite_matches": 0.7901234567901234,
+        "conservative_lower": 0.6666666666666666,
+        "conservative_upper": 0.9135802469135802
+      }
+    }
+  },
+  "human_semantic_metrics": null,
+  "formal_delivery_complete": false,
+  "packet_sha256": "e7668950afbc67a7afb015585b842246a52a7b786fb6e565e3190af3d3760ff7",
+  "review_sha256": "4c00c85e8198e628800b932f0d04392582361601e440cd08bb39352c084cf6c8",
+  "rubric_sha256": "a6c1193501c46b05a223bc3da018b62fcc6e4eaaf5818d8d87241b8c1b62719d",
+  "run_sha256": "b2faaa55825640a81d7748a169eceed93c54bf9c645a09315f30f547b4e4409c",
+  "reference_file_sha256": "6ea0df8fd140b166a422db343b4822bff83cc4226cba6192c484ab706d0a42ec",
+  "evaluator": "Codex Agent (same evaluator for the second pass)",
+  "model_version_limitation": "Exact serving-model revision cannot be independently inspected or pinned in this session; no cross-model independence is claimed.",
+  "unique_cases_reviewed": 60,
+  "exported_arm_cases": 120,
+  "bounds_meaning": "Judgment-uncertainty bounds, not sampling confidence intervals or calibrated accuracy.",
+  "limitations": "Exposed reference subset. Same Agent second pass, no independent human calibration; repeated E/F outputs reused with provenance. Frozen references unchanged."
+}

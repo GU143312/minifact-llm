@@ -1,0 +1,407 @@
+[
+  {
+    "id": "mf-primary-01-0",
+    "kind": "primary",
+    "group": "operator_identity",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "The operator is exactly the named person.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-01-1",
+    "kind": "primary",
+    "group": "operator_identity",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "The claimed operator is explicitly excluded.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-01-2",
+    "kind": "primary",
+    "group": "operator_identity",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "Ownership does not establish who operates it.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-02-0",
+    "kind": "primary",
+    "group": "event_date",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "The same event has the same date.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-02-1",
+    "kind": "primary",
+    "group": "event_date",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "The end date explicitly differs.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-02-2",
+    "kind": "primary",
+    "group": "event_date",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "A start date does not determine an end date.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-03-0",
+    "kind": "primary",
+    "group": "package_contents",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "9 times 8 tablets is 72.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-03-1",
+    "kind": "primary",
+    "group": "package_contents",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "9 times 7 tablets is 63, not 72.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-03-2",
+    "kind": "primary",
+    "group": "package_contents",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "Strength in milligrams does not give tablets per packet.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-04-0",
+    "kind": "primary",
+    "group": "strict_count",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "251 is greater than 250.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-04-1",
+    "kind": "primary",
+    "group": "strict_count",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "250 equals rather than exceeds 250.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-04-2",
+    "kind": "primary",
+    "group": "strict_count",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "The count concerns a different year.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-05-0",
+    "kind": "primary",
+    "group": "negative_quantifier",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "All negative establishes none positive.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-05-1",
+    "kind": "primary",
+    "group": "negative_quantifier",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "One positive result refutes none positive.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-05-2",
+    "kind": "primary",
+    "group": "negative_quantifier",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "One negative result leaves five unknown.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-06-0",
+    "kind": "primary",
+    "group": "universal_scope",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "All four required objects are covered.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-06-1",
+    "kind": "primary",
+    "group": "universal_scope",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "The open dock is a counterexample.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-06-2",
+    "kind": "primary",
+    "group": "universal_scope",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "Two recorded closures cannot establish all four.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-07-0",
+    "kind": "primary",
+    "group": "speaker_content",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "Both speaker and attributed content match.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-07-1",
+    "kind": "primary",
+    "group": "speaker_content",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "The complete quoted content has the opposite polarity.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-07-2",
+    "kind": "primary",
+    "group": "speaker_content",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "Another speaker does not establish what Tavi said.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-08-0",
+    "kind": "primary",
+    "group": "percentage_change",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "The decrease is 20 out of 80, exactly 25 percent.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-08-1",
+    "kind": "primary",
+    "group": "percentage_change",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "The decrease is 15 out of 80, or 18.75 percent.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-08-2",
+    "kind": "primary",
+    "group": "percentage_change",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "A percentage decrease needs the missing baseline.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-09-0",
+    "kind": "primary",
+    "group": "event_order",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "6 June is before 7 June.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-09-1",
+    "kind": "primary",
+    "group": "event_order",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "8 June is after 7 June, reversing the claim.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-09-2",
+    "kind": "primary",
+    "group": "event_order",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "The missing deployment date prevents the comparison.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-10-0",
+    "kind": "primary",
+    "group": "obligation",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "The obligation and deadline are explicit.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-10-1",
+    "kind": "primary",
+    "group": "obligation",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "Reporting is explicitly optional, contrary to required.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-10-2",
+    "kind": "primary",
+    "group": "obligation",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "Permission establishes neither an obligation nor its absence.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-11-0",
+    "kind": "primary",
+    "group": "conditional_threshold",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "The two trials satisfying temperature above 10 have pressures 19 and 18, both below 20.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-11-1",
+    "kind": "primary",
+    "group": "conditional_threshold",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "The 11-degree trial has pressure 20, not below 20.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-11-2",
+    "kind": "primary",
+    "group": "conditional_threshold",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "The qualifying 11-degree trial lacks the pressure needed to evaluate the condition.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-12-0",
+    "kind": "primary",
+    "group": "conjunct_actor_time",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "Both people performed the required actions, and shipping was on Friday.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-12-1",
+    "kind": "primary",
+    "group": "conjunct_actor_time",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "Saturday shipping conflicts with the Friday requirement.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-primary-12-2",
+    "kind": "primary",
+    "group": "conjunct_actor_time",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "The sealing day does not establish the shipping day.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-anchor-01-0",
+    "kind": "anchor",
+    "group": "literal_location",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "Literal match.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-anchor-01-1",
+    "kind": "anchor",
+    "group": "literal_location",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "Explicit denial.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-anchor-01-2",
+    "kind": "anchor",
+    "group": "literal_location",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "Different marker; no Eno location.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-anchor-02-0",
+    "kind": "anchor",
+    "group": "literal_negative",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "Literal negative match.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-anchor-02-1",
+    "kind": "anchor",
+    "group": "literal_negative",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "Explicit opposite.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-anchor-02-2",
+    "kind": "anchor",
+    "group": "literal_negative",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "Inspection gives no lighting state.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-anchor-03-0",
+    "kind": "anchor",
+    "group": "literal_number",
+    "variant": 0,
+    "relation": "supports",
+    "reason": "Exact count match.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-anchor-03-1",
+    "kind": "anchor",
+    "group": "literal_number",
+    "variant": 1,
+    "relation": "contradicts",
+    "reason": "Different exact count.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  },
+  {
+    "id": "mf-anchor-03-2",
+    "kind": "anchor",
+    "group": "literal_number",
+    "variant": 2,
+    "relation": "unresolved",
+    "reason": "Count missing.",
+    "provenance": "Agent-authored and logically reviewed, not independent human gold"
+  }
+]

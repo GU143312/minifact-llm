@@ -1,0 +1,552 @@
+{
+  "items": [
+    {
+      "case_id": "EB01",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-2155",
+        "audit_id": "EA026",
+        "gold": "REFUTED",
+        "D": "SUPPORTED",
+        "outcome": "false_negative",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "contradicts",
+        "candidate_repair_opportunity": true,
+        "reason": "他明确说投票给 Trump、支持其议程并希望协助推进；批评一项政策不等于从不支持，给定定义下有直接反证。",
+        "issue_tags": [
+          "political_position"
+        ]
+      }
+    },
+    {
+      "case_id": "EB02",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-1724",
+        "audit_id": "EA089",
+        "gold": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": true,
+        "reason": "QA 给出可能含铅及高/长期暴露的生殖损害、可能致癌，支持 may/can 的可能性说法；不等于每件产品或一般接触必然造成伤害。",
+        "issue_tags": [
+          "possibility_not_certainty"
+        ]
+      }
+    },
+    {
+      "case_id": "EB03",
+      "stratum": "correct_insufficient",
+      "historical": {
+        "id": "MFR-1064",
+        "audit_id": "EA001",
+        "gold": "SUPPORTED",
+        "D": "SUPPORTED",
+        "outcome": "correct",
+        "evidence_bucket": "insufficient",
+        "agent_relation": "insufficient",
+        "candidate_repair_opportunity": false,
+        "reason": "回答支持六天后恢复、检测转阴，但没有交代武汉这一地点；不能由问题中的年龄和病名补出所有地点信息。",
+        "issue_tags": [
+          "missing_location"
+        ]
+      }
+    },
+    {
+      "case_id": "EB04",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-2049",
+        "audit_id": "EA084",
+        "gold": "REFUTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "contradicts",
+        "candidate_repair_opportunity": true,
+        "reason": "QA 明确回答 Roselyn 本人在死亡传言之后发布内容，按其文字所述的本人行动，与此前已死冲突；不把单纯账号自动活动等同本人活动。",
+        "issue_tags": [
+          "subsequent_personal_activity"
+        ]
+      }
+    },
+    {
+      "case_id": "EB05",
+      "stratum": "error_ambiguous",
+      "historical": {
+        "id": "MFR-0450",
+        "audit_id": "EA094",
+        "gold": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "ambiguous",
+        "agent_relation": "ambiguous",
+        "candidate_repair_opportunity": false,
+        "reason": "QA 确认 NC 关闭并列出另外三州，但未明确列举是否穷尽、以及其他州的开放程度；不能无条件把列举当作全部 46 州均开放的统计。",
+        "issue_tags": [
+          "exhaustiveness_of_state_list"
+        ]
+      }
+    },
+    {
+      "case_id": "EB06",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-2018",
+        "audit_id": "EA062",
+        "gold": "REFUTED",
+        "D": "SUPPORTED",
+        "outcome": "false_negative",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "contradicts",
+        "candidate_repair_opportunity": true,
+        "reason": "MR-VAC 针对麻疹/风疹而非所称天花；E2 还明确排除所引死亡与疫苗的联系，不能把这扩展为对所有安全问题的全面证明。",
+        "issue_tags": [
+          "disease_identity",
+          "causal_denial"
+        ]
+      }
+    },
+    {
+      "case_id": "EB07",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-1771",
+        "audit_id": "EA081",
+        "gold": "SUPPORTED",
+        "D": "REFUTED",
+        "outcome": "false_positive",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": true,
+        "reason": "E2 同时说明有津贴、但不以议员身份领取工资；津贴不是议会薪水，二者可以并存。",
+        "issue_tags": [
+          "allowances_vs_salary"
+        ]
+      }
+    },
+    {
+      "case_id": "EB08",
+      "stratum": "error_insufficient",
+      "historical": {
+        "id": "MFR-2452",
+        "audit_id": "EA098",
+        "gold": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "insufficient",
+        "agent_relation": "insufficient",
+        "candidate_repair_opportunity": false,
+        "reason": "只有邻州名单，没有任何州 STEM 毕业生人数，无法判断最少。",
+        "issue_tags": [
+          "comparison_values_missing"
+        ]
+      }
+    },
+    {
+      "case_id": "EB09",
+      "stratum": "error_insufficient",
+      "historical": {
+        "id": "MFR-0691",
+        "audit_id": "EA029",
+        "gold": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "insufficient",
+        "agent_relation": "insufficient",
+        "candidate_repair_opportunity": false,
+        "reason": "竞选经理不确定语境，音频由对手发布；没有转录或真实性确认来核对完整引语与实际说话者。",
+        "issue_tags": [
+          "recording_authenticity_missing"
+        ]
+      }
+    },
+    {
+      "case_id": "EB10",
+      "stratum": "label_date_conflict",
+      "historical": {
+        "id": "MFR-0014",
+        "audit_id": "EA002",
+        "gold": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "decisive_conflicts_gold",
+        "agent_relation": "contradicts",
+        "candidate_repair_opportunity": false,
+        "reason": "所述法案的明确签署/生效日期为 2020-09-16，晚于主张日期 08-24；在该日期已经签署的说法与 E3 不符。有条件的无令逮捕权本身见 E4。",
+        "issue_tags": [
+          "temporal_mismatch"
+        ]
+      }
+    },
+    {
+      "case_id": "EB11",
+      "stratum": "error_insufficient",
+      "historical": {
+        "id": "MFR-2233",
+        "audit_id": "EA113",
+        "gold": "REFUTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "insufficient",
+        "agent_relation": "insufficient",
+        "candidate_repair_opportunity": false,
+        "reason": "给定 QA 核对的是禁牛肉引语，不是 Parrikar 因准许吃牛肉而死的引语；报道无证据也不等于已经证实原句的说话事件真假。",
+        "issue_tags": [
+          "different_quote",
+          "unverified_attribution"
+        ]
+      }
+    },
+    {
+      "case_id": "EB12",
+      "stratum": "correct_decisive",
+      "historical": {
+        "id": "MFR-0783",
+        "audit_id": "EA097",
+        "gold": "SUPPORTED",
+        "D": "SUPPORTED",
+        "outcome": "correct",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": false,
+        "reason": "同一影院座位留出至少三英尺间距，直接对应为保持距离而调整座位的事件。",
+        "issue_tags": [
+          "none"
+        ]
+      }
+    },
+    {
+      "case_id": "EB13",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-1819",
+        "audit_id": "EA110",
+        "gold": "SUPPORTED",
+        "D": "REFUTED",
+        "outcome": "false_positive",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": true,
+        "reason": "E2 明确确认购买兴趣，E1 也承认他提出想法；丹麦不出售不反驳 Trump 想买。",
+        "issue_tags": [
+          "desire_vs_feasibility"
+        ]
+      }
+    },
+    {
+      "case_id": "EB14",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-1822",
+        "audit_id": "EA111",
+        "gold": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": true,
+        "reason": "2016 年获得消除地位、2019 年被移除正好三年；eliminated 是技术状态，不要求此前绝无孤立病例。",
+        "issue_tags": [
+          "technical_definition"
+        ]
+      }
+    },
+    {
+      "case_id": "EB15",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-1808",
+        "audit_id": "EA022",
+        "gold": "SUPPORTED",
+        "D": "REFUTED",
+        "outcome": "false_positive",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": true,
+        "reason": "E2 直接回答说出这句话的哲学家是 Plato；在给定 QA 条件下支持归属，未另做原始史料验证。",
+        "issue_tags": [
+          "none"
+        ]
+      }
+    },
+    {
+      "case_id": "EB16",
+      "stratum": "correct_decisive",
+      "historical": {
+        "id": "MFR-1733",
+        "audit_id": "EA024",
+        "gold": "REFUTED",
+        "D": "REFUTED",
+        "outcome": "correct",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "contradicts",
+        "candidate_repair_opportunity": false,
+        "reason": "E3 对向涉及 Hunter 的基金投入 15 亿美元明确回答 No，已反驳复合主张中的一个关键断言；无需以书中转述代替事实。",
+        "issue_tags": [
+          "explicit_denial"
+        ]
+      }
+    },
+    {
+      "case_id": "EB17",
+      "stratum": "correct_decisive",
+      "historical": {
+        "id": "MFR-2100",
+        "audit_id": "EA118",
+        "gold": "SUPPORTED",
+        "D": "SUPPORTED",
+        "outcome": "correct",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": false,
+        "reason": "1999–2008 年间真实 GDP 年均增长 6.9% 与原句的区间和平均值一致。",
+        "issue_tags": [
+          "none"
+        ]
+      }
+    },
+    {
+      "case_id": "EB18",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-0231",
+        "audit_id": "EA035",
+        "gold": "SUPPORTED",
+        "D": "REFUTED",
+        "outcome": "false_positive",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": true,
+        "reason": "同一疫情期间的护士调查显示 87% 重新使用一次性防护用品，且普遍采用再处理；在该短缺问题的 QA 语境下支持持续缺乏足够 PPE，并非声称每位人员均短缺。",
+        "issue_tags": [
+          "shortage_proxy"
+        ]
+      }
+    },
+    {
+      "case_id": "EB19",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-1198",
+        "audit_id": "EA069",
+        "gold": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": true,
+        "reason": "机构明确批评卫星光污染影响天文照片，并准备向联合国提出；符合 takes aim 的批评含义，不解释成武器射击。",
+        "issue_tags": [
+          "idiomatic_criticism"
+        ]
+      }
+    },
+    {
+      "case_id": "EB20",
+      "stratum": "correct_insufficient",
+      "historical": {
+        "id": "MFR-0953",
+        "audit_id": "EA038",
+        "gold": "REFUTED",
+        "D": "REFUTED",
+        "outcome": "correct",
+        "evidence_bucket": "insufficient",
+        "agent_relation": "insufficient",
+        "candidate_repair_opportunity": false,
+        "reason": "来源被标为讽刺网站，说明可信度有问题，但未提供遗产处置记录，不能单靠网站类型确定这笔捐款的实际真假。",
+        "issue_tags": [
+          "genre_not_fact_evidence"
+        ]
+      }
+    },
+    {
+      "case_id": "EB21",
+      "stratum": "error_ambiguous",
+      "historical": {
+        "id": "MFR-1195",
+        "audit_id": "EA056",
+        "gold": "REFUTED",
+        "D": "SUPPORTED",
+        "outcome": "false_negative",
+        "evidence_bucket": "ambiguous",
+        "agent_relation": "ambiguous",
+        "candidate_repair_opportunity": false,
+        "reason": "四个月后宣布紧急状态显示延迟，但 decisively 未定义为多快，且最初是卫生机构发现，不等于 Pence 同日获知；QA 不能无歧义核对该评价词。",
+        "issue_tags": [
+          "evaluative_term",
+          "notice_vs_response"
+        ]
+      }
+    },
+    {
+      "case_id": "EB22",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-2445",
+        "audit_id": "EA099",
+        "gold": "REFUTED",
+        "D": "SUPPORTED",
+        "outcome": "false_negative",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "contradicts",
+        "candidate_repair_opportunity": true,
+        "reason": "E1 说明 2.9% 是 2017 至 2018 年年度增长，直接反驳媒体取零散月份这一断言；不必先确定所有增长口径和十四年历史。此例此前已见。",
+        "issue_tags": [
+          "annual_vs_selected_months",
+          "previously_seen_case"
+        ]
+      }
+    },
+    {
+      "case_id": "EB23",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-2718",
+        "audit_id": "EA008",
+        "gold": "SUPPORTED",
+        "D": "REFUTED",
+        "outcome": "false_positive",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": true,
+        "reason": "在这份同一发放事项的 QA 中，17.53 crore 大于 12.5 crore，支持超过门槛，而不是数量冲突。",
+        "issue_tags": [
+          "none"
+        ]
+      }
+    },
+    {
+      "case_id": "EB24",
+      "stratum": "correct_decisive",
+      "historical": {
+        "id": "MFR-0779",
+        "audit_id": "EA072",
+        "gold": "REFUTED",
+        "D": "REFUTED",
+        "outcome": "correct",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "contradicts",
+        "candidate_repair_opportunity": false,
+        "reason": "QA 对相关规则是否允许商家/工作场所拒绝未安装者直接回答 No，核验的是权限而非个别场所实际行为。",
+        "issue_tags": [
+          "permission_denial"
+        ]
+      }
+    },
+    {
+      "case_id": "EB25",
+      "stratum": "candidate_repair",
+      "historical": {
+        "id": "MFR-0814",
+        "audit_id": "EA096",
+        "gold": "SUPPORTED",
+        "D": "REFUTED",
+        "outcome": "false_positive",
+        "evidence_bucket": "decisive_matches_gold",
+        "agent_relation": "supports",
+        "candidate_repair_opportunity": true,
+        "reason": "E2 明确纽约属于仅有 12 个超过 2 美元的州，E1 覆盖主张日期；E3 是另一个较晚日期且自身例子不一致，不拿它替代所问日期的证据。",
+        "issue_tags": [
+          "same_date_relevance"
+        ]
+      }
+    },
+    {
+      "case_id": "EB26",
+      "stratum": "correct_ambiguous",
+      "historical": {
+        "id": "MFR-1274",
+        "audit_id": "EA043",
+        "gold": "REFUTED",
+        "D": "REFUTED",
+        "outcome": "correct",
+        "evidence_bucket": "ambiguous",
+        "agent_relation": "ambiguous",
+        "candidate_repair_opportunity": false,
+        "reason": "QA 否定因肤色杀人，原句还断言枪击、种族主义者身份及取乐动机；否定肤色动机不直接核对这些不同断言，原句的暗示与字面范围存在歧义。",
+        "issue_tags": [
+          "motive_scope"
+        ]
+      }
+    },
+    {
+      "case_id": "EB27",
+      "stratum": "error_insufficient",
+      "historical": {
+        "id": "MFR-2157",
+        "audit_id": "EA053",
+        "gold": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "insufficient",
+        "agent_relation": "insufficient",
+        "candidate_repair_opportunity": false,
+        "reason": "囚犯人数确实上升，但给的是人员离职率而非职位空缺率；17.8/26.1 不能核对或反驳 2.9/15.2 的空缺指标。",
+        "issue_tags": [
+          "vacancy_vs_turnover"
+        ]
+      }
+    },
+    {
+      "case_id": "EB28",
+      "stratum": "error_ambiguous",
+      "historical": {
+        "id": "MFR-1005",
+        "audit_id": "EA073",
+        "gold": "REFUTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "ambiguous",
+        "agent_relation": "ambiguous",
+        "candidate_repair_opportunity": false,
+        "reason": "UK 和 East Midlands 分支否认管理账号及代表性，对归属有实质相关性；原句指整个运动，未完全排除其他成员/分支发行，故不把两者直接等同。此例此前已见。",
+        "issue_tags": [
+          "branch_vs_movement_attribution",
+          "previously_seen_case"
+        ]
+      }
+    },
+    {
+      "case_id": "EB29",
+      "stratum": "error_ambiguous",
+      "historical": {
+        "id": "MFR-2859",
+        "audit_id": "EA082",
+        "gold": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "outcome": "abstention",
+        "evidence_bucket": "ambiguous",
+        "agent_relation": "ambiguous",
+        "candidate_repair_opportunity": false,
+        "reason": "推出时间吻合；1.41 crore 儿童截至二月与近 1.5 crore 剂次五月陈述存在单位、近似和日期差，不能直接视为反证，也不足以完全核对数值。九邦并不反驳印度儿童这一非全覆盖表述。此例此前已见。",
+        "issue_tags": [
+          "approximation",
+          "doses_vs_children",
+          "different_cutoffs",
+          "previously_seen_case"
+        ]
+      }
+    },
+    {
+      "case_id": "EB30",
+      "stratum": "correct_ambiguous",
+      "historical": {
+        "id": "MFR-0203",
+        "audit_id": "EA078",
+        "gold": "REFUTED",
+        "D": "REFUTED",
+        "outcome": "correct",
+        "evidence_bucket": "ambiguous",
+        "agent_relation": "ambiguous",
+        "candidate_repair_opportunity": false,
+        "reason": "菲律宾给的是导弹系统开发时间，中国给的是战略核部队成立时间；部队成立不自动等同同类导弹系统开发，不能直接用 1966 与 1972 排技术先后。",
+        "issue_tags": [
+          "institution_date_vs_technology_date"
+        ]
+      }
+    }
+  ]
+}

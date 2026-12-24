@@ -1,0 +1,215 @@
+{
+  "cases": [
+    {
+      "id": "MFR-1005",
+      "source": "Extinction Rebellion issued a flyer that reads: “Corona is the cure, humans are the disease” .",
+      "context": {
+        "claim_date": "2020-03-26",
+        "speaker": "NO Greens - Real Conservation, Not Green Lies",
+        "location_ISO_code": "AU"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "Have extinction rebellion commented on this flyer and the account it was posted from ?",
+          "answer": "This account is not managed by Extinction Rebellion UK or Extinction Rebellion East Midlands, and these messages are in no way a representation of the principles and values held by the movement and so are not the movement. We are investigating this now."
+        }
+      ],
+      "inherited_label": "REFUTED",
+      "final_verdicts": {
+        "H": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO",
+        "F": "REFUTED"
+      },
+      "H": {
+        "direct_verdict": "NOT_ENOUGH_INFO",
+        "candidate_verdict": "REFUTED",
+        "extraction": {
+          "raw_items": [
+            {
+              "quote": "Extinction Rebellion issued a flyer that reads: “Corona is the cure, humans are the disease” ",
+              "proposition": null,
+              "context_quotes": []
+            }
+          ],
+          "accepted": [
+            {
+              "claim": "Extinction Rebellion issued a flyer that reads: “Corona is the cure, humans are the disease” ",
+              "quote_index": 0,
+              "start_idx": 0,
+              "end_idx": 93,
+              "proposition": "Extinction Rebellion issued a flyer that reads: “Corona is the cure, humans are the disease” ",
+              "proposition_status": "literal_quote_unverified_semantics",
+              "context_dependencies": [],
+              "guard_flags": [],
+              "semantic_status": "not_independently_verified"
+            }
+          ],
+          "rejected": [],
+          "errors": []
+        },
+        "evidence_review": {
+          "valid": true,
+          "approved": false,
+          "error": null,
+          "citation": null
+        },
+        "termination_reason": "hidden_review_not_approved",
+        "decision_source": "direct"
+      },
+      "review_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}",
+      "input_sha256": "72a6f81e1306471bc62b74af1423953b4ec0187954156f7f484b0569d57a6f03"
+    },
+    {
+      "id": "MFR-2859",
+      "source": "Nearly 1.5 crore doses of Rotavirus vaccine launched in India in March 2016 have been administered to India's children.",
+      "context": {
+        "claim_date": "2018-05-01",
+        "speaker": "Bharatiya Janata Party, India",
+        "location_ISO_code": "IN"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "What is the Rotavirus?",
+          "answer": "Rotavirus is a virus that causes severe diarrhea and vomiting. It affects mostly babies and young children. Diarrhea and vomiting can lead to serious dehydration (loss of body fluid). If dehydration is not treated, it can be deadly."
+        },
+        {
+          "id": "E2",
+          "question": "When did the Indian government begin the Rotavirus vaccination roll-out?",
+          "answer": "26th March 2016"
+        },
+        {
+          "id": "E3",
+          "question": "How many doses of Rotavirus vaccinations have been administered to India's children?",
+          "answer": "Rotavirus vaccine has been administered to about 1.41 crores children across these nine states (as on February 2018)."
+        },
+        {
+          "id": "E4",
+          "question": "Where has the Rotavirus vaccination been introduced in India so far?",
+          "answer": "Rotavirus vaccine has been introduced in 9 states namely Himachal Pradesh, Haryana, Odisha, Andhra Pradesh. Madhya Pradesh, Rajasthan, Assam, Tripura and Tamil Nadu."
+        },
+        {
+          "id": "E5",
+          "question": "How many states are there in India?",
+          "answer": "28"
+        },
+        {
+          "id": "E6",
+          "question": "How many children does the Indian government aim to immunise against Rotavirus through vaccination?",
+          "answer": "The nationwide rotavirus vaccine programme aims to immunise 27 million children across the country."
+        }
+      ],
+      "inherited_label": "SUPPORTED",
+      "final_verdicts": {
+        "H": "REFUTED",
+        "D": "NOT_ENOUGH_INFO",
+        "F": "REFUTED"
+      },
+      "H": {
+        "direct_verdict": "NOT_ENOUGH_INFO",
+        "candidate_verdict": "REFUTED",
+        "extraction": {
+          "raw_items": [
+            {
+              "quote": "Nearly 1.5 crore doses of Rotavirus vaccine launched in India in March 2016 have been administered to India's children.",
+              "proposition": null,
+              "context_quotes": []
+            }
+          ],
+          "accepted": [
+            {
+              "claim": "Nearly 1.5 crore doses of Rotavirus vaccine launched in India in March 2016 have been administered to India's children.",
+              "quote_index": 0,
+              "start_idx": 0,
+              "end_idx": 119,
+              "proposition": "Nearly 1.5 crore doses of Rotavirus vaccine launched in India in March 2016 have been administered to India's children.",
+              "proposition_status": "literal_quote_unverified_semantics",
+              "context_dependencies": [],
+              "guard_flags": [],
+              "semantic_status": "not_independently_verified"
+            }
+          ],
+          "rejected": [],
+          "errors": []
+        },
+        "evidence_review": {
+          "valid": true,
+          "approved": true,
+          "error": null,
+          "citation": {
+            "verdict": "FALSE",
+            "evidence_id": "E3",
+            "quote": "Rotavirus vaccine has been administered to about 1.41 crores children across these nine states (as on February 2018)."
+          }
+        },
+        "termination_reason": "hidden_review_approved",
+        "decision_source": "candidate"
+      },
+      "review_response": "{\"verdict\":\"FALSE\",\"evidence_id\":\"E3\",\"quote\":\"Rotavirus vaccine has been administered to about 1.41 crores children across these nine states (as on February 2018).\"}",
+      "input_sha256": "7f09c05832b43713fc90528e0bdd4a6148d6f9a2a28a1930d4bee1af75dacfbd"
+    },
+    {
+      "id": "MFR-2445",
+      "source": "United States G.D.P is above 3 percent for the first time in fourteen years but the press took odd months and said it was 2.9.",
+      "context": {
+        "claim_date": "2019-03-20",
+        "speaker": "President Donald Trump",
+        "location_ISO_code": "US"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "What does the 2.9% figure refer to?",
+          "answer": "Real GDP increased 2.9 percent in 2018 (from the 2017 annual level to the 2018 annual level)"
+        }
+      ],
+      "inherited_label": "REFUTED",
+      "final_verdicts": {
+        "D": "SUPPORTED",
+        "F": "NOT_ENOUGH_INFO",
+        "H": "SUPPORTED"
+      },
+      "H": {
+        "direct_verdict": "SUPPORTED",
+        "candidate_verdict": "REFUTED",
+        "extraction": {
+          "raw_items": [
+            {
+              "quote": "United States G.D.P is above 3 percent for the first time in fourteen years but the press took odd months and said it was 2.9.",
+              "proposition": null,
+              "context_quotes": []
+            }
+          ],
+          "accepted": [
+            {
+              "claim": "United States G.D.P is above 3 percent for the first time in fourteen years but the press took odd months and said it was 2.9.",
+              "quote_index": 0,
+              "start_idx": 0,
+              "end_idx": 126,
+              "proposition": "United States G.D.P is above 3 percent for the first time in fourteen years but the press took odd months and said it was 2.9.",
+              "proposition_status": "literal_quote_unverified_semantics",
+              "context_dependencies": [],
+              "guard_flags": [],
+              "semantic_status": "not_independently_verified"
+            }
+          ],
+          "rejected": [],
+          "errors": []
+        },
+        "evidence_review": {
+          "valid": true,
+          "approved": false,
+          "error": null,
+          "citation": null
+        },
+        "termination_reason": "hidden_review_not_approved",
+        "decision_source": "direct"
+      },
+      "review_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}",
+      "input_sha256": "8fa6c6661b47f4355321a4451d0fa24a5deb7d3e09e24d78d9f808c1bded7f70"
+    }
+  ],
+  "test_run_sha256": "ce1f9279f0af89db3e9c4b8015824014ea113feba679ab5626ad083ca8ee85d8",
+  "scope": "All invoked H reviews, including rejected/invalid reviews; post-run explanation only, never tuning or full-test semantic acceptance."
+}

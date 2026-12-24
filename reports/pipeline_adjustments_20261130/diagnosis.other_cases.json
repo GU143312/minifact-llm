@@ -1,0 +1,19 @@
+{
+  "reviewer": "Codex Agent",
+  "human_review": false,
+  "scope": "Remaining 11 of 56 original development cases without a consumed feedback transition; diagnostic review only",
+  "cases": [
+    {"id":"MFI-D-0004","finding":"First JSON invalid; one format repair returns a complete source assertion; all four methods correct."},
+    {"id":"MFI-D-0008","finding":"Format retry restores full original assertion, but both candidates misclassify it. Information omission alone cannot explain this error."},
+    {"id":"MFR-0439","finding":"Format repair returns the comparison but omits the Indian-market qualifier; final label remains correct."},
+    {"id":"MFI-D-0003","finding":"Both extraction attempts fail literal alignment. Correct final label comes from exact-D fallback, not successful decomposition."},
+    {"id":"MFI-D-0023","finding":"Complete source assertion retained; truncated feedback is rejected. Candidates are correct where D abstains; no feedback repair can be credited."},
+    {"id":"MFR-2372","finding":"Both extraction attempts fail literal alignment, triggering D fallback. Abstention remains; discarded attempts receive no extraction credit."},
+    {"id":"MFI-D-0022","finding":"Initial JSON invalid; repaired extraction retains full assertion and final label is correct."},
+    {"id":"MFI-D-0013","finding":"Initial JSON invalid; repaired extraction retains full assertion, yet all methods abstain."},
+    {"id":"MFR-0620","finding":"Initial JSON invalid; repaired extraction retains full assertion and all methods are correct."},
+    {"id":"MFI-D-0020","finding":"Lewis Carroll attribution is omitted, but feedback returns no issue. Correct final label does not establish semantic correctness."},
+    {"id":"MFR-1255","finding":"Initial JSON invalid; repaired extraction retains full assertion. Candidates are correct where D is wrong; no feedback revision occurred."}
+  ],
+  "combined_coverage": "45 feedback-transition cases plus these 11 cases cover all 56 development samples. Seven D-correct/candidate-wrong regressions also have explicit entries in diagnosis.review.json."
+}

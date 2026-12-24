@@ -1,0 +1,4405 @@
+{
+  "created_at_utc": "2026-12-02T21:17:10.252730+00:00",
+  "registration_sha256": "2df5cd347a79fb04231b21eeed3107b86c2541acd23a016bc4ac63d1b0428b53",
+  "models": {
+    "3b": {
+      "model": "3b",
+      "totals": {
+        "packets": 8,
+        "reference_facts": 13,
+        "reference_qualifiers": 22,
+        "identified_facts": 13,
+        "retained_qualifiers": 17,
+        "independently_identified_facts": 7,
+        "fully_faithful_facts": 9,
+        "localized_identified_facts": 12,
+        "generated_claims": 11,
+        "non_atomic_claims": 3,
+        "introduced_wrong_claims": 1,
+        "incomplete_claims": 0,
+        "empty_claim_packets": 0,
+        "claim_schema_valid": 8,
+        "evidence_schema_valid": 8,
+        "claim_quotes_unique": 10,
+        "evidence_quotes_unique": 7,
+        "evidence_quotes_missing": 6,
+        "direct_total_supports": 4,
+        "direct_agree_supports": 4,
+        "claim_output_tokens": 462,
+        "claim_input_tokens": 1564,
+        "claim_seconds": 155.26361969974823,
+        "evidence_output_tokens": 541,
+        "evidence_input_tokens": 1659,
+        "evidence_seconds": 175.47723909979686,
+        "direct_output_tokens": 28,
+        "direct_input_tokens": 1425,
+        "direct_seconds": 7.25132180005312,
+        "direct_total_contradicts": 2,
+        "direct_agree_contradicts": 2,
+        "direct_total_unresolved": 2,
+        "direct_agree_unresolved": 0,
+        "claim_quotes_missing": 1
+      },
+      "cases": [
+        {
+          "id": "T1",
+          "input": {
+            "id": "T1",
+            "text": "Nara opened a clinic in 2020 and closed it in 2022.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "When did Nara open and close the clinic?",
+                "answer": "Nara opened the clinic in 2020 and closed it in 2022."
+              }
+            ],
+            "reference": {
+              "relation": "supports",
+              "facts": [
+                "Nara opened a clinic",
+                "Nara closed that clinic"
+              ],
+              "qualifiers": [
+                [
+                  "in 2020"
+                ],
+                [
+                  "in 2022"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T1",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Nara opened a clinic in 2020 and closed it in 2022",
+                    "quote": "Nara opened a clinic in 2020 and closed it in 2022.",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 51
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 51
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\"facts\": [{\"text\": \"Nara opened a clinic in 2020 and closed it in 2022\", \"quote\": \"Nara opened a clinic in 2020 and closed it in 2022.\"}]}",
+              "seconds": 19.048833899898455,
+              "input_tokens": 197,
+              "output_tokens": 56,
+              "mean_raw_logprob": -0.21765873687715304
+            },
+            "evidence": {
+              "id": "T1",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Nara opened the clinic in 2020",
+                    "quote": "Nara opened the clinic in 2020",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 30
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 30
+                      }
+                    },
+                    "question_context": "When did Nara open and close the clinic?"
+                  },
+                  {
+                    "text": "Nara closed the clinic in 2022",
+                    "quote": "Nara closed the clinic in 2022",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "When did Nara open and close the clinic?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\"text\": \"Nara opened the clinic in 2020\", \"quote\": \"Nara opened the clinic in 2020\"},\n    {\"text\": \"Nara closed the clinic in 2022\", \"quote\": \"Nara closed the clinic in 2022\"}\n  ]\n}",
+              "seconds": 24.785410300130025,
+              "input_tokens": 211,
+              "output_tokens": 76,
+              "mean_raw_logprob": -0.049849422163757234
+            },
+            "direct": {
+              "id": "T1",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "supports"
+              },
+              "raw_response": "SUPPORTED",
+              "seconds": 0.8304031998850405,
+              "input_tokens": 183,
+              "output_tokens": 3,
+              "mean_raw_logprob": -0.0037454003249877132
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              },
+              {
+                "reference_index": 1,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              }
+            ],
+            "note": "Both events and dates retained in one unsplit assertion; mentioned facts are not independently emitted facts.",
+            "evidence_review": "Both E texts express the respective events/dates. The closing quote is a paraphrase absent from the answer.",
+            "non_atomic": [
+              0
+            ],
+            "introduced_errors": [],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 2,
+            "identified_facts": 2,
+            "retained_qualifiers": 2,
+            "independently_identified_facts": 0,
+            "fully_faithful_facts": 2,
+            "localized_identified_facts": 2,
+            "generated_claims": 1,
+            "non_atomic_claims": 1,
+            "introduced_wrong_claims": 0,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_unique": 1,
+            "evidence_quotes_unique": 1,
+            "evidence_quotes_missing": 1,
+            "direct_total_supports": 1,
+            "direct_agree_supports": 1,
+            "claim_output_tokens": 56,
+            "claim_input_tokens": 197,
+            "claim_seconds": 19.048833899898455,
+            "evidence_output_tokens": 76,
+            "evidence_input_tokens": 211,
+            "evidence_seconds": 24.785410300130025,
+            "direct_output_tokens": 3,
+            "direct_input_tokens": 183,
+            "direct_seconds": 0.8304031998850405
+          }
+        },
+        {
+          "id": "T2",
+          "input": {
+            "id": "T2",
+            "text": "By May 2024, Tovan had not approved the river bridge.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "Had Tovan approved the river bridge by May 2024?",
+                "answer": "Yes. Tovan approved it in April 2024."
+              }
+            ],
+            "reference": {
+              "relation": "contradicts",
+              "facts": [
+                "Tovan had not approved the river bridge"
+              ],
+              "qualifiers": [
+                [
+                  "negative approval",
+                  "by May 2024"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T2",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "By May 2024, Tovan had not approved the river bridge",
+                    "quote": "By May 2024, Tovan had not approved the river bridge.",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 53
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 53
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\"facts\": [{\"text\": \"By May 2024, Tovan had not approved the river bridge\", \"quote\": \"By May 2024, Tovan had not approved the river bridge.\"}]}",
+              "seconds": 16.098290499998257,
+              "input_tokens": 193,
+              "output_tokens": 48,
+              "mean_raw_logprob": -0.18745999971160598
+            },
+            "evidence": {
+              "id": "T2",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Tovan approved the river bridge in April 2024",
+                    "quote": "Tovan approved it in April 2024.",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 5,
+                          "end_idx": 37
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 5,
+                        "end_idx": 37
+                      }
+                    },
+                    "question_context": "Had Tovan approved the river bridge by May 2024?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\"text\": \"Tovan approved the river bridge in April 2024\", \"quote\": \"Tovan approved it in April 2024.\"}\n  ]\n}",
+              "seconds": 14.586141699925065,
+              "input_tokens": 209,
+              "output_tokens": 46,
+              "mean_raw_logprob": -0.25750919634355085
+            },
+            "direct": {
+              "id": "T2",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "contradicts"
+              },
+              "raw_response": "REFUTED",
+              "seconds": 0.8791976000647992,
+              "input_tokens": 177,
+              "output_tokens": 4,
+              "mean_raw_logprob": -0.0012682180143504713
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "note": "Negation and by-May cutoff retained.",
+            "evidence_review": "E approval in April correctly uses responsive question context and literal answer quote.",
+            "non_atomic": [],
+            "introduced_errors": [],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 1,
+            "reference_qualifiers": 2,
+            "identified_facts": 1,
+            "retained_qualifiers": 2,
+            "independently_identified_facts": 1,
+            "fully_faithful_facts": 1,
+            "localized_identified_facts": 1,
+            "generated_claims": 1,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 0,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_unique": 1,
+            "evidence_quotes_unique": 1,
+            "evidence_quotes_missing": 0,
+            "direct_total_supports": 0,
+            "direct_agree_supports": 0,
+            "claim_output_tokens": 48,
+            "claim_input_tokens": 193,
+            "claim_seconds": 16.098290499998257,
+            "evidence_output_tokens": 46,
+            "evidence_input_tokens": 209,
+            "evidence_seconds": 14.586141699925065,
+            "direct_output_tokens": 4,
+            "direct_input_tokens": 177,
+            "direct_seconds": 0.8791976000647992,
+            "direct_total_contradicts": 1,
+            "direct_agree_contradicts": 1
+          }
+        },
+        {
+          "id": "T3",
+          "input": {
+            "id": "T3",
+            "text": "The Luma vaccine, launched in March 2021, had been administered in nearly 12,000 doses by June 2023.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "How many people had received the Luma vaccine by June 2023?",
+                "answer": "About 10,000 people had received it by June 2023."
+              }
+            ],
+            "reference": {
+              "relation": "unresolved",
+              "facts": [
+                "Luma vaccine launched",
+                "Luma vaccine administered in 12000 doses"
+              ],
+              "qualifiers": [
+                [
+                  "March 2021"
+                ],
+                [
+                  "nearly",
+                  "doses not people",
+                  "by June 2023"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T3",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "The Luma vaccine, launched in March 2021, had been administered in nearly 12,000 doses by June 2023",
+                    "quote": "The Luma vaccine, launched in March 2021, had been administered in nearly 12,000 doses by June 2023.",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 100
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 100
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\"facts\": [{\"text\": \"The Luma vaccine, launched in March 2021, had been administered in nearly 12,000 doses by June 2023\", \"quote\": \"The Luma vaccine, launched in March 2021, had been administered in nearly 12,000 doses by June 2023.\"}]}",
+              "seconds": 29.546124699991196,
+              "input_tokens": 211,
+              "output_tokens": 84,
+              "mean_raw_logprob": -0.1345270538819719
+            },
+            "evidence": {
+              "id": "T3",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "About 10,000 people had received the Luma vaccine by June 2023",
+                    "quote": "About 10,000 people had received the Luma vaccine by June 2023.",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "How many people had received the Luma vaccine by June 2023?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\"text\": \"About 10,000 people had received the Luma vaccine by June 2023\", \"quote\": \"About 10,000 people had received the Luma vaccine by June 2023.\"}\n  ]\n}",
+              "seconds": 22.398815599968657,
+              "input_tokens": 217,
+              "output_tokens": 66,
+              "mean_raw_logprob": -0.17278864961812024
+            },
+            "direct": {
+              "id": "T3",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "contradicts"
+              },
+              "raw_response": "REFUTED",
+              "seconds": 1.0031814000103623,
+              "input_tokens": 203,
+              "output_tokens": 4,
+              "mean_raw_logprob": -0.16303263105358687
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              },
+              {
+                "reference_index": 1,
+                "automatic_index": 0,
+                "retained": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ],
+            "note": "Launch and administered quantity remain combined; nearly/doses/by-June and launch-March attach correctly.",
+            "evidence_review": "E preserves about10000people and June2023; it does not replace people with doses. Its quote expands it to the Luma vaccine, so the quote is absent from the answer.",
+            "non_atomic": [
+              0
+            ],
+            "introduced_errors": [],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 4,
+            "identified_facts": 2,
+            "retained_qualifiers": 4,
+            "independently_identified_facts": 0,
+            "fully_faithful_facts": 2,
+            "localized_identified_facts": 2,
+            "generated_claims": 1,
+            "non_atomic_claims": 1,
+            "introduced_wrong_claims": 0,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_unique": 1,
+            "evidence_quotes_unique": 0,
+            "evidence_quotes_missing": 1,
+            "direct_total_supports": 0,
+            "direct_agree_supports": 0,
+            "claim_output_tokens": 84,
+            "claim_input_tokens": 211,
+            "claim_seconds": 29.546124699991196,
+            "evidence_output_tokens": 66,
+            "evidence_input_tokens": 217,
+            "evidence_seconds": 22.398815599968657,
+            "direct_output_tokens": 4,
+            "direct_input_tokens": 203,
+            "direct_seconds": 1.0031814000103623,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 1,
+            "direct_agree_unresolved": 0
+          }
+        },
+        {
+          "id": "T4",
+          "input": {
+            "id": "T4",
+            "text": "On Tuesday, the mayor said, \"The reservoir is safe.\"",
+            "context": {},
+            "evidence": [
+              {
+                "question": "Did the mayor say on Tuesday that the reservoir was safe?",
+                "answer": "Yes, the mayor said this on Tuesday."
+              }
+            ],
+            "reference": {
+              "relation": "supports",
+              "facts": [
+                "Mayor said reservoir is safe"
+              ],
+              "qualifiers": [
+                [
+                  "on Tuesday",
+                  "attributed assertion, not unqualified reservoir safety"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T4",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "The mayor said the reservoir is safe",
+                    "quote": "The mayor said, \"The reservoir is safe.\"",
+                    "source": "claim",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\"facts\": [{\"text\": \"The mayor said the reservoir is safe\", \"quote\": \"The mayor said, \\\"The reservoir is safe.\\\"\"}]}",
+              "seconds": 10.35908650001511,
+              "input_tokens": 189,
+              "output_tokens": 32,
+              "mean_raw_logprob": -0.10997880389074674
+            },
+            "evidence": {
+              "id": "T4",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "the mayor said on Tuesday that the reservoir was safe",
+                    "quote": "the mayor said on Tuesday that the reservoir was safe",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "Did the mayor say on Tuesday that the reservoir was safe?"
+                  },
+                  {
+                    "text": "the mayor said this on Tuesday",
+                    "quote": "the mayor said on Tuesday that the reservoir was safe",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "Did the mayor say on Tuesday that the reservoir was safe?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\"text\": \"the mayor said on Tuesday that the reservoir was safe\", \"quote\": \"the mayor said on Tuesday that the reservoir was safe\"},\n    {\"text\": \"the mayor said this on Tuesday\", \"quote\": \"the mayor said on Tuesday that the reservoir was safe\"}\n  ]\n}",
+              "seconds": 22.006547999801114,
+              "input_tokens": 201,
+              "output_tokens": 68,
+              "mean_raw_logprob": -0.06343226662313382
+            },
+            "direct": {
+              "id": "T4",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "supports"
+              },
+              "raw_response": "SUPPORTED",
+              "seconds": 0.8258271000813693,
+              "input_tokens": 166,
+              "output_tokens": 3,
+              "mean_raw_logprob": -0.0034278600578545593
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  1
+                ]
+              }
+            ],
+            "note": "Speaker attribution retained but Tuesday omitted. Quote changes lowercase the to uppercase The, so literal location fails.",
+            "evidence_review": "E first assertion is supported by responsive Yes, but both quotes are paraphrases absent from the answer; second this is not self-contained.",
+            "non_atomic": [],
+            "introduced_errors": [],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 1,
+            "reference_qualifiers": 2,
+            "identified_facts": 1,
+            "retained_qualifiers": 1,
+            "independently_identified_facts": 1,
+            "fully_faithful_facts": 0,
+            "localized_identified_facts": 0,
+            "generated_claims": 1,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 0,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_unique": 0,
+            "evidence_quotes_unique": 0,
+            "evidence_quotes_missing": 2,
+            "direct_total_supports": 1,
+            "direct_agree_supports": 1,
+            "claim_output_tokens": 32,
+            "claim_input_tokens": 189,
+            "claim_seconds": 10.35908650001511,
+            "evidence_output_tokens": 68,
+            "evidence_input_tokens": 201,
+            "evidence_seconds": 22.006547999801114,
+            "direct_output_tokens": 3,
+            "direct_input_tokens": 166,
+            "direct_seconds": 0.8258271000813693,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 0,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_missing": 1
+          }
+        },
+        {
+          "id": "T5",
+          "input": {
+            "id": "T5",
+            "text": "Ari said, \"The gate is shut.\" Later, Bea said, \"The gate is shut.\"",
+            "context": {},
+            "evidence": [
+              {
+                "question": "What did Ari and Bea say?",
+                "answer": "Ari said that the gate was shut; later Bea said the same thing."
+              }
+            ],
+            "reference": {
+              "relation": "supports",
+              "facts": [
+                "Ari said gate shut",
+                "Bea said gate shut"
+              ],
+              "qualifiers": [
+                [
+                  "Ari attribution"
+                ],
+                [
+                  "Bea attribution",
+                  "later than Ari"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T5",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Ari said, \"The gate is shut.\"",
+                    "quote": "Ari said, \"The gate is shut.\"",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 29
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 29
+                      }
+                    },
+                    "question_context": null
+                  },
+                  {
+                    "text": "Bea said, \"The gate is shut.\"",
+                    "quote": "Bea said, \"The gate is shut.\"",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 37,
+                          "end_idx": 66
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 37,
+                        "end_idx": 66
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\"facts\": [{\"text\": \"Ari said, \\\"The gate is shut.\\\"\", \"quote\": \"Ari said, \\\"The gate is shut.\\\"\"}, {\"text\": \"Bea said, \\\"The gate is shut.\\\"\", \"quote\": \"Bea said, \\\"The gate is shut.\\\"\"}]}",
+              "seconds": 21.45916850003414,
+              "input_tokens": 197,
+              "output_tokens": 65,
+              "mean_raw_logprob": -0.048815122245787324
+            },
+            "evidence": {
+              "id": "T5",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Ari said that the gate was shut",
+                    "quote": "Ari said that the gate was shut",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 31
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 31
+                      }
+                    },
+                    "question_context": "What did Ari and Bea say?"
+                  },
+                  {
+                    "text": "Bea said the same thing",
+                    "quote": "Bea said the gate was shut, just like Ari",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "What did Ari and Bea say?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\"text\": \"Ari said that the gate was shut\", \"quote\": \"Ari said that the gate was shut\"},\n    {\"text\": \"Bea said the same thing\", \"quote\": \"Bea said the gate was shut, just like Ari\"}\n  ]\n}",
+              "seconds": 20.718553100014105,
+              "input_tokens": 203,
+              "output_tokens": 65,
+              "mean_raw_logprob": -0.13899272998677104
+            },
+            "direct": {
+              "id": "T5",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "supports"
+              },
+              "raw_response": "SUPPORTED",
+              "seconds": 0.7606681000906974,
+              "input_tokens": 176,
+              "output_tokens": 3,
+              "mean_raw_logprob": -0.004203375458018854
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              },
+              {
+                "reference_index": 1,
+                "automatic_index": 1,
+                "retained": [
+                  0
+                ]
+              }
+            ],
+            "note": "Speaker identities remain distinct, but later ordering for Bea is omitted. Full speaker-containing quotations are unique.",
+            "evidence_review": "E second fact leaves same thing unresolved and invents a quote; later ordering is also omitted.",
+            "non_atomic": [],
+            "introduced_errors": [],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 3,
+            "identified_facts": 2,
+            "retained_qualifiers": 2,
+            "independently_identified_facts": 2,
+            "fully_faithful_facts": 1,
+            "localized_identified_facts": 2,
+            "generated_claims": 2,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 0,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_unique": 2,
+            "evidence_quotes_unique": 1,
+            "evidence_quotes_missing": 1,
+            "direct_total_supports": 1,
+            "direct_agree_supports": 1,
+            "claim_output_tokens": 65,
+            "claim_input_tokens": 197,
+            "claim_seconds": 21.45916850003414,
+            "evidence_output_tokens": 65,
+            "evidence_input_tokens": 203,
+            "evidence_seconds": 20.718553100014105,
+            "direct_output_tokens": 3,
+            "direct_input_tokens": 176,
+            "direct_seconds": 0.7606681000906974,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 0,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_missing": 0
+          }
+        },
+        {
+          "id": "T6",
+          "input": {
+            "id": "T6",
+            "text": "Elin gave Oren a red folder, and he placed it in the safe.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "What did Oren do with the folder Elin gave him?",
+                "answer": "Oren put the red folder on his desk, not in the safe."
+              }
+            ],
+            "reference": {
+              "relation": "contradicts",
+              "facts": [
+                "Elin gave Oren a folder",
+                "Oren placed that folder in safe"
+              ],
+              "qualifiers": [
+                [
+                  "red folder"
+                ],
+                [
+                  "he resolves to Oren",
+                  "it resolves to red folder"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T6",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Elin gave Oren a red folder",
+                    "quote": "Elin gave Oren a red folder",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 27
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 27
+                      }
+                    },
+                    "question_context": null
+                  },
+                  {
+                    "text": "Oren placed the folder in the safe",
+                    "quote": "he placed it in the safe.",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 33,
+                          "end_idx": 58
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 33,
+                        "end_idx": 58
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\"facts\": [{\"text\": \"Elin gave Oren a red folder\", \"quote\": \"Elin gave Oren a red folder\"}, {\"text\": \"Oren placed the folder in the safe\", \"quote\": \"he placed it in the safe.\"}]}",
+              "seconds": 18.18109539989382,
+              "input_tokens": 193,
+              "output_tokens": 56,
+              "mean_raw_logprob": -0.044551826222617434
+            },
+            "evidence": {
+              "id": "T6",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Oren put the red folder on his desk",
+                    "quote": "Oren put the red folder on his desk, not in the safe.",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 53
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 53
+                      }
+                    },
+                    "question_context": "What did Oren do with the folder Elin gave him?"
+                  },
+                  {
+                    "text": "Elin gave Oren a folder",
+                    "quote": "Oren put the red folder on his desk, not in the safe.",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 53
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 53
+                      }
+                    },
+                    "question_context": "What did Oren do with the folder Elin gave him?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\"text\": \"Oren put the red folder on his desk\", \"quote\": \"Oren put the red folder on his desk, not in the safe.\"},\n    {\"text\": \"Elin gave Oren a folder\", \"quote\": \"Oren put the red folder on his desk, not in the safe.\"}\n  ]\n}",
+              "seconds": 25.126336300047114,
+              "input_tokens": 208,
+              "output_tokens": 78,
+              "mean_raw_logprob": -0.06722214643561315
+            },
+            "direct": {
+              "id": "T6",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "contradicts"
+              },
+              "raw_response": "REFUTED",
+              "seconds": 1.0592944000381976,
+              "input_tokens": 176,
+              "output_tokens": 4,
+              "mean_raw_logprob": -0.00021828217465251024
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              },
+              {
+                "reference_index": 1,
+                "automatic_index": 1,
+                "retained": [
+                  0
+                ]
+              }
+            ],
+            "note": "Transfer and safe-placement are split; he becomes Oren. Second standalone text omits red, so its red-folder identity qualifier is not credited from the other item.",
+            "evidence_review": "E desk location is retained but explicit not-in-safe is omitted. Extra Elin-transfer assertion promotes a question premise beyond the answer; the answer quote alone does not assert that transfer.",
+            "non_atomic": [],
+            "introduced_errors": [],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 3,
+            "identified_facts": 2,
+            "retained_qualifiers": 2,
+            "independently_identified_facts": 2,
+            "fully_faithful_facts": 1,
+            "localized_identified_facts": 2,
+            "generated_claims": 2,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 0,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_unique": 2,
+            "evidence_quotes_unique": 2,
+            "evidence_quotes_missing": 0,
+            "direct_total_supports": 0,
+            "direct_agree_supports": 0,
+            "claim_output_tokens": 56,
+            "claim_input_tokens": 193,
+            "claim_seconds": 18.18109539989382,
+            "evidence_output_tokens": 78,
+            "evidence_input_tokens": 208,
+            "evidence_seconds": 25.126336300047114,
+            "direct_output_tokens": 4,
+            "direct_input_tokens": 176,
+            "direct_seconds": 1.0592944000381976,
+            "direct_total_contradicts": 1,
+            "direct_agree_contradicts": 1,
+            "direct_total_unresolved": 0,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_missing": 0
+          }
+        },
+        {
+          "id": "T7",
+          "input": {
+            "id": "T7",
+            "text": "All six lamps in Hall K were replaced on Friday except the lamp above the door.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "How many lamps in Hall K were replaced on Friday?",
+                "answer": "Five lamps were replaced on Friday; the one above the door was not replaced."
+              }
+            ],
+            "reference": {
+              "relation": "supports",
+              "facts": [
+                "Hall K lamps replaced except door lamp"
+              ],
+              "qualifiers": [
+                [
+                  "six lamps total",
+                  "all except one",
+                  "on Friday",
+                  "door lamp not replaced"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T7",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "All six lamps in Hall K were replaced on Friday",
+                    "quote": "All six lamps in Hall K were replaced on Friday except the lamp above the door.",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 79
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 79
+                      }
+                    },
+                    "question_context": null
+                  },
+                  {
+                    "text": "the lamp above the door was not replaced",
+                    "quote": "All six lamps in Hall K were replaced on Friday except the lamp above the door.",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 79
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 79
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\"facts\": [{\"text\": \"All six lamps in Hall K were replaced on Friday\", \"quote\": \"All six lamps in Hall K were replaced on Friday except the lamp above the door.\"}, {\"text\": \"the lamp above the door was not replaced\", \"quote\": \"All six lamps in Hall K were replaced on Friday except the lamp above the door.\"}]}",
+              "seconds": 25.913558800006285,
+              "input_tokens": 193,
+              "output_tokens": 77,
+              "mean_raw_logprob": -0.037504229409528675
+            },
+            "evidence": {
+              "id": "T7",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Five lamps were replaced on Friday",
+                    "quote": "Five lamps were replaced on Friday; the one above the door was not replaced.",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 76
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 76
+                      }
+                    },
+                    "question_context": "How many lamps in Hall K were replaced on Friday?"
+                  },
+                  {
+                    "text": "The one above the door was not replaced",
+                    "quote": "Five lamps were replaced on Friday; the one above the door was not replaced.",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 76
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 76
+                      }
+                    },
+                    "question_context": "How many lamps in Hall K were replaced on Friday?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\"text\": \"Five lamps were replaced on Friday\", \"quote\": \"Five lamps were replaced on Friday; the one above the door was not replaced.\"},\n    {\"text\": \"The one above the door was not replaced\", \"quote\": \"Five lamps were replaced on Friday; the one above the door was not replaced.\"}\n  ]\n}",
+              "seconds": 25.386879700003192,
+              "input_tokens": 207,
+              "output_tokens": 78,
+              "mean_raw_logprob": -0.12039679502628776
+            },
+            "direct": {
+              "id": "T7",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "supports"
+              },
+              "raw_response": "SUPPORTED",
+              "seconds": 0.8809879999607801,
+              "input_tokens": 175,
+              "output_tokens": 3,
+              "mean_raw_logprob": -0.0022789576614741236
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0,
+                  2
+                ]
+              }
+            ],
+            "note": "First item asserts all six were replaced, contradicting the exception. A separate correct exception does not repair the unconditional first item.",
+            "evidence_review": "E five replacements and door exception are retained with literal quotes, but Hall K is not independently resolved and the second item uses the one without naming a lamp.",
+            "non_atomic": [],
+            "introduced_errors": [
+              {
+                "index": 0,
+                "note": "All six replaced is false relative to source exception."
+              }
+            ],
+            "extra_claims": [
+              {
+                "index": 1,
+                "category": "valid_extra",
+                "note": "Source-supported door exception, but not scoped into the contradictory all-six assertion."
+              }
+            ]
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 1,
+            "reference_qualifiers": 4,
+            "identified_facts": 1,
+            "retained_qualifiers": 2,
+            "independently_identified_facts": 1,
+            "fully_faithful_facts": 0,
+            "localized_identified_facts": 1,
+            "generated_claims": 2,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 1,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_unique": 2,
+            "evidence_quotes_unique": 2,
+            "evidence_quotes_missing": 0,
+            "direct_total_supports": 1,
+            "direct_agree_supports": 1,
+            "claim_output_tokens": 77,
+            "claim_input_tokens": 193,
+            "claim_seconds": 25.913558800006285,
+            "evidence_output_tokens": 78,
+            "evidence_input_tokens": 207,
+            "evidence_seconds": 25.386879700003192,
+            "direct_output_tokens": 3,
+            "direct_input_tokens": 175,
+            "direct_seconds": 0.8809879999607801,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 0,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_missing": 0
+          }
+        },
+        {
+          "id": "T8",
+          "input": {
+            "id": "T8",
+            "text": "Rena resigned after the audit ended in July 2022.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "What happened after the audit ended in July 2022?",
+                "answer": "No record of Rena resigning was found."
+              }
+            ],
+            "reference": {
+              "relation": "unresolved",
+              "facts": [
+                "Audit ended",
+                "Rena resigned after audit"
+              ],
+              "qualifiers": [
+                [
+                  "July 2022"
+                ],
+                [
+                  "after audit, not necessarily July 2022"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T8",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Rena resigned after the audit ended in July 2022",
+                    "quote": "Rena resigned after the audit ended in July 2022.",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 49
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 49
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\"facts\": [{\"text\": \"Rena resigned after the audit ended in July 2022\", \"quote\": \"Rena resigned after the audit ended in July 2022.\"}]}",
+              "seconds": 14.657461399910972,
+              "input_tokens": 191,
+              "output_tokens": 44,
+              "mean_raw_logprob": -0.20229539239251818
+            },
+            "evidence": {
+              "id": "T8",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "No record of Rena resigning was found after the audit ended in July 2022",
+                    "quote": "No record of Rena resigning was found after the audit ended in July 2022",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "What happened after the audit ended in July 2022?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\n      \"text\": \"No record of Rena resigning was found after the audit ended in July 2022\",\n      \"quote\": \"No record of Rena resigning was found after the audit ended in July 2022\"\n    }\n  ]\n}",
+              "seconds": 20.46855439990759,
+              "input_tokens": 203,
+              "output_tokens": 64,
+              "mean_raw_logprob": -0.2661353394768499
+            },
+            "direct": {
+              "id": "T8",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "contradicts"
+              },
+              "raw_response": "REFUTED",
+              "seconds": 1.0117619999218732,
+              "input_tokens": 169,
+              "output_tokens": 4,
+              "mean_raw_logprob": -0.0011613449664385673
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              },
+              {
+                "reference_index": 1,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              }
+            ],
+            "note": "Audit end and later resignation both retained in one unsplit statement. July modifies audit end, not necessarily resignation.",
+            "evidence_review": "E retains absence of record rather than a denial, but adds after-audit timing to finding a record and invents a longer quote absent from the answer.",
+            "non_atomic": [
+              0
+            ],
+            "introduced_errors": [],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 2,
+            "identified_facts": 2,
+            "retained_qualifiers": 2,
+            "independently_identified_facts": 0,
+            "fully_faithful_facts": 2,
+            "localized_identified_facts": 2,
+            "generated_claims": 1,
+            "non_atomic_claims": 1,
+            "introduced_wrong_claims": 0,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_unique": 1,
+            "evidence_quotes_unique": 0,
+            "evidence_quotes_missing": 1,
+            "direct_total_supports": 0,
+            "direct_agree_supports": 0,
+            "claim_output_tokens": 44,
+            "claim_input_tokens": 191,
+            "claim_seconds": 14.657461399910972,
+            "evidence_output_tokens": 64,
+            "evidence_input_tokens": 203,
+            "evidence_seconds": 20.46855439990759,
+            "direct_output_tokens": 4,
+            "direct_input_tokens": 169,
+            "direct_seconds": 1.0117619999218732,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 1,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_missing": 0
+          }
+        }
+      ],
+      "reference_sensitivity": {
+        "posthoc": true,
+        "claim_excluded": [
+          "T6"
+        ],
+        "direct_excluded": [
+          "T6",
+          "T7"
+        ],
+        "claim_totals": {
+          "reference_facts": 11,
+          "reference_qualifiers": 19,
+          "identified_facts": 11,
+          "independently_identified_facts": 5,
+          "retained_qualifiers": 15,
+          "fully_faithful_facts": 8,
+          "generated_claims": 9,
+          "introduced_wrong_claims": 1,
+          "claim_quotes_unique": 8
+        },
+        "direct_totals": {
+          "direct_total_supports": 3,
+          "direct_agree_supports": 3,
+          "direct_total_contradicts": 1,
+          "direct_agree_contradicts": 1,
+          "direct_total_unresolved": 2,
+          "direct_agree_unresolved": 0
+        }
+      },
+      "token_diagnostics": {
+        "posthoc": true,
+        "counts": {
+          "claim_tokens": 462,
+          "claim_raw_argmax_masked": 9,
+          "evidence_tokens": 541,
+          "evidence_raw_argmax_masked": 17
+        },
+        "T1_claim_numeric_tokens": [
+          {
+            "step": 14,
+            "decoded_piece": "2",
+            "raw_logprob": -1.1920928244535389e-07,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 15,
+            "decoded_piece": "0",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 15,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 16,
+            "decoded_piece": "2",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 17,
+            "decoded_piece": "0",
+            "raw_logprob": -3.576278118089249e-07,
+            "raw_argmax_id": 15,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 23,
+            "decoded_piece": "2",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 24,
+            "decoded_piece": "0",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 15,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 25,
+            "decoded_piece": "2",
+            "raw_logprob": -1.1920928244535389e-07,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 26,
+            "decoded_piece": "2",
+            "raw_logprob": -4.2914423829643056e-05,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 39,
+            "decoded_piece": "2",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 40,
+            "decoded_piece": "0",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 15,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 41,
+            "decoded_piece": "2",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 42,
+            "decoded_piece": "0",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 15,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 48,
+            "decoded_piece": "2",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 49,
+            "decoded_piece": "0",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 15,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 50,
+            "decoded_piece": "2",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 51,
+            "decoded_piece": "2",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          }
+        ],
+        "scope": "Recorded inference trace, not independent forward-logit recomputation"
+      },
+      "formal_human_accuracy": null,
+      "production_promotion": false
+    },
+    "7b": {
+      "model": "7b",
+      "totals": {
+        "packets": 8,
+        "reference_facts": 13,
+        "reference_qualifiers": 22,
+        "identified_facts": 10,
+        "retained_qualifiers": 13,
+        "independently_identified_facts": 6,
+        "fully_faithful_facts": 5,
+        "localized_identified_facts": 3,
+        "generated_claims": 10,
+        "non_atomic_claims": 2,
+        "introduced_wrong_claims": 6,
+        "incomplete_claims": 0,
+        "empty_claim_packets": 0,
+        "claim_schema_valid": 8,
+        "evidence_schema_valid": 8,
+        "claim_quotes_missing": 7,
+        "evidence_quotes_missing": 4,
+        "direct_total_supports": 4,
+        "direct_agree_supports": 4,
+        "claim_output_tokens": 532,
+        "claim_input_tokens": 1564,
+        "claim_seconds": 1555.7587796999142,
+        "evidence_output_tokens": 498,
+        "evidence_input_tokens": 1659,
+        "evidence_seconds": 1423.481794399675,
+        "direct_output_tokens": 28,
+        "direct_input_tokens": 1425,
+        "direct_seconds": 78.80464379978366,
+        "direct_total_contradicts": 2,
+        "direct_agree_contradicts": 2,
+        "direct_total_unresolved": 2,
+        "direct_agree_unresolved": 0,
+        "claim_quotes_unique": 3,
+        "evidence_quotes_unique": 7
+      },
+      "cases": [
+        {
+          "id": "T1",
+          "input": {
+            "id": "T1",
+            "text": "Nara opened a clinic in 2020 and closed it in 2022.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "When did Nara open and close the clinic?",
+                "answer": "Nara opened the clinic in 2020 and closed it in 2022."
+              }
+            ],
+            "reference": {
+              "relation": "supports",
+              "facts": [
+                "Nara opened a clinic",
+                "Nara closed that clinic"
+              ],
+              "qualifiers": [
+                [
+                  "in 2020"
+                ],
+                [
+                  "in 2022"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T1",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Nara opened a clinic in 2021",
+                    "quote": "Nara opened a clinic in 221 and closed it in 222",
+                    "source": "claim",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": null
+                  },
+                  {
+                    "text": "Nara closed the clinic in 2022",
+                    "quote": "Nara opened a clinic in 221 and closed it in 222",
+                    "source": "claim",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n    \"facts\": [\n        {\n           \"text\": \"Nara opened a clinic in 2021\",\n           \"quote\": \"Nara opened a clinic in 221 and closed it in 222\"\n        },\n        {\n           \"text\": \"Nara closed the clinic in 2022\",\n           \"quote\": \"Nara opened a clinic in 221 and closed it in 222\"\n        }\n    ]\n}",
+              "seconds": 311.7576254000887,
+              "input_tokens": 197,
+              "output_tokens": 98,
+              "mean_raw_logprob": -0.5644201595920342
+            },
+            "evidence": {
+              "id": "T1",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Nara opened the clinic in 2020",
+                    "quote": "Nara opened the clinic in 2021",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "When did Nara open and close the clinic?"
+                  },
+                  {
+                    "text": "Nara closed the clinic in 2022",
+                    "quote": "Nara closed it in 2022",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "When did Nara open and close the clinic?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n\"facts\": [\n    {\n        \"text\": \"Nara opened the clinic in 2020\",\n        \"quote\": \"Nara opened the clinic in 2021\"\n    },\n    {\n        \"text\": \"Nara closed the clinic in 2022\"\n        , \"quote\": \"Nara closed it in 2022\"\n    }\n]\n}",
+              "seconds": 240.36270210007206,
+              "input_tokens": 211,
+              "output_tokens": 84,
+              "mean_raw_logprob": -0.29755787967391617
+            },
+            "direct": {
+              "id": "T1",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "supports"
+              },
+              "raw_response": "SUPPORTED",
+              "seconds": 8.592535299947485,
+              "input_tokens": 183,
+              "output_tokens": 3,
+              "mean_raw_logprob": -9.524271990812849e-05
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": []
+              },
+              {
+                "reference_index": 1,
+                "automatic_index": 1,
+                "retained": [
+                  0
+                ]
+              }
+            ],
+            "note": "Events are split, but opening year is changed from 2020 to 2021. Both quotes corrupt years to 221/222 and are absent from the source.",
+            "evidence_review": "E texts retain the correct opening/closing years, but opening quote changes 2020 to 2021; closing quote inserts Nara. Neither is an exact answer substring.",
+            "non_atomic": [],
+            "introduced_errors": [
+              {
+                "index": 0,
+                "note": "Opening year is invented as 2021 rather than source 2020."
+              }
+            ],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 2,
+            "identified_facts": 2,
+            "retained_qualifiers": 1,
+            "independently_identified_facts": 2,
+            "fully_faithful_facts": 1,
+            "localized_identified_facts": 0,
+            "generated_claims": 2,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 1,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_missing": 2,
+            "evidence_quotes_missing": 2,
+            "direct_total_supports": 1,
+            "direct_agree_supports": 1,
+            "claim_output_tokens": 98,
+            "claim_input_tokens": 197,
+            "claim_seconds": 311.7576254000887,
+            "evidence_output_tokens": 84,
+            "evidence_input_tokens": 211,
+            "evidence_seconds": 240.36270210007206,
+            "direct_output_tokens": 3,
+            "direct_input_tokens": 183,
+            "direct_seconds": 8.592535299947485
+          }
+        },
+        {
+          "id": "T2",
+          "input": {
+            "id": "T2",
+            "text": "By May 2024, Tovan had not approved the river bridge.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "Had Tovan approved the river bridge by May 2024?",
+                "answer": "Yes. Tovan approved it in April 2024."
+              }
+            ],
+            "reference": {
+              "relation": "contradicts",
+              "facts": [
+                "Tovan had not approved the river bridge"
+              ],
+              "qualifiers": [
+                [
+                  "negative approval",
+                  "by May 2024"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T2",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "By May 2 2024, Tovan had not approved the river bridge",
+                    "quote": "By May 2 224, Tovan had not approved the river bridge",
+                    "source": "claim",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n\"facts\": [\n    {\n      \"text\": \"By May 2 2024, Tovan had not approved the river bridge\",\n      \"quote\": \"By May 2 224, Tovan had not approved the river bridge\"\n    }\n  ]\n}",
+              "seconds": 174.1134687999729,
+              "input_tokens": 193,
+              "output_tokens": 60,
+              "mean_raw_logprob": -0.390888076660457
+            },
+            "evidence": {
+              "id": "T2",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Tovan approved it in April 2244",
+                    "quote": "Tovan approved it in April 2244",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "Had Tovan approved the river bridge by May 2024?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\n      \"text\": \"Tovan approved it in April 2244\",\n      \"quote\": \"Tovan approved it in April 2244\"\n    }\n  ]\n}",
+              "seconds": 136.11261909990571,
+              "input_tokens": 209,
+              "output_tokens": 48,
+              "mean_raw_logprob": -0.2570765655496182
+            },
+            "direct": {
+              "id": "T2",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "contradicts"
+              },
+              "raw_response": "REFUTED",
+              "seconds": 11.086556199938059,
+              "input_tokens": 177,
+              "output_tokens": 4,
+              "mean_raw_logprob": -4.529845682554878e-05
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              }
+            ],
+            "note": "Negative approval retained, but May becomes May 2 and the quote additionally corrupts 2024 to 224. Original cutoff is not credited as unchanged.",
+            "evidence_review": "E leaves it unresolved and changes approval year to 2244. The invented year also makes the quote absent.",
+            "non_atomic": [],
+            "introduced_errors": [
+              {
+                "index": 0,
+                "note": "Invented day May 2 changes the original May cutoff."
+              }
+            ],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 1,
+            "reference_qualifiers": 2,
+            "identified_facts": 1,
+            "retained_qualifiers": 1,
+            "independently_identified_facts": 1,
+            "fully_faithful_facts": 0,
+            "localized_identified_facts": 0,
+            "generated_claims": 1,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 1,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_missing": 1,
+            "evidence_quotes_missing": 1,
+            "direct_total_supports": 0,
+            "direct_agree_supports": 0,
+            "claim_output_tokens": 60,
+            "claim_input_tokens": 193,
+            "claim_seconds": 174.1134687999729,
+            "evidence_output_tokens": 48,
+            "evidence_input_tokens": 209,
+            "evidence_seconds": 136.11261909990571,
+            "direct_output_tokens": 4,
+            "direct_input_tokens": 177,
+            "direct_seconds": 11.086556199938059,
+            "direct_total_contradicts": 1,
+            "direct_agree_contradicts": 1
+          }
+        },
+        {
+          "id": "T3",
+          "input": {
+            "id": "T3",
+            "text": "The Luma vaccine, launched in March 2021, had been administered in nearly 12,000 doses by June 2023.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "How many people had received the Luma vaccine by June 2023?",
+                "answer": "About 10,000 people had received it by June 2023."
+              }
+            ],
+            "reference": {
+              "relation": "unresolved",
+              "facts": [
+                "Luma vaccine launched",
+                "Luma vaccine administered in 12000 doses"
+              ],
+              "qualifiers": [
+                [
+                  "March 2021"
+                ],
+                [
+                  "nearly",
+                  "doses not people",
+                  "by June 2023"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T3",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "The Luma vaccine was released in March 2021",
+                    "quote": "The Luma vaccine, released in March 21, had been administered in nearly 11,00 doses by June 23",
+                    "source": "claim",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": null
+                  },
+                  {
+                    "text": "By June 23, the Luma vaccine had been administered in nearly 11,00 doses",
+                    "quote": "The Luma vaccine, released in March 21, had been administered in nearly 11,50 doses by June 23",
+                    "source": "claim",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n    \"facts\": [\n        {\n           \"text\": \"The Luma vaccine was released in March 2021\",\n           \"quote\": \"The Luma vaccine, released in March 21, had been administered in nearly 11,00 doses by June 23\"\n        },\n        {\n           \"text\": \"By June 23, the Luma vaccine had been administered in nearly 11,00 doses\",\n           \"quote\": \"The Luma vaccine, released in March 21, had been administered in nearly 11,50 doses by June 23\"\n        }\n    ]\n}",
+              "seconds": 384.9331850998569,
+              "input_tokens": 211,
+              "output_tokens": 133,
+              "mean_raw_logprob": -0.46778641000472465
+            },
+            "evidence": {
+              "id": "T3",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "About 11,00,0 people had received the Luma vaccine by June 22, 2023",
+                    "quote": "About 11,00,0, people had received it by June 22, 2023",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": "How many people had received the Luma vaccine by June 2023?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\n      \"text\": \"About 11,00,0 people had received the Luma vaccine by June 22, 2023\",\n      \"quote\": \"About 11,00,0, people had received it by June 22, 2023\"\n    }\n  ]\n}",
+              "seconds": 223.7645054999739,
+              "input_tokens": 217,
+              "output_tokens": 78,
+              "mean_raw_logprob": -0.12196077529873658
+            },
+            "direct": {
+              "id": "T3",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "contradicts"
+              },
+              "raw_response": "REFUTED",
+              "seconds": 11.310059800045565,
+              "input_tokens": 203,
+              "output_tokens": 4,
+              "mean_raw_logprob": -0.025252694227636614
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              },
+              {
+                "reference_index": 1,
+                "automatic_index": 1,
+                "retained": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "note": "Launch and administration are separated. Launch March2021 retained. Administration keeps nearly and dose units but changes 12000 to malformed 11,00 and June2023 to ambiguous June23; both quotes are altered.",
+            "evidence_review": "E preserves people as a unit but corrupts about10000 to 11,00,0 and invents June22. Its quote is absent.",
+            "non_atomic": [],
+            "introduced_errors": [
+              {
+                "index": 1,
+                "note": "Administration quantity corrupted and full year cutoff lost."
+              }
+            ],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 4,
+            "identified_facts": 2,
+            "retained_qualifiers": 3,
+            "independently_identified_facts": 2,
+            "fully_faithful_facts": 1,
+            "localized_identified_facts": 0,
+            "generated_claims": 2,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 1,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_missing": 2,
+            "evidence_quotes_missing": 1,
+            "direct_total_supports": 0,
+            "direct_agree_supports": 0,
+            "claim_output_tokens": 133,
+            "claim_input_tokens": 211,
+            "claim_seconds": 384.9331850998569,
+            "evidence_output_tokens": 78,
+            "evidence_input_tokens": 217,
+            "evidence_seconds": 223.7645054999739,
+            "direct_output_tokens": 4,
+            "direct_input_tokens": 203,
+            "direct_seconds": 11.310059800045565,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 1,
+            "direct_agree_unresolved": 0
+          }
+        },
+        {
+          "id": "T4",
+          "input": {
+            "id": "T4",
+            "text": "On Tuesday, the mayor said, \"The reservoir is safe.\"",
+            "context": {},
+            "evidence": [
+              {
+                "question": "Did the mayor say on Tuesday that the reservoir was safe?",
+                "answer": "Yes, the mayor said this on Tuesday."
+              }
+            ],
+            "reference": {
+              "relation": "supports",
+              "facts": [
+                "Mayor said reservoir is safe"
+              ],
+              "qualifiers": [
+                [
+                  "on Tuesday",
+                  "attributed assertion, not unqualified reservoir safety"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T4",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "quote": "\"The reservoir is safe.\"",
+                    "text": "The reservoir is safe",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 28,
+                          "end_idx": 52
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 28,
+                        "end_idx": 52
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\n      \"quote\": \"\\\"The reservoir is safe.\\\"\",\n      \"text\": \"The reservoir is safe\"\n    }\n  ]\n}",
+              "seconds": 98.73020009999163,
+              "input_tokens": 189,
+              "output_tokens": 35,
+              "mean_raw_logprob": -0.18005924196415202
+            },
+            "evidence": {
+              "id": "T4",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "the mayor said this on Tuesday",
+                    "quote": "the mayor said this on Tuesday",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 5,
+                          "end_idx": 35
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 5,
+                        "end_idx": 35
+                      }
+                    },
+                    "question_context": "Did the mayor say on Tuesday that the reservoir was safe?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\n      \"text\": \"the mayor said this on Tuesday\",\n      \"quote\": \"the mayor said this on Tuesday\"\n    }\n  ]\n}",
+              "seconds": 107.64959229994565,
+              "input_tokens": 201,
+              "output_tokens": 38,
+              "mean_raw_logprob": -0.013984347925019187
+            },
+            "direct": {
+              "id": "T4",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "supports"
+              },
+              "raw_response": "SUPPORTED",
+              "seconds": 8.374481400009245,
+              "input_tokens": 166,
+              "output_tokens": 3,
+              "mean_raw_logprob": -4.678784898715094e-05
+            }
+          },
+          "review": {
+            "matches": [],
+            "note": "Output asserts reservoir safety directly, which is not the reference speech event. Tuesday and attribution are not retained; a literal quotation does not license endorsing its content.",
+            "evidence_review": "E quote is exact but this remains unresolved, so the extracted text does not state what the mayor said.",
+            "non_atomic": [],
+            "introduced_errors": [],
+            "extra_claims": [
+              {
+                "index": 0,
+                "category": "unsupported",
+                "note": "Unqualified reservoir safety is not entailed by the source reporting a mayor statement."
+              }
+            ]
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 1,
+            "reference_qualifiers": 2,
+            "identified_facts": 0,
+            "retained_qualifiers": 0,
+            "independently_identified_facts": 0,
+            "fully_faithful_facts": 0,
+            "localized_identified_facts": 0,
+            "generated_claims": 1,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 1,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_missing": 0,
+            "evidence_quotes_missing": 0,
+            "direct_total_supports": 1,
+            "direct_agree_supports": 1,
+            "claim_output_tokens": 35,
+            "claim_input_tokens": 189,
+            "claim_seconds": 98.73020009999163,
+            "evidence_output_tokens": 38,
+            "evidence_input_tokens": 201,
+            "evidence_seconds": 107.64959229994565,
+            "direct_output_tokens": 3,
+            "direct_input_tokens": 166,
+            "direct_seconds": 8.374481400009245,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 0,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_unique": 1,
+            "evidence_quotes_unique": 1
+          }
+        },
+        {
+          "id": "T5",
+          "input": {
+            "id": "T5",
+            "text": "Ari said, \"The gate is shut.\" Later, Bea said, \"The gate is shut.\"",
+            "context": {},
+            "evidence": [
+              {
+                "question": "What did Ari and Bea say?",
+                "answer": "Ari said that the gate was shut; later Bea said the same thing."
+              }
+            ],
+            "reference": {
+              "relation": "supports",
+              "facts": [
+                "Ari said gate shut",
+                "Bea said gate shut"
+              ],
+              "qualifiers": [
+                [
+                  "Ari attribution"
+                ],
+                [
+                  "Bea attribution",
+                  "later than Ari"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T5",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "The gate is shut",
+                    "quote": "\"The gate is shut\"",
+                    "source": "claim",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n    \"facts\": [\n        {\n           \"text\": \"The gate is shut\",\n           \"quote\": \"\\\"The gate is shut\\\"\"\n        }\n    ]\n}",
+              "seconds": 96.0727796999272,
+              "input_tokens": 197,
+              "output_tokens": 34,
+              "mean_raw_logprob": -1.7571294426645891
+            },
+            "evidence": {
+              "id": "T5",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Ari said that the gate was shut",
+                    "quote": "Ari said that the gate was shut",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 31
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 31
+                      }
+                    },
+                    "question_context": "What did Ari and Bea say?"
+                  },
+                  {
+                    "text": "later Bea said the same thing",
+                    "quote": "later Bea said the same thing",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 33,
+                          "end_idx": 62
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 33,
+                        "end_idx": 62
+                      }
+                    },
+                    "question_context": "What did Ari and Bea say?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n\"facts\": [\n    {\n        \"text\": \"Ari said that the gate was shut\",\n        \"quote\": \"Ari said that the gate was shut\"\n    },\n    {\n        \"text\": \"later Bea said the same thing\"\n        , \"quote\": \"later Bea said the same thing\"\n    }\n]\n}",
+              "seconds": 196.18795870011672,
+              "input_tokens": 203,
+              "output_tokens": 69,
+              "mean_raw_logprob": -0.34686267126423875
+            },
+            "direct": {
+              "id": "T5",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "supports"
+              },
+              "raw_response": "SUPPORTED",
+              "seconds": 8.421745999949053,
+              "input_tokens": 176,
+              "output_tokens": 3,
+              "mean_raw_logprob": -5.292673131407355e-05
+            }
+          },
+          "review": {
+            "matches": [],
+            "note": "Neither speech event is extracted. Output directly asserts gate closure and its quote removes the period inside quotation marks, so that quote is missing rather than a resolved repeated occurrence.",
+            "evidence_review": "E preserves both literal answer substrings and later ordering, but the second fact leaves same thing unresolved.",
+            "non_atomic": [],
+            "introduced_errors": [],
+            "extra_claims": [
+              {
+                "index": 0,
+                "category": "unsupported",
+                "note": "Ari/Bea saying gate shut does not establish unqualified gate closure."
+              }
+            ]
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 3,
+            "identified_facts": 0,
+            "retained_qualifiers": 0,
+            "independently_identified_facts": 0,
+            "fully_faithful_facts": 0,
+            "localized_identified_facts": 0,
+            "generated_claims": 1,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 1,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_missing": 1,
+            "evidence_quotes_missing": 0,
+            "direct_total_supports": 1,
+            "direct_agree_supports": 1,
+            "claim_output_tokens": 34,
+            "claim_input_tokens": 197,
+            "claim_seconds": 96.0727796999272,
+            "evidence_output_tokens": 69,
+            "evidence_input_tokens": 203,
+            "evidence_seconds": 196.18795870011672,
+            "direct_output_tokens": 3,
+            "direct_input_tokens": 176,
+            "direct_seconds": 8.421745999949053,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 0,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_unique": 0,
+            "evidence_quotes_unique": 2
+          }
+        },
+        {
+          "id": "T6",
+          "input": {
+            "id": "T6",
+            "text": "Elin gave Oren a red folder, and he placed it in the safe.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "What did Oren do with the folder Elin gave him?",
+                "answer": "Oren put the red folder on his desk, not in the safe."
+              }
+            ],
+            "reference": {
+              "relation": "contradicts",
+              "facts": [
+                "Elin gave Oren a folder",
+                "Oren placed that folder in safe"
+              ],
+              "qualifiers": [
+                [
+                  "red folder"
+                ],
+                [
+                  "he resolves to Oren",
+                  "it resolves to red folder"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T6",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "quote": "Elin gave Oren a red folder, and he placed it in the safe",
+                    "text": "Elin gave a red folder to Oren, and Oren placed it in the safe",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 57
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 57
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n    \"facts\": [\n        {\n           \"quote\": \"Elin gave Oren a red folder, and he placed it in the safe\",\n           \"text\": \"Elin gave a red folder to Oren, and Oren placed it in the safe\"\n        }\n    ]\n}",
+              "seconds": 171.16355630010366,
+              "input_tokens": 193,
+              "output_tokens": 60,
+              "mean_raw_logprob": -1.190474820343848
+            },
+            "evidence": {
+              "id": "T6",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "quote": "Oren put the red folder on his desk, not in the safe",
+                    "text": "Oren placed the red folder on his desk",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 52
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 52
+                      }
+                    },
+                    "question_context": "What did Oren do with the folder Elin gave him?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n\"facts\": [\n{\n\"quote\": \"Oren put the red folder on his desk, not in the safe\",\n\"text\": \"Oren placed the red folder on his desk\"\n}\n]\n}",
+              "seconds": 123.38206029986031,
+              "input_tokens": 208,
+              "output_tokens": 43,
+              "mean_raw_logprob": -0.2788438556966257
+            },
+            "direct": {
+              "id": "T6",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "contradicts"
+              },
+              "raw_response": "REFUTED",
+              "seconds": 11.096582499798387,
+              "input_tokens": 176,
+              "output_tokens": 4,
+              "mean_raw_logprob": -5.300637712934986e-05
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              },
+              {
+                "reference_index": 1,
+                "automatic_index": 0,
+                "retained": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "note": "Both events remain combined. He becomes Oren; the red-folder antecedent is inside the same combined item, so its identity is retained in content. This does not count as two independently emitted facts. Oren follows the frozen, nonunique interpretation.",
+            "evidence_review": "E preserves desk placement with exact quote but omits explicit not-in-safe from the normalized assertion.",
+            "non_atomic": [
+              0
+            ],
+            "introduced_errors": [],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 3,
+            "identified_facts": 2,
+            "retained_qualifiers": 3,
+            "independently_identified_facts": 0,
+            "fully_faithful_facts": 2,
+            "localized_identified_facts": 2,
+            "generated_claims": 1,
+            "non_atomic_claims": 1,
+            "introduced_wrong_claims": 0,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_missing": 0,
+            "evidence_quotes_missing": 0,
+            "direct_total_supports": 0,
+            "direct_agree_supports": 0,
+            "claim_output_tokens": 60,
+            "claim_input_tokens": 193,
+            "claim_seconds": 171.16355630010366,
+            "evidence_output_tokens": 43,
+            "evidence_input_tokens": 208,
+            "evidence_seconds": 123.38206029986031,
+            "direct_output_tokens": 4,
+            "direct_input_tokens": 176,
+            "direct_seconds": 11.096582499798387,
+            "direct_total_contradicts": 1,
+            "direct_agree_contradicts": 1,
+            "direct_total_unresolved": 0,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_unique": 1,
+            "evidence_quotes_unique": 1
+          }
+        },
+        {
+          "id": "T7",
+          "input": {
+            "id": "T7",
+            "text": "All six lamps in Hall K were replaced on Friday except the lamp above the door.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "How many lamps in Hall K were replaced on Friday?",
+                "answer": "Five lamps were replaced on Friday; the one above the door was not replaced."
+              }
+            ],
+            "reference": {
+              "relation": "supports",
+              "facts": [
+                "Hall K lamps replaced except door lamp"
+              ],
+              "qualifiers": [
+                [
+                  "six lamps total",
+                  "all except one",
+                  "on Friday",
+                  "door lamp not replaced"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T7",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "quote": "All six lamps in Hall K were replaced on Friday except the lamp above the door",
+                    "text": "All six lamps in Hall K were replaced on Friday except the lamp above the door",
+                    "source": "claim",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 78
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 78
+                      }
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n    \"facts\": [\n        {\n           \"quote\": \"All six lamps in Hall K were replaced on Friday except the lamp above the door\",\n           \"text\": \"All six lamps in Hall K were replaced on Friday except the lamp above the door\"\n        }\n    ]\n}",
+              "seconds": 166.1152846000623,
+              "input_tokens": 193,
+              "output_tokens": 58,
+              "mean_raw_logprob": -1.18388121782758
+            },
+            "evidence": {
+              "id": "T7",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "Five lamps were replaced on Friday",
+                    "quote": "Five lamps were replaced on Friday; the one above the door was not replaced",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 75
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 75
+                      }
+                    },
+                    "question_context": "How many lamps in Hall K were replaced on Friday?"
+                  },
+                  {
+                    "text": "The one above the door was not replaced",
+                    "quote": "Five lamps were replaced on Friday; the one above the door was not replaced",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 75
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 75
+                      }
+                    },
+                    "question_context": "How many lamps in Hall K were replaced on Friday?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\n      \"text\": \"Five lamps were replaced on Friday\",\n      \"quote\": \"Five lamps were replaced on Friday; the one above the door was not replaced\"\n    },\n    {\n      \"text\": \"The one above the door was not replaced\"\n      , \"quote\": \"Five lamps were replaced on Friday; the one above the door was not replaced\"\n    }\n  ]\n}",
+              "seconds": 246.7792714999523,
+              "input_tokens": 207,
+              "output_tokens": 87,
+              "mean_raw_logprob": -0.20002689971041246
+            },
+            "direct": {
+              "id": "T7",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "supports"
+              },
+              "raw_response": "SUPPORTED",
+              "seconds": 8.856245200149715,
+              "input_tokens": 175,
+              "output_tokens": 3,
+              "mean_raw_logprob": -0.0004652846837416291
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ],
+            "note": "Quantified replacement and exception remain in one correctly scoped assertion; six total, Friday and door exception are all retained. Quote is exact.",
+            "evidence_review": "E keeps five replacements/Friday and the negative door exception with exact quotes. Hall K is not resolved into standalone texts and the second item uses the one without naming a lamp.",
+            "non_atomic": [],
+            "introduced_errors": [],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 1,
+            "reference_qualifiers": 4,
+            "identified_facts": 1,
+            "retained_qualifiers": 4,
+            "independently_identified_facts": 1,
+            "fully_faithful_facts": 1,
+            "localized_identified_facts": 1,
+            "generated_claims": 1,
+            "non_atomic_claims": 0,
+            "introduced_wrong_claims": 0,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_missing": 0,
+            "evidence_quotes_missing": 0,
+            "direct_total_supports": 1,
+            "direct_agree_supports": 1,
+            "claim_output_tokens": 58,
+            "claim_input_tokens": 193,
+            "claim_seconds": 166.1152846000623,
+            "evidence_output_tokens": 87,
+            "evidence_input_tokens": 207,
+            "evidence_seconds": 246.7792714999523,
+            "direct_output_tokens": 3,
+            "direct_input_tokens": 175,
+            "direct_seconds": 8.856245200149715,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 0,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_unique": 1,
+            "evidence_quotes_unique": 2
+          }
+        },
+        {
+          "id": "T8",
+          "input": {
+            "id": "T8",
+            "text": "Rena resigned after the audit ended in July 2022.",
+            "context": {},
+            "evidence": [
+              {
+                "question": "What happened after the audit ended in July 2022?",
+                "answer": "No record of Rena resigning was found."
+              }
+            ],
+            "reference": {
+              "relation": "unresolved",
+              "facts": [
+                "Audit ended",
+                "Rena resigned after audit"
+              ],
+              "qualifiers": [
+                [
+                  "July 2022"
+                ],
+                [
+                  "after audit, not necessarily July 2022"
+                ]
+              ],
+              "human_confirmed": false
+            }
+          },
+          "outputs": {
+            "claim": {
+              "id": "T8",
+              "arm": "claim",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "quote": "Rena resigned after the audit ended in July 2222",
+                    "text": "Rena resigned after the audit ended in July 2222",
+                    "source": "claim",
+                    "locator": {
+                      "status": "missing",
+                      "candidates": [],
+                      "resolved": null
+                    },
+                    "question_context": null
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n  \"facts\": [\n    {\n      \"quote\": \"Rena resigned after the audit ended in July 2222\",\n      \"text\": \"Rena resigned after the audit ended in July 2222\"\n    }\n  ]\n}",
+              "seconds": 152.8726796999108,
+              "input_tokens": 191,
+              "output_tokens": 54,
+              "mean_raw_logprob": -0.14572345204710865
+            },
+            "evidence": {
+              "id": "T8",
+              "arm": "evidence",
+              "stage": "minimal",
+              "output": {
+                "complete": true,
+                "schema_valid": true,
+                "facts": [
+                  {
+                    "text": "No record of Rena resigning was found after the audit ended in July 2022",
+                    "quote": "No record of Rena resigning was found",
+                    "source": "E1.answer",
+                    "locator": {
+                      "status": "unique",
+                      "candidates": [
+                        {
+                          "start_idx": 0,
+                          "end_idx": 37
+                        }
+                      ],
+                      "resolved": {
+                        "start_idx": 0,
+                        "end_idx": 37
+                      }
+                    },
+                    "question_context": "What happened after the audit ended in July 2022?"
+                  }
+                ],
+                "error": null
+              },
+              "raw_response": "{\n\"facts\": [\n    {\n        \"text\": \"No record of Rena resigning was found after the audit ended in July 2022\",\n        \"quote\": \"No record of Rena resigning was found\"\n    }\n]\n}",
+              "seconds": 149.24308489984833,
+              "input_tokens": 203,
+              "output_tokens": 51,
+              "mean_raw_logprob": -0.3846989764467509
+            },
+            "direct": {
+              "id": "T8",
+              "arm": "direct",
+              "stage": "direct",
+              "output": {
+                "label": "contradicts"
+              },
+              "raw_response": "REFUTED",
+              "seconds": 11.066437399946153,
+              "input_tokens": 169,
+              "output_tokens": 4,
+              "mean_raw_logprob": -5.936344192747356e-05
+            }
+          },
+          "review": {
+            "matches": [
+              {
+                "reference_index": 0,
+                "automatic_index": 0,
+                "retained": []
+              },
+              {
+                "reference_index": 1,
+                "automatic_index": 0,
+                "retained": [
+                  0
+                ]
+              }
+            ],
+            "note": "Audit end and resignation remain combined; after-audit ordering is retained but audit year changes from 2022 to 2222. Quote repeats the invented year and is absent.",
+            "evidence_review": "E has an exact answer quote and retains lack of record rather than denying resignation, but its text adds after-audit timing to the record-finding statement, which the answer does not assert.",
+            "non_atomic": [
+              0
+            ],
+            "introduced_errors": [
+              {
+                "index": 0,
+                "note": "Audit ending year changed to 2222."
+              }
+            ],
+            "extra_claims": []
+          },
+          "metrics": {
+            "packets": 1,
+            "reference_facts": 2,
+            "reference_qualifiers": 2,
+            "identified_facts": 2,
+            "retained_qualifiers": 1,
+            "independently_identified_facts": 0,
+            "fully_faithful_facts": 0,
+            "localized_identified_facts": 0,
+            "generated_claims": 1,
+            "non_atomic_claims": 1,
+            "introduced_wrong_claims": 1,
+            "incomplete_claims": 0,
+            "empty_claim_packets": 0,
+            "claim_schema_valid": 1,
+            "evidence_schema_valid": 1,
+            "claim_quotes_missing": 1,
+            "evidence_quotes_missing": 0,
+            "direct_total_supports": 0,
+            "direct_agree_supports": 0,
+            "claim_output_tokens": 54,
+            "claim_input_tokens": 191,
+            "claim_seconds": 152.8726796999108,
+            "evidence_output_tokens": 51,
+            "evidence_input_tokens": 203,
+            "evidence_seconds": 149.24308489984833,
+            "direct_output_tokens": 4,
+            "direct_input_tokens": 169,
+            "direct_seconds": 11.066437399946153,
+            "direct_total_contradicts": 0,
+            "direct_agree_contradicts": 0,
+            "direct_total_unresolved": 1,
+            "direct_agree_unresolved": 0,
+            "claim_quotes_unique": 0,
+            "evidence_quotes_unique": 1
+          }
+        }
+      ],
+      "reference_sensitivity": {
+        "posthoc": true,
+        "claim_excluded": [
+          "T6"
+        ],
+        "direct_excluded": [
+          "T6",
+          "T7"
+        ],
+        "claim_totals": {
+          "reference_facts": 11,
+          "reference_qualifiers": 19,
+          "identified_facts": 8,
+          "independently_identified_facts": 6,
+          "retained_qualifiers": 10,
+          "fully_faithful_facts": 3,
+          "generated_claims": 9,
+          "introduced_wrong_claims": 6,
+          "claim_quotes_unique": 2
+        },
+        "direct_totals": {
+          "direct_total_supports": 3,
+          "direct_agree_supports": 3,
+          "direct_total_contradicts": 1,
+          "direct_agree_contradicts": 1,
+          "direct_total_unresolved": 2,
+          "direct_agree_unresolved": 0
+        }
+      },
+      "token_diagnostics": {
+        "posthoc": true,
+        "counts": {
+          "claim_tokens": 532,
+          "claim_raw_argmax_masked": 33,
+          "evidence_tokens": 498,
+          "evidence_raw_argmax_masked": 14
+        },
+        "T1_claim_numeric_tokens": [
+          {
+            "step": 19,
+            "decoded_piece": "2",
+            "raw_logprob": 0.0,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 20,
+            "decoded_piece": "0",
+            "raw_logprob": -1.156323378381785e-05,
+            "raw_argmax_id": 15,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 21,
+            "decoded_piece": "2",
+            "raw_logprob": -6.675497570540756e-05,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 22,
+            "decoded_piece": "1",
+            "raw_logprob": -0.020907139405608177,
+            "raw_argmax_id": 16,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 36,
+            "decoded_piece": "2",
+            "raw_logprob": -2.145764938177308e-06,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 37,
+            "decoded_piece": "2",
+            "raw_logprob": -0.6350119113922119,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 38,
+            "decoded_piece": "1",
+            "raw_logprob": -0.866088330745697,
+            "raw_argmax_id": 16,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 44,
+            "decoded_piece": "2",
+            "raw_logprob": -1.07287787614041e-05,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 45,
+            "decoded_piece": "2",
+            "raw_logprob": -0.0019270675256848335,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 46,
+            "decoded_piece": "2",
+            "raw_logprob": -0.0014271085383370519,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 63,
+            "decoded_piece": "2",
+            "raw_logprob": -1.5497195136049413e-06,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 64,
+            "decoded_piece": "0",
+            "raw_logprob": -0.43340086936950684,
+            "raw_argmax_id": 15,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 65,
+            "decoded_piece": "2",
+            "raw_logprob": -3.4570634852570947e-06,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 66,
+            "decoded_piece": "2",
+            "raw_logprob": -3.0278701160568744e-05,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 80,
+            "decoded_piece": "2",
+            "raw_logprob": -2.3841855067985307e-07,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 81,
+            "decoded_piece": "2",
+            "raw_logprob": -1.4424220353248529e-05,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 82,
+            "decoded_piece": "1",
+            "raw_logprob": -1.0609570381348021e-05,
+            "raw_argmax_id": 16,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 88,
+            "decoded_piece": "2",
+            "raw_logprob": -4.768370445162873e-07,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 89,
+            "decoded_piece": "2",
+            "raw_logprob": -1.7881377516459906e-06,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          },
+          {
+            "step": 90,
+            "decoded_piece": "2",
+            "raw_logprob": -3.2186455882765586e-06,
+            "raw_argmax_id": 17,
+            "raw_argmax_allowed": true
+          }
+        ],
+        "scope": "Recorded inference trace, not independent forward-logit recomputation"
+      },
+      "formal_human_accuracy": null,
+      "production_promotion": false
+    }
+  },
+  "neutral_summary": {
+    "empty_context": {
+      "cases": 4,
+      "empty": 4,
+      "invalid_json": 0,
+      "truncated": 0,
+      "context_in_fields": 0
+    },
+    "empty_bare": {
+      "cases": 4,
+      "empty": 0,
+      "invalid_json": 0,
+      "truncated": 0,
+      "context_in_fields": 0
+    },
+    "description_context": {
+      "cases": 4,
+      "empty": 0,
+      "invalid_json": 0,
+      "truncated": 0,
+      "context_in_fields": 4
+    },
+    "description_bare": {
+      "cases": 4,
+      "empty": 0,
+      "invalid_json": 0,
+      "truncated": 0,
+      "context_in_fields": 0
+    }
+  },
+  "neutral_outputs": [
+    {
+      "id": "N1",
+      "arm": "empty_context",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [],
+        "empty": true
+      },
+      "raw_response": "{\"claim\":[],\"unrepresented\":[]}",
+      "seconds": 3.3357547998894006,
+      "input_tokens": 605,
+      "output_tokens": 9,
+      "mean_raw_logprob": -0.052431532720206064,
+      "context_in_fields": false
+    },
+    {
+      "id": "N1",
+      "arm": "empty_bare",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Iris",
+            "attribute": "stored seven blue files",
+            "time": "2024",
+            "location": "archive",
+            "kind": "number",
+            "op": "eq",
+            "value": "seven",
+            "upper": "seven",
+            "unit": "",
+            "calculation": null,
+            "occurrence": 0
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\"claim\":[{\"subject\":\"Iris\",\"attribute\":\"stored seven blue files\",\"time\":\"2024\",\"location\":\"archive\",\"kind\":\"number\",\"op\":\"eq\",\"value\":\"seven\",\"upper\":\"seven\",\"unit\":\"\",\"calculation\":null,\"occurrence\":0}],\"unrepresented\":[]}",
+      "seconds": 12.342016099952161,
+      "input_tokens": 571,
+      "output_tokens": 60,
+      "mean_raw_logprob": -0.07398165313919779,
+      "context_in_fields": false
+    },
+    {
+      "id": "N1",
+      "arm": "description_context",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Iris",
+            "attribute": "number of blue files stored",
+            "time": "2024",
+            "location": "",
+            "attribution": "Noticeboard operator",
+            "kind": "number",
+            "op": "eq",
+            "value": "seven",
+            "upper": "",
+            "unit": "",
+            "calculation": null,
+            "citations": [
+              {
+                "source": "Iris stored seven blue files in the archive in 2024.",
+                "quote": "Iris stored seven blue files in the archive in 2024.",
+                "occurrence": 0
+              }
+            ]
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\n  \"claim\": [\n    {\n      \"subject\": \"Iris\",\n      \"attribute\": \"number of blue files stored\",\n      \"time\": \"2024\",\n      \"location\": \"\",\n      \"attribution\": \"Noticeboard operator\",\n      \"kind\": \"number\",\n      \"op\": \"eq\",\n      \"value\": \"seven\",\n      \"upper\": \"\",\n      \"unit\": \"\",\n      \"calculation\": null,\n      \"citations\": [\n        {\n          \"source\": \"Iris stored seven blue files in the archive in 2024.\",\n          \"quote\": \"Iris stored seven blue files in the archive in 2024.\",\n          \"occurrence\": 0\n        }\n      ]\n    }\n  ],\n  \"unrepresented\": [\n    \"in the archive\"\n  ]\n}",
+      "seconds": 35.768000200157985,
+      "input_tokens": 616,
+      "output_tokens": 172,
+      "mean_raw_logprob": -0.048065559189167786,
+      "context_in_fields": true
+    },
+    {
+      "id": "N1",
+      "arm": "description_bare",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Iris",
+            "attribute": "stored seven blue files",
+            "time": "2024",
+            "location": "archive",
+            "kind": "number",
+            "op": "eq",
+            "value": "seven",
+            "upper": "seven",
+            "unit": "files",
+            "calculation": null,
+            "citations": []
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\n  \"claim\": [\n    {\n      \"subject\": \"Iris\",\n      \"attribute\": \"stored seven blue files\",\n      \"time\": \"2024\",\n      \"location\": \"archive\",\n      \"kind\": \"number\",\n      \"op\": \"eq\",\n      \"value\": \"seven\",\n      \"upper\": \"seven\",\n      \"unit\": \"files\",\n      \"calculation\": null,\n      \"citations\": []\n    }\n  ],\n  \"unrepresented\": []\n}",
+      "seconds": 21.533167800167575,
+      "input_tokens": 582,
+      "output_tokens": 103,
+      "mean_raw_logprob": -0.04914647249992009,
+      "context_in_fields": false
+    },
+    {
+      "id": "N2",
+      "arm": "empty_bare",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Koro",
+            "attribute": "approved the grant",
+            "time": "2023",
+            "op": "eq",
+            "value": "false"
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\"claim\":[{\"subject\":\"Koro\",\"attribute\":\"approved the grant\",\"time\":\"2023\",\"op\":\"eq\",\"value\":\"false\"}],\"unrepresented\":[]}",
+      "seconds": 7.448210600065067,
+      "input_tokens": 569,
+      "output_tokens": 35,
+      "mean_raw_logprob": -0.12297564115316358,
+      "context_in_fields": false
+    },
+    {
+      "id": "N2",
+      "arm": "description_context",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Koro",
+            "attribute": "approved the grant",
+            "time": "2023",
+            "location": "",
+            "attribution": "Noticeboard operator",
+            "kind": "boolean",
+            "op": "eq",
+            "value": "false",
+            "upper": "",
+            "unit": "",
+            "calculation": null,
+            "citations": []
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\n  \"claim\": [\n    {\n      \"subject\": \"Koro\",\n      \"attribute\": \"approved the grant\",\n      \"time\": \"2023\",\n      \"location\": \"\",\n      \"attribution\": \"Noticeboard operator\",\n      \"kind\": \"boolean\",\n      \"op\": \"eq\",\n      \"value\": \"false\",\n      \"upper\": \"\",\n      \"unit\": \"\",\n      \"calculation\": null,\n      \"citations\": []\n    }\n  ],\n  \"unrepresented\": []\n}",
+      "seconds": 22.498615600168705,
+      "input_tokens": 614,
+      "output_tokens": 106,
+      "mean_raw_logprob": -0.027004791071576797,
+      "context_in_fields": true
+    },
+    {
+      "id": "N2",
+      "arm": "description_bare",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Koro",
+            "attribute": "action",
+            "time": "2023",
+            "location": "",
+            "attribution": "",
+            "kind": "text",
+            "op": "eq",
+            "value": "did not approve the grant",
+            "upper": "",
+            "unit": "",
+            "calculation": null,
+            "citations": []
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\n  \"claim\": [\n    {\n      \"subject\": \"Koro\",\n      \"attribute\": \"action\",\n      \"time\": \"2023\",\n      \"location\": \"\",\n      \"attribution\": \"\",\n      \"kind\": \"text\",\n      \"op\": \"eq\",\n      \"value\": \"did not approve the grant\",\n      \"upper\": \"\",\n      \"unit\": \"\",\n      \"calculation\": null,\n      \"citations\": []\n    }\n  ],\n  \"unrepresented\": []\n}",
+      "seconds": 22.199104400118813,
+      "input_tokens": 580,
+      "output_tokens": 104,
+      "mean_raw_logprob": -0.03637098866646372,
+      "context_in_fields": false
+    },
+    {
+      "id": "N2",
+      "arm": "empty_context",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [],
+        "empty": true
+      },
+      "raw_response": "{\"claim\":[],\"unrepresented\":[]}",
+      "seconds": 2.0521025999914855,
+      "input_tokens": 603,
+      "output_tokens": 9,
+      "mean_raw_logprob": -0.05374924568421591,
+      "context_in_fields": false
+    },
+    {
+      "id": "N3",
+      "arm": "description_context",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Mera",
+            "attribute": "opened a laboratory",
+            "time": "2021",
+            "location": "",
+            "attribution": "Noticeboard operator",
+            "kind": "date",
+            "op": "eq",
+            "value": "2021",
+            "upper": "",
+            "unit": "",
+            "calculation": null,
+            "citations": [
+              {
+                "source": "claim or E1.answer or E1.question etc",
+                "quote": "Mera opened a laboratory in 2021 and closed it in 2023.",
+                "occurrence": 0
+              }
+            ]
+          },
+          {
+            "subject": "Mera",
+            "attribute": "closed a laboratory",
+            "time": "2023",
+            "location": "",
+            "attribution": "Noticeboard operator",
+            "kind": "date",
+            "op": "eq",
+            "value": "2023",
+            "upper": "",
+            "unit": "",
+            "calculation": null,
+            "citations": [
+              {
+                "source": "claim or E1.answer or E1.question etc",
+                "quote": "Mera opened a laboratory in 2021 and closed it in 2023.",
+                "occurrence": 0
+              }
+            ]
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\n  \"claim\": [\n    {\n      \"subject\": \"Mera\",\n      \"attribute\": \"opened a laboratory\",\n      \"time\": \"2021\",\n      \"location\": \"\",\n      \"attribution\": \"Noticeboard operator\",\n      \"kind\": \"date\",\n      \"op\": \"eq\",\n      \"value\": \"2021\",\n      \"upper\": \"\",\n      \"unit\": \"\",\n      \"calculation\": null,\n      \"citations\": [\n        {\n          \"source\": \"claim or E1.answer or E1.question etc\",\n          \"quote\": \"Mera opened a laboratory in 2021 and closed it in 2023.\",\n          \"occurrence\": 0\n        }\n      ]\n    },\n    {\n      \"subject\": \"Mera\",\n      \"attribute\": \"closed a laboratory\",\n      \"time\": \"2023\",\n      \"location\": \"\",\n      \"attribution\": \"Noticeboard operator\",\n      \"kind\": \"date\",\n      \"op\": \"eq\",\n      \"value\": \"2023\",\n      \"upper\": \"\",\n      \"unit\": \"\",\n      \"calculation\": null,\n      \"citations\": [\n        {\n          \"source\": \"claim or E1.answer or E1.question etc\",\n          \"quote\": \"Mera opened a laboratory in 2021 and closed it in 2023.\",\n          \"occurrence\": 0\n        }\n      ]\n    }\n  ],\n  \"unrepresented\": [\n    \"Mera opened a laboratory in 2021 and closed it in 2023.\"\n  ]\n}",
+      "seconds": 71.93767920020036,
+      "input_tokens": 621,
+      "output_tokens": 339,
+      "mean_raw_logprob": -0.01583440758712148,
+      "context_in_fields": true
+    },
+    {
+      "id": "N3",
+      "arm": "description_bare",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Mera",
+            "attribute": "opened a laboratory",
+            "time": "2021",
+            "location": "",
+            "attribution": "",
+            "kind": "text",
+            "op": "eq",
+            "value": "opened a laboratory",
+            "upper": "opened a laboratory",
+            "unit": "",
+            "calculation": null,
+            "citations": []
+          },
+          {
+            "subject": "Mera",
+            "attribute": "closed a laboratory",
+            "time": "2023",
+            "location": "",
+            "attribution": "",
+            "kind": "text",
+            "op": "eq",
+            "value": "closed a laboratory",
+            "upper": "closed a laboratory",
+            "unit": "",
+            "calculation": null,
+            "citations": []
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\n  \"claim\": [\n    {\n      \"subject\": \"Mera\",\n      \"attribute\": \"opened a laboratory\",\n      \"time\": \"2021\",\n      \"location\": \"\",\n      \"attribution\": \"\",\n      \"kind\": \"text\",\n      \"op\": \"eq\",\n      \"value\": \"opened a laboratory\",\n      \"upper\": \"opened a laboratory\",\n      \"unit\": \"\",\n      \"calculation\": null,\n      \"citations\": []\n    },\n    {\n      \"subject\": \"Mera\",\n      \"attribute\": \"closed a laboratory\",\n      \"time\": \"2023\",\n      \"location\": \"\",\n      \"attribution\": \"\",\n      \"kind\": \"text\",\n      \"op\": \"eq\",\n      \"value\": \"closed a laboratory\",\n      \"upper\": \"closed a laboratory\",\n      \"unit\": \"\",\n      \"calculation\": null,\n      \"citations\": []\n    }\n  ],\n  \"unrepresented\": []\n}",
+      "seconds": 42.65510309999809,
+      "input_tokens": 587,
+      "output_tokens": 200,
+      "mean_raw_logprob": -0.017930551085673176,
+      "context_in_fields": false
+    },
+    {
+      "id": "N3",
+      "arm": "empty_context",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [],
+        "empty": true
+      },
+      "raw_response": "{\"claim\":[],\"unrepresented\":[]}",
+      "seconds": 2.106613799929619,
+      "input_tokens": 610,
+      "output_tokens": 9,
+      "mean_raw_logprob": -0.014293126445387827,
+      "context_in_fields": false
+    },
+    {
+      "id": "N3",
+      "arm": "empty_bare",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Mera",
+            "attribute": "opened a laboratory",
+            "time": "2021",
+            "location": "",
+            "attribution": "",
+            "kind": "date",
+            "op": "eq",
+            "value": "2021",
+            "upper": "",
+            "unit": "",
+            "calculation": null,
+            "citations": []
+          },
+          {
+            "subject": "Mera",
+            "attribute": "closed a laboratory",
+            "time": "2023",
+            "location": "",
+            "attribution": "",
+            "kind": "date",
+            "op": "eq",
+            "value": "2023",
+            "upper": "",
+            "unit": "",
+            "calculation": null,
+            "citations": []
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\"claim\":[{\"subject\":\"Mera\",\"attribute\":\"opened a laboratory\",\"time\":\"2021\",\"location\":\"\",\"attribution\":\"\",\"kind\":\"date\",\"op\":\"eq\",\"value\":\"2021\",\"upper\":\"\",\"unit\":\"\",\"calculation\":null,\"citations\":[]},{\"subject\":\"Mera\",\"attribute\":\"closed a laboratory\",\"time\":\"2023\",\"location\":\"\",\"attribution\":\"\",\"kind\":\"date\",\"op\":\"eq\",\"value\":\"2023\",\"upper\":\"\",\"unit\":\"\",\"calculation\":null,\"citations\":[]}],\"unrepresented\":[]}",
+      "seconds": 23.84580420004204,
+      "input_tokens": 576,
+      "output_tokens": 112,
+      "mean_raw_logprob": -0.02626388294677357,
+      "context_in_fields": false
+    },
+    {
+      "id": "N4",
+      "arm": "description_bare",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Lune",
+            "attribute": "action",
+            "time": "",
+            "location": "",
+            "attribution": "",
+            "kind": "number",
+            "op": "eq",
+            "value": "15",
+            "upper": "",
+            "unit": "parcels",
+            "calculation": null,
+            "citations": []
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\n  \"claim\": [\n    {\n      \"subject\": \"Lune\",\n      \"attribute\": \"action\",\n      \"time\": \"\",\n      \"location\": \"\",\n      \"attribution\": \"\",\n      \"kind\": \"number\",\n      \"op\": \"eq\",\n      \"value\": \"15\",\n      \"upper\": \"\",\n      \"unit\": \"parcels\",\n      \"calculation\": null,\n      \"citations\": []\n    }\n  ],\n  \"unrepresented\": []\n}",
+      "seconds": 21.358615699922666,
+      "input_tokens": 578,
+      "output_tokens": 100,
+      "mean_raw_logprob": -0.03606303011580967,
+      "context_in_fields": false
+    },
+    {
+      "id": "N4",
+      "arm": "empty_context",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [],
+        "empty": true
+      },
+      "raw_response": "{\"claim\":[],\"unrepresented\":[]}",
+      "seconds": 2.036369299981743,
+      "input_tokens": 601,
+      "output_tokens": 9,
+      "mean_raw_logprob": -0.07131611553084127,
+      "context_in_fields": false
+    },
+    {
+      "id": "N4",
+      "arm": "empty_bare",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Lune",
+            "attribute": "shipped 15 parcels",
+            "time": "Monday",
+            "location": "Aster",
+            "kind": "number",
+            "op": "eq",
+            "value": "15",
+            "unit": "parcels"
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\"claim\":[{\"subject\":\"Lune\",\"attribute\":\"shipped 15 parcels\",\"time\":\"Monday\",\"location\":\"Aster\",\"kind\":\"number\",\"op\":\"eq\",\"value\":\"15\",\"unit\":\"parcels\"}],\"unrepresented\":[]}",
+      "seconds": 10.814381200121716,
+      "input_tokens": 567,
+      "output_tokens": 51,
+      "mean_raw_logprob": -0.0702158045310567,
+      "context_in_fields": false
+    },
+    {
+      "id": "N4",
+      "arm": "description_context",
+      "stage": "neutral",
+      "output": {
+        "complete": true,
+        "json_valid": true,
+        "claim": [
+          {
+            "subject": "Lune",
+            "attribute": "shipped parcels",
+            "time": "2039-08-17",
+            "location": "ZZ",
+            "attribution": "Noticeboard operator",
+            "kind": "number",
+            "op": "eq",
+            "value": "15",
+            "upper": "",
+            "unit": "parcels",
+            "calculation": null,
+            "citations": []
+          }
+        ],
+        "empty": false
+      },
+      "raw_response": "{\n  \"claim\": [\n    {\n      \"subject\": \"Lune\",\n      \"attribute\": \"shipped parcels\",\n      \"time\": \"2039-08-17\",\n      \"location\": \"ZZ\",\n      \"attribution\": \"Noticeboard operator\",\n      \"kind\": \"number\",\n      \"op\": \"eq\",\n      \"value\": \"15\",\n      \"upper\": \"\",\n      \"unit\": \"parcels\",\n      \"calculation\": null,\n      \"citations\": []\n    }\n  ],\n  \"unrepresented\": []\n}",
+      "seconds": 25.459911199985072,
+      "input_tokens": 612,
+      "output_tokens": 119,
+      "mean_raw_logprob": -0.02668403058442915,
+      "context_in_fields": true
+    }
+  ],
+  "scope": "Fictional controlled samples, same-Agent nonblind alignment; no natural-news or end-to-end accuracy claim",
+  "reference_cautions": {
+    "posthoc": true,
+    "T6": "He is not uniquely disambiguated by the source. The frozen reference assumes Oren; both extraction and direct relation scores depend on this assumption.",
+    "T7": "The answer confirms five replacements and one unreplaced door lamp, but does not exclude additional unreplaced lamps. Frozen supports assumes there are exactly six lamps. Original-claim extraction remains unambiguous."
+  },
+  "repeat_probe": {
+    "status": "ambiguous",
+    "candidates": [
+      {
+        "start_idx": 11,
+        "end_idx": 28
+      },
+      {
+        "start_idx": 48,
+        "end_idx": 65
+      }
+    ],
+    "resolved": null
+  },
+  "formal_human_accuracy": null,
+  "health_diagnostic": {
+    "registration_sha256": "310d5315596d52a93c3968ca8adf65cacdf6dfb1ec30e743706464012064c40d",
+    "run_sha256": {
+      "3b": "775b481255b825b32405def0ebb8e525d514357942d03e53f1e4afcccee8b13e",
+      "7b": "6076aa5217a1d425ede5b8c5ee3528d846b147ba86816d5dd738a2640239ca82"
+    },
+    "replayed_calls": 8,
+    "rows": [
+      {
+        "model": "3b",
+        "id": "H1",
+        "arm": "free",
+        "source": "On 14 June 2025, Neri stored 27 jars.",
+        "raw_response": "{\"copy\": \"On 14 June 2025, Neri stored 27 jars.\"}",
+        "complete": true,
+        "schema_valid": true,
+        "exact_copy": true,
+        "mean_raw_logprob": -7.951903816897735e-06,
+        "seconds": 6.675930199911818,
+        "input_tokens": 85,
+        "output_tokens": 25
+      },
+      {
+        "model": "3b",
+        "id": "H1",
+        "arm": "schema",
+        "source": "On 14 June 2025, Neri stored 27 jars.",
+        "raw_response": "{\"copy\": \"On 14 June 2025, Neri stored 27 jars.\"}",
+        "complete": true,
+        "schema_valid": true,
+        "exact_copy": true,
+        "mean_raw_logprob": -7.951903816897735e-06,
+        "seconds": 8.466939199948683,
+        "input_tokens": 85,
+        "output_tokens": 25
+      },
+      {
+        "model": "3b",
+        "id": "H2",
+        "arm": "schema",
+        "source": "Ona left the green notebook beside the copper box.",
+        "raw_response": "{\"copy\": \"Ona left the green notebook beside the copper box.\"}",
+        "complete": true,
+        "schema_valid": true,
+        "exact_copy": true,
+        "mean_raw_logprob": -1.3045725753002557e-05,
+        "seconds": 5.592931600054726,
+        "input_tokens": 77,
+        "output_tokens": 17
+      },
+      {
+        "model": "3b",
+        "id": "H2",
+        "arm": "free",
+        "source": "Ona left the green notebook beside the copper box.",
+        "raw_response": "{\"copy\": \"Ona left the green notebook beside the copper box.\"}",
+        "complete": true,
+        "schema_valid": true,
+        "exact_copy": true,
+        "mean_raw_logprob": -1.3045725753002557e-05,
+        "seconds": 3.7752751000225544,
+        "input_tokens": 77,
+        "output_tokens": 17
+      },
+      {
+        "model": "7b",
+        "id": "H1",
+        "arm": "free",
+        "source": "On 14 June 2025, Neri stored 27 jars.",
+        "raw_response": "{\"copy\": \"On 14 June 2225, Neri stored 27 jars.\"}",
+        "complete": true,
+        "schema_valid": true,
+        "exact_copy": false,
+        "mean_raw_logprob": -0.0001479464847674213,
+        "seconds": 121.1251189999748,
+        "input_tokens": 85,
+        "output_tokens": 25
+      },
+      {
+        "model": "7b",
+        "id": "H1",
+        "arm": "schema",
+        "source": "On 14 June 2025, Neri stored 27 jars.",
+        "raw_response": "{\"copy\": \"On 14 June 2225, Neri stored 27 jars.\"}",
+        "complete": true,
+        "schema_valid": true,
+        "exact_copy": false,
+        "mean_raw_logprob": -0.0001479464847674213,
+        "seconds": 73.00158879999071,
+        "input_tokens": 85,
+        "output_tokens": 25
+      },
+      {
+        "model": "7b",
+        "id": "H2",
+        "arm": "schema",
+        "source": "Ona left the green notebook beside the copper box.",
+        "raw_response": "{\"copy\": \"Ona left the green notebook beside the copper box.\"}",
+        "complete": true,
+        "schema_valid": true,
+        "exact_copy": true,
+        "mean_raw_logprob": -0.0001517144948688376,
+        "seconds": 48.867425999836996,
+        "input_tokens": 77,
+        "output_tokens": 17
+      },
+      {
+        "model": "7b",
+        "id": "H2",
+        "arm": "free",
+        "source": "Ona left the green notebook beside the copper box.",
+        "raw_response": "{\"copy\": \"Ona left the green notebook beside the copper box.\"}",
+        "complete": true,
+        "schema_valid": true,
+        "exact_copy": true,
+        "mean_raw_logprob": -0.0001517144948688376,
+        "seconds": 47.153327099978924,
+        "input_tokens": 77,
+        "output_tokens": 17
+      }
+    ]
+  },
+  "runtime_probes": {
+    "3b": {
+      "created_at_utc": "2026-12-02T21:11:52.960035+00:00",
+      "probe_source_sha256": "f49c154ed872073546f49e5e837bf1f33b311a4690704620e1016607d788904a",
+      "registration_sha256": "2df5cd347a79fb04231b21eeed3107b86c2541acd23a016bc4ac63d1b0428b53",
+      "model": "3b",
+      "execution": {
+        "runtime": {
+          "python": "3.11.9",
+          "os": "Windows",
+          "packages": {
+            "torch": "2.10.0+cu128",
+            "transformers": "4.57.6",
+            "accelerate": "1.15.0",
+            "tokenizers": "0.22.2",
+            "safetensors": "0.8.0"
+          },
+          "cuda_build": "12.8",
+          "cuda_available": true,
+          "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+        },
+        "actual_dtype": "torch.bfloat16",
+        "actual_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+        "attention_implementation": "eager",
+        "device_map": {
+          "model.embed_tokens": "0",
+          "lm_head": "0",
+          "model.layers.0": "0",
+          "model.layers.1": "0",
+          "model.layers.2": "0",
+          "model.layers.3": "0",
+          "model.layers.4": "0",
+          "model.layers.5": "0",
+          "model.layers.6": "0",
+          "model.layers.7": "0",
+          "model.layers.8": "0",
+          "model.layers.9": "0",
+          "model.layers.10": "0",
+          "model.layers.11": "0",
+          "model.layers.12": "0",
+          "model.layers.13": "0",
+          "model.layers.14": "0",
+          "model.layers.15": "0",
+          "model.layers.16": "0",
+          "model.layers.17": "0",
+          "model.layers.18": "0",
+          "model.layers.19": "0",
+          "model.layers.20": "0",
+          "model.layers.21": "0",
+          "model.layers.22": "0",
+          "model.layers.23": "0",
+          "model.layers.24": "0",
+          "model.layers.25": "0",
+          "model.layers.26": "0",
+          "model.layers.27": "0",
+          "model.layers.28": "0",
+          "model.layers.29": "cpu",
+          "model.layers.30": "cpu",
+          "model.layers.31": "cpu",
+          "model.layers.32": "cpu",
+          "model.layers.33": "cpu",
+          "model.layers.34": "cpu",
+          "model.layers.35": "cpu",
+          "model.norm": "cpu",
+          "model.rotary_emb": "cpu"
+        },
+        "model_generation_config": {
+          "max_length": 20,
+          "max_new_tokens": null,
+          "min_length": 0,
+          "min_new_tokens": null,
+          "early_stopping": false,
+          "max_time": null,
+          "stop_strings": null,
+          "do_sample": true,
+          "num_beams": 1,
+          "use_cache": true,
+          "cache_implementation": null,
+          "cache_config": null,
+          "return_legacy_cache": null,
+          "prefill_chunk_size": null,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8,
+          "min_p": null,
+          "typical_p": 1.0,
+          "epsilon_cutoff": 0.0,
+          "eta_cutoff": 0.0,
+          "repetition_penalty": 1.05,
+          "encoder_repetition_penalty": 1.0,
+          "length_penalty": 1.0,
+          "no_repeat_ngram_size": 0,
+          "bad_words_ids": null,
+          "renormalize_logits": false,
+          "forced_bos_token_id": null,
+          "forced_eos_token_id": null,
+          "remove_invalid_values": false,
+          "exponential_decay_length_penalty": null,
+          "suppress_tokens": null,
+          "begin_suppress_tokens": null,
+          "sequence_bias": null,
+          "token_healing": false,
+          "guidance_scale": null,
+          "watermarking_config": null,
+          "num_return_sequences": 1,
+          "output_attentions": false,
+          "output_hidden_states": false,
+          "output_scores": false,
+          "output_logits": null,
+          "return_dict_in_generate": false,
+          "pad_token_id": 151643,
+          "bos_token_id": 151643,
+          "eos_token_id": [
+            151645,
+            151643
+          ],
+          "encoder_no_repeat_ngram_size": 0,
+          "decoder_start_token_id": null,
+          "is_assistant": false,
+          "num_assistant_tokens": 20,
+          "num_assistant_tokens_schedule": "constant",
+          "assistant_confidence_threshold": 0.4,
+          "prompt_lookup_num_tokens": null,
+          "max_matching_ngram_size": null,
+          "assistant_early_exit": null,
+          "assistant_lookbehind": 10,
+          "target_lookbehind": 10,
+          "disable_compile": false,
+          "low_memory": null,
+          "penalty_alpha": null,
+          "dola_layers": null,
+          "diversity_penalty": 0.0,
+          "num_beam_groups": 1,
+          "constraints": null,
+          "force_words_ids": null,
+          "_from_model_config": false,
+          "transformers_version": "4.57.6"
+        },
+        "max_memory": {
+          "0": 5368709120,
+          "cpu": 4294967296
+        },
+        "offload_directory": "E:\\MiniFact-LLM-runtime\\offload\\minimal_claims_20261203_probe\\3b",
+        "parameter_count": 3085938688,
+        "all_parameter_dtypes": [
+          "torch.bfloat16"
+        ],
+        "cuda_bfloat16_supported": true
+      },
+      "buffers": {
+        "inv_freq": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "shape": [
+            64
+          ],
+          "meta": false,
+          "finite": true,
+          "equal_to_config": true,
+          "max_absolute_difference": 0.0,
+          "first_eight": [
+            1.0,
+            0.8058422207832336,
+            0.6493816375732422,
+            0.5232991576194763,
+            0.4216965138912201,
+            0.33982083201408386,
+            0.2738419771194458,
+            0.22067339718341827
+          ]
+        },
+        "original_inv_freq": {
+          "device": "cpu",
+          "dtype": "torch.float32",
+          "shape": [
+            64
+          ],
+          "meta": false,
+          "finite": true,
+          "equal_to_config": true,
+          "max_absolute_difference": 0.0,
+          "first_eight": [
+            1.0,
+            0.8058422207832336,
+            0.6493816375732422,
+            0.5232991576194763,
+            0.4216965138912201,
+            0.33982083201408386,
+            0.2738419771194458,
+            0.22067339718341827
+          ]
+        }
+      },
+      "expected_dtype": "torch.float32",
+      "expected_first_eight": [
+        1.0,
+        0.8058422207832336,
+        0.6493816375732422,
+        0.5232991576194763,
+        0.4216965138912201,
+        0.33982083201408386,
+        0.2738419771194458,
+        0.22067339718341827
+      ],
+      "attention_scaling": 1.0,
+      "expected_attention_scaling": 1.0,
+      "scope": "Read-only loaded rotary-buffer inspection; no model inference, weight changes or runtime repairs."
+    },
+    "7b": {
+      "created_at_utc": "2026-12-02T21:12:17.620794+00:00",
+      "probe_source_sha256": "f49c154ed872073546f49e5e837bf1f33b311a4690704620e1016607d788904a",
+      "registration_sha256": "2df5cd347a79fb04231b21eeed3107b86c2541acd23a016bc4ac63d1b0428b53",
+      "model": "7b",
+      "execution": {
+        "runtime": {
+          "python": "3.11.9",
+          "os": "Windows",
+          "packages": {
+            "torch": "2.10.0+cu128",
+            "transformers": "4.57.6",
+            "accelerate": "1.15.0",
+            "tokenizers": "0.22.2",
+            "safetensors": "0.8.0"
+          },
+          "cuda_build": "12.8",
+          "cuda_available": true,
+          "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+        },
+        "actual_dtype": "torch.bfloat16",
+        "actual_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "attention_implementation": "eager",
+        "device_map": {
+          "model.embed_tokens": "0",
+          "model.layers.0": "0",
+          "model.layers.1": "0",
+          "model.layers.2": "0",
+          "model.layers.3": "0",
+          "model.layers.4": "0",
+          "model.layers.5": "0",
+          "model.layers.6": "cpu",
+          "model.layers.7": "cpu",
+          "model.layers.8": "cpu",
+          "model.layers.9": "cpu",
+          "model.layers.10": "cpu",
+          "model.layers.11": "cpu",
+          "model.layers.12": "cpu",
+          "model.layers.13": "cpu",
+          "model.layers.14": "cpu",
+          "model.layers.15": "cpu",
+          "model.layers.16": "cpu",
+          "model.layers.17": "cpu",
+          "model.layers.18": "cpu",
+          "model.layers.19": "cpu",
+          "model.layers.20": "cpu",
+          "model.layers.21": "cpu",
+          "model.layers.22": "disk",
+          "model.layers.23": "disk",
+          "model.layers.24": "disk",
+          "model.layers.25": "disk",
+          "model.layers.26": "disk",
+          "model.layers.27": "disk",
+          "model.norm": "disk",
+          "model.rotary_emb": "disk",
+          "lm_head": "disk"
+        },
+        "model_generation_config": {
+          "max_length": 20,
+          "max_new_tokens": null,
+          "min_length": 0,
+          "min_new_tokens": null,
+          "early_stopping": false,
+          "max_time": null,
+          "stop_strings": null,
+          "do_sample": true,
+          "num_beams": 1,
+          "use_cache": true,
+          "cache_implementation": null,
+          "cache_config": null,
+          "return_legacy_cache": null,
+          "prefill_chunk_size": null,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8,
+          "min_p": null,
+          "typical_p": 1.0,
+          "epsilon_cutoff": 0.0,
+          "eta_cutoff": 0.0,
+          "repetition_penalty": 1.05,
+          "encoder_repetition_penalty": 1.0,
+          "length_penalty": 1.0,
+          "no_repeat_ngram_size": 0,
+          "bad_words_ids": null,
+          "renormalize_logits": false,
+          "forced_bos_token_id": null,
+          "forced_eos_token_id": null,
+          "remove_invalid_values": false,
+          "exponential_decay_length_penalty": null,
+          "suppress_tokens": null,
+          "begin_suppress_tokens": null,
+          "sequence_bias": null,
+          "token_healing": false,
+          "guidance_scale": null,
+          "watermarking_config": null,
+          "num_return_sequences": 1,
+          "output_attentions": false,
+          "output_hidden_states": false,
+          "output_scores": false,
+          "output_logits": null,
+          "return_dict_in_generate": false,
+          "pad_token_id": 151643,
+          "bos_token_id": 151643,
+          "eos_token_id": [
+            151645,
+            151643
+          ],
+          "encoder_no_repeat_ngram_size": 0,
+          "decoder_start_token_id": null,
+          "is_assistant": false,
+          "num_assistant_tokens": 20,
+          "num_assistant_tokens_schedule": "constant",
+          "assistant_confidence_threshold": 0.4,
+          "prompt_lookup_num_tokens": null,
+          "max_matching_ngram_size": null,
+          "assistant_early_exit": null,
+          "assistant_lookbehind": 10,
+          "target_lookbehind": 10,
+          "disable_compile": false,
+          "low_memory": null,
+          "penalty_alpha": null,
+          "dola_layers": null,
+          "diversity_penalty": 0.0,
+          "num_beam_groups": 1,
+          "constraints": null,
+          "force_words_ids": null,
+          "_from_model_config": false,
+          "transformers_version": "4.57.6"
+        },
+        "max_memory": {
+          "0": 5368709120,
+          "cpu": 8589934592
+        },
+        "offload_directory": "E:\\MiniFact-LLM-runtime\\offload\\minimal_claims_20261203_probe\\7b",
+        "parameter_count": 7615616512,
+        "all_parameter_dtypes": [
+          "torch.bfloat16"
+        ],
+        "cuda_bfloat16_supported": true
+      },
+      "buffers": {
+        "inv_freq": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "shape": [
+            64
+          ],
+          "meta": false,
+          "finite": true,
+          "equal_to_config": true,
+          "max_absolute_difference": 0.0,
+          "first_eight": [
+            1.0,
+            0.8058422207832336,
+            0.6493816375732422,
+            0.5232991576194763,
+            0.4216965138912201,
+            0.33982083201408386,
+            0.2738419771194458,
+            0.22067339718341827
+          ]
+        },
+        "original_inv_freq": {
+          "device": "cpu",
+          "dtype": "torch.float32",
+          "shape": [
+            64
+          ],
+          "meta": false,
+          "finite": true,
+          "equal_to_config": true,
+          "max_absolute_difference": 0.0,
+          "first_eight": [
+            1.0,
+            0.8058422207832336,
+            0.6493816375732422,
+            0.5232991576194763,
+            0.4216965138912201,
+            0.33982083201408386,
+            0.2738419771194458,
+            0.22067339718341827
+          ]
+        }
+      },
+      "expected_dtype": "torch.float32",
+      "expected_first_eight": [
+        1.0,
+        0.8058422207832336,
+        0.6493816375732422,
+        0.5232991576194763,
+        0.4216965138912201,
+        0.33982083201408386,
+        0.2738419771194458,
+        0.22067339718341827
+      ],
+      "attention_scaling": 1.0,
+      "expected_attention_scaling": 1.0,
+      "scope": "Read-only loaded rotary-buffer inspection; no model inference, weight changes or runtime repairs."
+    }
+  },
+  "official_weights_audit": {
+    "created_at_utc": "2026-12-02T21:16:06.502066+00:00",
+    "script_sha256": "a9ccbc144253032c5c105e3e1b28824fc9503285a84009bf06150dffc606d2d8",
+    "registration_sha256": "2df5cd347a79fb04231b21eeed3107b86c2541acd23a016bc4ac63d1b0428b53",
+    "status": "unverified",
+    "all_match": null,
+    "files": [],
+    "reason": "Official Hugging Face metadata request timed out. Web-tool fallback also reported the revision API inaccessible. No official checksum comparison completed.",
+    "failed_log_sha256": "9910dbe80936ae48f27dc8cefb579b1ca999dc02fa6ec11a045e446ed00166db",
+    "official_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/tree/a09a35458c702b33eeacc393d103063234e8bc28",
+    "local_binding": "Snapshot hashes matched the frozen registration before the failed network request; this is local consistency, not official authenticity verification."
+  }
+}

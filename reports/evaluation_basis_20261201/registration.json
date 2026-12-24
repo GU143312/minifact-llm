@@ -1,0 +1,23 @@
+{
+  "created_at_utc": "2026-12-01T11:03:28.299034+00:00",
+  "seed": 42,
+  "salt": "minifact-evaluation-basis-v1|42|",
+  "count": 30,
+  "reviewer_type": "agent",
+  "independent_blind_review": false,
+  "prior_knowledge": "The reviewer knows aggregate outcomes and the 13 candidate opportunity descriptions; no fresh-reviewer claim. Per-case historical label, prediction, category and rationale are hidden in packet.json.",
+  "model_serving_revision": null,
+  "active_experiment_policy": "Do not pause, modify, read new predictions from, or route data into the concurrent relation study. No Qwen/GPU calls.",
+  "source_bindings": {
+    "reports/evidence_audit_20261201/packet.json": "6be4a9d8e49ff9c2ab518aae0a293d9d1e589c70246e37dad19454d2389ddfc9",
+    "reports/evidence_audit_20261201/summary.json": "e05d96bce40aa36dd5ecb89d44444b268385a5ca8ad90a945f69a94476eac685",
+    "reports/evidence_audit_20261201/review.json": "08b4960fecfd823c3afa2a6045c2706db39224ad94462a872b3b5af8d40bcc20",
+    "reports/evidence_audit_20261201/mapping.json": "c2a3678d413683e54e7867c429c5edd8cee26a155978674853cc90142bd130b4",
+    "reports/evaluation_basis_20261201/prepare.py": "cd02a1c585dbc74a715c0e55bfc483915343c788f4c57bd7458d0359cf74e647",
+    "reports/evaluation_basis_20261201/PROTOCOL.md": "db027f4be7a83b89021d5169479fa9cbd941ace838c951fa3b28cca682a8eddd",
+    "reports/evaluation_basis_20261201/packet.json": "72da9168cfaa1f9e9cc67c2e309fa8a6db2cd347fa06f3ce15e268eaf2001928",
+    "reports/evaluation_basis_20261201/mapping.json": "76ff3b78665198d7637cecec0db2741818951b41ed549678b609f9f25f6f55d6"
+  },
+  "selection": "All 13 candidate opportunities; 4 correct decisive, 2 correct insufficient, 2 correct ambiguous; 4 error insufficient, 4 error ambiguous; 1 label/date conflict. SHA256 within each stratum, then independently reordered.",
+  "inference": "Purposive exposed diagnostic panel; no population estimate, new model score, gold relabeling or independent agreement statistic."
+}

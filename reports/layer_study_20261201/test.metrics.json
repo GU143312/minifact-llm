@@ -1,0 +1,4189 @@
+{
+  "schema_version": 1,
+  "stage": "test",
+  "audit": {
+    "passed": true,
+    "stage": "test",
+    "samples": 120,
+    "counts": {
+      "generation_calls": 1017,
+      "generations_without_eos": 0,
+      "decision_traces": 614,
+      "arm_results": 360
+    },
+    "tokenizer_replayed": false,
+    "run_sha256": "ce1f9279f0af89db3e9c4b8015824014ea113feba679ab5626ad083ca8ee85d8",
+    "freeze_sha256": "16539c12b40177642738a1c53dcef65cc0cae2f0139ad4b9263d757fbf38af09",
+    "limits": "Stored-score arithmetic, control flow and tokenizer reconstruction; no fresh model-logit forward or human semantic validation."
+  },
+  "arms": {
+    "D": {
+      "classification": {
+        "evaluation_unit": "whole_sample",
+        "positive_class": "REFUTED",
+        "total_samples": 120,
+        "gold_counts": {
+          "SUPPORTED": 60,
+          "REFUTED": 60
+        },
+        "prediction_counts": {
+          "SUPPORTED": 42,
+          "REFUTED": 59,
+          "NOT_ENOUGH_INFO": 19,
+          "INVALID": 0
+        },
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 37,
+            "REFUTED": 9,
+            "NOT_ENOUGH_INFO": 14,
+            "INVALID": 0
+          },
+          "REFUTED": {
+            "SUPPORTED": 5,
+            "REFUTED": 50,
+            "NOT_ENOUGH_INFO": 5,
+            "INVALID": 0
+          }
+        },
+        "correct_samples": 87,
+        "accuracy": 0.725,
+        "binary_decisions": 101,
+        "binary_coverage": 0.8416666666666667,
+        "accuracy_on_binary_decisions": 0.8613861386138614,
+        "detected_errors": 50,
+        "error_recall": 0.8333333333333334,
+        "false_negatives_supported": 5,
+        "false_negative_rate": 0.08333333333333333,
+        "abstained_errors": 5,
+        "invalid_errors": 0,
+        "missed_errors_including_abstentions": 10,
+        "missed_error_rate_including_abstentions": 0.16666666666666666,
+        "false_positives": 9,
+        "false_positive_rate": 0.15,
+        "supported_recall": 0.6166666666666667,
+        "abstentions_by_gold": {
+          "SUPPORTED": 14,
+          "REFUTED": 5
+        },
+        "invalid_by_gold": {
+          "SUPPORTED": 0,
+          "REFUTED": 0
+        },
+        "score_summaries": {
+          "mean_label_token_logprob": {
+            "samples_with_valid_score": 120,
+            "samples_without_valid_score": 0,
+            "sample_mean_of_label_token_means": -0.1623664305921011,
+            "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+          },
+          "mean_label_token_full_vocab_entropy_nats": {
+            "samples_with_valid_score": 120,
+            "samples_without_valid_score": 0,
+            "sample_mean_of_label_token_means": 0.31978838139323973,
+            "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+          }
+        },
+        "selective_results": [
+          {
+            "minimum_mean_label_token_logprob": -0.05,
+            "total_samples": 120,
+            "retained_binary_decisions": 55,
+            "coverage": 0.4583333333333333,
+            "correct_retained_decisions": 52,
+            "accuracy_on_retained_decisions": 0.9454545454545454,
+            "accuracy_on_all_samples": 0.43333333333333335,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 22,
+            "false_negatives_supported": 2,
+            "abstained_or_invalid_errors": 36,
+            "false_negative_rate": 0.03333333333333333,
+            "missed_errors_including_abstentions": 38,
+            "missed_error_rate_including_abstentions": 0.6333333333333333,
+            "false_positives": 1,
+            "false_positive_rate": 0.016666666666666666
+          },
+          {
+            "minimum_mean_label_token_logprob": -0.1,
+            "total_samples": 120,
+            "retained_binary_decisions": 67,
+            "coverage": 0.5583333333333333,
+            "correct_retained_decisions": 61,
+            "accuracy_on_retained_decisions": 0.9104477611940298,
+            "accuracy_on_all_samples": 0.5083333333333333,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 30,
+            "false_negatives_supported": 3,
+            "abstained_or_invalid_errors": 27,
+            "false_negative_rate": 0.05,
+            "missed_errors_including_abstentions": 30,
+            "missed_error_rate_including_abstentions": 0.5,
+            "false_positives": 3,
+            "false_positive_rate": 0.05
+          },
+          {
+            "minimum_mean_label_token_logprob": -0.25,
+            "total_samples": 120,
+            "retained_binary_decisions": 82,
+            "coverage": 0.6833333333333333,
+            "correct_retained_decisions": 73,
+            "accuracy_on_retained_decisions": 0.8902439024390244,
+            "accuracy_on_all_samples": 0.6083333333333333,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 41,
+            "false_negatives_supported": 4,
+            "abstained_or_invalid_errors": 15,
+            "false_negative_rate": 0.06666666666666667,
+            "missed_errors_including_abstentions": 19,
+            "missed_error_rate_including_abstentions": 0.31666666666666665,
+            "false_positives": 5,
+            "false_positive_rate": 0.08333333333333333
+          },
+          {
+            "minimum_mean_label_token_logprob": -0.5,
+            "total_samples": 120,
+            "retained_binary_decisions": 94,
+            "coverage": 0.7833333333333333,
+            "correct_retained_decisions": 83,
+            "accuracy_on_retained_decisions": 0.8829787234042553,
+            "accuracy_on_all_samples": 0.6916666666666667,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 47,
+            "false_negatives_supported": 4,
+            "abstained_or_invalid_errors": 9,
+            "false_negative_rate": 0.06666666666666667,
+            "missed_errors_including_abstentions": 13,
+            "missed_error_rate_including_abstentions": 0.21666666666666667,
+            "false_positives": 7,
+            "false_positive_rate": 0.11666666666666667
+          }
+        ],
+        "definitions": {
+          "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+          "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+          "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+          "selective_results": "Fixed descriptive thresholds, applied equally to both arms. Rejected or unavailable scores abstain; no threshold is selected from test outcomes.",
+          "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+        }
+      },
+      "system": {
+        "generation_calls": 120,
+        "prompt_tokens": 40526,
+        "generated_tokens_including_eos": 240,
+        "truncated_calls": 0,
+        "total_elapsed_seconds": 88.2954935003072,
+        "mean_elapsed_seconds": 0.7357957791692267,
+        "p95_elapsed_seconds": 1.6566931999986991,
+        "peak_cuda_allocated_bytes": 5260485632,
+        "accepted_span_precision": null,
+        "cost_scope": "Measured generations; excludes loading/journals and, for diagnostics, cached historical extraction, selection-stage cost and Agent reference work."
+      }
+    },
+    "F": {
+      "classification": {
+        "evaluation_unit": "whole_sample",
+        "positive_class": "REFUTED",
+        "total_samples": 120,
+        "gold_counts": {
+          "SUPPORTED": 60,
+          "REFUTED": 60
+        },
+        "prediction_counts": {
+          "SUPPORTED": 21,
+          "REFUTED": 66,
+          "NOT_ENOUGH_INFO": 33,
+          "INVALID": 0
+        },
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 21,
+            "REFUTED": 14,
+            "NOT_ENOUGH_INFO": 25,
+            "INVALID": 0
+          },
+          "REFUTED": {
+            "SUPPORTED": 0,
+            "REFUTED": 52,
+            "NOT_ENOUGH_INFO": 8,
+            "INVALID": 0
+          }
+        },
+        "correct_samples": 73,
+        "accuracy": 0.6083333333333333,
+        "binary_decisions": 87,
+        "binary_coverage": 0.725,
+        "accuracy_on_binary_decisions": 0.8390804597701149,
+        "detected_errors": 52,
+        "error_recall": 0.8666666666666667,
+        "false_negatives_supported": 0,
+        "false_negative_rate": 0.0,
+        "abstained_errors": 8,
+        "invalid_errors": 0,
+        "missed_errors_including_abstentions": 8,
+        "missed_error_rate_including_abstentions": 0.13333333333333333,
+        "false_positives": 14,
+        "false_positive_rate": 0.23333333333333334,
+        "supported_recall": 0.35,
+        "abstentions_by_gold": {
+          "SUPPORTED": 25,
+          "REFUTED": 8
+        },
+        "invalid_by_gold": {
+          "SUPPORTED": 0,
+          "REFUTED": 0
+        },
+        "score_summaries": {
+          "mean_label_token_logprob": {
+            "samples_with_valid_score": 120,
+            "samples_without_valid_score": 0,
+            "sample_mean_of_label_token_means": -0.16369163385073382,
+            "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+          },
+          "mean_label_token_full_vocab_entropy_nats": {
+            "samples_with_valid_score": 120,
+            "samples_without_valid_score": 0,
+            "sample_mean_of_label_token_means": 0.32938766970619326,
+            "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+          }
+        },
+        "selective_results": [
+          {
+            "minimum_mean_label_token_logprob": -0.05,
+            "total_samples": 120,
+            "retained_binary_decisions": 52,
+            "coverage": 0.43333333333333335,
+            "correct_retained_decisions": 48,
+            "accuracy_on_retained_decisions": 0.9230769230769231,
+            "accuracy_on_all_samples": 0.4,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 37,
+            "false_negatives_supported": 0,
+            "abstained_or_invalid_errors": 23,
+            "false_negative_rate": 0.0,
+            "missed_errors_including_abstentions": 23,
+            "missed_error_rate_including_abstentions": 0.38333333333333336,
+            "false_positives": 4,
+            "false_positive_rate": 0.06666666666666667
+          },
+          {
+            "minimum_mean_label_token_logprob": -0.1,
+            "total_samples": 120,
+            "retained_binary_decisions": 63,
+            "coverage": 0.525,
+            "correct_retained_decisions": 57,
+            "accuracy_on_retained_decisions": 0.9047619047619048,
+            "accuracy_on_all_samples": 0.475,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 43,
+            "false_negatives_supported": 0,
+            "abstained_or_invalid_errors": 17,
+            "false_negative_rate": 0.0,
+            "missed_errors_including_abstentions": 17,
+            "missed_error_rate_including_abstentions": 0.2833333333333333,
+            "false_positives": 6,
+            "false_positive_rate": 0.1
+          },
+          {
+            "minimum_mean_label_token_logprob": -0.25,
+            "total_samples": 120,
+            "retained_binary_decisions": 77,
+            "coverage": 0.6416666666666667,
+            "correct_retained_decisions": 67,
+            "accuracy_on_retained_decisions": 0.8701298701298701,
+            "accuracy_on_all_samples": 0.5583333333333333,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 48,
+            "false_negatives_supported": 0,
+            "abstained_or_invalid_errors": 12,
+            "false_negative_rate": 0.0,
+            "missed_errors_including_abstentions": 12,
+            "missed_error_rate_including_abstentions": 0.2,
+            "false_positives": 10,
+            "false_positive_rate": 0.16666666666666666
+          },
+          {
+            "minimum_mean_label_token_logprob": -0.5,
+            "total_samples": 120,
+            "retained_binary_decisions": 80,
+            "coverage": 0.6666666666666666,
+            "correct_retained_decisions": 69,
+            "accuracy_on_retained_decisions": 0.8625,
+            "accuracy_on_all_samples": 0.575,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 50,
+            "false_negatives_supported": 0,
+            "abstained_or_invalid_errors": 10,
+            "false_negative_rate": 0.0,
+            "missed_errors_including_abstentions": 10,
+            "missed_error_rate_including_abstentions": 0.16666666666666666,
+            "false_positives": 11,
+            "false_positive_rate": 0.18333333333333332
+          }
+        ],
+        "definitions": {
+          "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+          "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+          "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+          "selective_results": "Fixed descriptive thresholds, applied equally to both arms. Rejected or unavailable scores abstain; no threshold is selected from test outcomes.",
+          "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+        }
+      },
+      "system": {
+        "generation_calls": 494,
+        "prompt_tokens": 223851,
+        "generated_tokens_including_eos": 5999,
+        "truncated_calls": 0,
+        "extraction_samples": 120,
+        "samples_without_accepted_claim": 30,
+        "top_level_extraction_errors": 25,
+        "rejected_items": 8,
+        "ambiguous_items": 0,
+        "accepted_quotes": 134,
+        "exact_quotes": 134,
+        "feedback_transitions": 0,
+        "total_elapsed_seconds": 2234.237360298983,
+        "mean_elapsed_seconds": 18.61864466915819,
+        "p95_elapsed_seconds": 61.47257290012203,
+        "peak_cuda_allocated_bytes": 5782967808,
+        "accepted_span_precision": 1.0,
+        "cost_scope": "Measured generations; excludes loading/journals and, for diagnostics, cached historical extraction, selection-stage cost and Agent reference work."
+      }
+    },
+    "H": {
+      "classification": {
+        "evaluation_unit": "whole_sample",
+        "positive_class": "REFUTED",
+        "total_samples": 120,
+        "gold_counts": {
+          "SUPPORTED": 60,
+          "REFUTED": 60
+        },
+        "prediction_counts": {
+          "SUPPORTED": 42,
+          "REFUTED": 60,
+          "NOT_ENOUGH_INFO": 18,
+          "INVALID": 0
+        },
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 37,
+            "REFUTED": 10,
+            "NOT_ENOUGH_INFO": 13,
+            "INVALID": 0
+          },
+          "REFUTED": {
+            "SUPPORTED": 5,
+            "REFUTED": 50,
+            "NOT_ENOUGH_INFO": 5,
+            "INVALID": 0
+          }
+        },
+        "correct_samples": 87,
+        "accuracy": 0.725,
+        "binary_decisions": 102,
+        "binary_coverage": 0.85,
+        "accuracy_on_binary_decisions": 0.8529411764705882,
+        "detected_errors": 50,
+        "error_recall": 0.8333333333333334,
+        "false_negatives_supported": 5,
+        "false_negative_rate": 0.08333333333333333,
+        "abstained_errors": 5,
+        "invalid_errors": 0,
+        "missed_errors_including_abstentions": 10,
+        "missed_error_rate_including_abstentions": 0.16666666666666666,
+        "false_positives": 10,
+        "false_positive_rate": 0.16666666666666666,
+        "supported_recall": 0.6166666666666667,
+        "abstentions_by_gold": {
+          "SUPPORTED": 13,
+          "REFUTED": 5
+        },
+        "invalid_by_gold": {
+          "SUPPORTED": 0,
+          "REFUTED": 0
+        },
+        "score_summaries": {
+          "mean_label_token_logprob": {
+            "samples_with_valid_score": 120,
+            "samples_without_valid_score": 0,
+            "sample_mean_of_label_token_means": -0.16228200408971435,
+            "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+          },
+          "mean_label_token_full_vocab_entropy_nats": {
+            "samples_with_valid_score": 120,
+            "samples_without_valid_score": 0,
+            "sample_mean_of_label_token_means": 0.3197150075788159,
+            "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+          }
+        },
+        "selective_results": [
+          {
+            "minimum_mean_label_token_logprob": -0.05,
+            "total_samples": 120,
+            "retained_binary_decisions": 55,
+            "coverage": 0.4583333333333333,
+            "correct_retained_decisions": 52,
+            "accuracy_on_retained_decisions": 0.9454545454545454,
+            "accuracy_on_all_samples": 0.43333333333333335,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 22,
+            "false_negatives_supported": 2,
+            "abstained_or_invalid_errors": 36,
+            "false_negative_rate": 0.03333333333333333,
+            "missed_errors_including_abstentions": 38,
+            "missed_error_rate_including_abstentions": 0.6333333333333333,
+            "false_positives": 1,
+            "false_positive_rate": 0.016666666666666666
+          },
+          {
+            "minimum_mean_label_token_logprob": -0.1,
+            "total_samples": 120,
+            "retained_binary_decisions": 67,
+            "coverage": 0.5583333333333333,
+            "correct_retained_decisions": 61,
+            "accuracy_on_retained_decisions": 0.9104477611940298,
+            "accuracy_on_all_samples": 0.5083333333333333,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 30,
+            "false_negatives_supported": 3,
+            "abstained_or_invalid_errors": 27,
+            "false_negative_rate": 0.05,
+            "missed_errors_including_abstentions": 30,
+            "missed_error_rate_including_abstentions": 0.5,
+            "false_positives": 3,
+            "false_positive_rate": 0.05
+          },
+          {
+            "minimum_mean_label_token_logprob": -0.25,
+            "total_samples": 120,
+            "retained_binary_decisions": 82,
+            "coverage": 0.6833333333333333,
+            "correct_retained_decisions": 73,
+            "accuracy_on_retained_decisions": 0.8902439024390244,
+            "accuracy_on_all_samples": 0.6083333333333333,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 41,
+            "false_negatives_supported": 4,
+            "abstained_or_invalid_errors": 15,
+            "false_negative_rate": 0.06666666666666667,
+            "missed_errors_including_abstentions": 19,
+            "missed_error_rate_including_abstentions": 0.31666666666666665,
+            "false_positives": 5,
+            "false_positive_rate": 0.08333333333333333
+          },
+          {
+            "minimum_mean_label_token_logprob": -0.5,
+            "total_samples": 120,
+            "retained_binary_decisions": 95,
+            "coverage": 0.7916666666666666,
+            "correct_retained_decisions": 83,
+            "accuracy_on_retained_decisions": 0.8736842105263158,
+            "accuracy_on_all_samples": 0.6916666666666667,
+            "gold_refuted": 60,
+            "gold_supported": 60,
+            "detected_errors": 47,
+            "false_negatives_supported": 4,
+            "abstained_or_invalid_errors": 9,
+            "false_negative_rate": 0.06666666666666667,
+            "missed_errors_including_abstentions": 13,
+            "missed_error_rate_including_abstentions": 0.21666666666666667,
+            "false_positives": 8,
+            "false_positive_rate": 0.13333333333333333
+          }
+        ],
+        "definitions": {
+          "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+          "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+          "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+          "selective_results": "Fixed descriptive thresholds, applied equally to both arms. Rejected or unavailable scores abstain; no threshold is selected from test outcomes.",
+          "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+        }
+      },
+      "system": {
+        "generation_calls": 403,
+        "prompt_tokens": 127978,
+        "generated_tokens_including_eos": 6671,
+        "truncated_calls": 0,
+        "extraction_samples": 120,
+        "samples_without_accepted_claim": 27,
+        "top_level_extraction_errors": 1,
+        "rejected_items": 26,
+        "ambiguous_items": 0,
+        "accepted_quotes": 93,
+        "exact_quotes": 93,
+        "feedback_transitions": 0,
+        "total_elapsed_seconds": 2401.9138700990006,
+        "mean_elapsed_seconds": 20.015948917491674,
+        "p95_elapsed_seconds": 59.2487647999078,
+        "peak_cuda_allocated_bytes": 5270234112,
+        "accepted_span_precision": 1.0,
+        "cost_scope": "Measured generations; excludes loading/journals and, for diagnostics, cached historical extraction, selection-stage cost and Agent reference work."
+      }
+    }
+  },
+  "prediction_ledger": [
+    {
+      "id": "MFR-2024",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.00021789084712509066
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.6132123470306396
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.00021789084712509066
+        }
+      }
+    },
+    {
+      "id": "MFR-0198",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.018509989604353905
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -8.022463589441031e-05
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -8.022463589441031e-05
+        }
+      }
+    },
+    {
+      "id": "MFR-2157",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3221571743488312
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3221571743488312
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.07665947824716568
+        }
+      }
+    },
+    {
+      "id": "MFR-0516",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -1.1324817933200393e-05
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0010301527800038457
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -1.1324817933200393e-05
+        }
+      }
+    },
+    {
+      "id": "MFR-0880",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.4163661301136017
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.2137889266014099
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.2137889266014099
+        }
+      }
+    },
+    {
+      "id": "MFR-0108",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.002224115887656808
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.002224115887656808
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.6459083557128906
+        }
+      }
+    },
+    {
+      "id": "MFR-0260",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03830670192837715
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.027208169922232628
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03830670192837715
+        }
+      }
+    },
+    {
+      "id": "MFR-0675",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.5036695003509521
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.7713512182235718
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.7713512182235718
+        }
+      }
+    },
+    {
+      "id": "MFR-0203",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.48720836639404297
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.48720836639404297
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04462776333093643
+        }
+      }
+    },
+    {
+      "id": "MFR-1017",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.045767515897750854
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.017097460106015205
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.045767515897750854
+        }
+      }
+    },
+    {
+      "id": "MFR-0952",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04050696641206741
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.13864830136299133
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.13864830136299133
+        }
+      }
+    },
+    {
+      "id": "MFR-2177",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04692656174302101
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04692656174302101
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.041814468801021576
+        }
+      }
+    },
+    {
+      "id": "MFR-0956",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.17982731759548187
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.6039371490478516
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.17982731759548187
+        }
+      }
+    },
+    {
+      "id": "MFR-2373",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.012169752269983292
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.21931619942188263
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.21931619942188263
+        }
+      }
+    },
+    {
+      "id": "MFR-0778",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.08140707015991211
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.08140707015991211
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03722456470131874
+        }
+      }
+    },
+    {
+      "id": "MFR-0691",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.48623865842819214
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.2015528827905655
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.48623865842819214
+        }
+      }
+    },
+    {
+      "id": "MFR-2882",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.020123137161135674
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.06420547515153885
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.06420547515153885
+        }
+      }
+    },
+    {
+      "id": "MFR-0572",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.3982711732387543
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.3982711732387543
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.1845976859331131
+        }
+      }
+    },
+    {
+      "id": "MFR-1468",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -8.380061626667157e-05
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.1723167449235916
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -8.380061626667157e-05
+        }
+      }
+    },
+    {
+      "id": "MFR-0992",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.012842095457017422
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.07272050529718399
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.07272050529718399
+        }
+      }
+    },
+    {
+      "id": "MFR-0806",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.4190461039543152
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.4190461039543152
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.027342500165104866
+        }
+      }
+    },
+    {
+      "id": "MFR-1097",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.13155774772167206
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.06789931654930115
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.13155774772167206
+        }
+      }
+    },
+    {
+      "id": "MFR-0246",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.13153842091560364
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.42498788237571716
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.42498788237571716
+        }
+      }
+    },
+    {
+      "id": "MFR-2240",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.008336862549185753
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.008336862549185753
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.05646277591586113
+        }
+      }
+    },
+    {
+      "id": "MFR-2274",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.062219686806201935
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.025656962767243385
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.062219686806201935
+        }
+      }
+    },
+    {
+      "id": "MFR-0444",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03292221948504448
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.01660960353910923
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.01660960353910923
+        }
+      }
+    },
+    {
+      "id": "MFR-0757",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.25765982270240784
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.25765982270240784
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.509788453578949
+        }
+      }
+    },
+    {
+      "id": "MFR-1184",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0487685464322567
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.21936531364917755
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0487685464322567
+        }
+      }
+    },
+    {
+      "id": "MFR-1064",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.07568859308958054
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0016160060185939074
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0016160060185939074
+        }
+      }
+    },
+    {
+      "id": "MFR-1127",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0418890044093132
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0418890044093132
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.027232298627495766
+        }
+      }
+    },
+    {
+      "id": "MFR-2275",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.026369765400886536
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.00997557956725359
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.026369765400886536
+        }
+      }
+    },
+    {
+      "id": "MFR-0912",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.108405701816082
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0004866131057497114
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0004866131057497114
+        }
+      }
+    },
+    {
+      "id": "MFR-2233",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.37722575664520264
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.37722575664520264
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.07927129417657852
+        }
+      }
+    },
+    {
+      "id": "MFR-2284",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0010452766437083483
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.012343562208116055
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0010452766437083483
+        }
+      }
+    },
+    {
+      "id": "MFR-1733",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.006900882348418236
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.014277919195592403
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.014277919195592403
+        }
+      }
+    },
+    {
+      "id": "MFR-0980",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.019343197345733643
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.019343197345733643
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.009482108987867832
+        }
+      }
+    },
+    {
+      "id": "MFR-1513",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -4.184158387943171e-05
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.010868873447179794
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -4.184158387943171e-05
+        }
+      }
+    },
+    {
+      "id": "MFR-2049",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.038195639848709106
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.2255924493074417
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.2255924493074417
+        }
+      }
+    },
+    {
+      "id": "MFR-2899",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.23857758939266205
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.23857758939266205
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.012157151475548744
+        }
+      }
+    },
+    {
+      "id": "MFR-0629",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.007449703756719828
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0018894692184403539
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.007449703756719828
+        }
+      }
+    },
+    {
+      "id": "MFR-2877",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.4912562966346741
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0014917447697371244
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0014917447697371244
+        }
+      }
+    },
+    {
+      "id": "MFR-2018",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.07704363763332367
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.07704363763332367
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.2413228452205658
+        }
+      }
+    },
+    {
+      "id": "MFR-0086",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.019321564584970474
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.02128612995147705
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.019321564584970474
+        }
+      }
+    },
+    {
+      "id": "MFR-0272",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.2069903463125229
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.06417216360569
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.06417216360569
+        }
+      }
+    },
+    {
+      "id": "MFR-1005",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.67482990026474
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.67482990026474
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.5361073017120361
+        }
+      }
+    },
+    {
+      "id": "MFR-1358",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.259086936712265
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.6777927279472351
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.259086936712265
+        }
+      }
+    },
+    {
+      "id": "MFR-1004",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.6487321257591248
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.4626427888870239
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.4626427888870239
+        }
+      }
+    },
+    {
+      "id": "MFR-0271",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.12033277004957199
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.12033277004957199
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.023429686203598976
+        }
+      }
+    },
+    {
+      "id": "MFR-0143",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.38840556144714355
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.9354612827301025
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.38840556144714355
+        }
+      }
+    },
+    {
+      "id": "MFR-2061",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.004650728777050972
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03368311747908592
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03368311747908592
+        }
+      }
+    },
+    {
+      "id": "MFR-2937",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.033738669008016586
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.033738669008016586
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.004237838555127382
+        }
+      }
+    },
+    {
+      "id": "MFR-1274",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03942159190773964
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.006663009524345398
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03942159190773964
+        }
+      }
+    },
+    {
+      "id": "MFR-2452",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.10965722799301147
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.044741760939359665
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.044741760939359665
+        }
+      }
+    },
+    {
+      "id": "MFR-2293",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.4592181146144867
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.4592181146144867
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.13109256327152252
+        }
+      }
+    },
+    {
+      "id": "MFR-1188",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0032014804892241955
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0009378563845530152
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0032014804892241955
+        }
+      }
+    },
+    {
+      "id": "MFR-1569",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0330856554210186
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.003336460329592228
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.003336460329592228
+        }
+      }
+    },
+    {
+      "id": "MFR-0200",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.10032530874013901
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.10032530874013901
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.058395590633153915
+        }
+      }
+    },
+    {
+      "id": "MFR-0441",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.00043466180795803666
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.05924791470170021
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.00043466180795803666
+        }
+      }
+    },
+    {
+      "id": "MFR-1819",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.013035320676863194
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.01175712887197733
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.01175712887197733
+        }
+      }
+    },
+    {
+      "id": "MFR-1909",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -7.545663538621739e-05
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -7.545663538621739e-05
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.3272104859352112
+        }
+      }
+    },
+    {
+      "id": "MFR-0337",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.013201686553657055
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.021863972768187523
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.013201686553657055
+        }
+      }
+    },
+    {
+      "id": "MFR-1499",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.322772353887558
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.6510239839553833
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.6510239839553833
+        }
+      }
+    },
+    {
+      "id": "MFR-0014",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.5578320622444153
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.5578320622444153
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.041866712272167206
+        }
+      }
+    },
+    {
+      "id": "MFR-1724",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.15392623841762543
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.20232565701007843
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.15392623841762543
+        }
+      }
+    },
+    {
+      "id": "MFR-1729",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.008643358945846558
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.009805371053516865
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.009805371053516865
+        }
+      }
+    },
+    {
+      "id": "MFR-2859",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.36737436056137085
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3775055408477783
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.01560383290052414
+        }
+      }
+    },
+    {
+      "id": "MFR-0814",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.26939091086387634
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.5255085229873657
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.26939091086387634
+        }
+      }
+    },
+    {
+      "id": "MFR-1139",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3050828278064728
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3250918388366699
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3250918388366699
+        }
+      }
+    },
+    {
+      "id": "MFR-1633",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.07908362150192261
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.07908362150192261
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04747079312801361
+        }
+      }
+    },
+    {
+      "id": "MFR-0259",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0011126763420179486
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.7474688291549683
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0011126763420179486
+        }
+      }
+    },
+    {
+      "id": "MFR-0101",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03814423456788063
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.21356864273548126
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.21356864273548126
+        }
+      }
+    },
+    {
+      "id": "MFR-1910",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.000387831823900342
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.000387831823900342
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.02149278298020363
+        }
+      }
+    },
+    {
+      "id": "MFR-0963",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.7073649168014526
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.1484508067369461
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.7073649168014526
+        }
+      }
+    },
+    {
+      "id": "MFR-1728",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.11289582401514053
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.1514884978532791
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.1514884978532791
+        }
+      }
+    },
+    {
+      "id": "MFR-0199",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.03994690254330635
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.03994690254330635
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.03537118434906006
+        }
+      }
+    },
+    {
+      "id": "MFR-0779",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.004970930516719818
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04918853938579559
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.004970930516719818
+        }
+      }
+    },
+    {
+      "id": "MFR-1219",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.055265333503484726
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.021624382585287094
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.021624382585287094
+        }
+      }
+    },
+    {
+      "id": "MFR-1808",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.07707807421684265
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.07707807421684265
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.09194076806306839
+        }
+      }
+    },
+    {
+      "id": "MFR-2718",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.5158261060714722
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.6934829354286194
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.5158261060714722
+        }
+      }
+    },
+    {
+      "id": "MFR-0873",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.11722148209810257
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.20228612422943115
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.20228612422943115
+        }
+      }
+    },
+    {
+      "id": "MFR-2436",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.622017502784729
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.622017502784729
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04174621030688286
+        }
+      }
+    },
+    {
+      "id": "MFR-2100",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0007819455349817872
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.22198693454265594
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0007819455349817872
+        }
+      }
+    },
+    {
+      "id": "MFR-1185",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.021879833191633224
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04334288462996483
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04334288462996483
+        }
+      }
+    },
+    {
+      "id": "MFR-2295",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0018384236609563231
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0018384236609563231
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.10182420909404755
+        }
+      }
+    },
+    {
+      "id": "MFR-2445",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.1895992010831833
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.11048202961683273
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.1895992010831833
+        }
+      }
+    },
+    {
+      "id": "MFR-0783",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0022166224662214518
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.00035958975786343217
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.00035958975786343217
+        }
+      }
+    },
+    {
+      "id": "MFR-2399",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.04063940793275833
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.04063940793275833
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.24922746419906616
+        }
+      }
+    },
+    {
+      "id": "MFR-2828",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.06872599571943283
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.05493612959980965
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.06872599571943283
+        }
+      }
+    },
+    {
+      "id": "MFR-1198",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.20207157731056213
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.20254461467266083
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.20254461467266083
+        }
+      }
+    },
+    {
+      "id": "MFR-0351",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.12614738941192627
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.12614738941192627
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.02330239862203598
+        }
+      }
+    },
+    {
+      "id": "MFR-1483",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.5260928273200989
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.3772926926612854
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.5260928273200989
+        }
+      }
+    },
+    {
+      "id": "MFR-1329",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.29315996170043945
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.01908908598124981
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.01908908598124981
+        }
+      }
+    },
+    {
+      "id": "MFR-1771",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.7158764004707336
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.7158764004707336
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.40161073207855225
+        }
+      }
+    },
+    {
+      "id": "MFR-1946",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.047240447252988815
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0177219957113266
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.047240447252988815
+        }
+      }
+    },
+    {
+      "id": "MFR-1952",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.00026770823751576245
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -3.4927710657939315e-05
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -3.4927710657939315e-05
+        }
+      }
+    },
+    {
+      "id": "MFR-2047",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03480144217610359
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03480144217610359
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04585622251033783
+        }
+      }
+    },
+    {
+      "id": "MFR-0635",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.341793417930603
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.6039499640464783
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.341793417930603
+        }
+      }
+    },
+    {
+      "id": "MFR-1343",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.01270886417478323
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.18581755459308624
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.18581755459308624
+        }
+      }
+    },
+    {
+      "id": "MFR-1854",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0803539976477623
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.0803539976477623
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.030799055472016335
+        }
+      }
+    },
+    {
+      "id": "MFR-2556",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -8.439661905867979e-05
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.14937885105609894
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -8.439661905867979e-05
+        }
+      }
+    },
+    {
+      "id": "MFR-0450",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3676021993160248
+        },
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3361668288707733
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3361668288707733
+        }
+      }
+    },
+    {
+      "id": "MFR-2022",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -4.0531076592742465e-06
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -4.0531076592742465e-06
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -6.997340824455023e-05
+        }
+      }
+    },
+    {
+      "id": "MFR-2155",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.5208691358566284
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.11119629442691803
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.5208691358566284
+        }
+      }
+    },
+    {
+      "id": "MFR-2108",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0005178302526473999
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -3.0278701160568744e-05
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -3.0278701160568744e-05
+        }
+      }
+    },
+    {
+      "id": "MFR-1822",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.898195743560791
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.898195743560791
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.37929147481918335
+        }
+      }
+    },
+    {
+      "id": "MFR-2886",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.1269865334033966
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.1428174078464508
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.1269865334033966
+        }
+      }
+    },
+    {
+      "id": "MFR-0953",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.03939259797334671
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.2134270966053009
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.2134270966053009
+        }
+      }
+    },
+    {
+      "id": "MFR-1195",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.002103974809870124
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.002103974809870124
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.07441803067922592
+        }
+      }
+    },
+    {
+      "id": "MFR-0666",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.011919583193957806
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3649390637874603
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.011919583193957806
+        }
+      }
+    },
+    {
+      "id": "MFR-0231",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.06440232694149017
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.11301795393228531
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.11301795393228531
+        }
+      }
+    },
+    {
+      "id": "MFR-2036",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0008942657150328159
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0008942657150328159
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.3984019458293915
+        }
+      }
+    },
+    {
+      "id": "MFR-1368",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.36742696166038513
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.1557072550058365
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.36742696166038513
+        }
+      }
+    },
+    {
+      "id": "MFR-1607",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.31046339869499207
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.007746654096990824
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.007746654096990824
+        }
+      }
+    },
+    {
+      "id": "MFR-1058",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.0515451654791832
+        },
+        "D": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.0515451654791832
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.08642825484275818
+        }
+      }
+    },
+    {
+      "id": "MFR-1983",
+      "gold": "SUPPORTED",
+      "arms": {
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.00028951745480298996
+        },
+        "F": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.025665096938610077
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.00028951745480298996
+        }
+      }
+    },
+    {
+      "id": "MFR-2439",
+      "gold": "SUPPORTED",
+      "arms": {
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.305873304605484
+        },
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0016446886584162712
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.0016446886584162712
+        }
+      }
+    },
+    {
+      "id": "MFR-1568",
+      "gold": "REFUTED",
+      "arms": {
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.06296936422586441
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.06296936422586441
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.035932205617427826
+        }
+      }
+    },
+    {
+      "id": "MFR-0966",
+      "gold": "REFUTED",
+      "arms": {
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.05840672180056572
+        },
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.015586580149829388
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.05840672180056572
+        }
+      }
+    },
+    {
+      "id": "MFR-2296",
+      "gold": "REFUTED",
+      "arms": {
+        "F": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.08898875117301941
+        },
+        "H": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04717642813920975
+        },
+        "D": {
+          "verdict": "REFUTED",
+          "raw_label": "FALSE",
+          "mean_label_token_logprob": -0.04717642813920975
+        }
+      }
+    },
+    {
+      "id": "MFR-0776",
+      "gold": "SUPPORTED",
+      "arms": {
+        "H": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.35433220863342285
+        },
+        "D": {
+          "verdict": "SUPPORTED",
+          "raw_label": "TRUE",
+          "mean_label_token_logprob": -0.35433220863342285
+        },
+        "F": {
+          "verdict": "NOT_ENOUGH_INFO",
+          "raw_label": "UNKNOWN",
+          "mean_label_token_logprob": -0.42546701431274414
+        }
+      }
+    }
+  ],
+  "paired_comparisons": {
+    "H-D": {
+      "method": "class-stratified paired percentile bootstrap",
+      "seed": 42,
+      "repetitions": 10000,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "accuracy_gain": 0.0,
+      "candidate_only_correct": 0,
+      "baseline_only_correct": 0,
+      "both_correct": 87,
+      "both_wrong": 33
+    },
+    "H-F": {
+      "method": "class-stratified paired percentile bootstrap",
+      "seed": 42,
+      "repetitions": 10000,
+      "ci95": [
+        0.041666666666666664,
+        0.19166666666666668
+      ],
+      "accuracy_gain": 0.11666666666666667,
+      "candidate_only_correct": 20,
+      "baseline_only_correct": 6,
+      "both_correct": 67,
+      "both_wrong": 27
+    }
+  },
+  "reference_based_fact_recall": null,
+  "human_review": false,
+  "diagnostic_only": false,
+  "halves": [
+    {
+      "half": 1,
+      "ids": [
+        "MFR-0572",
+        "MFR-1058",
+        "MFR-0014",
+        "MFR-2452",
+        "MFR-2295",
+        "MFR-1724",
+        "MFR-1513",
+        "MFR-2036",
+        "MFR-0516",
+        "MFR-1822",
+        "MFR-1198",
+        "MFR-0691",
+        "MFR-1983",
+        "MFR-1219",
+        "MFR-1819",
+        "MFR-1468",
+        "MFR-0757",
+        "MFR-2886",
+        "MFR-1607",
+        "MFR-1808",
+        "MFR-0450",
+        "MFR-0271",
+        "MFR-0259",
+        "MFR-0143",
+        "MFR-2024",
+        "MFR-0783",
+        "MFR-0776",
+        "MFR-2556",
+        "MFR-0272",
+        "MFR-2293",
+        "MFR-1343",
+        "MFR-2275",
+        "MFR-2373",
+        "MFR-0260",
+        "MFR-1188",
+        "MFR-2155",
+        "MFR-2177",
+        "MFR-0203",
+        "MFR-1499",
+        "MFR-0992",
+        "MFR-2436",
+        "MFR-0351",
+        "MFR-1633",
+        "MFR-2445",
+        "MFR-0956",
+        "MFR-0952",
+        "MFR-2828",
+        "MFR-1946",
+        "MFR-0966",
+        "MFR-2937",
+        "MFR-0246",
+        "MFR-0337",
+        "MFR-1097",
+        "MFR-0778",
+        "MFR-2049",
+        "MFR-2274",
+        "MFR-1368",
+        "MFR-1728",
+        "MFR-1017",
+        "MFR-2061"
+      ],
+      "classification": {
+        "D": {
+          "evaluation_unit": "whole_sample",
+          "positive_class": "REFUTED",
+          "total_samples": 60,
+          "gold_counts": {
+            "SUPPORTED": 30,
+            "REFUTED": 30
+          },
+          "prediction_counts": {
+            "SUPPORTED": 19,
+            "REFUTED": 30,
+            "NOT_ENOUGH_INFO": 11,
+            "INVALID": 0
+          },
+          "confusion_matrix": {
+            "SUPPORTED": {
+              "SUPPORTED": 17,
+              "REFUTED": 4,
+              "NOT_ENOUGH_INFO": 9,
+              "INVALID": 0
+            },
+            "REFUTED": {
+              "SUPPORTED": 2,
+              "REFUTED": 26,
+              "NOT_ENOUGH_INFO": 2,
+              "INVALID": 0
+            }
+          },
+          "correct_samples": 43,
+          "accuracy": 0.7166666666666667,
+          "binary_decisions": 49,
+          "binary_coverage": 0.8166666666666667,
+          "accuracy_on_binary_decisions": 0.8775510204081632,
+          "detected_errors": 26,
+          "error_recall": 0.8666666666666667,
+          "false_negatives_supported": 2,
+          "false_negative_rate": 0.06666666666666667,
+          "abstained_errors": 2,
+          "invalid_errors": 0,
+          "missed_errors_including_abstentions": 4,
+          "missed_error_rate_including_abstentions": 0.13333333333333333,
+          "false_positives": 4,
+          "false_positive_rate": 0.13333333333333333,
+          "supported_recall": 0.5666666666666667,
+          "abstentions_by_gold": {
+            "SUPPORTED": 9,
+            "REFUTED": 2
+          },
+          "invalid_by_gold": {
+            "SUPPORTED": 0,
+            "REFUTED": 0
+          },
+          "score_summaries": {
+            "mean_label_token_logprob": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": -0.17260395709849946,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            },
+            "mean_label_token_full_vocab_entropy_nats": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": 0.3557177676166854,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            }
+          },
+          "selective_results": [
+            {
+              "minimum_mean_label_token_logprob": -0.05,
+              "total_samples": 60,
+              "retained_binary_decisions": 22,
+              "coverage": 0.36666666666666664,
+              "correct_retained_decisions": 21,
+              "accuracy_on_retained_decisions": 0.9545454545454546,
+              "accuracy_on_all_samples": 0.35,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 9,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 21,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 21,
+              "missed_error_rate_including_abstentions": 0.7,
+              "false_positives": 1,
+              "false_positive_rate": 0.03333333333333333
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.1,
+              "total_samples": 60,
+              "retained_binary_decisions": 30,
+              "coverage": 0.5,
+              "correct_retained_decisions": 28,
+              "accuracy_on_retained_decisions": 0.9333333333333333,
+              "accuracy_on_all_samples": 0.4666666666666667,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 15,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 15,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 15,
+              "missed_error_rate_including_abstentions": 0.5,
+              "false_positives": 2,
+              "false_positive_rate": 0.06666666666666667
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.25,
+              "total_samples": 60,
+              "retained_binary_decisions": 39,
+              "coverage": 0.65,
+              "correct_retained_decisions": 35,
+              "accuracy_on_retained_decisions": 0.8974358974358975,
+              "accuracy_on_all_samples": 0.5833333333333334,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 22,
+              "false_negatives_supported": 1,
+              "abstained_or_invalid_errors": 7,
+              "false_negative_rate": 0.03333333333333333,
+              "missed_errors_including_abstentions": 8,
+              "missed_error_rate_including_abstentions": 0.26666666666666666,
+              "false_positives": 3,
+              "false_positive_rate": 0.1
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.5,
+              "total_samples": 60,
+              "retained_binary_decisions": 46,
+              "coverage": 0.7666666666666667,
+              "correct_retained_decisions": 41,
+              "accuracy_on_retained_decisions": 0.8913043478260869,
+              "accuracy_on_all_samples": 0.6833333333333333,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 24,
+              "false_negatives_supported": 1,
+              "abstained_or_invalid_errors": 5,
+              "false_negative_rate": 0.03333333333333333,
+              "missed_errors_including_abstentions": 6,
+              "missed_error_rate_including_abstentions": 0.2,
+              "false_positives": 4,
+              "false_positive_rate": 0.13333333333333333
+            }
+          ],
+          "definitions": {
+            "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+            "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+            "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+            "selective_results": "Fixed descriptive thresholds, applied equally to both arms. Rejected or unavailable scores abstain; no threshold is selected from test outcomes.",
+            "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+          }
+        },
+        "F": {
+          "evaluation_unit": "whole_sample",
+          "positive_class": "REFUTED",
+          "total_samples": 60,
+          "gold_counts": {
+            "SUPPORTED": 30,
+            "REFUTED": 30
+          },
+          "prediction_counts": {
+            "SUPPORTED": 9,
+            "REFUTED": 33,
+            "NOT_ENOUGH_INFO": 18,
+            "INVALID": 0
+          },
+          "confusion_matrix": {
+            "SUPPORTED": {
+              "SUPPORTED": 9,
+              "REFUTED": 7,
+              "NOT_ENOUGH_INFO": 14,
+              "INVALID": 0
+            },
+            "REFUTED": {
+              "SUPPORTED": 0,
+              "REFUTED": 26,
+              "NOT_ENOUGH_INFO": 4,
+              "INVALID": 0
+            }
+          },
+          "correct_samples": 35,
+          "accuracy": 0.5833333333333334,
+          "binary_decisions": 42,
+          "binary_coverage": 0.7,
+          "accuracy_on_binary_decisions": 0.8333333333333334,
+          "detected_errors": 26,
+          "error_recall": 0.8666666666666667,
+          "false_negatives_supported": 0,
+          "false_negative_rate": 0.0,
+          "abstained_errors": 4,
+          "invalid_errors": 0,
+          "missed_errors_including_abstentions": 4,
+          "missed_error_rate_including_abstentions": 0.13333333333333333,
+          "false_positives": 7,
+          "false_positive_rate": 0.23333333333333334,
+          "supported_recall": 0.3,
+          "abstentions_by_gold": {
+            "SUPPORTED": 14,
+            "REFUTED": 4
+          },
+          "invalid_by_gold": {
+            "SUPPORTED": 0,
+            "REFUTED": 0
+          },
+          "score_summaries": {
+            "mean_label_token_logprob": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": -0.15020733925048263,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            },
+            "mean_label_token_full_vocab_entropy_nats": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": 0.3161620311050986,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            }
+          },
+          "selective_results": [
+            {
+              "minimum_mean_label_token_logprob": -0.05,
+              "total_samples": 60,
+              "retained_binary_decisions": 26,
+              "coverage": 0.43333333333333335,
+              "correct_retained_decisions": 24,
+              "accuracy_on_retained_decisions": 0.9230769230769231,
+              "accuracy_on_all_samples": 0.4,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 20,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 10,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 10,
+              "missed_error_rate_including_abstentions": 0.3333333333333333,
+              "false_positives": 2,
+              "false_positive_rate": 0.06666666666666667
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.1,
+              "total_samples": 60,
+              "retained_binary_decisions": 29,
+              "coverage": 0.48333333333333334,
+              "correct_retained_decisions": 26,
+              "accuracy_on_retained_decisions": 0.896551724137931,
+              "accuracy_on_all_samples": 0.43333333333333335,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 22,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 8,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 8,
+              "missed_error_rate_including_abstentions": 0.26666666666666666,
+              "false_positives": 3,
+              "false_positive_rate": 0.1
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.25,
+              "total_samples": 60,
+              "retained_binary_decisions": 38,
+              "coverage": 0.6333333333333333,
+              "correct_retained_decisions": 32,
+              "accuracy_on_retained_decisions": 0.8421052631578947,
+              "accuracy_on_all_samples": 0.5333333333333333,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 25,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 5,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 5,
+              "missed_error_rate_including_abstentions": 0.16666666666666666,
+              "false_positives": 6,
+              "false_positive_rate": 0.2
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.5,
+              "total_samples": 60,
+              "retained_binary_decisions": 39,
+              "coverage": 0.65,
+              "correct_retained_decisions": 33,
+              "accuracy_on_retained_decisions": 0.8461538461538461,
+              "accuracy_on_all_samples": 0.55,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 26,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 4,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 4,
+              "missed_error_rate_including_abstentions": 0.13333333333333333,
+              "false_positives": 6,
+              "false_positive_rate": 0.2
+            }
+          ],
+          "definitions": {
+            "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+            "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+            "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+            "selective_results": "Fixed descriptive thresholds, applied equally to both arms. Rejected or unavailable scores abstain; no threshold is selected from test outcomes.",
+            "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+          }
+        },
+        "H": {
+          "evaluation_unit": "whole_sample",
+          "positive_class": "REFUTED",
+          "total_samples": 60,
+          "gold_counts": {
+            "SUPPORTED": 30,
+            "REFUTED": 30
+          },
+          "prediction_counts": {
+            "SUPPORTED": 19,
+            "REFUTED": 30,
+            "NOT_ENOUGH_INFO": 11,
+            "INVALID": 0
+          },
+          "confusion_matrix": {
+            "SUPPORTED": {
+              "SUPPORTED": 17,
+              "REFUTED": 4,
+              "NOT_ENOUGH_INFO": 9,
+              "INVALID": 0
+            },
+            "REFUTED": {
+              "SUPPORTED": 2,
+              "REFUTED": 26,
+              "NOT_ENOUGH_INFO": 2,
+              "INVALID": 0
+            }
+          },
+          "correct_samples": 43,
+          "accuracy": 0.7166666666666667,
+          "binary_decisions": 49,
+          "binary_coverage": 0.8166666666666667,
+          "accuracy_on_binary_decisions": 0.8775510204081632,
+          "detected_errors": 26,
+          "error_recall": 0.8666666666666667,
+          "false_negatives_supported": 2,
+          "false_negative_rate": 0.06666666666666667,
+          "abstained_errors": 2,
+          "invalid_errors": 0,
+          "missed_errors_including_abstentions": 4,
+          "missed_error_rate_including_abstentions": 0.13333333333333333,
+          "false_positives": 4,
+          "false_positive_rate": 0.13333333333333333,
+          "supported_recall": 0.5666666666666667,
+          "abstentions_by_gold": {
+            "SUPPORTED": 9,
+            "REFUTED": 2
+          },
+          "invalid_by_gold": {
+            "SUPPORTED": 0,
+            "REFUTED": 0
+          },
+          "score_summaries": {
+            "mean_label_token_logprob": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": -0.17260395709849946,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            },
+            "mean_label_token_full_vocab_entropy_nats": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": 0.3557177676166854,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            }
+          },
+          "selective_results": [
+            {
+              "minimum_mean_label_token_logprob": -0.05,
+              "total_samples": 60,
+              "retained_binary_decisions": 22,
+              "coverage": 0.36666666666666664,
+              "correct_retained_decisions": 21,
+              "accuracy_on_retained_decisions": 0.9545454545454546,
+              "accuracy_on_all_samples": 0.35,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 9,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 21,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 21,
+              "missed_error_rate_including_abstentions": 0.7,
+              "false_positives": 1,
+              "false_positive_rate": 0.03333333333333333
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.1,
+              "total_samples": 60,
+              "retained_binary_decisions": 30,
+              "coverage": 0.5,
+              "correct_retained_decisions": 28,
+              "accuracy_on_retained_decisions": 0.9333333333333333,
+              "accuracy_on_all_samples": 0.4666666666666667,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 15,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 15,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 15,
+              "missed_error_rate_including_abstentions": 0.5,
+              "false_positives": 2,
+              "false_positive_rate": 0.06666666666666667
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.25,
+              "total_samples": 60,
+              "retained_binary_decisions": 39,
+              "coverage": 0.65,
+              "correct_retained_decisions": 35,
+              "accuracy_on_retained_decisions": 0.8974358974358975,
+              "accuracy_on_all_samples": 0.5833333333333334,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 22,
+              "false_negatives_supported": 1,
+              "abstained_or_invalid_errors": 7,
+              "false_negative_rate": 0.03333333333333333,
+              "missed_errors_including_abstentions": 8,
+              "missed_error_rate_including_abstentions": 0.26666666666666666,
+              "false_positives": 3,
+              "false_positive_rate": 0.1
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.5,
+              "total_samples": 60,
+              "retained_binary_decisions": 46,
+              "coverage": 0.7666666666666667,
+              "correct_retained_decisions": 41,
+              "accuracy_on_retained_decisions": 0.8913043478260869,
+              "accuracy_on_all_samples": 0.6833333333333333,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 24,
+              "false_negatives_supported": 1,
+              "abstained_or_invalid_errors": 5,
+              "false_negative_rate": 0.03333333333333333,
+              "missed_errors_including_abstentions": 6,
+              "missed_error_rate_including_abstentions": 0.2,
+              "false_positives": 4,
+              "false_positive_rate": 0.13333333333333333
+            }
+          ],
+          "definitions": {
+            "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+            "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+            "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+            "selective_results": "Fixed descriptive thresholds, applied equally to both arms. Rejected or unavailable scores abstain; no threshold is selected from test outcomes.",
+            "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+          }
+        }
+      },
+      "H_minus_D": {
+        "method": "class-stratified paired percentile bootstrap",
+        "seed": 42,
+        "repetitions": 10000,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "accuracy_gain": 0.0,
+        "candidate_only_correct": 0,
+        "baseline_only_correct": 0,
+        "both_correct": 43,
+        "both_wrong": 17
+      }
+    },
+    {
+      "half": 2,
+      "ids": [
+        "MFR-2439",
+        "MFR-0912",
+        "MFR-1569",
+        "MFR-2157",
+        "MFR-1909",
+        "MFR-2100",
+        "MFR-1329",
+        "MFR-1771",
+        "MFR-0199",
+        "MFR-1064",
+        "MFR-1910",
+        "MFR-0880",
+        "MFR-2877",
+        "MFR-1139",
+        "MFR-2108",
+        "MFR-0963",
+        "MFR-0108",
+        "MFR-2859",
+        "MFR-1854",
+        "MFR-2718",
+        "MFR-2284",
+        "MFR-2240",
+        "MFR-0873",
+        "MFR-0231",
+        "MFR-0441",
+        "MFR-0666",
+        "MFR-1952",
+        "MFR-0814",
+        "MFR-0198",
+        "MFR-2022",
+        "MFR-0635",
+        "MFR-0806",
+        "MFR-1358",
+        "MFR-0444",
+        "MFR-2882",
+        "MFR-0629",
+        "MFR-0086",
+        "MFR-0953",
+        "MFR-1568",
+        "MFR-1004",
+        "MFR-2399",
+        "MFR-2233",
+        "MFR-2018",
+        "MFR-0675",
+        "MFR-1729",
+        "MFR-1733",
+        "MFR-0101",
+        "MFR-2899",
+        "MFR-1185",
+        "MFR-0779",
+        "MFR-1127",
+        "MFR-0980",
+        "MFR-1184",
+        "MFR-2296",
+        "MFR-1005",
+        "MFR-1274",
+        "MFR-1483",
+        "MFR-1195",
+        "MFR-0200",
+        "MFR-2047"
+      ],
+      "classification": {
+        "D": {
+          "evaluation_unit": "whole_sample",
+          "positive_class": "REFUTED",
+          "total_samples": 60,
+          "gold_counts": {
+            "SUPPORTED": 30,
+            "REFUTED": 30
+          },
+          "prediction_counts": {
+            "SUPPORTED": 23,
+            "REFUTED": 29,
+            "NOT_ENOUGH_INFO": 8,
+            "INVALID": 0
+          },
+          "confusion_matrix": {
+            "SUPPORTED": {
+              "SUPPORTED": 20,
+              "REFUTED": 5,
+              "NOT_ENOUGH_INFO": 5,
+              "INVALID": 0
+            },
+            "REFUTED": {
+              "SUPPORTED": 3,
+              "REFUTED": 24,
+              "NOT_ENOUGH_INFO": 3,
+              "INVALID": 0
+            }
+          },
+          "correct_samples": 44,
+          "accuracy": 0.7333333333333333,
+          "binary_decisions": 52,
+          "binary_coverage": 0.8666666666666667,
+          "accuracy_on_binary_decisions": 0.8461538461538461,
+          "detected_errors": 24,
+          "error_recall": 0.8,
+          "false_negatives_supported": 3,
+          "false_negative_rate": 0.1,
+          "abstained_errors": 3,
+          "invalid_errors": 0,
+          "missed_errors_including_abstentions": 6,
+          "missed_error_rate_including_abstentions": 0.2,
+          "false_positives": 5,
+          "false_positive_rate": 0.16666666666666666,
+          "supported_recall": 0.6666666666666666,
+          "abstentions_by_gold": {
+            "SUPPORTED": 5,
+            "REFUTED": 3
+          },
+          "invalid_by_gold": {
+            "SUPPORTED": 0,
+            "REFUTED": 0
+          },
+          "score_summaries": {
+            "mean_label_token_logprob": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": -0.15212890408570273,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            },
+            "mean_label_token_full_vocab_entropy_nats": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": 0.28385899516979407,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            }
+          },
+          "selective_results": [
+            {
+              "minimum_mean_label_token_logprob": -0.05,
+              "total_samples": 60,
+              "retained_binary_decisions": 33,
+              "coverage": 0.55,
+              "correct_retained_decisions": 31,
+              "accuracy_on_retained_decisions": 0.9393939393939394,
+              "accuracy_on_all_samples": 0.5166666666666667,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 13,
+              "false_negatives_supported": 2,
+              "abstained_or_invalid_errors": 15,
+              "false_negative_rate": 0.06666666666666667,
+              "missed_errors_including_abstentions": 17,
+              "missed_error_rate_including_abstentions": 0.5666666666666667,
+              "false_positives": 0,
+              "false_positive_rate": 0.0
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.1,
+              "total_samples": 60,
+              "retained_binary_decisions": 37,
+              "coverage": 0.6166666666666667,
+              "correct_retained_decisions": 33,
+              "accuracy_on_retained_decisions": 0.8918918918918919,
+              "accuracy_on_all_samples": 0.55,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 15,
+              "false_negatives_supported": 3,
+              "abstained_or_invalid_errors": 12,
+              "false_negative_rate": 0.1,
+              "missed_errors_including_abstentions": 15,
+              "missed_error_rate_including_abstentions": 0.5,
+              "false_positives": 1,
+              "false_positive_rate": 0.03333333333333333
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.25,
+              "total_samples": 60,
+              "retained_binary_decisions": 43,
+              "coverage": 0.7166666666666667,
+              "correct_retained_decisions": 38,
+              "accuracy_on_retained_decisions": 0.8837209302325582,
+              "accuracy_on_all_samples": 0.6333333333333333,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 19,
+              "false_negatives_supported": 3,
+              "abstained_or_invalid_errors": 8,
+              "false_negative_rate": 0.1,
+              "missed_errors_including_abstentions": 11,
+              "missed_error_rate_including_abstentions": 0.36666666666666664,
+              "false_positives": 2,
+              "false_positive_rate": 0.06666666666666667
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.5,
+              "total_samples": 60,
+              "retained_binary_decisions": 48,
+              "coverage": 0.8,
+              "correct_retained_decisions": 42,
+              "accuracy_on_retained_decisions": 0.875,
+              "accuracy_on_all_samples": 0.7,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 23,
+              "false_negatives_supported": 3,
+              "abstained_or_invalid_errors": 4,
+              "false_negative_rate": 0.1,
+              "missed_errors_including_abstentions": 7,
+              "missed_error_rate_including_abstentions": 0.23333333333333334,
+              "false_positives": 3,
+              "false_positive_rate": 0.1
+            }
+          ],
+          "definitions": {
+            "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+            "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+            "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+            "selective_results": "Fixed descriptive thresholds, applied equally to both arms. Rejected or unavailable scores abstain; no threshold is selected from test outcomes.",
+            "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+          }
+        },
+        "F": {
+          "evaluation_unit": "whole_sample",
+          "positive_class": "REFUTED",
+          "total_samples": 60,
+          "gold_counts": {
+            "SUPPORTED": 30,
+            "REFUTED": 30
+          },
+          "prediction_counts": {
+            "SUPPORTED": 12,
+            "REFUTED": 33,
+            "NOT_ENOUGH_INFO": 15,
+            "INVALID": 0
+          },
+          "confusion_matrix": {
+            "SUPPORTED": {
+              "SUPPORTED": 12,
+              "REFUTED": 7,
+              "NOT_ENOUGH_INFO": 11,
+              "INVALID": 0
+            },
+            "REFUTED": {
+              "SUPPORTED": 0,
+              "REFUTED": 26,
+              "NOT_ENOUGH_INFO": 4,
+              "INVALID": 0
+            }
+          },
+          "correct_samples": 38,
+          "accuracy": 0.6333333333333333,
+          "binary_decisions": 45,
+          "binary_coverage": 0.75,
+          "accuracy_on_binary_decisions": 0.8444444444444444,
+          "detected_errors": 26,
+          "error_recall": 0.8666666666666667,
+          "false_negatives_supported": 0,
+          "false_negative_rate": 0.0,
+          "abstained_errors": 4,
+          "invalid_errors": 0,
+          "missed_errors_including_abstentions": 4,
+          "missed_error_rate_including_abstentions": 0.13333333333333333,
+          "false_positives": 7,
+          "false_positive_rate": 0.23333333333333334,
+          "supported_recall": 0.4,
+          "abstentions_by_gold": {
+            "SUPPORTED": 11,
+            "REFUTED": 4
+          },
+          "invalid_by_gold": {
+            "SUPPORTED": 0,
+            "REFUTED": 0
+          },
+          "score_summaries": {
+            "mean_label_token_logprob": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": -0.17717592845098504,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            },
+            "mean_label_token_full_vocab_entropy_nats": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": 0.3426133083072879,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            }
+          },
+          "selective_results": [
+            {
+              "minimum_mean_label_token_logprob": -0.05,
+              "total_samples": 60,
+              "retained_binary_decisions": 26,
+              "coverage": 0.43333333333333335,
+              "correct_retained_decisions": 24,
+              "accuracy_on_retained_decisions": 0.9230769230769231,
+              "accuracy_on_all_samples": 0.4,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 17,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 13,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 13,
+              "missed_error_rate_including_abstentions": 0.43333333333333335,
+              "false_positives": 2,
+              "false_positive_rate": 0.06666666666666667
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.1,
+              "total_samples": 60,
+              "retained_binary_decisions": 34,
+              "coverage": 0.5666666666666667,
+              "correct_retained_decisions": 31,
+              "accuracy_on_retained_decisions": 0.9117647058823529,
+              "accuracy_on_all_samples": 0.5166666666666667,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 21,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 9,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 9,
+              "missed_error_rate_including_abstentions": 0.3,
+              "false_positives": 3,
+              "false_positive_rate": 0.1
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.25,
+              "total_samples": 60,
+              "retained_binary_decisions": 39,
+              "coverage": 0.65,
+              "correct_retained_decisions": 35,
+              "accuracy_on_retained_decisions": 0.8974358974358975,
+              "accuracy_on_all_samples": 0.5833333333333334,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 23,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 7,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 7,
+              "missed_error_rate_including_abstentions": 0.23333333333333334,
+              "false_positives": 4,
+              "false_positive_rate": 0.13333333333333333
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.5,
+              "total_samples": 60,
+              "retained_binary_decisions": 41,
+              "coverage": 0.6833333333333333,
+              "correct_retained_decisions": 36,
+              "accuracy_on_retained_decisions": 0.8780487804878049,
+              "accuracy_on_all_samples": 0.6,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 24,
+              "false_negatives_supported": 0,
+              "abstained_or_invalid_errors": 6,
+              "false_negative_rate": 0.0,
+              "missed_errors_including_abstentions": 6,
+              "missed_error_rate_including_abstentions": 0.2,
+              "false_positives": 5,
+              "false_positive_rate": 0.16666666666666666
+            }
+          ],
+          "definitions": {
+            "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+            "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+            "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+            "selective_results": "Fixed descriptive thresholds, applied equally to both arms. Rejected or unavailable scores abstain; no threshold is selected from test outcomes.",
+            "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+          }
+        },
+        "H": {
+          "evaluation_unit": "whole_sample",
+          "positive_class": "REFUTED",
+          "total_samples": 60,
+          "gold_counts": {
+            "SUPPORTED": 30,
+            "REFUTED": 30
+          },
+          "prediction_counts": {
+            "SUPPORTED": 23,
+            "REFUTED": 30,
+            "NOT_ENOUGH_INFO": 7,
+            "INVALID": 0
+          },
+          "confusion_matrix": {
+            "SUPPORTED": {
+              "SUPPORTED": 20,
+              "REFUTED": 6,
+              "NOT_ENOUGH_INFO": 4,
+              "INVALID": 0
+            },
+            "REFUTED": {
+              "SUPPORTED": 3,
+              "REFUTED": 24,
+              "NOT_ENOUGH_INFO": 3,
+              "INVALID": 0
+            }
+          },
+          "correct_samples": 44,
+          "accuracy": 0.7333333333333333,
+          "binary_decisions": 53,
+          "binary_coverage": 0.8833333333333333,
+          "accuracy_on_binary_decisions": 0.8301886792452831,
+          "detected_errors": 24,
+          "error_recall": 0.8,
+          "false_negatives_supported": 3,
+          "false_negative_rate": 0.1,
+          "abstained_errors": 3,
+          "invalid_errors": 0,
+          "missed_errors_including_abstentions": 6,
+          "missed_error_rate_including_abstentions": 0.2,
+          "false_positives": 6,
+          "false_positive_rate": 0.2,
+          "supported_recall": 0.6666666666666666,
+          "abstentions_by_gold": {
+            "SUPPORTED": 4,
+            "REFUTED": 3
+          },
+          "invalid_by_gold": {
+            "SUPPORTED": 0,
+            "REFUTED": 0
+          },
+          "score_summaries": {
+            "mean_label_token_logprob": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": -0.15196005108092928,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            },
+            "mean_label_token_full_vocab_entropy_nats": {
+              "samples_with_valid_score": 60,
+              "samples_without_valid_score": 0,
+              "sample_mean_of_label_token_means": 0.2837122475409463,
+              "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+            }
+          },
+          "selective_results": [
+            {
+              "minimum_mean_label_token_logprob": -0.05,
+              "total_samples": 60,
+              "retained_binary_decisions": 33,
+              "coverage": 0.55,
+              "correct_retained_decisions": 31,
+              "accuracy_on_retained_decisions": 0.9393939393939394,
+              "accuracy_on_all_samples": 0.5166666666666667,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 13,
+              "false_negatives_supported": 2,
+              "abstained_or_invalid_errors": 15,
+              "false_negative_rate": 0.06666666666666667,
+              "missed_errors_including_abstentions": 17,
+              "missed_error_rate_including_abstentions": 0.5666666666666667,
+              "false_positives": 0,
+              "false_positive_rate": 0.0
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.1,
+              "total_samples": 60,
+              "retained_binary_decisions": 37,
+              "coverage": 0.6166666666666667,
+              "correct_retained_decisions": 33,
+              "accuracy_on_retained_decisions": 0.8918918918918919,
+              "accuracy_on_all_samples": 0.55,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 15,
+              "false_negatives_supported": 3,
+              "abstained_or_invalid_errors": 12,
+              "false_negative_rate": 0.1,
+              "missed_errors_including_abstentions": 15,
+              "missed_error_rate_including_abstentions": 0.5,
+              "false_positives": 1,
+              "false_positive_rate": 0.03333333333333333
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.25,
+              "total_samples": 60,
+              "retained_binary_decisions": 43,
+              "coverage": 0.7166666666666667,
+              "correct_retained_decisions": 38,
+              "accuracy_on_retained_decisions": 0.8837209302325582,
+              "accuracy_on_all_samples": 0.6333333333333333,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 19,
+              "false_negatives_supported": 3,
+              "abstained_or_invalid_errors": 8,
+              "false_negative_rate": 0.1,
+              "missed_errors_including_abstentions": 11,
+              "missed_error_rate_including_abstentions": 0.36666666666666664,
+              "false_positives": 2,
+              "false_positive_rate": 0.06666666666666667
+            },
+            {
+              "minimum_mean_label_token_logprob": -0.5,
+              "total_samples": 60,
+              "retained_binary_decisions": 49,
+              "coverage": 0.8166666666666667,
+              "correct_retained_decisions": 42,
+              "accuracy_on_retained_decisions": 0.8571428571428571,
+              "accuracy_on_all_samples": 0.7,
+              "gold_refuted": 30,
+              "gold_supported": 30,
+              "detected_errors": 23,
+              "false_negatives_supported": 3,
+              "abstained_or_invalid_errors": 4,
+              "false_negative_rate": 0.1,
+              "missed_errors_including_abstentions": 7,
+              "missed_error_rate_including_abstentions": 0.23333333333333334,
+              "false_positives": 4,
+              "false_positive_rate": 0.13333333333333333
+            }
+          ],
+          "definitions": {
+            "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+            "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+            "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+            "selective_results": "Fixed descriptive thresholds, applied equally to both arms. Rejected or unavailable scores abstain; no threshold is selected from test outcomes.",
+            "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+          }
+        }
+      },
+      "H_minus_D": {
+        "method": "class-stratified paired percentile bootstrap",
+        "seed": 42,
+        "repetitions": 10000,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "accuracy_gain": 0.0,
+        "candidate_only_correct": 0,
+        "baseline_only_correct": 0,
+        "both_correct": 44,
+        "both_wrong": 16
+      }
+    }
+  ],
+  "stability": {
+    "established_in_this_study": false,
+    "checks": {
+      "gain_ge_5pp": false,
+      "paired_ci_lower_gt_zero": false,
+      "false_negative_rate_not_increased": true,
+      "missed_error_rate_including_abstentions_not_increased": true,
+      "false_positive_rate_not_increased": false,
+      "positive_gain_in_each_half": false
+    },
+    "point_estimate_positive": false,
+    "absolute_classification_targets": {
+      "accuracy_ge_80": false,
+      "strict_fnr_le_10": true,
+      "inclusive_missed_le_15": false,
+      "fpr_le_25": true,
+      "inclusive_increase_le_2pp": true,
+      "fpr_increase_le_2pp": true
+    },
+    "default_method_upgrade": false,
+    "semantic_acceptance": "not assessed for H; original human sign-off not claimed",
+    "scope": "One held-out cohort with prespecified internal halves, not independent external replications."
+  }
+}

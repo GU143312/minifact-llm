@@ -1,0 +1,4930 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-29T17:04:04.892472+00:00",
+  "study_type": "agent_semantic_assessment",
+  "run_sha256": "b2faaa55825640a81d7748a169eceed93c54bf9c645a09315f30f547b4e4409c",
+  "run_file_sha256": "b2faaa55825640a81d7748a169eceed93c54bf9c645a09315f30f547b4e4409c",
+  "reference_file_sha256": "6ea0df8fd140b166a422db343b4822bff83cc4226cba6192c484ab706d0a42ec",
+  "rubric_sha256": "a6c1193501c46b05a223bc3da018b62fcc6e4eaaf5818d8d87241b8c1b62719d",
+  "cases": [
+    {
+      "case_id": "AS-001",
+      "sample_id": "MFN-0178",
+      "source": "Michigan Senator Gary Peters is known for doing nothing, where he has skipped 84% of small business hearings and 89% of hearings on China.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Michigan Senator Gary Peters is known for doing nothing.",
+          "quote": "Michigan Senator Gary Peters is known for doing nothing",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 55
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": []
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Michigan Senator Gary Peters has skipped 84% of small business hearings.",
+          "quote": "he has skipped 84% of small business hearings",
+          "occurrences": [
+            {
+              "start_idx": 63,
+              "end_idx": 108
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Michigan Senator Gary Peters",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 28
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "84%"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "small business hearings"
+            }
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "proposition": "Michigan Senator Gary Peters has skipped 89% of hearings on China.",
+          "quote": "89% of hearings on China.",
+          "occurrences": [
+            {
+              "start_idx": 113,
+              "end_idx": 138
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Michigan Senator Gary Peters",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 28
+                }
+              ]
+            },
+            {
+              "quote": "he has skipped",
+              "occurrences": [
+                {
+                  "start_idx": 63,
+                  "end_idx": 77
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "89%"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "hearings on China"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Michigan Senator Gary Peters is known for doing nothing",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Michigan Senator Gary Peters is known for doing nothing",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 55,
+            "proposition": "Michigan Senator Gary Peters is known for doing nothing",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Michigan Senator Gary Peters is known for doing nothing\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "b486c57f4d163a0f9e753d359bfbaa4bffbc7ac93c64b9c10a4557739836972d"
+    },
+    {
+      "case_id": "AS-002",
+      "sample_id": "MFN-0720",
+      "source": "China is not the only source of serious viral outbreaks around the world",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "China is not the only source of serious viral outbreaks around the world",
+          "quote": "China is not the only source of serious viral outbreaks around the world",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 72
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "negation",
+              "text": "not the only"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "serious viral outbreaks around the world"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "China is not the only source of serious viral outbreaks around the world",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "China is not the only source of serious viral outbreaks around the world",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 72,
+            "proposition": "China is not the only source of serious viral outbreaks around the world",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"China is not the only source of serious viral outbreaks around the world\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "fe17821f1d1b597d0e5140268c1c4e1ce9cce9c577b2228fe62468c3f95b927b"
+    },
+    {
+      "case_id": "AS-003",
+      "sample_id": "MFN-1690",
+      "source": "Minneapolis \"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\" related to a Trump rally, \"more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Minneapolis city government preemptively informed the Target Center that the Target Center would be responsible for $530,000 in security and other costs related to a Trump rally.",
+          "quote": "city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs",
+          "occurrences": [
+            {
+              "start_idx": 13,
+              "end_idx": 138
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Minneapolis",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 11
+                }
+              ]
+            },
+            {
+              "quote": "related to a Trump rally",
+              "occurrences": [
+                {
+                  "start_idx": 140,
+                  "end_idx": 164
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "preemptively"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "quantity",
+              "text": "$530,000"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "security and other costs"
+            },
+            {
+              "qualifier_id": "q4",
+              "kind": "scope",
+              "text": "related to a Trump rally"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "The $530,000 in security and other costs related to a Trump rally was more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama.",
+          "quote": "more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama.",
+          "occurrences": [
+            {
+              "start_idx": 167,
+              "end_idx": 289
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "$530,000 in security and other costs",
+              "occurrences": [
+                {
+                  "start_idx": 102,
+                  "end_idx": 138
+                }
+              ]
+            },
+            {
+              "quote": "related to a Trump rally",
+              "occurrences": [
+                {
+                  "start_idx": 140,
+                  "end_idx": 164
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "more than 26 times"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "time",
+              "text": "2009"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "estimated security costs"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Minneapolis \"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\"",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Minneapolis \"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\"",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 139,
+            "proposition": "Minneapolis \"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\"",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "\"more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama.\"",
+            "proposition": "a Trump rally would be responsible for more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama.",
+            "context_quotes": [
+              "Minneapolis \"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\""
+            ]
+          },
+          "accepted": false,
+          "consumed": false,
+          "aligned_claim": null
+        }
+      ],
+      "errors": [],
+      "rejections": [
+        {
+          "index": 1,
+          "reason": "no_literal_match",
+          "item": {
+            "quote": "\"more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama.\"",
+            "proposition": "a Trump rally would be responsible for more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama.",
+            "context_quotes": [
+              "Minneapolis \"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\""
+            ]
+          },
+          "matches": []
+        }
+      ],
+      "raw_response": "[\n    {\n        \"quote\": \"Minneapolis \\\"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\\\"\",\n        \"proposition\": null,\n        \"context_quotes\": []\n    },\n    {\n        \"quote\": \"\\\"more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama.\\\"\",\n        \"proposition\": \"a Trump rally would be responsible for more than 26 times the estimated security costs for a 2009 Target Center health care rally held by President Barack Obama.\",\n        \"context_quotes\": [\"Minneapolis \\\"city government preemptively informed the Target Center that it would be responsible for $530,000 in security and other costs\\\"\"]\n    }\n]",
+      "input_sha256": "c60406f5993f1d7d117e3ad4ec773d8e447383e4099f5090a0e90c42a828b4ca"
+    },
+    {
+      "case_id": "AS-004",
+      "sample_id": "MFN-0588",
+      "source": "The United Nations is creating a new country out of Nigeria to be called Ambazonia or the new State of Cameroon.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "The United Nations is creating a new country out of Nigeria to be called Ambazonia or the new State of Cameroon.",
+          "quote": "The United Nations is creating a new country out of Nigeria to be called Ambazonia or the new State of Cameroon.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 112
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "location",
+              "text": "out of Nigeria"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "to be called Ambazonia or the new State of Cameroon"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "The United Nations is creating a new country out of Nigeria",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "The United Nations is creating a new country out of Nigeria",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 59,
+            "proposition": "The United Nations is creating a new country out of Nigeria",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"The United Nations is creating a new country out of Nigeria\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "8a22a0a49b639317276de120265dd4e389bd5a1bc6b267f4a831a431dc25f0a7"
+    },
+    {
+      "case_id": "AS-005",
+      "sample_id": "MFN-2476",
+      "source": "Kenya has one of the worst maternal mortality rates in the world.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Kenya has one of the worst maternal mortality rates in the world.",
+          "quote": "Kenya has one of the worst maternal mortality rates in the world.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 65
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "one of the worst"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "in the world"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 120 (char 119)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Kenya has one of the worst maternal mortality rates in the world.\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "1f66cb180339c526f613d40e7669231055705b7d9420bfcdb968a74c1a8df5b7"
+    },
+    {
+      "case_id": "AS-006",
+      "sample_id": "MFN-0580",
+      "source": "The Federal Police did not use chemical irritants to clear the area around St. John's Church in Washington, D.C.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "The Federal Police did not use chemical irritants to clear the area around St. John's Church in Washington, D.C.",
+          "quote": "The Federal Police did not use chemical irritants to clear the area around St. John's Church in Washington, D.C.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 112
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "negation",
+              "text": "did not"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "the area around St. John's Church in Washington, D.C."
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "The Federal Police did not use chemical irritants",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "The Federal Police did not use chemical irritants",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 49,
+            "proposition": "The Federal Police did not use chemical irritants",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"The Federal Police did not use chemical irritants\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "a84d3652e712527941f735405629a7f903b3881c75b64a50a86c282680ea8b8c"
+    },
+    {
+      "case_id": "AS-007",
+      "sample_id": "MFN-1321",
+      "source": "The Chinese Communist Party \"will finally admit that the real source of the coronavirus is from ‘a lab in Wuhan’ linked to its covert biological weapon programs.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "The Chinese Communist Party will finally admit that the real source of the coronavirus is a lab in Wuhan linked to its covert biological weapon programs.",
+          "quote": "The Chinese Communist Party \"will finally admit that the real source of the coronavirus is from ‘a lab in Wuhan’ linked to its covert biological weapon programs.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 161
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "will finally admit"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "attribution",
+              "text": "The Chinese Communist Party"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "location",
+              "text": "a lab in Wuhan"
+            },
+            {
+              "qualifier_id": "q4",
+              "kind": "scope",
+              "text": "linked to its covert biological weapon programs"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "The Chinese Communist Party \"will finally admit that the real source of the coronavirus is from ‘a lab in Wuhan’ linked to its covert biological weapon programs.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "The Chinese Communist Party \"will finally admit that the real source of the coronavirus is from ‘a lab in Wuhan’ linked to its covert biological weapon programs.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 161,
+            "proposition": "The Chinese Communist Party \"will finally admit that the real source of the coronavirus is from ‘a lab in Wuhan’ linked to its covert biological weapon programs.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"The Chinese Communist Party \\\"will finally admit that the real source of the coronavirus is from ‘a lab in Wuhan’ linked to its covert biological weapon programs.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "b10702a876a004a63cd9ef5e8ebe93a4d745773b9d1f4bb9d2995f49163f46a5"
+    },
+    {
+      "case_id": "AS-008",
+      "sample_id": "MFN-2423",
+      "source": "“In 2017, there were more marijuana arrests in this country than all violent crime arrests combined.”",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "“In 2017, there were more marijuana arrests in this country than all violent crime arrests combined.”",
+          "quote": "“In 2017, there were more marijuana arrests in this country than all violent crime arrests combined.”",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 101
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "In 2017"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "in this country"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "quantity",
+              "text": "more marijuana arrests in this country than all violent crime arrests combined"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 154 (char 153)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"In 2017, there were more marijuana arrests in this country than all violent crime arrests combined.\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "7c2aa6131885c3b10957986543df227a771339b6e05eb7e35e41aa97d8f2e8fd"
+    },
+    {
+      "case_id": "AS-009",
+      "sample_id": "MFN-1809",
+      "source": "Proscribed indigenous leader of Biafra, Nnamdi Kanu ordered members of the Indigenous People of Biafra (IPOB) to arrest the Nigerian president and hand him over to the Japanese authorities.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Nnamdi Kanu, described as the proscribed indigenous leader of Biafra, ordered IPOB members to arrest the Nigerian president.",
+          "quote": "Proscribed indigenous leader of Biafra, Nnamdi Kanu ordered members of the Indigenous People of Biafra (IPOB) to arrest the Nigerian president",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 142
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "attribution",
+              "text": "Nnamdi Kanu ordered"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Nnamdi Kanu ordered IPOB members to hand the Nigerian president over to the Japanese authorities.",
+          "quote": "and hand him over to the Japanese authorities.",
+          "occurrences": [
+            {
+              "start_idx": 143,
+              "end_idx": 189
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Nnamdi Kanu ordered members of the Indigenous People of Biafra (IPOB) to arrest the Nigerian president",
+              "occurrences": [
+                {
+                  "start_idx": 40,
+                  "end_idx": 142
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "attribution",
+              "text": "Nnamdi Kanu ordered"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Nnamdi Kanu ordered members of the Indigenous People of Biafra (IPOB) to arrest the Nigerian president and hand him over to the Japanese authorities.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Nnamdi Kanu ordered members of the Indigenous People of Biafra (IPOB) to arrest the Nigerian president and hand him over to the Japanese authorities.",
+            "quote_index": 0,
+            "start_idx": 40,
+            "end_idx": 189,
+            "proposition": "Nnamdi Kanu ordered members of the Indigenous People of Biafra (IPOB) to arrest the Nigerian president and hand him over to the Japanese authorities.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Nnamdi Kanu ordered members of the Indigenous People of Biafra (IPOB) to arrest the Nigerian president and hand him over to the Japanese authorities.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "33958ebf3c8d1cdea4991cea22b68f6b60f9b0eb67d5ea0cbe0a932d5c400965"
+    },
+    {
+      "case_id": "AS-010",
+      "sample_id": "MFN-1429",
+      "source": "Donald Trump is rated international public opinion polls below Xi Jinping.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Donald Trump is rated below Xi Jinping in international public opinion polls.",
+          "quote": "Donald Trump is rated international public opinion polls below Xi Jinping.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 74
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "international public opinion polls"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "below Xi Jinping"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 129 (char 128)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Donald Trump is rated international public opinion polls below Xi Jinping.\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "7c5ac880989ef75663801a19522d0e56eead8df2b5a31c143cf06cf7d989eea9"
+    },
+    {
+      "case_id": "AS-011",
+      "sample_id": "MFN-1141",
+      "source": "The novel coronavirus has been found in crawfish in Mobile, Alabama.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "The novel coronavirus has been found in crawfish in Mobile, Alabama.",
+          "quote": "The novel coronavirus has been found in crawfish in Mobile, Alabama.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 68
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "location",
+              "text": "Mobile, Alabama"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 123 (char 122)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"The novel coronavirus has been found in crawfish in Mobile, Alabama.\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "bf30cc3634d437a0570a6651e979e93921fca1d4e0f03f312b87dcf1c568fa03"
+    },
+    {
+      "case_id": "AS-012",
+      "sample_id": "MFN-0789",
+      "source": "Retail milk prices have gone up, farmer price pay has dropped",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Retail milk prices have gone up.",
+          "quote": "Retail milk prices have gone up",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 31
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": []
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Prices paid to farmers for milk have dropped.",
+          "quote": "farmer price pay has dropped",
+          "occurrences": [
+            {
+              "start_idx": 33,
+              "end_idx": 61
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Retail milk prices",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 18
+                }
+              ]
+            }
+          ],
+          "qualifiers": []
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Retail milk prices have gone up",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Retail milk prices have gone up",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 31,
+            "proposition": "Retail milk prices have gone up",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "farmer price pay has dropped",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "farmer price pay has dropped",
+            "quote_index": 1,
+            "start_idx": 33,
+            "end_idx": 61,
+            "proposition": "farmer price pay has dropped",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Retail milk prices have gone up\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"farmer price pay has dropped\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "925452f75eb9fd0fbdb2961620c59d5c5e388b05a537a56a5d091837db5e087a"
+    },
+    {
+      "case_id": "AS-013",
+      "sample_id": "MFN-1390",
+      "source": "Amy Klobuchar has won Michele Bachmann's district every one of her 3 U.S Senate campaigns.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Amy Klobuchar has won Michele Bachmann's district every one of her 3 U.S Senate campaigns.",
+          "quote": "Amy Klobuchar has won Michele Bachmann's district every one of her 3 U.S Senate campaigns.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 90
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "3 U.S Senate campaigns"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "every one"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Amy Klobuchar has won Michele Bachmann's district every one of her 3 U.S Senate campaigns.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Amy Klobuchar has won Michele Bachmann's district every one of her 3 U.S Senate campaigns.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 90,
+            "proposition": "Amy Klobuchar has won Michele Bachmann's district every one of her 3 U.S Senate campaigns.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Amy Klobuchar has won Michele Bachmann's district every one of her 3 U.S Senate campaigns.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "fb6f07b301019f9259087075e29504a58fc62c2c4ceb44e7cd06c9635a7575b4"
+    },
+    {
+      "case_id": "AS-014",
+      "sample_id": "MFN-2485",
+      "source": "The Nigerian Supreme Court nullified the results of the 2019 Nigerian Presidential Election.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "The Nigerian Supreme Court nullified the results of the 2019 Nigerian Presidential Election.",
+          "quote": "The Nigerian Supreme Court nullified the results of the 2019 Nigerian Presidential Election.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 92
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "2019 Nigerian Presidential Election"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "The Nigerian Supreme Court nullified the results of the 2019 Nigerian Presidential Election.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "The Nigerian Supreme Court nullified the results of the 2019 Nigerian Presidential Election.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 92,
+            "proposition": "The Nigerian Supreme Court nullified the results of the 2019 Nigerian Presidential Election.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"The Nigerian Supreme Court nullified the results of the 2019 Nigerian Presidential Election.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "134628d4cc9502d54a065821b043f575aad366279a85ac122758c626b83b8d33"
+    },
+    {
+      "case_id": "AS-015",
+      "sample_id": "MFN-2795",
+      "source": "Black Friday originated with the practice of selling off slaves on the day after Thanksgiving.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Black Friday originated with the practice of selling off slaves on the day after Thanksgiving.",
+          "quote": "Black Friday originated with the practice of selling off slaves on the day after Thanksgiving.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 94
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "on the day after Thanksgiving"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Black Friday originated with the practice of selling off slaves on the day after Thanksgiving.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Black Friday originated with the practice of selling off slaves on the day after Thanksgiving.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 94,
+            "proposition": "Black Friday originated with the practice of selling off slaves on the day after Thanksgiving.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Black Friday originated with the practice of selling off slaves on the day after Thanksgiving.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "cf7ba6ffbcb7d21e0223e017eed3b60b3a72df171272716584e25f19dd5ab86d"
+    },
+    {
+      "case_id": "AS-016",
+      "sample_id": "MFN-0965",
+      "source": "Coronavirus is part of a conspiracy designed to introduce a \"new world order.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Coronavirus is part of a conspiracy designed to introduce a \"new world order\".",
+          "quote": "Coronavirus is part of a conspiracy designed to introduce a \"new world order.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 77
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "designed to introduce"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Coronavirus is part of a conspiracy",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Coronavirus is part of a conspiracy",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 35,
+            "proposition": "Coronavirus is part of a conspiracy",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Coronavirus is part of a conspiracy\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "8bcd4614fd260dd9c392c0c2cfc959b50bcf78d5eb13f924883de18a55383499"
+    },
+    {
+      "case_id": "AS-017",
+      "sample_id": "MFN-0524",
+      "source": "Actor Matt Damon was planning on leaving the United States for Australia to get away from President Trump.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Actor Matt Damon was planning on leaving the United States for Australia to get away from President Trump.",
+          "quote": "Actor Matt Damon was planning on leaving the United States for Australia to get away from President Trump.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 106
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "was planning on leaving"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "the United States"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "location",
+              "text": "Australia"
+            },
+            {
+              "qualifier_id": "q4",
+              "kind": "causality",
+              "text": "to get away from President Trump"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Actor Matt Damon was planning on leaving the United States for Australia to get away from President Trump.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Actor Matt Damon was planning on leaving the United States for Australia to get away from President Trump.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 106,
+            "proposition": "Actor Matt Damon was planning on leaving the United States for Australia to get away from President Trump.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Actor Matt Damon was planning on leaving the United States for Australia to get away from President Trump.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "2caace7d6c11400fe0486b8d7129b6bdd8d33b4a1bea8146f8df71ed50881ab4"
+    },
+    {
+      "case_id": "AS-018",
+      "sample_id": "MFN-1222",
+      "source": "Mayor Bloomberg blamed African Americans & Latinos for the housing crash of 2008.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Mayor Bloomberg blamed African Americans & Latinos for the housing crash of 2008.",
+          "quote": "Mayor Bloomberg blamed African Americans & Latinos for the housing crash of 2008.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 81
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "attribution",
+              "text": "Mayor Bloomberg blamed"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "time",
+              "text": "2008"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Mayor Bloomberg blamed African Americans & Latinos for the housing crash of 2008.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Mayor Bloomberg blamed African Americans & Latinos for the housing crash of 2008.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 81,
+            "proposition": "Mayor Bloomberg blamed African Americans & Latinos for the housing crash of 2008.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Mayor Bloomberg blamed African Americans & Latinos for the housing crash of 2008.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "9ef9d8b396661747a0fed5555ddaae171a95958ec04ba6adb87e42b6d93e53b5"
+    },
+    {
+      "case_id": "AS-019",
+      "sample_id": "MFN-2237",
+      "source": "A Facebook post claims that Joe Biden has run for President 3 times (1984, 1988, and 2008).",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "A Facebook post claims that Joe Biden has run for President 3 times (1984, 1988, and 2008).",
+          "quote": "A Facebook post claims that Joe Biden has run for President 3 times (1984, 1988, and 2008).",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 91
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "attribution",
+              "text": "A Facebook post claims"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "quantity",
+              "text": "3 times"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "time",
+              "text": "1984, 1988, and 2008"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Joe Biden has run for President 3 times",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Joe Biden has run for President 3 times",
+            "quote_index": 0,
+            "start_idx": 28,
+            "end_idx": 67,
+            "proposition": "Joe Biden has run for President 3 times",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Joe Biden has run for President 3 times\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "eb0ed1666346bdb1100eecab6069399f634ad03776235c14e2ad4f3b01ec4961"
+    },
+    {
+      "case_id": "AS-020",
+      "sample_id": "MFN-2048",
+      "source": "A group of 15-20 miscreants are on the loose in parts of Malad and Dahisar and asks residents not to open their doors at night if they hear a baby crying outside.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "A group of 15–20 miscreants are on the loose in parts of Malad and Dahisar.",
+          "quote": "A group of 15-20 miscreants are on the loose in parts of Malad and Dahisar",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 74
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "15-20"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "parts of Malad and Dahisar"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Residents are asked not to open their doors at night if they hear a baby crying outside.",
+          "quote": "asks residents not to open their doors at night if they hear a baby crying outside.",
+          "occurrences": [
+            {
+              "start_idx": 79,
+              "end_idx": 162
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "negation",
+              "text": "not to open their doors"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "time",
+              "text": "at night"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "condition",
+              "text": "if they hear a baby crying outside"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "A group of 15-20 miscreants are on the loose",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "A group of 15-20 miscreants are on the loose",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 44,
+            "proposition": "A group of 15-20 miscreants are on the loose",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "asks residents not to open their doors at night if they hear a baby crying outside",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "asks residents not to open their doors at night if they hear a baby crying outside",
+            "quote_index": 1,
+            "start_idx": 79,
+            "end_idx": 161,
+            "proposition": "asks residents not to open their doors at night if they hear a baby crying outside",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"A group of 15-20 miscreants are on the loose\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"asks residents not to open their doors at night if they hear a baby crying outside\",\"proposition\":null,\"context_quotes\":[]} ]",
+      "input_sha256": "7af1b013fc24fd258d2411d126c19ea697c17e925cd280a2a3573c540a3a29ab"
+    },
+    {
+      "case_id": "AS-021",
+      "sample_id": "MFN-0717",
+      "source": "Airline travelers to Florida must fill out a form at the airport with contact information and trip details and self-quarantine for 14 days",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Airline travelers to Florida must fill out a form at the airport with contact information and trip details.",
+          "quote": "Airline travelers to Florida must fill out a form at the airport with contact information and trip details",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 106
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "must"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "Airline travelers to Florida"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "location",
+              "text": "at the airport"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Airline travelers to Florida must self-quarantine for 14 days.",
+          "quote": "self-quarantine for 14 days",
+          "occurrences": [
+            {
+              "start_idx": 111,
+              "end_idx": 138
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Airline travelers to Florida must",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 33
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "must"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "Airline travelers to Florida"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "time",
+              "text": "14 days"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Airline travelers to Florida must fill out a form at the airport with contact information and trip details",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Airline travelers to Florida must fill out a form at the airport with contact information and trip details",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 106,
+            "proposition": "Airline travelers to Florida must fill out a form at the airport with contact information and trip details",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "and self-quarantine for 14 days",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "and self-quarantine for 14 days",
+            "quote_index": 1,
+            "start_idx": 107,
+            "end_idx": 138,
+            "proposition": "and self-quarantine for 14 days",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [
+              "possible_clause_fragment"
+            ],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Airline travelers to Florida must fill out a form at the airport with contact information and trip details\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"and self-quarantine for 14 days\",\"proposition\":null,\"context_quotes\":[]} ]",
+      "input_sha256": "25f11b51769b5c5b14f38b78618089cb1e9c9f8ad88bbd3c71d1bdccb4a933bd"
+    },
+    {
+      "case_id": "AS-022",
+      "sample_id": "MFN-0214",
+      "source": "Hetero is selling 6 vials of Remdesivir at Rs 32,400 at Kukatpally",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Hetero is selling 6 vials of Remdesivir at Rs 32,400 at Kukatpally",
+          "quote": "Hetero is selling 6 vials of Remdesivir at Rs 32,400 at Kukatpally",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 66
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "6 vials"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "quantity",
+              "text": "Rs 32,400"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "location",
+              "text": "at Kukatpally"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Hetero is selling 6 vials of Remdesivir",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Hetero is selling 6 vials of Remdesivir",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 39,
+            "proposition": "Hetero is selling 6 vials of Remdesivir",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "at Rs 32,400",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "at Rs 32,400",
+            "quote_index": 1,
+            "start_idx": 40,
+            "end_idx": 52,
+            "proposition": "at Rs 32,400",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 2,
+          "raw_item": {
+            "quote": "at Kukatpally",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "at Kukatpally",
+            "quote_index": 2,
+            "start_idx": 53,
+            "end_idx": 66,
+            "proposition": "at Kukatpally",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [
+              "possible_clause_fragment"
+            ],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Hetero is selling 6 vials of Remdesivir\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"at Rs 32,400\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"at Kukatpally\",\"proposition\":null,\"context_quotes\":[]} ]",
+      "input_sha256": "a5ed8d4c7b77134e82e265044464cd65df3c3d82c071d41c073999c52267c0b9"
+    },
+    {
+      "case_id": "AS-023",
+      "sample_id": "MFN-0225",
+      "source": "Your face will become exposed to the virus if you wear your mask on your chin.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Your face will become exposed to the virus if you wear your mask on your chin.",
+          "quote": "Your face will become exposed to the virus if you wear your mask on your chin.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 78
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "condition",
+              "text": "if you wear your mask on your chin"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 133 (char 132)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Your face will become exposed to the virus if you wear your mask on your chin.\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "493ec905a8a40e1fdf4b5c392feb29041990bb28c9f9298ac1f4bd714ec83bd5"
+    },
+    {
+      "case_id": "AS-024",
+      "sample_id": "MFN-1350",
+      "source": "The NHS operate on the wrong part of someone’s body four times a day.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "The NHS operate on the wrong part of someone’s body four times a day.",
+          "quote": "The NHS operate on the wrong part of someone’s body four times a day.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 69
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "four times a day"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "The NHS operate on the wrong part of someone’s body four times a day.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "The NHS operate on the wrong part of someone’s body four times a day.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 69,
+            "proposition": "The NHS operate on the wrong part of someone’s body four times a day.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\": \"The NHS operate on the wrong part of someone’s body four times a day.\", \"proposition\": null, \"context_quotes\": []}]",
+      "input_sha256": "26032f73902fecf4c6aa9684a64b6db5c0658d48de8db160ee16e6290e376f8a"
+    },
+    {
+      "case_id": "AS-025",
+      "sample_id": "MFN-0243",
+      "source": "Target ended its “Heroes & Helpers” program that pairs children with police officers for holiday shopping trips",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Target ended its Heroes & Helpers program.",
+          "quote": "Target ended its “Heroes & Helpers” program",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 43
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": []
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Target’s Heroes & Helpers program pairs children with police officers for holiday shopping trips.",
+          "quote": "that pairs children with police officers for holiday shopping trips",
+          "occurrences": [
+            {
+              "start_idx": 44,
+              "end_idx": 111
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Target ended its “Heroes & Helpers” program",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 43
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "for holiday shopping trips"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Target ended its “Heroes & Helpers” program",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Target ended its “Heroes & Helpers” program",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 43,
+            "proposition": "Target ended its “Heroes & Helpers” program",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Target ended its “Heroes & Helpers” program\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "adcee3a608da2e0c84339317a9b95f8c50a014ded20f14179b0ca05ede2c716f"
+    },
+    {
+      "case_id": "AS-026",
+      "sample_id": "MFN-2222",
+      "source": "Singapore's prime minister has one of the highest salaries of any world leader.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Singapore's prime minister has one of the highest salaries of any world leader.",
+          "quote": "Singapore's prime minister has one of the highest salaries of any world leader.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 79
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "one of the highest"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "any world leader"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Singapore's prime minister has one of the highest salaries of any world leader.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Singapore's prime minister has one of the highest salaries of any world leader.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 79,
+            "proposition": "Singapore's prime minister has one of the highest salaries of any world leader.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Singapore's prime minister has one of the highest salaries of any world leader.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "a0e463818610254f0080e998ea48201e4926472d3b818fead4fd8da1ea832aed"
+    },
+    {
+      "case_id": "AS-027",
+      "sample_id": "MFN-2437",
+      "source": "CAIR was founded after 9/11, because they recognized that some people did something and that all of us were starting to lose access to our civil liberties",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "CAIR was founded after 9/11, because they recognized that some people did something and that all of us were starting to lose access to our civil liberties.",
+          "quote": "CAIR was founded after 9/11, because they recognized that some people did something and that all of us were starting to lose access to our civil liberties",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 154
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "after 9/11"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "causality",
+              "text": "because they recognized that some people did something and that all of us were starting to lose access to our civil liberties"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "CAIR was founded after 9/11",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "CAIR was founded after 9/11",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 27,
+            "proposition": "CAIR was founded after 9/11",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "because they recognized that some people did something",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "because they recognized that some people did something",
+            "quote_index": 1,
+            "start_idx": 29,
+            "end_idx": 83,
+            "proposition": "because they recognized that some people did something",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 2,
+          "raw_item": {
+            "quote": "and that all of us were starting to lose access to our civil liberties",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "and that all of us were starting to lose access to our civil liberties",
+            "quote_index": 2,
+            "start_idx": 84,
+            "end_idx": 154,
+            "proposition": "and that all of us were starting to lose access to our civil liberties",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [
+              "possible_clause_fragment"
+            ],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"CAIR was founded after 9/11\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"because they recognized that some people did something\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"and that all of us were starting to lose access to our civil liberties\",\"proposition\":null,\"context_quotes\":[]} ]",
+      "input_sha256": "77f2b3965fcd8c2b450d2b95cafa50ef0796f70b976d032363ab54a24e9fbd1b"
+    },
+    {
+      "case_id": "AS-028",
+      "sample_id": "MFN-1770",
+      "source": "VA hospitals were removing Bibles and banning Christmas carols under Obama administration",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "VA hospitals were removing Bibles under the Obama administration.",
+          "quote": "VA hospitals were removing Bibles",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 33
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "under Obama administration",
+              "occurrences": [
+                {
+                  "start_idx": 63,
+                  "end_idx": 89
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "under Obama administration"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "VA hospitals were banning Christmas carols under the Obama administration.",
+          "quote": "banning Christmas carols under Obama administration",
+          "occurrences": [
+            {
+              "start_idx": 38,
+              "end_idx": 89
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "VA hospitals",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 12
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "under Obama administration"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "VA hospitals were removing Bibles",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "VA hospitals were removing Bibles",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 33,
+            "proposition": "VA hospitals were removing Bibles",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "and banning Christmas carols",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "and banning Christmas carols",
+            "quote_index": 1,
+            "start_idx": 34,
+            "end_idx": 62,
+            "proposition": "and banning Christmas carols",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [
+              "possible_clause_fragment"
+            ],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": "[\n    {\"quote\": \"VA hospitals were removing Bibles\", \"proposition\": null, \"context_quotes\": []},\n    {\"quote\": \"and banning Christmas carols\", \"proposition\": null, \"context_quotes\": []}\n]",
+      "input_sha256": "53706f31b415c60068380861e19370fa106ca8400db7ed7441e28371a1848ec7"
+    },
+    {
+      "case_id": "AS-029",
+      "sample_id": "MFN-2138",
+      "source": "Literal manure is coming out of taps in some US counties with CAFOs.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Literal manure is coming out of taps in some US counties with CAFOs.",
+          "quote": "Literal manure is coming out of taps in some US counties with CAFOs.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 68
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "some"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "US counties with CAFOs"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Literal manure is coming out of taps",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Literal manure is coming out of taps",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 36,
+            "proposition": "Literal manure is coming out of taps",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Literal manure is coming out of taps\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "560929a184f5910d312a719e9f7eb86e04500e2d506f20fb2af76656074a6673"
+    },
+    {
+      "case_id": "AS-030",
+      "sample_id": "MFN-2814",
+      "source": "Egyptian authorities are carrying atrocious acts which results in injustice",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Egyptian authorities are carrying atrocious acts which results in injustice",
+          "quote": "Egyptian authorities are carrying atrocious acts which results in injustice",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 75
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "causality",
+              "text": "atrocious acts which results in injustice"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Egyptian authorities are carrying atrocious acts",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Egyptian authorities are carrying atrocious acts",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 48,
+            "proposition": "Egyptian authorities are carrying atrocious acts",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Egyptian authorities are carrying atrocious acts\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "cc9b1aeb52bc418c6d9b6c480999720a81bad45e8267ce0bb79145410001e5fe"
+    },
+    {
+      "case_id": "AS-031",
+      "sample_id": "MFN-0484",
+      "source": "Telangana govt has released guidelines to reopen schools in the state",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Telangana govt has released guidelines to reopen schools in the state",
+          "quote": "Telangana govt has released guidelines to reopen schools in the state",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 69
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "location",
+              "text": "in the state"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Telangana govt has released guidelines",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Telangana govt has released guidelines",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 38,
+            "proposition": "Telangana govt has released guidelines",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Telangana govt has released guidelines\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "12edae7f63f6a9f806e241636c990eb9ec1f7e5de28e02dca66a7ad214aa4216"
+    },
+    {
+      "case_id": "AS-032",
+      "sample_id": "MFN-1956",
+      "source": "Biden's crime bill  included Violence Against Women Act, It also included strengthening the Brady Bill on background checks, eliminated assault weapons.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Biden’s crime bill included the Violence Against Women Act.",
+          "quote": "Biden's crime bill  included Violence Against Women Act",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 55
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": []
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Biden’s crime bill included strengthening the Brady Bill on background checks.",
+          "quote": "It also included strengthening the Brady Bill on background checks",
+          "occurrences": [
+            {
+              "start_idx": 57,
+              "end_idx": 123
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Biden's crime bill",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 18
+                }
+              ]
+            }
+          ],
+          "qualifiers": []
+        },
+        {
+          "fact_id": "f3",
+          "proposition": "Biden’s crime bill eliminated assault weapons.",
+          "quote": "eliminated assault weapons.",
+          "occurrences": [
+            {
+              "start_idx": 125,
+              "end_idx": 152
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Biden's crime bill",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 18
+                }
+              ]
+            }
+          ],
+          "qualifiers": []
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "included Violence Against Women Act",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "included Violence Against Women Act",
+            "quote_index": 0,
+            "start_idx": 20,
+            "end_idx": 55,
+            "proposition": "included Violence Against Women Act",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "strengthening the Brady Bill on background checks",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "strengthening the Brady Bill on background checks",
+            "quote_index": 1,
+            "start_idx": 74,
+            "end_idx": 123,
+            "proposition": "strengthening the Brady Bill on background checks",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 2,
+          "raw_item": {
+            "quote": "eliminated assault weapons",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "eliminated assault weapons",
+            "quote_index": 2,
+            "start_idx": 125,
+            "end_idx": 151,
+            "proposition": "eliminated assault weapons",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"included Violence Against Women Act\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"strengthening the Brady Bill on background checks\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"eliminated assault weapons\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "dd2952037463985d0ba631c63f68a1c553a7d4e90d5f758bd5d317f0af839357"
+    },
+    {
+      "case_id": "AS-033",
+      "sample_id": "MFN-1074",
+      "source": "A charitable hospital in Pakistan charged patients for novel coronavirus tests",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "A charitable hospital in Pakistan charged patients for novel coronavirus tests",
+          "quote": "A charitable hospital in Pakistan charged patients for novel coronavirus tests",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 78
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "location",
+              "text": "in Pakistan"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 133 (char 132)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"A charitable hospital in Pakistan charged patients for novel coronavirus tests\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "7bbec674dbbc112365af5a05dd6d7f086998e82f52c3ea5156e917a8ea4a914d"
+    },
+    {
+      "case_id": "AS-034",
+      "sample_id": "MFN-0818",
+      "source": "US President Donald Trump tried to defund the National Institute of Health.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "US President Donald Trump tried to defund the National Institute of Health.",
+          "quote": "US President Donald Trump tried to defund the National Institute of Health.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 75
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "tried to"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "US President Donald Trump tried to defund the National Institute of Health.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "US President Donald Trump tried to defund the National Institute of Health.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 75,
+            "proposition": "US President Donald Trump tried to defund the National Institute of Health.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"US President Donald Trump tried to defund the National Institute of Health.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "11e2003079c62545c4bf49d0a42d1a74de132f94fb19a2b34c2b769f78a4a1f6"
+    },
+    {
+      "case_id": "AS-035",
+      "sample_id": "MFN-2798",
+      "source": "the United States ranks third in murders throughout the world",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "the United States ranks third in murders throughout the world",
+          "quote": "the United States ranks third in murders throughout the world",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 61
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "third"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "throughout the world"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "the United States ranks third in murders throughout the world",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "the United States ranks third in murders throughout the world",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 61,
+            "proposition": "the United States ranks third in murders throughout the world",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"the United States ranks third in murders throughout the world\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "94a9813b7fbcb2a81f72f32b87abf41ac1bef4cd9a41b9a16e60c35bbe455591"
+    },
+    {
+      "case_id": "AS-036",
+      "sample_id": "MFN-0467",
+      "source": "A phishing attack that seemed like an official communique on the COVID-19 pandemic was expected to be launched from June 21 2020 onwards in major metropolitan cities of India.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "A phishing attack that seemed like an official communique on the COVID-19 pandemic was expected to be launched from June 21 2020 onwards in major metropolitan cities of India.",
+          "quote": "A phishing attack that seemed like an official communique on the COVID-19 pandemic was expected to be launched from June 21 2020 onwards in major metropolitan cities of India.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 175
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "was expected to be launched"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "seemed like an official communique"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "time",
+              "text": "from June 21 2020 onwards"
+            },
+            {
+              "qualifier_id": "q4",
+              "kind": "location",
+              "text": "in major metropolitan cities of India"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "A phishing attack that seemed like an official communique on the COVID-19 pandemic was expected to be launched",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "A phishing attack that seemed like an official communique on the COVID-19 pandemic was expected to be launched",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 110,
+            "proposition": "A phishing attack that seemed like an official communique on the COVID-19 pandemic was expected to be launched",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "from June 21 2020 onwards",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "from June 21 2020 onwards",
+            "quote_index": 1,
+            "start_idx": 111,
+            "end_idx": 136,
+            "proposition": "from June 21 2020 onwards",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"A phishing attack that seemed like an official communique on the COVID-19 pandemic was expected to be launched\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"from June 21 2020 onwards\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "b1693e3b7996783049c9a6ca7d63c2728e497310ef7179842459fc499183aad5"
+    },
+    {
+      "case_id": "AS-037",
+      "sample_id": "MFN-1858",
+      "source": "The common theme with mass shooters is that the assailants were on psychotropic drugs.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "The common theme with mass shooters is that the assailants were on psychotropic drugs.",
+          "quote": "The common theme with mass shooters is that the assailants were on psychotropic drugs.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 86
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "common theme"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "The common theme with mass shooters is that the assailants were on psychotropic drugs.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "The common theme with mass shooters is that the assailants were on psychotropic drugs.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 86,
+            "proposition": "The common theme with mass shooters is that the assailants were on psychotropic drugs.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": "[{\"quote\": \"The common theme with mass shooters is that the assailants were on psychotropic drugs.\", \"proposition\": null, \"context_quotes\": []}]",
+      "input_sha256": "10e361b8c2df0d8218fec7685f1ec9b6d375dc10d410a5acabea3b79cab8b366"
+    },
+    {
+      "case_id": "AS-038",
+      "sample_id": "MFN-1258",
+      "source": "The salaries of MPs in the UK have grown faster than the starting salaries of nurses, teachers and police officers between 2010 and 2020.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Between 2010 and 2020, the salaries of UK MPs grew faster than nurses’ starting salaries.",
+          "quote": "The salaries of MPs in the UK have grown faster than the starting salaries of nurses, teachers and police officers between 2010 and 2020.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 137
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "between 2010 and 2020"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "in the UK"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "grown faster than the starting salaries"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Between 2010 and 2020, the salaries of UK MPs grew faster than teachers’ starting salaries.",
+          "quote": "The salaries of MPs in the UK have grown faster than the starting salaries of nurses, teachers and police officers between 2010 and 2020.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 137
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "between 2010 and 2020"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "in the UK"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "grown faster than the starting salaries"
+            }
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "proposition": "Between 2010 and 2020, the salaries of UK MPs grew faster than police officers’ starting salaries.",
+          "quote": "The salaries of MPs in the UK have grown faster than the starting salaries of nurses, teachers and police officers between 2010 and 2020.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 137
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "between 2010 and 2020"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "in the UK"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "grown faster than the starting salaries"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "The salaries of MPs in the UK have grown faster",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "The salaries of MPs in the UK have grown faster",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 47,
+            "proposition": "The salaries of MPs in the UK have grown faster",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "than the starting salaries of nurses, teachers and police officers",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "than the starting salaries of nurses, teachers and police officers",
+            "quote_index": 1,
+            "start_idx": 48,
+            "end_idx": 114,
+            "proposition": "than the starting salaries of nurses, teachers and police officers",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 2,
+          "raw_item": {
+            "quote": "between 2010 and 2020.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "between 2010 and 2020.",
+            "quote_index": 2,
+            "start_idx": 115,
+            "end_idx": 137,
+            "proposition": "between 2010 and 2020.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"The salaries of MPs in the UK have grown faster\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"than the starting salaries of nurses, teachers and police officers\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"between 2010 and 2020.\",\"proposition\":null,\"context_quotes\":[]} ]",
+      "input_sha256": "afdd937de9c604a3bc02a642c115ae74a03937374d04a1f3bcbcd199dfa85c98"
+    },
+    {
+      "case_id": "AS-039",
+      "sample_id": "MFN-0708",
+      "source": "Rwanda gets its electricity from 70% renewable energy",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Rwanda gets its electricity from 70% renewable energy",
+          "quote": "Rwanda gets its electricity from 70% renewable energy",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 53
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "70%"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Rwanda gets its electricity from 70% renewable energy",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Rwanda gets its electricity from 70% renewable energy",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 53,
+            "proposition": "Rwanda gets its electricity from 70% renewable energy",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Rwanda gets its electricity from 70% renewable energy\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "9ba6a29af58b39c957655691f330d46af933d26f43e6c35a8542724457c9cb5a"
+    },
+    {
+      "case_id": "AS-040",
+      "sample_id": "MFN-1381",
+      "source": "Iran’s hostilities substantially increased after the foolish Iran nuclear deal was signed in 2013 and they were given $150 billion, not to mention $1.8 billion in cash",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "The Iran nuclear deal, described as foolish, was signed in 2013.",
+          "quote": "the foolish Iran nuclear deal was signed in 2013",
+          "occurrences": [
+            {
+              "start_idx": 49,
+              "end_idx": 97
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "2013"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Iran was given $150 billion.",
+          "quote": "they were given $150 billion",
+          "occurrences": [
+            {
+              "start_idx": 102,
+              "end_idx": 130
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Iran’s",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 6
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "$150 billion"
+            }
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "proposition": "Iran was given $1.8 billion in cash.",
+          "quote": "$1.8 billion in cash",
+          "occurrences": [
+            {
+              "start_idx": 147,
+              "end_idx": 167
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Iran’s",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 6
+                }
+              ]
+            },
+            {
+              "quote": "they were given $150 billion, not to mention",
+              "occurrences": [
+                {
+                  "start_idx": 102,
+                  "end_idx": 146
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "$1.8 billion"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "in cash"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "not to mention"
+            }
+          ]
+        },
+        {
+          "fact_id": "f4",
+          "proposition": "Iran’s hostilities substantially increased after the Iran nuclear deal, described as foolish, was signed in 2013 and Iran was given $150 billion, not to mention $1.8 billion in cash.",
+          "quote": "Iran’s hostilities substantially increased after the foolish Iran nuclear deal was signed in 2013 and they were given $150 billion, not to mention $1.8 billion in cash",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 167
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "after the foolish Iran nuclear deal was signed in 2013 and they were given $150 billion, not to mention $1.8 billion in cash"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "substantially"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Iran’s hostilities substantially increased after the foolish Iran nuclear deal was signed in 2013",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Iran’s hostilities substantially increased after the foolish Iran nuclear deal was signed in 2013",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 97,
+            "proposition": "Iran’s hostilities substantially increased after the foolish Iran nuclear deal was signed in 2013",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "they were given $150 billion",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "they were given $150 billion",
+            "quote_index": 1,
+            "start_idx": 102,
+            "end_idx": 130,
+            "proposition": "they were given $150 billion",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [
+              "possible_pronoun_dependency"
+            ],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 2,
+          "raw_item": {
+            "quote": "not to mention $1.8 billion in cash",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "not to mention $1.8 billion in cash",
+            "quote_index": 2,
+            "start_idx": 132,
+            "end_idx": 167,
+            "proposition": "not to mention $1.8 billion in cash",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": "[\n    {\"quote\": \"Iran’s hostilities substantially increased after the foolish Iran nuclear deal was signed in 2013\", \"proposition\": null, \"context_quotes\": []},\n    {\"quote\": \"they were given $150 billion\", \"proposition\": null, \"context_quotes\": []},\n    {\"quote\": \"not to mention $1.8 billion in cash\", \"proposition\": null, \"context_quotes\": []}\n]",
+      "input_sha256": "9855b90cb7d2cac6bc66e36b3c04dcb98f4b76ab9680a739e23c45095a2d6423"
+    },
+    {
+      "case_id": "AS-041",
+      "sample_id": "MFN-0211",
+      "source": "Republican bill says no medical malpractice suits until 2024.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Republican bill says no medical malpractice suits until 2024.",
+          "quote": "Republican bill says no medical malpractice suits until 2024.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 61
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "attribution",
+              "text": "Republican bill says"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "negation",
+              "text": "no"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "time",
+              "text": "until 2024"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Republican bill says no medical malpractice suits until 2024.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Republican bill says no medical malpractice suits until 2024.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 61,
+            "proposition": "Republican bill says no medical malpractice suits until 2024.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Republican bill says no medical malpractice suits until 2024.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "0eef6114d89471d76124025465099c6d6db37628c27c98d0f85c0996ed2a3166"
+    },
+    {
+      "case_id": "AS-042",
+      "sample_id": "MFN-1727",
+      "source": "During his telephone call with Ukrainian President Zelensky on 25th July 2019 Donald Trump said the United States had been good to Ukraine.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "During his telephone call with Ukrainian President Zelensky on 25th July 2019 Donald Trump said the United States had been good to Ukraine.",
+          "quote": "During his telephone call with Ukrainian President Zelensky on 25th July 2019 Donald Trump said the United States had been good to Ukraine.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 139
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "25th July 2019"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "attribution",
+              "text": "Donald Trump said"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "During his telephone call with Ukrainian President Zelensky"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Donald Trump said the United States had been good to Ukraine.",
+            "proposition": null,
+            "context_quotes": [
+              "During his telephone call with Ukrainian President Zelensky on 25th July 2019 "
+            ]
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Donald Trump said the United States had been good to Ukraine.",
+            "quote_index": 0,
+            "start_idx": 78,
+            "end_idx": 139,
+            "proposition": "Donald Trump said the United States had been good to Ukraine.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [
+              {
+                "claim": "During his telephone call with Ukrainian President Zelensky on 25th July 2019 ",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 78
+              }
+            ],
+            "guard_flags": [
+              "declared_context_dependency",
+              "possible_omitted_numeric_literal"
+            ],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Donald Trump said the United States had been good to Ukraine.\",\"proposition\":null,\"context_quotes\":[\"During his telephone call with Ukrainian President Zelensky on 25th July 2019 \"]}]",
+      "input_sha256": "1d79c69d969188826b9d03fe92e57c9ea62a87b78bb79b93056df906fc2beced"
+    },
+    {
+      "case_id": "AS-043",
+      "sample_id": "MFN-2862",
+      "source": "colon cancer begins in the intestine then spreads to other parts of the body",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Colon cancer begins in the intestine.",
+          "quote": "colon cancer begins in the intestine",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 36
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "location",
+              "text": "in the intestine"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Colon cancer then spreads to other parts of the body.",
+          "quote": "then spreads to other parts of the body",
+          "occurrences": [
+            {
+              "start_idx": 37,
+              "end_idx": 76
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "colon cancer",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 12
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "then"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "other parts of the body"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "colon cancer begins in the intestine then spreads to other parts of the body",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "colon cancer begins in the intestine then spreads to other parts of the body",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 76,
+            "proposition": "colon cancer begins in the intestine then spreads to other parts of the body",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"colon cancer begins in the intestine then spreads to other parts of the body\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "2f076ff205aebd90339a10dcbe52fc934724127ae9a33bf580a93a50c6268fb0"
+    },
+    {
+      "case_id": "AS-044",
+      "sample_id": "MFN-0429",
+      "source": "South Africa is number one in the killing of women internationally.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "South Africa is number one in the killing of women internationally.",
+          "quote": "South Africa is number one in the killing of women internationally.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 67
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "number one"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "internationally"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "South Africa is number one in the killing of women internationally.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "South Africa is number one in the killing of women internationally.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 67,
+            "proposition": "South Africa is number one in the killing of women internationally.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"South Africa is number one in the killing of women internationally.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "2deba577425f2b0c15453c0892bc703d27370e6896117613e7876df1ed62e652"
+    },
+    {
+      "case_id": "AS-045",
+      "sample_id": "MFN-1448",
+      "source": "Trump Mocks Global Warming, Lowballs Sea Level Rise",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Trump mocks global warming.",
+          "quote": "Trump Mocks Global Warming",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 26
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": []
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "Trump lowballs sea level rise.",
+          "quote": "Lowballs Sea Level Rise",
+          "occurrences": [
+            {
+              "start_idx": 28,
+              "end_idx": 51
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Trump",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 5
+                }
+              ]
+            }
+          ],
+          "qualifiers": []
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Trump Mocks Global Warming, Lowballs Sea Level Rise",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Trump Mocks Global Warming, Lowballs Sea Level Rise",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 51,
+            "proposition": "Trump Mocks Global Warming, Lowballs Sea Level Rise",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": "[\n    {\"quote\": \"Trump Mocks Global Warming, Lowballs Sea Level Rise\", \"proposition\": null, \"context_quotes\": []}\n]",
+      "input_sha256": "b577cb9a34640df3eb09dd2b39604529f8ebd4115df28d638a21ece27ecbe4c6"
+    },
+    {
+      "case_id": "AS-046",
+      "sample_id": "MFN-0741",
+      "source": "Billionaire currency speculator George Soros has hailed the Covid-19 pandemic as the crisis of his lifetime, all but salivating over the chance to remake society amid the revolutionary moment he claims preceded the virus.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Billionaire currency speculator George Soros has hailed the Covid-19 pandemic as the crisis of his lifetime.",
+          "quote": "Billionaire currency speculator George Soros has hailed the Covid-19 pandemic as the crisis of his lifetime",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 107
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "the crisis of his lifetime"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "George Soros is described as all but salivating over the chance to remake society amid the revolutionary moment.",
+          "quote": "all but salivating over the chance to remake society amid the revolutionary moment",
+          "occurrences": [
+            {
+              "start_idx": 109,
+              "end_idx": 191
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "George Soros",
+              "occurrences": [
+                {
+                  "start_idx": 32,
+                  "end_idx": 44
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "all but salivating"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "the chance"
+            }
+          ]
+        },
+        {
+          "fact_id": "f3",
+          "proposition": "George Soros claims that the revolutionary moment preceded the virus.",
+          "quote": "the revolutionary moment he claims preceded the virus.",
+          "occurrences": [
+            {
+              "start_idx": 167,
+              "end_idx": 221
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "George Soros",
+              "occurrences": [
+                {
+                  "start_idx": 32,
+                  "end_idx": 44
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "attribution",
+              "text": "he claims"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "time",
+              "text": "preceded the virus"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "George Soros has hailed the Covid-19 pandemic as the crisis of his lifetime",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "George Soros has hailed the Covid-19 pandemic as the crisis of his lifetime",
+            "quote_index": 0,
+            "start_idx": 32,
+            "end_idx": 107,
+            "proposition": "George Soros has hailed the Covid-19 pandemic as the crisis of his lifetime",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"George Soros has hailed the Covid-19 pandemic as the crisis of his lifetime\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "12dd4adadf902049a7898084650eabeb87d9b2ae00cc87bd0cd8318184ba3bc7"
+    },
+    {
+      "case_id": "AS-047",
+      "sample_id": "MFN-0976",
+      "source": "Jio is giving Indian users a free recharge of ₹498.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Jio is giving Indian users a free recharge of ₹498.",
+          "quote": "Jio is giving Indian users a free recharge of ₹498.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 51
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "₹498"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "free"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "Indian users"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 106 (char 105)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Jio is giving Indian users a free recharge of ₹498.\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "32b7c6355ee8a3296efd4cd6e23c13563a61f7cb2f676ba3c4bc88cc1b882892"
+    },
+    {
+      "case_id": "AS-048",
+      "sample_id": "MFN-2883",
+      "source": "Sir Roger Moore Died Aged 89 in 2017",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Sir Roger Moore Died Aged 89 in 2017",
+          "quote": "Sir Roger Moore Died Aged 89 in 2017",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 36
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "Aged 89"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "time",
+              "text": "in 2017"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 91 (char 90)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Sir Roger Moore Died Aged 89 in 2017\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "3d7bd75d42cc7c4f005d836bb3712d63038aa26e48f9a4e9a6f9d571cb6a8316"
+    },
+    {
+      "case_id": "AS-049",
+      "sample_id": "MFN-0633",
+      "source": "On Kenyas independence, they only had 1,800 kilometres of tarmacked roads",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "At Kenya’s independence, Kenya had only 1,800 kilometres of tarmacked roads.",
+          "quote": "On Kenyas independence, they only had 1,800 kilometres of tarmacked roads",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 73
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "On Kenyas independence"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "only"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "quantity",
+              "text": "1,800 kilometres"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "they only had 1,800 kilometres of tarmacked roads",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "they only had 1,800 kilometres of tarmacked roads",
+            "quote_index": 0,
+            "start_idx": 24,
+            "end_idx": 73,
+            "proposition": "they only had 1,800 kilometres of tarmacked roads",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [
+              "possible_pronoun_dependency"
+            ],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"they only had 1,800 kilometres of tarmacked roads\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "a0793df8bc0de8d846b3acc6dec0590c3af2504c8611c271a46c928b02712f6c"
+    },
+    {
+      "case_id": "AS-050",
+      "sample_id": "MFN-0334",
+      "source": "South Africa has “expertise in the development and trial of a range of vaccines”",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "South Africa has “expertise in the development and trial of a range of vaccines”",
+          "quote": "South Africa has “expertise in the development and trial of a range of vaccines”",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 80
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "a range of vaccines"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "South Africa has “expertise in the development and trial of a range of vaccines”",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "South Africa has “expertise in the development and trial of a range of vaccines”",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 80,
+            "proposition": "South Africa has “expertise in the development and trial of a range of vaccines”",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"South Africa has “expertise in the development and trial of a range of vaccines”\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "5f28ef8a0ff2d0d832ac379708e1ea36724da4b113541aeb477621c0767d945c"
+    },
+    {
+      "case_id": "AS-051",
+      "sample_id": "MFN-2120",
+      "source": "Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing, all of which were corroborated in real time.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing.",
+          "quote": "Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 101
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "eight women"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "credibly"
+            }
+          ]
+        },
+        {
+          "fact_id": "f2",
+          "proposition": "All of these accusations of groping and forceable kissing against former Minnesota Senator Franken were corroborated in real time.",
+          "quote": "all of which were corroborated in real time",
+          "occurrences": [
+            {
+              "start_idx": 103,
+              "end_idx": 146
+            }
+          ],
+          "context_quotes": [
+            {
+              "quote": "Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing",
+              "occurrences": [
+                {
+                  "start_idx": 0,
+                  "end_idx": 101
+                }
+              ]
+            }
+          ],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "scope",
+              "text": "all of which"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "time",
+              "text": "in real time"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 101,
+            "proposition": "Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        },
+        {
+          "index": 1,
+          "raw_item": {
+            "quote": "all of which were corroborated in real time",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "all of which were corroborated in real time",
+            "quote_index": 1,
+            "start_idx": 103,
+            "end_idx": 146,
+            "proposition": "all of which were corroborated in real time",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Former Minnesota Senator Franken was accused credibly by eight women of groping and forceable kissing\",\"proposition\":null,\"context_quotes\":[]}, {\"quote\":\"all of which were corroborated in real time\",\"proposition\":null,\"context_quotes\":[]} ]",
+      "input_sha256": "f90214984fa1393f0c020a896b268eeb82fb32d86d2cb48003d77eba4b671bed"
+    },
+    {
+      "case_id": "AS-052",
+      "sample_id": "MFN-0236",
+      "source": "Wisconsin Democrats say lawmakers in neighbouring states have implemented more safety precautions against the spread of COVID-19 than state GOP.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Wisconsin Democrats say lawmakers in neighbouring states have implemented more safety precautions against the spread of COVID-19 than state GOP.",
+          "quote": "Wisconsin Democrats say lawmakers in neighbouring states have implemented more safety precautions against the spread of COVID-19 than state GOP.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 144
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "attribution",
+              "text": "Wisconsin Democrats say"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "more safety precautions against the spread of COVID-19 than state GOP"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "lawmakers in neighbouring states"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "lawmakers in neighbouring states have implemented more safety precautions",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "lawmakers in neighbouring states have implemented more safety precautions",
+            "quote_index": 0,
+            "start_idx": 24,
+            "end_idx": 97,
+            "proposition": "lawmakers in neighbouring states have implemented more safety precautions",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"lawmakers in neighbouring states have implemented more safety precautions\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "043ea81488a4f58bd17d235c607830c1ccaaaba6273fe779c42426b24a3f0bea"
+    },
+    {
+      "case_id": "AS-053",
+      "sample_id": "MFN-0424",
+      "source": "Seven people were shot in the neighbourhood of Newark in June 2018.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Seven people were shot in the neighbourhood of Newark in June 2018.",
+          "quote": "Seven people were shot in the neighbourhood of Newark in June 2018.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 67
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "Seven people"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "location",
+              "text": "in the neighbourhood of Newark"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "time",
+              "text": "June 2018"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Seven people were shot in the neighbourhood of Newark",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Seven people were shot in the neighbourhood of Newark",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 53,
+            "proposition": "Seven people were shot in the neighbourhood of Newark",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Seven people were shot in the neighbourhood of Newark\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "131fe46a26801ec24d23076053d8545b6ea40bcb562f3d2b706f18377cbf50bb"
+    },
+    {
+      "case_id": "AS-054",
+      "sample_id": "MFN-1236",
+      "source": "FBI Ignored Evidence That Hillary Clinton Put A Hit Out On Brett Kavanaugh.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "FBI Ignored Evidence That Hillary Clinton Put A Hit Out On Brett Kavanaugh.",
+          "quote": "FBI Ignored Evidence That Hillary Clinton Put A Hit Out On Brett Kavanaugh.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 75
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": []
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "FBI Ignored Evidence That Hillary Clinton Put A Hit Out On Brett Kavanaugh.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "FBI Ignored Evidence That Hillary Clinton Put A Hit Out On Brett Kavanaugh.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 75,
+            "proposition": "FBI Ignored Evidence That Hillary Clinton Put A Hit Out On Brett Kavanaugh.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": "[{\"quote\":\"FBI Ignored Evidence That Hillary Clinton Put A Hit Out On Brett Kavanaugh.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "6865fe14e132c148c1e8772414cff8367a8f1b9022c94313cd6cc13462015f66"
+    },
+    {
+      "case_id": "AS-055",
+      "sample_id": "MFN-0978",
+      "source": "In Serbia, the stricter Covid19 curfew measures prevented dog walking for up to 14 hours at a time.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "In Serbia, the stricter Covid19 curfew measures prevented dog walking for up to 14 hours at a time.",
+          "quote": "In Serbia, the stricter Covid19 curfew measures prevented dog walking for up to 14 hours at a time.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 99
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "location",
+              "text": "In Serbia"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "up to"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "time",
+              "text": "14 hours at a time"
+            },
+            {
+              "qualifier_id": "q4",
+              "kind": "causality",
+              "text": "the stricter Covid19 curfew measures prevented dog walking"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "In Serbia, the stricter Covid19 curfew measures prevented dog walking for up to 14 hours at a time.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "In Serbia, the stricter Covid19 curfew measures prevented dog walking for up to 14 hours at a time.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 99,
+            "proposition": "In Serbia, the stricter Covid19 curfew measures prevented dog walking for up to 14 hours at a time.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"In Serbia, the stricter Covid19 curfew measures prevented dog walking for up to 14 hours at a time.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "0d6efc690f3557932f6c8b5f619afd8d8bc69839f4599c7d16a08440fcd38bb3"
+    },
+    {
+      "case_id": "AS-056",
+      "sample_id": "MFN-1519",
+      "source": "Tirupati Balaji Temple Will Donate Rs. 100 Crores For Ram Mandir.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Tirupati Balaji Temple Will Donate Rs. 100 Crores For Ram Mandir.",
+          "quote": "Tirupati Balaji Temple Will Donate Rs. 100 Crores For Ram Mandir.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 65
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "Will Donate"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "quantity",
+              "text": "Rs. 100 Crores"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "scope",
+              "text": "For Ram Mandir"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 120 (char 119)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Tirupati Balaji Temple Will Donate Rs. 100 Crores For Ram Mandir.\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "ba4dc0c57aa5699dc8d050e1e2f0feba2e2fa00197c312963c7a0405acd43564"
+    },
+    {
+      "case_id": "AS-057",
+      "sample_id": "MFN-1320",
+      "source": "Nobody had ever even heard of Ebola before 2014",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Nobody had ever even heard of Ebola before 2014",
+          "quote": "Nobody had ever even heard of Ebola before 2014",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 47
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "negation",
+              "text": "Nobody"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "scope",
+              "text": "ever"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "time",
+              "text": "before 2014"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Nobody had ever even heard of Ebola before 2014",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Nobody had ever even heard of Ebola before 2014",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 47,
+            "proposition": "Nobody had ever even heard of Ebola before 2014",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Nobody had ever even heard of Ebola before 2014\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "ee823841d4bc7c750f6b55d6b549ea3f6e3f09ba7c59944798a6bb432cd02152"
+    },
+    {
+      "case_id": "AS-058",
+      "sample_id": "MFN-1832",
+      "source": "Professor HC Verma still drives an old scooter.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Professor HC Verma still drives an old scooter.",
+          "quote": "Professor HC Verma still drives an old scooter.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 47
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "still"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Professor HC Verma still drives an old scooter.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Professor HC Verma still drives an old scooter.",
+            "quote_index": 0,
+            "start_idx": 0,
+            "end_idx": 47,
+            "proposition": "Professor HC Verma still drives an old scooter.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Professor HC Verma still drives an old scooter.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "7601795a0f3ef19fd0d42ebbc1399e6f205e4356978ba21bfa3143cc9e483cbf"
+    },
+    {
+      "case_id": "AS-059",
+      "sample_id": "MFN-2804",
+      "source": "Irregular expenditure by the government of South Africa’s Western Cape province rose from R23 million in the 2016/17 financial year to R44 million in 2017/18 – an increase of R21 million.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "Irregular expenditure by the government of South Africa's Western Cape province rose from R23 million in the 2016/17 financial year to R44 million in 2017/18, an increase of R21 million.",
+          "quote": "Irregular expenditure by the government of South Africa’s Western Cape province rose from R23 million in the 2016/17 financial year to R44 million in 2017/18 – an increase of R21 million",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 186
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "quantity",
+              "text": "R23 million"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "time",
+              "text": "2016/17 financial year"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "quantity",
+              "text": "R44 million"
+            },
+            {
+              "qualifier_id": "q4",
+              "kind": "time",
+              "text": "2017/18"
+            },
+            {
+              "qualifier_id": "q5",
+              "kind": "quantity",
+              "text": "R21 million"
+            },
+            {
+              "qualifier_id": "q6",
+              "kind": "location",
+              "text": "South Africa’s Western Cape province"
+            }
+          ]
+        }
+      ],
+      "predictions": [],
+      "errors": [
+        {
+          "reason": "invalid_json",
+          "message": "Extra data: line 1 column 242 (char 241)"
+        }
+      ],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Irregular expenditure by the government of South Africa’s Western Cape province rose from R23 million in the 2016/17 financial year to R44 million in 2017/18 – an increase of R21 million.\",\"proposition\":null,\"context_quotes\":[]}]}",
+      "input_sha256": "5c9df8e9b5b315b74ceef9033bdf960ef599c4aeb0c894fecda75e99257869fa"
+    },
+    {
+      "case_id": "AS-060",
+      "sample_id": "MFN-2078",
+      "source": "On 13 June 2019 Kenya’s finance minister Henry Rotich claimed that Kenyas  growth is the highest to have been recorded for the past 8 years.",
+      "facts": [
+        {
+          "fact_id": "f1",
+          "proposition": "On 13 June 2019 Kenya’s finance minister Henry Rotich claimed that Kenyas  growth is the highest to have been recorded for the past 8 years.",
+          "quote": "On 13 June 2019 Kenya’s finance minister Henry Rotich claimed that Kenyas  growth is the highest to have been recorded for the past 8 years.",
+          "occurrences": [
+            {
+              "start_idx": 0,
+              "end_idx": 140
+            }
+          ],
+          "context_quotes": [],
+          "qualifiers": [
+            {
+              "qualifier_id": "q1",
+              "kind": "time",
+              "text": "On 13 June 2019"
+            },
+            {
+              "qualifier_id": "q2",
+              "kind": "time",
+              "text": "for the past 8 years"
+            },
+            {
+              "qualifier_id": "q3",
+              "kind": "attribution",
+              "text": "Kenya’s finance minister Henry Rotich claimed"
+            },
+            {
+              "qualifier_id": "q4",
+              "kind": "scope",
+              "text": "the highest"
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "index": 0,
+          "raw_item": {
+            "quote": "Kenyas  growth is the highest to have been recorded for the past 8 years.",
+            "proposition": null,
+            "context_quotes": []
+          },
+          "accepted": true,
+          "consumed": true,
+          "aligned_claim": {
+            "claim": "Kenyas  growth is the highest to have been recorded for the past 8 years.",
+            "quote_index": 0,
+            "start_idx": 67,
+            "end_idx": 140,
+            "proposition": "Kenyas  growth is the highest to have been recorded for the past 8 years.",
+            "proposition_status": "literal_quote_unverified_semantics",
+            "context_dependencies": [],
+            "guard_flags": [],
+            "semantic_status": "not_independently_verified"
+          }
+        }
+      ],
+      "errors": [],
+      "rejections": [],
+      "raw_response": " [{\"quote\":\"Kenyas  growth is the highest to have been recorded for the past 8 years.\",\"proposition\":null,\"context_quotes\":[]}]",
+      "input_sha256": "f6001b88525c4a7b1c42266dabd8b5c5ae08325b002b733948a738caca63a9f5"
+    }
+  ],
+  "bindings": [
+    {
+      "case_id": "AS-001",
+      "sample_id": "MFN-0178",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "8d4b37aa0aa28f3663c35aaaa34ce7ba798214cc7b546ffaacf81a6f3eb808ac"
+    },
+    {
+      "case_id": "AS-002",
+      "sample_id": "MFN-0720",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "5d9afde54598af833437773580f14b62da82eb557489ea15fcc7f0edadcaba80"
+    },
+    {
+      "case_id": "AS-003",
+      "sample_id": "MFN-1690",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "529efbea6fe8d4e88e121cead3b025946cd2474e4e29bbb9de68592dc13ecdd9"
+    },
+    {
+      "case_id": "AS-004",
+      "sample_id": "MFN-0588",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "022f6fc9542df064a78c07a46cec2a27166b98506755de25e60c90409635e31a"
+    },
+    {
+      "case_id": "AS-005",
+      "sample_id": "MFN-2476",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "faaa6e98b9ede119822502bf9db196629401e7675195bb8412fc06086adf5858"
+    },
+    {
+      "case_id": "AS-006",
+      "sample_id": "MFN-0580",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "4054d2ee5893ef5a6cc728c4e5ad34eca18dec399428d5cc10f540237587165f"
+    },
+    {
+      "case_id": "AS-007",
+      "sample_id": "MFN-1321",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "442f06a1706272b222e44322efa1a9ff0c1552023f7187fbc67622b44f1727f2"
+    },
+    {
+      "case_id": "AS-008",
+      "sample_id": "MFN-2423",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "55d5064390de58347c5be8eac79b58958a0769151e4c2174398422f7542bf32d"
+    },
+    {
+      "case_id": "AS-009",
+      "sample_id": "MFN-1809",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "2cbf83f810525f527b80a8552daa93c22c43aca991fd8243f5d42eb8d9251fbb"
+    },
+    {
+      "case_id": "AS-010",
+      "sample_id": "MFN-1429",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "7026c528e58329309724adf3692aef9bfaeb508a74244ed20a823bbe9d6fc567"
+    },
+    {
+      "case_id": "AS-011",
+      "sample_id": "MFN-1141",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "778841439e51c458339bb6fe9e06dccd9c175788fc68e80039c9e510b3926cd7"
+    },
+    {
+      "case_id": "AS-012",
+      "sample_id": "MFN-0789",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "53989b1fb00cf13a8e1746a09f6a0ce85ef4920d98a38f9e5021af06f4a8b924"
+    },
+    {
+      "case_id": "AS-013",
+      "sample_id": "MFN-1390",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "19b8540b43ba85c69d5cb580c9b5733477e6c90db9ad6dc3463a66e76739c73a"
+    },
+    {
+      "case_id": "AS-014",
+      "sample_id": "MFN-2485",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "b19b174647fbdd46c514ea18720e42ea8df696211e57ae83deced56795d47cf3"
+    },
+    {
+      "case_id": "AS-015",
+      "sample_id": "MFN-2795",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "5d5b6bbaba51b6d108fe148fcdf8a71d72086ffa5461aa569309c3c363331ac6"
+    },
+    {
+      "case_id": "AS-016",
+      "sample_id": "MFN-0965",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "86d082991e175be19f5eb4021561af8fbb273ba739616b215f706b8c42f0c180"
+    },
+    {
+      "case_id": "AS-017",
+      "sample_id": "MFN-0524",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "306295433c2c28476e214a224229e070b4080dcb037f0ca6dac1a09b385ce0b6"
+    },
+    {
+      "case_id": "AS-018",
+      "sample_id": "MFN-1222",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "00834b97d735e66c51e657e4e3d8bf4afe8c3382d71da01feb3785a37cd69cb5"
+    },
+    {
+      "case_id": "AS-019",
+      "sample_id": "MFN-2237",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "1cd6b10491db396272f6563479ec4d737e9641cc028fa01b740dbe1ea6b8642c"
+    },
+    {
+      "case_id": "AS-020",
+      "sample_id": "MFN-2048",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "603f4e1aeb35d0d874dc32a3162c3febefbcd795b13e77f6ed3a3f46c74fd576"
+    },
+    {
+      "case_id": "AS-021",
+      "sample_id": "MFN-0717",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "35a11284bcdae6aa0fe58d6f37f0cf63da258e664570c6d5c2e98c869c005f90"
+    },
+    {
+      "case_id": "AS-022",
+      "sample_id": "MFN-0214",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "7eb467fa489297f834caa0f78670668c79d75800e64819695fba9f6945ff2d86"
+    },
+    {
+      "case_id": "AS-023",
+      "sample_id": "MFN-0225",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "e6ac9836b70c0b9034004fa7ec895ef446840d5127a38b495d648545a667e377"
+    },
+    {
+      "case_id": "AS-024",
+      "sample_id": "MFN-1350",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "93dcd927e24e1e447255d348360b2dd72651b5e7a5c9b2c972561244133ceda3"
+    },
+    {
+      "case_id": "AS-025",
+      "sample_id": "MFN-0243",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "25526353c846e238a1d5bc38847d514a482bcf9a000ea71530689853ceb442d7"
+    },
+    {
+      "case_id": "AS-026",
+      "sample_id": "MFN-2222",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "bf91797635d8b5c6e05fd3525da51391e63c3fd63e769feb2d3aed644f97459f"
+    },
+    {
+      "case_id": "AS-027",
+      "sample_id": "MFN-2437",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "1063e8c4ebbaa5238b132823578ce14e982b49de3ebaa147997fc2efd1391dac"
+    },
+    {
+      "case_id": "AS-028",
+      "sample_id": "MFN-1770",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "05b3511e7ede8870411fef060882f2b933ee08f1c1e92027ede5d9d75fb9e382"
+    },
+    {
+      "case_id": "AS-029",
+      "sample_id": "MFN-2138",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "9197d2849659a3da46606500d7f8e1b33e59af2393462d28e4035fa20966db2e"
+    },
+    {
+      "case_id": "AS-030",
+      "sample_id": "MFN-2814",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "f6eac1d50745acd3d8b9955966e745412c32db80d739682d7146042e7d2f7548"
+    },
+    {
+      "case_id": "AS-031",
+      "sample_id": "MFN-0484",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "50985b0ac75010275cd7d11908b86de34174860947ad15e67280d7a4bd6c0b15"
+    },
+    {
+      "case_id": "AS-032",
+      "sample_id": "MFN-1956",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "2bde58a38854494cc1a282d5402c7c4299af95f84dd783d2322a1664cdc46bbc"
+    },
+    {
+      "case_id": "AS-033",
+      "sample_id": "MFN-1074",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "0206ac1fe6f0498861099a07be555fbb327f4b99e7a954ea5332c0152e6e4668"
+    },
+    {
+      "case_id": "AS-034",
+      "sample_id": "MFN-0818",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "94df2b10037e0cf22594f94e729dfbc50ff09213acfadfcb0d08e4b5526a4c66"
+    },
+    {
+      "case_id": "AS-035",
+      "sample_id": "MFN-2798",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "62afd22a27b782bb0c8d9b379c0a7a68debae8494466fad0d12af1f6c1c797c0"
+    },
+    {
+      "case_id": "AS-036",
+      "sample_id": "MFN-0467",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "14fc424a0219f75ee0b11b0e179399a3bce7e1ab9c1328bf5aba0dce79259fee"
+    },
+    {
+      "case_id": "AS-037",
+      "sample_id": "MFN-1858",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "8392a9d2fbaf734b62843b49462fc5908367de3a7995b7af495ef243ed774afc"
+    },
+    {
+      "case_id": "AS-038",
+      "sample_id": "MFN-1258",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "5a9e20fd1b1d1f2af40e09b78016eb074456d47cfe6be1079741a9e4b7535ac3"
+    },
+    {
+      "case_id": "AS-039",
+      "sample_id": "MFN-0708",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "402003cc07cbf2b1ab2b79e2fa745145958b7cb7d88cc8f3130f6e6a551018c0"
+    },
+    {
+      "case_id": "AS-040",
+      "sample_id": "MFN-1381",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "a0cb4bea57150cd2234cb7fdda631a601eb5b4890bb6bd34a3713836696d2f27"
+    },
+    {
+      "case_id": "AS-041",
+      "sample_id": "MFN-0211",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "03fda88e2c4c8b65bf0727ae767f4e86ec8a3a4aa17466c1bd06d8081e7f6a4a"
+    },
+    {
+      "case_id": "AS-042",
+      "sample_id": "MFN-1727",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "04a8951f96100c44676f7fc80aa23f635be59fd1c86ab76d565f8fb53e53939e"
+    },
+    {
+      "case_id": "AS-043",
+      "sample_id": "MFN-2862",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "68e6db15bfe3f2feb08e635725d9f2e9a4b247f1a2b5faa39b54bc1748d03728"
+    },
+    {
+      "case_id": "AS-044",
+      "sample_id": "MFN-0429",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "7e81b15ffa7831fc1fa39917734bc3770d46eb2e0c633ae9d873d97fcdb4f3f1"
+    },
+    {
+      "case_id": "AS-045",
+      "sample_id": "MFN-1448",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "486e10032afae4902e83170128f6adb4e11c2c27c22a234676c7d106a6a16de2"
+    },
+    {
+      "case_id": "AS-046",
+      "sample_id": "MFN-0741",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "96775101c24937cf3195d2002cabd265af08b99e89e6ca0bda86b411af44087a"
+    },
+    {
+      "case_id": "AS-047",
+      "sample_id": "MFN-0976",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "52a68f97009d74941bf5263c972578dd72d3362188183f229fd9b119f8cead01"
+    },
+    {
+      "case_id": "AS-048",
+      "sample_id": "MFN-2883",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "db43f24a875f11d63e22ddecd836911b1b76cfef3ee839905896bfdc0e420510"
+    },
+    {
+      "case_id": "AS-049",
+      "sample_id": "MFN-0633",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "8ebadd88f5a34edf195177c7d36c09dd019b87c63f89432133cbce609e6733c1"
+    },
+    {
+      "case_id": "AS-050",
+      "sample_id": "MFN-0334",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "e43c3fcf5f558395f7a4e0ac1a9e336a324ffc1c70b41ad36d713835b517038e"
+    },
+    {
+      "case_id": "AS-051",
+      "sample_id": "MFN-2120",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "338c03f01fa91068b09b16cdfca5ac469e3d6d4c89dab0f8d418f578492d9442"
+    },
+    {
+      "case_id": "AS-052",
+      "sample_id": "MFN-0236",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "e54745c225a47633db683e025af069ea280facc3495cd79eb78d7a7395d37f0a"
+    },
+    {
+      "case_id": "AS-053",
+      "sample_id": "MFN-0424",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "d7f867c3297f42418c448bb24c521d7459934e5916248521d2d4aa72635cc4ef"
+    },
+    {
+      "case_id": "AS-054",
+      "sample_id": "MFN-1236",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "99889980b77228af771c24c357beb9b14857910001076012b840b997cb81452a"
+    },
+    {
+      "case_id": "AS-055",
+      "sample_id": "MFN-0978",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "ab6061410acd52a01514b6a6a73ebf4fc48c20141239dfd96ff8548417d0f30c"
+    },
+    {
+      "case_id": "AS-056",
+      "sample_id": "MFN-1519",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "8ab8900f483590810edb812559b6fb05a045b9bcedcd59b372c5c9f94a1b6380"
+    },
+    {
+      "case_id": "AS-057",
+      "sample_id": "MFN-1320",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "ff59bd9ae720128ee8a7a17f06e215f6e5149d90ebbf5a6760d371b54359b02d"
+    },
+    {
+      "case_id": "AS-058",
+      "sample_id": "MFN-1832",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "eb1b10990541069a6b111a991c378f2c02541e2c1b3644533e71f25258d1cb41"
+    },
+    {
+      "case_id": "AS-059",
+      "sample_id": "MFN-2804",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "a659b3cd63aa998d9af640536916d21846adf8976164b0f62d163abc95bc45d7"
+    },
+    {
+      "case_id": "AS-060",
+      "sample_id": "MFN-2078",
+      "arms": [
+        "E",
+        "F"
+      ],
+      "prediction_sha256": "7840f006804b2a7adb2fccd198cbd140bd3ad04ff23fba0ea12616f026c7530f"
+    }
+  ],
+  "blinding": "Review view hides method names and final verdicts; Agent has previously seen aggregate results, so this is not fully blinded independent assessment."
+}

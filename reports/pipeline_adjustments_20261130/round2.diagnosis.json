@@ -1,0 +1,168 @@
+{
+  "run_sha256": "473e66e708174b56b08de49acb1e364f1808d678c4e7c8574ed4d61e43a35061",
+  "arms": {
+    "P1": {
+      "termination_counts": {
+        "definite_direct_preserved": 5,
+        "agreement": 30,
+        "candidate_abstained_or_invalid": 9,
+        "evidence_review_not_approved": 2,
+        "invalid_extraction": 10
+      },
+      "reviewed_cases": [
+        {
+          "id": "MFI-D-0026",
+          "gold": "SUPPORTED",
+          "direct_verdict": "NOT_ENOUGH_INFO",
+          "candidate_verdict": "REFUTED",
+          "direct_correct": false,
+          "candidate_correct": false,
+          "review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}"
+        },
+        {
+          "id": "MFI-D-0023",
+          "gold": "REFUTED",
+          "direct_verdict": "NOT_ENOUGH_INFO",
+          "candidate_verdict": "REFUTED",
+          "direct_correct": false,
+          "candidate_correct": true,
+          "review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}"
+        }
+      ],
+      "candidate_correct_among_reviews": 1,
+      "direct_correct_among_reviews": 0,
+      "all_final_verdicts_match_D": true
+    },
+    "P2": {
+      "termination_counts": {
+        "evidence_review_not_approved": 7,
+        "agreement": 30,
+        "candidate_abstained_or_invalid": 9,
+        "invalid_extraction": 10
+      },
+      "reviewed_cases": [
+        {
+          "id": "MFR-1165",
+          "gold": "REFUTED",
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "direct_correct": false,
+          "candidate_correct": true,
+          "review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}"
+        },
+        {
+          "id": "MFI-D-0016",
+          "gold": "REFUTED",
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "direct_correct": false,
+          "candidate_correct": true,
+          "review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}"
+        },
+        {
+          "id": "MFI-D-0008",
+          "gold": "SUPPORTED",
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "direct_correct": true,
+          "candidate_correct": false,
+          "review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}"
+        },
+        {
+          "id": "MFI-D-0026",
+          "gold": "SUPPORTED",
+          "direct_verdict": "NOT_ENOUGH_INFO",
+          "candidate_verdict": "REFUTED",
+          "direct_correct": false,
+          "candidate_correct": false,
+          "review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}"
+        },
+        {
+          "id": "MFI-D-0023",
+          "gold": "REFUTED",
+          "direct_verdict": "NOT_ENOUGH_INFO",
+          "candidate_verdict": "REFUTED",
+          "direct_correct": false,
+          "candidate_correct": true,
+          "review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}"
+        },
+        {
+          "id": "MFR-2797",
+          "gold": "REFUTED",
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "direct_correct": false,
+          "candidate_correct": true,
+          "review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}"
+        },
+        {
+          "id": "MFR-1255",
+          "gold": "REFUTED",
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "direct_correct": false,
+          "candidate_correct": true,
+          "review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}"
+        }
+      ],
+      "candidate_correct_among_reviews": 5,
+      "direct_correct_among_reviews": 1,
+      "all_final_verdicts_match_D": true
+    }
+  },
+  "interpretation": "All evidence reviews abstained with valid null JSON. This is not a parsing failure; underlying model reasons were not observed. Gold is inherited benchmark labeling, not new human adjudication."
+}

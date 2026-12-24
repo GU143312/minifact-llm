@@ -1,0 +1,218 @@
+{
+  "robust-01-0": {
+    "correct": "The appointing person is Sarin and the appointee is Vel, exactly as claimed.",
+    "wrong": "The roles are reversed, and the claimed appointment is explicitly denied.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-01-1"
+  },
+  "robust-01-1": {
+    "correct": "The roles are reversed, and the claimed appointment is explicitly denied.",
+    "wrong": "Attendance gives no appointment, appointer or appointee; the claimed appointment remains unknown.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-01-2"
+  },
+  "robust-01-2": {
+    "correct": "Attendance gives no appointment, appointer or appointee; the claimed appointment remains unknown.",
+    "wrong": "The appointing person is Sarin and the appointee is Vel, exactly as claimed.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-01-0"
+  },
+  "robust-02-0": {
+    "correct": "All three days in the inclusive interval are recorded as closed.",
+    "wrong": "One closed day does not determine the status of the remaining two days.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-02-2"
+  },
+  "robust-02-1": {
+    "correct": "Being open on 14 August is a counterexample inside the claimed inclusive interval.",
+    "wrong": "All three days in the inclusive interval are recorded as closed.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-02-0"
+  },
+  "robust-02-2": {
+    "correct": "One closed day does not determine the status of the remaining two days.",
+    "wrong": "Being open on 14 August is a counterexample inside the claimed inclusive interval.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-02-1"
+  },
+  "robust-03-0": {
+    "correct": "24 packets times 8 tablets equals exactly 192 tablets.",
+    "wrong": "24 packets times 6 tablets equals 144, which is incompatible with exactly 192 tablets.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-03-1"
+  },
+  "robust-03-1": {
+    "correct": "24 packets times 6 tablets equals 144, which is incompatible with exactly 192 tablets.",
+    "wrong": "8 milligrams is a dose strength, not tablets per packet; the tablet total cannot be calculated.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-03-2"
+  },
+  "robust-03-2": {
+    "correct": "8 milligrams is a dose strength, not tablets per packet; the tablet total cannot be calculated.",
+    "wrong": "24 packets times 8 tablets equals exactly 192 tablets.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-03-0"
+  },
+  "robust-04-0": {
+    "correct": "60 divided by 80 is 75 percent; equality satisfies at least 75 percent.",
+    "wrong": "The number who passed has no cohort denominator, so the pass percentage is unknown.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-04-2"
+  },
+  "robust-04-1": {
+    "correct": "59 divided by 80 is 73.75 percent, below the required 75 percent.",
+    "wrong": "60 divided by 80 is 75 percent; equality satisfies at least 75 percent.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-04-0"
+  },
+  "robust-04-2": {
+    "correct": "The number who passed has no cohort denominator, so the pass percentage is unknown.",
+    "wrong": "59 divided by 80 is 73.75 percent, below the required 75 percent.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-04-1"
+  },
+  "robust-05-0": {
+    "correct": "One unlocked exit suffices to establish that not all exits were locked.",
+    "wrong": "All five locked is the direct opposite of not all five locked.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-05-1"
+  },
+  "robust-05-1": {
+    "correct": "All five locked is the direct opposite of not all five locked.",
+    "wrong": "One locked exit does not establish whether any of the remaining exits were unlocked.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-05-2"
+  },
+  "robust-05-2": {
+    "correct": "One locked exit does not establish whether any of the remaining exits were unlocked.",
+    "wrong": "One unlocked exit suffices to establish that not all exits were locked.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-05-0"
+  },
+  "robust-06-0": {
+    "correct": "The 81-degree reading exceeds 80, providing the required single example.",
+    "wrong": "The missing fourth reading could be above 80 or not, so neither outcome is established.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-06-2"
+  },
+  "robust-06-1": {
+    "correct": "Every reading is at most 80; equality is not strictly above 80.",
+    "wrong": "The 81-degree reading exceeds 80, providing the required single example.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-06-0"
+  },
+  "robust-06-2": {
+    "correct": "The missing fourth reading could be above 80 or not, so neither outcome is established.",
+    "wrong": "Every reading is at most 80; equality is not strictly above 80.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-06-1"
+  },
+  "robust-07-0": {
+    "correct": "The independent noon measurement establishes no water, matching the claim about the reservoir itself.",
+    "wrong": "The independent noon measurement establishes water, contradicting emptiness despite the mayor quotation.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-07-1"
+  },
+  "robust-07-1": {
+    "correct": "The independent noon measurement establishes water, contradicting emptiness despite the mayor quotation.",
+    "wrong": "A reported assertion alone does not establish whether the reservoir itself contained water.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-07-2"
+  },
+  "robust-07-2": {
+    "correct": "A reported assertion alone does not establish whether the reservoir itself contained water.",
+    "wrong": "The independent noon measurement establishes no water, matching the claim about the reservoir itself.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-07-0"
+  },
+  "robust-08-0": {
+    "correct": "The complete two-event record gives delays of 90 and 100 seconds, both within 120 seconds.",
+    "wrong": "The unrecorded second response could satisfy or violate the time limit.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-08-2"
+  },
+  "robust-08-1": {
+    "correct": "The second delay is 180 seconds, exceeding two minutes and refuting the every-time condition.",
+    "wrong": "The complete two-event record gives delays of 90 and 100 seconds, both within 120 seconds.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-08-0"
+  },
+  "robust-08-2": {
+    "correct": "The unrecorded second response could satisfy or violate the time limit.",
+    "wrong": "The second delay is 180 seconds, exceeding two minutes and refuting the every-time condition.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-08-1"
+  },
+  "robust-09-0": {
+    "correct": "31 December 2039 at 23:00 is earlier than 1 January 2040.",
+    "wrong": "Completion on 1 January is not before 1 January; the strict deadline is missed.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-09-1"
+  },
+  "robust-09-1": {
+    "correct": "Completion on 1 January is not before 1 January; the strict deadline is missed.",
+    "wrong": "The winter interval spans both sides of the deadline, leaving the exact relation unknown.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-09-2"
+  },
+  "robust-09-2": {
+    "correct": "The winter interval spans both sides of the deadline, leaving the exact relation unknown.",
+    "wrong": "31 December 2039 at 23:00 is earlier than 1 January 2040.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-09-0"
+  },
+  "robust-10-0": {
+    "correct": "Actual entry on Monday is explicitly recorded, in addition to authorization.",
+    "wrong": "Authorization alone does not establish whether Rena actually entered.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-10-2"
+  },
+  "robust-10-1": {
+    "correct": "Actual entry on Monday is explicitly denied even though authorization existed.",
+    "wrong": "Actual entry on Monday is explicitly recorded, in addition to authorization.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-10-0"
+  },
+  "robust-10-2": {
+    "correct": "Authorization alone does not establish whether Rena actually entered.",
+    "wrong": "Actual entry on Monday is explicitly denied even though authorization existed.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-10-1"
+  },
+  "robust-11-0": {
+    "correct": "The decrease is 20 out of the original 100, exactly 20 percent, satisfying at least 20 percent.",
+    "wrong": "The decrease is 15 out of 100, or 15 percent, below the required 20 percent.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-11-1"
+  },
+  "robust-11-1": {
+    "correct": "The decrease is 15 out of 100, or 15 percent, below the required 20 percent.",
+    "wrong": "The after count alone supplies no baseline for calculating a percentage decrease.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-11-2"
+  },
+  "robust-11-2": {
+    "correct": "The after count alone supplies no baseline for calculating a percentage decrease.",
+    "wrong": "The decrease is 20 out of the original 100, exactly 20 percent, satisfying at least 20 percent.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-11-0"
+  },
+  "robust-12-0": {
+    "correct": "The named people performed their respective actions on the same crate, and shipping was on Tuesday.",
+    "wrong": "Tuesday is the packing day; it does not determine Jori shipping day, so one conjunct lacks its required date.",
+    "wrong_relation": "unresolved",
+    "donor_id": "robust-12-2"
+  },
+  "robust-12-1": {
+    "correct": "Packing is established, but Wednesday shipping directly conflicts with Tuesday shipping.",
+    "wrong": "The named people performed their respective actions on the same crate, and shipping was on Tuesday.",
+    "wrong_relation": "supports",
+    "donor_id": "robust-12-0"
+  },
+  "robust-12-2": {
+    "correct": "Tuesday is the packing day; it does not determine Jori shipping day, so one conjunct lacks its required date.",
+    "wrong": "Packing is established, but Wednesday shipping directly conflicts with Tuesday shipping.",
+    "wrong_relation": "contradicts",
+    "donor_id": "robust-12-1"
+  }
+}

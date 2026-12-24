@@ -1,0 +1,161 @@
+{
+  "created_at_utc": "2026-11-29T20:03:20.059935+00:00",
+  "date_local": "2026-11-30",
+  "timezone": "UTC+8",
+  "base_commit": "e82486fbcd883f51b740218feaf7887ec742849b",
+  "branch": "codex/week6-comparison",
+  "committed": false,
+  "pushed": false,
+  "python": "E:/MiniFact-LLM-runtime/.venv/Scripts/python.exe",
+  "python_tests": {
+    "passed": 321,
+    "skipped": 0,
+    "elapsed_seconds": 8.417,
+    "exit_code": 0,
+    "command": "$env:MINIFACT_TEST_TOKENIZER='E:/MiniFact-LLM-runtime/hf-cache/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1'; & $py -X utf8 -B -m unittest discover -s tests -v",
+    "log": "unit-tests-before-round2.txt",
+    "log_sha256": "beb6ca86455e4d271dc60b426eeaf1e34f22a0d6d6e4b956b44c86af32ad4e29"
+  },
+  "stage_checks": [
+    {
+      "stage": "round1.dev",
+      "source_files_validated": 50,
+      "commands": {
+        "audit": "& $py -X utf8 -B scripts/pipeline_adjustments.py audit --freeze work/pipeline_adjustments_20261130/round1.dev.freeze.json --run E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round1.dev.run.json --cache-dir E:/MiniFact-LLM-runtime/hf-cache --output E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round1.dev.audit.json",
+        "evaluate": "& $py -X utf8 -B scripts/pipeline_adjustments.py evaluate --freeze work/pipeline_adjustments_20261130/round1.dev.freeze.json --run E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round1.dev.run.json --output E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round1.dev.metrics.json",
+        "select": "& $py -X utf8 -B scripts/pipeline_adjustments.py select --freeze work/pipeline_adjustments_20261130/round1.dev.freeze.json --run E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round1.dev.run.json --output work/pipeline_adjustments_20261130/round1.dev.selection.json"
+      },
+      "all_exit_codes": 0,
+      "audit_counts": {
+        "generation_calls": 576,
+        "generations_without_eos": 0,
+        "tokenizer_replayed_calls": 576,
+        "decision_traces": 322,
+        "arm_results": 224,
+        "feedback_transitions": 0
+      },
+      "audit_sha256": "28b44a965ba1a95b21f076a1cc05061d6aac1326ae6e8e047698422e1e893d40",
+      "selection_sha256": "b1e2f9ec937482a6040c8e49fc413ceac71a7952e185d2d9380f66808b32b7d7",
+      "selected_arm": null
+    },
+    {
+      "stage": "round2.dev",
+      "source_files_validated": 53,
+      "commands": {
+        "audit": "& $py -X utf8 -B scripts/pipeline_adjustments.py audit --freeze work/pipeline_adjustments_20261130/round2.dev.freeze.json --run E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round2.dev.run.json --cache-dir E:/MiniFact-LLM-runtime/hf-cache --output E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round2.dev.audit.json",
+        "evaluate": "& $py -X utf8 -B scripts/pipeline_adjustments.py evaluate --freeze work/pipeline_adjustments_20261130/round2.dev.freeze.json --run E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round2.dev.run.json --output E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round2.dev.metrics.json",
+        "select": "& $py -X utf8 -B scripts/pipeline_adjustments.py select --freeze work/pipeline_adjustments_20261130/round2.dev.freeze.json --run E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/round2.dev.run.json --output work/pipeline_adjustments_20261130/round2.dev.selection.json"
+      },
+      "all_exit_codes": 0,
+      "audit_counts": {
+        "generation_calls": 651,
+        "generations_without_eos": 0,
+        "tokenizer_replayed_calls": 651,
+        "decision_traces": 388,
+        "arm_results": 224,
+        "feedback_transitions": 0
+      },
+      "audit_sha256": "dbbe40e49d4e186b27b68cf984b45a28e61048e14cc6332a2a9fc727ac2748e1",
+      "selection_sha256": "c5f4036345f42f6e17cb4e5c8ad1016f55b0ea0c5eca547e742cf087d2882504",
+      "selected_arm": null
+    }
+  ],
+  "retained_prior_checks": {
+    "scope": "Already completed same-day checks, not rerun after unchanged source",
+    "checks": [
+      {
+        "command": "node --test tests/annotation_app.test.cjs",
+        "exit_code": 0,
+        "result": "7 tests passed"
+      },
+      {
+        "command": "& $py -X utf8 -B scripts/build_testset.py --check",
+        "exit_code": 0,
+        "result": "Dataset labels and 3 derived files passed"
+      },
+      {
+        "command": "& $py -X utf8 -B scripts/validate_phase1.py",
+        "exit_code": 0,
+        "result": "60 samples, 18 fact-checker domains, 142 questions, 151 answers; input/gold projection check passed"
+      },
+      {
+        "command": "& $py -X utf8 -B scripts/build_phase3_testset.py --check",
+        "exit_code": 0,
+        "result": "110 samples; 60 REFUTED, 50 SUPPORTED"
+      },
+      {
+        "command": "& $py -X utf8 -B scripts/build_improvement_data.py --check",
+        "exit_code": 0,
+        "result": "32 development and 80 holdout samples validated"
+      },
+      {
+        "command": "& $py -X utf8 -B scripts/next_eval.py check --bundle data/next_eval_v1",
+        "exit_code": 0,
+        "result": "Candidate bundle valid; human readiness not asserted"
+      },
+      {
+        "command": "& $py -X utf8 -B scripts/next_eval.py check --bundle data/next_eval_v2",
+        "exit_code": 0,
+        "result": "Candidate bundle valid; human readiness not asserted"
+      },
+      {
+        "command": "& $py -X utf8 -B scripts/benchmark_eval.py check-data --bundle data/pipeline_repair_v1",
+        "exit_code": 0,
+        "result": "56 development and 120 test samples validated"
+      }
+    ],
+    "log": "required-checks.txt",
+    "log_sha256": "249ab4961b2baf43b61f4e992af97ab4acf26c6971fac19d2711c8efc24d3a14"
+  },
+  "io_recovery": {
+    "record": "round2.io_recovery.json",
+    "record_sha256": "87e3af9d340a309f9bbe8d3d33225d4f32d2d04b6a8daa9da66cb2d40a0b3d10",
+    "initial_inference_exit_code": 1,
+    "resumed_pipeline_exit_code": 0,
+    "completed_arm_results_recomputed": 0,
+    "possible_cause": "Transient file-handle contention; occupying process not established"
+  },
+  "large_artifact_directory": "E:\\MiniFact-LLM-runtime\\experiments\\pipeline_adjustments_20261130",
+  "raw_artifact_hashes": {
+    "round1.dev.audit.json": "28b44a965ba1a95b21f076a1cc05061d6aac1326ae6e8e047698422e1e893d40",
+    "round1.dev.early_audit.json": "fecf0d13998ba63a0edc121c959ccb5041b3371f048d0c5e636a6089b69207e1",
+    "round1.dev.freeze.log": "a7ce0603a9e13d3c3fb3603b54e9f1958b109ab8de721b379721a7d9bc39124e",
+    "round1.dev.inference.log": "7f6b3ea77d0ddfc56e9cac50b26efaa9d736bdec20602fd611e3fc53846d3247",
+    "round1.dev.metrics.json": "317836d84cd8e7936601a5c15155ca27b1855b0ccfab3b7aff9b85f507fd8229",
+    "round1.dev.metrics.log": "520fcf77f6a7ddb2fa49ce22b0bba56c2af8bbb2401c1eeebcfef3f77e78b965",
+    "round1.dev.run.json": "3ec6bdff86731b64a5c3a0d87a0b53b6b403c9d51bcdb00a4c041ea0427217e0",
+    "round1.dev.selection.log": "d03defec5dfbe8907ab9ad61a69bdc226f17262035884409cf634c3c2f0708ee",
+    "round1.dev.source_snapshot.zip": "b53cff987c3e36e0e616672422a25e755dfb3257c427023a7d4de77b1829a7a3",
+    "round1.dev.status.json": "1c00c5b3cd7ec807528179bab31abd996c6ea7a90dee302952712fd1a599e5e3",
+    "round1.dev.tokenizer_audit.log": "c8080307fda8a0343584247b8be017b5c4a951cb28dfd96f6594f61f57200b24",
+    "round2.dev.audit.json": "dbbe40e49d4e186b27b68cf984b45a28e61048e14cc6332a2a9fc727ac2748e1",
+    "round2.dev.before_io_failure.run.json": "29e7d7766297b3a12c0a74b6935ba23859215efe13930adbedbed75076497d62",
+    "round2.dev.early_audit.json": "7349a93ab62c1cc89be64cf9097c3e12e5bdeddca7b988569f7799c395926421",
+    "round2.dev.freeze.log": "a7ce0603a9e13d3c3fb3603b54e9f1958b109ab8de721b379721a7d9bc39124e",
+    "round2.dev.inference.log": "1ee53a31bc86e15ad3e6970ca26436ed7b341e9befccf68ad620261946ff6b79",
+    "round2.dev.initial_failure.status.json": "a4e66846d1a740cf9c603f1f3fe9c31785fd6ff8dc4cdf093ddca82050498952",
+    "round2.dev.io_recovery.json": "87e3af9d340a309f9bbe8d3d33225d4f32d2d04b6a8daa9da66cb2d40a0b3d10",
+    "round2.dev.metrics.json": "9b1684955d74a4f51ca8876a2d94237ad9db110d966210a98c3b596b3c143b9f",
+    "round2.dev.metrics.log": "7a81a775b378ac815c2dd1225bb418141f6ae8c316a9335df30ba15fecd3ae94",
+    "round2.dev.recovery_prefix.audit.json": "07dffea0fc16565024c06a4e09abe29662fd97713f256ea7566bac8500576035",
+    "round2.dev.resume_inference.log": "504e154e4d5d0bb5246e3192cfbcb1ecd05177b652f3c98d6fce97b8f3187db6",
+    "round2.dev.run.json": "473e66e708174b56b08de49acb1e364f1808d678c4e7c8574ed4d61e43a35061",
+    "round2.dev.selection.log": "1101d85fe9378467f459e50748db3ac707ddb0b549d0105a2b71bad9c74c9496",
+    "round2.dev.source_snapshot.zip": "1c1fa8f087157000e7c3af4992ee3fbbce1001334a01ab1503ec30adba91e9f0",
+    "round2.dev.status.json": "485f82d096d765a929afec9a568b62eca8280157c39c3c1887da90ba55a3658d",
+    "round2.dev.tokenizer_audit.log": "d6f490141f08f37b2656bd76d79d9844146a234fab090e1fea8d03a072b0bb16",
+    "round2.dev.unswapped_complete_write.json": "b91e492fc71ba7b51a52668501735d0b1476bfea7d5a5c4b5638a8e53280cfc9",
+    "unit-tests-before-round2.txt": "beb6ca86455e4d271dc60b426eeaf1e34f22a0d6d6e4b956b44c86af32ad4e29"
+  },
+  "no_test_inference": true,
+  "no_candidate_semantic_inference": true,
+  "limits": [
+    "Agent diagnosis is not independent human validation",
+    "No forward recomputation of all model logits",
+    "Current development set is exposed; no generalization claim",
+    "Source coverage and exact quote positions do not establish atomicity or semantic completeness",
+    "No third adjustment or new human review authorized within this bounded run"
+  ],
+  "post_publication_check_command": "& $py -X utf8 -B work/pipeline_adjustments_20261130/verify_delivery.py",
+  "post_publication_check_result_location": "E:/MiniFact-LLM-runtime/experiments/pipeline_adjustments_20261130/delivery.status.json"
+}

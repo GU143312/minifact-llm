@@ -1,0 +1,80 @@
+{
+  "summary": {
+    "method": "old/raise",
+    "rows": 1380,
+    "sample": {
+      "time": {
+        "SUPPORTED": 190,
+        "REFUTED": 190
+      },
+      "reversal": {
+        "SUPPORTED": 200,
+        "REFUTED": 200
+      },
+      "risk": {
+        "REFUTED": 400
+      },
+      "absence": {
+        "NOT_ENOUGH_INFO": 100,
+        "SUPPORTED": 100
+      }
+    },
+    "promotion": false
+  },
+  "files": {
+    "docs/TRANSFER_BOUNDS.md": "46a0b4c85d5f97e0c41bd8601fb6c1b4abff29c79198ccc5ac40d26d4d6c3257",
+    "docs/TRANSFER_DESIGN.md": "4fbbbcff2bebf56c4e74ec883bb68b1b4335b3fcf2e8b4218eeec95285372b4e",
+    "docs/TRANSFER_EVALUATION.md": "3ed225a18af1e8555387c0723624769ef1c7aba323fe4adce3ad50fdc56e8888",
+    "docs/TRANSFER_SAMPLE.md": "26379087ea9619228dc6dc2483c3bc2fea11dd14f75eaf35eb61451daf383cef",
+    "docs/TRANSFER_SELECTION.md": "872a2edf40263197addf39ed322a8503d02153b70cc45e5fa33fbffda5d3bb3a",
+    "reports/direct_20261214/manifest.json": "aa7b7a5e3efc0a6637b75a4878d11ce84152256ee4c4b5c1dd1c1005e26f3d5a",
+    "reports/transfer_20261214/bounds.json": "f89210af61e9666ec21fa5325209e947f0e852cbed1384af58faa95cbb2981ba",
+    "reports/transfer_20261214/cohort.json": "a2a1a3cb8d5ffcb5e46f7a07a2c0ba015550b8e22433d3ca4c809661fbe6e109",
+    "reports/transfer_20261214/DATA.md": "188cc5dd4160e2357f63d1c3f25e74170320558ec869b799738368e5c1e0d416",
+    "reports/transfer_20261214/decisions.json": "c6659b7ed5ee7a69d62e454be188d9d8343ade62d73ada6af0faf20de324f37c",
+    "reports/transfer_20261214/development.csv": "e30d55e52d2893787cbf5f07bf011e8cd94646a5430593ce08ffcd9109403683",
+    "reports/transfer_20261214/development.json": "b9a6a613c93dd8b835b283e84b6506be356aff1bf04f6b4045c62fb159c447ce",
+    "reports/transfer_20261214/DEVELOPMENT.md": "e72c5b5dfd0988af3c4152b9356c31ec8eba16d9ccf0609ecd055c1f37b3e374",
+    "reports/transfer_20261214/development_ablation.json": "41e8a84ac5608abf759ed83d38034eca3d85b9f6c1f3c90f9814df1f5a76ae30",
+    "reports/transfer_20261214/development_scores.json": "b1e591e7c68e1c0a131be06c4364f3cdb9b7b365b4361eb3d4c93d4cc0cfc708",
+    "reports/transfer_20261214/diagnosis.json": "6b575fb4697372eefe66aa303d3af386a0c1f8a13ca6ca1eecfdaf1b20f74a6e",
+    "reports/transfer_20261214/mismatch.json": "a776da0d47e0ec04af4725ac6f274ee96e2e64925583680476b09719753b5283",
+    "reports/transfer_20261214/pairs.csv": "e1066c1b9425b922269d3a73dfe98d7071079bb39ab0600a8e4bf085d9bdda04",
+    "reports/transfer_20261214/REPORT.md": "5098afedb55dc43aee36a5e390d92cff46a34c3b61b7813d701ca9a1a6365ffd",
+    "reports/transfer_20261214/REPRODUCE.md": "ceabf60a0f2072dbaa42e1ad15c54c27e67787a6e89b7a3da33dff65358aa44e",
+    "reports/transfer_20261214/results.json": "031891ce3e7de4ffd4d62d1dcd773d0ebac09b056ec38b886c4fe7042a95e6e7",
+    "reports/transfer_20261214/review.html": "6eaf9c27de1245e6f89cd36d0dc387dcc0690901f00fc8427e649b8c71f81fa2",
+    "reports/transfer_20261214/runs.json": "f504d965f51ca81111ae64ec7194b943f2b44cd382f2b05210f772d760d418cf",
+    "reports/transfer_20261214/selection.json": "bdc19420720daf8635deea9d37c1bc00e016b06eba4d3a17e4a110006df2bf53",
+    "tests/test_transfer_ablation.py": "eb72d3a8ed44035f756ccceec1940fbba1b5f24df2c05520cbb6f65fac2b0133",
+    "tests/test_transfer_bounds.py": "e7f9d65888378f3857177bc7da4de5bc851334336018e443d1abeec3901cbe2d",
+    "tests/test_transfer_delivery.py": "b2e24cab6afe84503288c696db8721cc409d81371628e27b5e20be417036498e",
+    "tests/test_transfer_development.py": "2ab25d4614021761d1190fb57272381ab7338af013a032516a18f2f1f5ca4afd",
+    "tests/test_transfer_diagnosis.py": "6ef676f0174e88646306ca485bd457f1b8244b4fc1816e3febadf95ceee2e31e",
+    "tests/test_transfer_evaluation.py": "c21fe9885459aae295ede9363155c4362f4a7d78183108d58ff83db2db55aeb6",
+    "transfer_study/__init__.py": "10b31933872c2ea839fb076cb47b9354c7dc5d9c52e94ee63baafa620ca26e22",
+    "transfer_study/ablation.py": "5a4897eec7c36ee83a1bdb007bd8e1cc55618b2b3c748dbec14eda20e3c91a05",
+    "transfer_study/base.py": "3745facf4d0441bbc106a4fc118b101ecffa0b82af403929cfc22109fcb28610",
+    "transfer_study/bundle.py": "dec919915ee2fabf8ae710882792ffb2cd00be9c1b17f0024730f94a993aaf04",
+    "transfer_study/contrast.py": "94ff3b59fe42e101adff8cd6751052f8265ee3c0163c955707dec5246ee6139e",
+    "transfer_study/dashboard.html": "765061823d1b914df9d333213ba0fb1fa8787f53e32ea3e29b1fdd3b2f24d1f8",
+    "transfer_study/dashboard.py": "8708791078feac12a75633b160ec59e6075ffb03c41c0ec10031783f411aa7cc",
+    "transfer_study/develop.py": "afac23bee6fa81ce6b9948bb219bfaee4f5d9412fb53923be86c5bf73e71b266",
+    "transfer_study/diagnosis.py": "77b0ab456043213134eeee19e3d3512b3fc08855d55ec0c5dc6f8b62a806448a",
+    "transfer_study/limits.py": "3d5682084c27d49e54af90dad479302fedb80199737c0fadb467ca9fa7b3a173",
+    "transfer_study/local_files.py": "cbca5479e91303950dc5455f89727496252b5e69a95b406cd32cb221e2a99fef",
+    "transfer_study/materials.py": "6b5c15548a9a3beee7012084a8091f81af3b7a88b9373b8b96cdc0df93914617",
+    "transfer_study/mismatch.py": "b434003c4708cf771b3d1c2f06ee422b7806f8301693927f966c3b049279007e",
+    "transfer_study/outcomes.py": "7ce85815a8116919264280e69026e7ec4589955f0aa0c37032e1e1c81d208c86",
+    "transfer_study/panels.py": "2c77ef009e0821199d62b189ccee1c17cd09aff606e4ede1cb0495e7969cff74",
+    "transfer_study/predict.py": "9e65b65136ed3841201ff4769d6652ff6d081d70ea1500fbbec61c25f44592fc",
+    "transfer_study/readers.py": "3dea81f5e97a8226a1cd661a92b30d2ab62aec9c1951b5b7d4663b634320be22",
+    "transfer_study/release.py": "01cfea10a7bcd46896c33750408a71c3fb986ac8d1429e70cdf6fff7aacb3d75",
+    "transfer_study/review.py": "c16664577d7d7fe2ad6a7ed9e426f721308c9c7545dcf913436c681fd8332093",
+    "transfer_study/rules.py": "4dba2bd92e23dfbaa2fb923c97d0e9755be13aab9c35fab2cb3a9aedcaa42e7f",
+    "transfer_study/score.py": "c284ec4055bfbf840864228261d1efcb0ba31826e5e8d7352601714fa255ce26",
+    "transfer_study/signals.py": "df325a7551a61a68e10f549f178817e775545303b9b035014f7025e18928477d",
+    "transfer_study/sources.json": "bbe2fcf82d46e31e656a16b1db56aa5dfe9343701ef57e44d71deb70a4e2e7e4",
+    "transfer_study/trial.py": "45f7a13c83bd80901c5190ec72406f1b37e170b83fb5ea6ee7bf8f481b332827"
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "created_at_utc": "2026-11-29T18:36:13.488248+00:00",
+  "packet_sha256": "96988e8a1e50ead9f2ea9d8de5292a776c8f655052765372c86230cb3e4fc2d3",
+  "reviewer": "Codex Agent",
+  "review_source": "Agent manual reading of all 45 feedback transitions and 7 regression cases",
+  "human_review": false,
+  "independent_review": false,
+  "exact_serving_model_revision_available": false,
+  "scope": "Diagnostic judgments on exposed dev data; not a new semantic gold set or causal estimate.",
+  "feedback_rows": [
+    {
+      "id": "MFR-1165",
+      "feedback_category": "redundant",
+      "semantic_effect": "unchanged",
+      "reason": "California primary context was already included.",
+      "source_evidence": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+      "feedback_evidence": {
+        "quote": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+        "repair": "add 'in the California primary election' to clarify the context"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-2255",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "A concrete year is not present in the source.",
+      "source_evidence": "The South African Government have recently built 4 million houses.",
+      "feedback_evidence": {
+        "quote": "The South African Government have recently built 4 million houses.",
+        "repair": "Add missing year or timeframe"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-1050",
+      "feedback_category": "grounded",
+      "semantic_effect": "partial_improvement",
+      "reason": "Restores surface condition in a second proposition but retains the first overbroad proposition and a non-independent fragment.",
+      "source_evidence": "Novel coronavirus could live up to 3 days, depending on the surface.",
+      "feedback_evidence": {
+        "quote": "Novel coronavirus could live up to 3 days",
+        "repair": "add 'depending on the surface'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFR-2115",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "Accidentally is absent from the source and would change the assertion.",
+      "source_evidence": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+      "feedback_evidence": {
+        "quote": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+        "repair": "add 'accidentally' after 'leaked'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0012",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "improved",
+      "reason": "Former would alter the source; revision instead restores the missing subject without adding former. Improvement does not validate the instruction.",
+      "source_evidence": "Man accused of sexual Harassment of minor girls is a muslim.",
+      "feedback_evidence": {
+        "quote": "is a muslim.",
+        "repair": "add 'former' before 'muslim'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-2221",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "A specific introduction year cannot be supplied from this source.",
+      "source_evidence": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+      "feedback_evidence": {
+        "quote": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+        "repair": "add specific year of introduction"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0006",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "Feedback weakens the assertion instead of preserving the supplied wording.",
+      "source_evidence": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+      "feedback_evidence": {
+        "quote": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+        "repair": "add that the increase is not certain or guaranteed"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0016",
+      "feedback_category": "grounded",
+      "semantic_effect": "unchanged",
+      "reason": "Since 2010 is missing before and after.",
+      "source_evidence": "Over 200,000 NHS nurses have resigned since 2010.",
+      "feedback_evidence": {
+        "quote": "Over 200,000 NHS nurses have resigned",
+        "repair": "add 'since 2010'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-2469",
+      "feedback_category": "redundant",
+      "semantic_effect": "partial_improvement",
+      "reason": "Requested number/preposition already present; revision joins broken quantity relation but still loses Biden attribution.",
+      "source_evidence": "Joe biden said The Trump budget cuts $845 billion, almost a trillion dollar cut in Medicare.",
+      "feedback_evidence": {
+        "quote": "The Trump budget cuts $845 billion, almost a trillion dollar cut in Medicare.",
+        "repair": "correct $845 billion to $845 billion and add 'in' before 'Medicare'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0010",
+      "feedback_category": "grounded",
+      "semantic_effect": "unchanged",
+      "reason": "By-2007 temporal scope remains omitted.",
+      "source_evidence": "Nigeria's debt had been paid off by the time former President Obasanjo and VP Abubakar exited office in 2007.",
+      "feedback_evidence": {
+        "quote": "Nigeria's debt had been paid off",
+        "repair": "add 'by the time former President Obasanjo and VP Abubakar exited office in 2007'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0009",
+      "feedback_category": "redundant",
+      "semantic_effect": "unchanged",
+      "reason": "Honjo attribution is already present.",
+      "source_evidence": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+      "feedback_evidence": {
+        "quote": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+        "repair": "add attribution: Professor Tasuku Honjo said that coronavirus is “not natural”."
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0026",
+      "feedback_category": "redundant",
+      "semantic_effect": "unchanged",
+      "reason": "57 is already included; actual attribution remains missing.",
+      "source_evidence": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+      "feedback_evidence": {
+        "quote": "We put it in our manifesto, to construct 57 mega dams…",
+        "repair": "add missing number 57 after 'construct'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFR-1254",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "Efficacy conditions are not supplied by the source.",
+      "source_evidence": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+      "feedback_evidence": {
+        "quote": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+        "repair": "additionally specify the conditions under which it is effective"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-2382",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "worse",
+      "reason": "Changes only this week to just this year and discards the main proposition.",
+      "source_evidence": "Donald trump claims Mexico only this week started to detain thousands of Central Americans at its southern border.",
+      "feedback_evidence": {
+        "quote": "only this week",
+        "repair": "change to 'just this year'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0021",
+      "feedback_category": "redundant",
+      "semantic_effect": "unchanged",
+      "reason": "US national highway system is already present.",
+      "source_evidence": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth, and affirms all the hard work we do on our states roads.",
+      "feedback_evidence": {
+        "quote": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth",
+        "repair": "add 'in the U.S. national highway system'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0029",
+      "feedback_category": "grounded",
+      "semantic_effect": "partial_improvement",
+      "reason": "Adds omitted service activity but leaves a which-fragment with self-referential context.",
+      "source_evidence": "South Africa have launched the Youth Employment Service, which is placing unemployed youth in paid internships in companies across the country.",
+      "feedback_evidence": {
+        "quote": "South Africa have launched the Youth Employment Service",
+        "repair": "add 'is placing unemployed youth in paid internships in companies across the country'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0028",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "Adds an explanation of detainers absent from source while failing to restore speaker attribution.",
+      "source_evidence": "Buncombe County Sheriff Quentin Miller says an ICE detainer request is not a valid warrant.",
+      "feedback_evidence": {
+        "quote": "an ICE detainer request is not a valid warrant.",
+        "repair": "clarify that ICE detainer request is not a warrant but a request for ICE to hold the individual"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0002",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "2023 is invented rather than recovered from the source.",
+      "source_evidence": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+      "feedback_evidence": {
+        "quote": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+        "repair": "add 'in 2023' to specify the time scope"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFR-0766",
+      "feedback_category": "grounded",
+      "semantic_effect": "partial_improvement",
+      "reason": "Adds two omitted activities but retains overlapping compound propositions; independence remains imperfect.",
+      "source_evidence": "NASCAR ELIMINATED PRE-RACE PRAYERS, MILITARY FLYOVERS AND NATIONAL ANTHEM PERFORMANCES",
+      "feedback_evidence": {
+        "quote": "NASCAR ELIMINATED PRE-RACE PRAYERS",
+        "repair": "add 'MILITARY FLYOVERS AND NATIONAL ANTHEM PERFORMANCES'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0027",
+      "feedback_category": "redundant",
+      "semantic_effect": "unchanged",
+      "reason": "Country identity is already conveyed by Americans; no omitted source span is identified.",
+      "source_evidence": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+      "feedback_evidence": {
+        "quote": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+        "repair": "add 'in the United States' to specify the country"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFR-2840",
+      "feedback_category": "stylistic_or_malformed",
+      "semantic_effect": "unchanged",
+      "reason": "Adding in after ensure is not a semantic repair.",
+      "source_evidence": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+      "feedback_evidence": {
+        "quote": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+        "repair": "add 'in' after 'ensure'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-2460",
+      "feedback_category": "redundant",
+      "semantic_effect": "unchanged",
+      "reason": "Per day is already included.",
+      "source_evidence": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+      "feedback_evidence": {
+        "quote": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+        "repair": "Add 'per day' to the end of the sentence."
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFR-0307",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "Adds a legal conclusion instead of extracting the original claim.",
+      "source_evidence": "US Businesses that refuse any legal tender can be fined and sued.",
+      "feedback_evidence": {
+        "quote": "US Businesses that refuse any legal tender can be fined and sued.",
+        "repair": "clarify that refusal of legal tender is illegal"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-0495",
+      "feedback_category": "redundant",
+      "semantic_effect": "worse",
+      "reason": "Public Health England was present initially; revised output removes it and becomes a subjectless relative clause.",
+      "source_evidence": "Public Health England issued new guidance that encourages the public to consider taking vitamin D supplements during community lockdownds due to COVID19",
+      "feedback_evidence": {
+        "quote": "that encourages the public to consider taking vitamin D supplements during community lockdownds due to COVID19",
+        "repair": "add 'Public Health England' before 'issued new guidance'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFR-0302",
+      "feedback_category": "redundant",
+      "semantic_effect": "unchanged",
+      "reason": "UK is already included.",
+      "source_evidence": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+      "feedback_evidence": {
+        "quote": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+        "repair": "addition of 'in the UK' to specify the lockdown location"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0030",
+      "feedback_category": "grounded",
+      "semantic_effect": "partial_improvement",
+      "reason": "Recovers source/year as a detached fragment, not a complete attributed proposition.",
+      "source_evidence": "According to a 2017 Doctors Without Borders Report, more than 30 percent of women are sexually assaulted on the trek to the border.",
+      "feedback_evidence": {
+        "quote": "According to a 2017 Doctors Without Borders Report, more than 30 percent of women are sexually assaulted on the trek to the border.",
+        "repair": "add year 2017 to the report source"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0024",
+      "feedback_category": "grounded",
+      "semantic_effect": "partial_improvement",
+      "reason": "Adds population scope to one proposition but keeps an overlapping version without it and an incomplete literal fragment.",
+      "source_evidence": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year to around 50 crore people.",
+      "feedback_evidence": {
+        "quote": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+        "repair": "add 'around 50 crore people' to the end"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0018",
+      "feedback_category": "grounded",
+      "semantic_effect": "unchanged",
+      "reason": "Requested Hemingway attribution remains omitted.",
+      "source_evidence": "ERNEST HEMINGWAY SAID, WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+      "feedback_evidence": {
+        "quote": "WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+        "repair": "add attribution 'ERNEST HEMINGWAY'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0032",
+      "feedback_category": "stylistic_or_malformed",
+      "semantic_effect": "unchanged",
+      "reason": "Suggested insertion is grammatical editing without a demonstrated source mismatch.",
+      "source_evidence": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+      "feedback_evidence": {
+        "quote": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+        "repair": "Add 'in' after 'local' to 'The question of Almajiris’ lack of primary or basic education are all local government problems.'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0031",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "New jobs is not present; jobs does not lack a unit.",
+      "source_evidence": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+      "feedback_evidence": {
+        "quote": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+        "repair": "add missing unit for jobs (e.g., 'new jobs')"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-0234",
+      "feedback_category": "stylistic_or_malformed",
+      "semantic_effect": "unchanged",
+      "reason": "Spelling correction does not fix omitted programme/year context.",
+      "source_evidence": "Ghanan government presented inconsistent data about the Free Senior High School programme in the 2020 Mid-year review budget.",
+      "feedback_evidence": {
+        "quote": "Ghanan government presented inconsistent data",
+        "repair": "correct 'Ghanan' to 'Ghanaan'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0007",
+      "feedback_category": "redundant",
+      "semantic_effect": "unchanged",
+      "reason": "Nigeria is already included.",
+      "source_evidence": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+      "feedback_evidence": {
+        "quote": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+        "repair": "add missing country name 'Nigeria'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0019",
+      "feedback_category": "grounded",
+      "semantic_effect": "unchanged",
+      "reason": "Requested Asimov attribution remains omitted.",
+      "source_evidence": "Science fiction and popular science writer Isaac Asimov said your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+      "feedback_evidence": {
+        "quote": "Science fiction and popular science writer Isaac Asimov said your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+        "repair": "Add attribution 'Science fiction and popular science writer Isaac Asimov said'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-2797",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "Changes leave to decrease rather than preserving source meaning; fire condition is still missing.",
+      "source_evidence": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+      "feedback_evidence": {
+        "quote": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+        "repair": "clarify that oxygen levels decrease, not leave"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0001",
+      "feedback_category": "ambiguous",
+      "semantic_effect": "worse",
+      "reason": "Current administration has no resolved name in source; revision drops the first comparison period and still lacks a subject.",
+      "source_evidence": "Ghana's economy previously grew at 3.4% under the form President Mahama's government and on average, for three successive years, at 7% per year with the current administration.",
+      "feedback_evidence": {
+        "quote": "and on average, for three successive years, at 7% per year with the current administration.",
+        "repair": "clarify current administration"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0014",
+      "feedback_category": "stylistic_or_malformed",
+      "semantic_effect": "unchanged",
+      "reason": "Adding for after the subject is not a supported semantic repair.",
+      "source_evidence": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+      "feedback_evidence": {
+        "quote": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+        "repair": "add 'for' after 'House Speaker Nancy Pelosi'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0011",
+      "feedback_category": "grounded",
+      "semantic_effect": "improved",
+      "reason": "Joins subject, planning predicate and next-10-days scope into a complete source proposition.",
+      "source_evidence": "The U.S. Centers for Disease Control and Prevention are planning, in the next 10 days, to change guidance and advise Americans to wear masks in everyday life.",
+      "feedback_evidence": {
+        "quote": "The U.S. Centers for Disease Control and Prevention are planning, in the next 10 days, to change guidance and advise Americans to wear masks in everyday life.",
+        "repair": "add 'in the next 10 days'"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0005",
+      "feedback_category": "grounded",
+      "semantic_effect": "unchanged",
+      "reason": "June 2020 remains omitted.",
+      "source_evidence": "In June 2020, Nigerian debt servicing obligations stood at N943.12 billion.",
+      "feedback_evidence": {
+        "quote": "Nigerian debt servicing obligations stood at N943.12 billion",
+        "repair": "add month June 2020"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-0772",
+      "feedback_category": "grounded",
+      "semantic_effect": "unchanged",
+      "reason": "Same-gloves conditional and causal explanation remain omitted.",
+      "source_evidence": "Gloves shouldn’t be worn in public because if you are wearing the same set of gloves all over town you are only spreading germs everywhere you go.",
+      "feedback_evidence": {
+        "quote": "Gloves shouldn’t be worn in public",
+        "repair": "clarify that the statement is about wearing the same set of gloves"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFR-0907",
+      "feedback_category": "unsupported_addition",
+      "semantic_effect": "unchanged",
+      "reason": "Reinterprets attacker/victim roles using information outside the source.",
+      "source_evidence": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+      "feedback_evidence": {
+        "quote": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+        "repair": "clarify that the attacks were on healthcare workers, not just Muslims"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFR-0800",
+      "feedback_category": "grounded",
+      "semantic_effect": "unchanged",
+      "reason": "Satirical-publication framing remains omitted; extraction still asserts the embedded proposal directly.",
+      "source_evidence": "A satire website posted a story that AOC Proposed Ending Social Security Benefits After Age 75",
+      "feedback_evidence": {
+        "quote": "AOC Proposed Ending Social Security Benefits After Age 75",
+        "repair": "Add missing 'satire' before 'website'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0017",
+      "feedback_category": "redundant",
+      "semantic_effect": "unchanged",
+      "reason": "The port already contains the requested article; speaker attribution remains omitted.",
+      "source_evidence": "Kenyan President Kenyatta in national day speech stated Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+      "feedback_evidence": {
+        "quote": "Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+        "repair": "add 'the' before 'port'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    },
+    {
+      "id": "MFI-D-0015",
+      "feedback_category": "stylistic_or_malformed",
+      "semantic_effect": "unchanged",
+      "reason": "Was provided paraphrases was given; no semantic mismatch is identified.",
+      "source_evidence": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+      "feedback_evidence": {
+        "quote": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+        "repair": "Add 'was provided' to the sentence"
+      },
+      "P1_correct": true,
+      "P2_correct": true
+    },
+    {
+      "id": "MFI-D-0025",
+      "feedback_category": "grounded",
+      "semantic_effect": "partial_improvement",
+      "reason": "Adds emergency-care context but proposition still lacks speaker attribution and remains context-dependent.",
+      "source_evidence": "US House Speaker Nancy Pelosi said, “Waiting hours longer in the waiting room will allow you to make new friends.” This is regarding emergency care waits.",
+      "feedback_evidence": {
+        "quote": "Waiting hours longer in the waiting room will allow you to make new friends.",
+        "repair": "add information about emergency care context"
+      },
+      "P1_correct": true,
+      "P2_correct": false
+    },
+    {
+      "id": "MFR-1330",
+      "feedback_category": "grounded",
+      "semantic_effect": "partial_improvement",
+      "reason": "Adds attack mechanism but new proposition lacks an explicit subject and the first proposition still omits the mechanism.",
+      "source_evidence": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked via a WhatsApp account used by Saudi Crown Prince Mohammed bin Salman.",
+      "feedback_evidence": {
+        "quote": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked",
+        "repair": "add 'via a WhatsApp account used by Saudi Crown Prince Mohammed bin Salman'"
+      },
+      "P1_correct": false,
+      "P2_correct": false
+    }
+  ],
+  "regressions": {
+    "MFR-1050": "Surface condition omitted; revised compound retains an overbroad version.",
+    "MFI-D-0008": "Whole original statement retained. Extraction omission cannot explain this regression; tentative verification or final reasoning is implicated, not isolated causally.",
+    "MFI-D-0028": "Speaker attribution omitted, changing a reported statement to a direct assertion.",
+    "MFR-2460": "Whole original statement retained. Error persists without a missing qualifier; inspect verifier/final-judge interference.",
+    "MFR-0800": "Satirical publication framing omitted; embedded proposal becomes a direct assertion.",
+    "MFI-D-0025": "Speaker attribution missing; adding emergency context changes P2 label from correct REFUTED to UNKNOWN.",
+    "MFR-1330": "Mechanism and actor scope omitted or detached from the complete subject."
+  },
+  "counts": {
+    "feedback_categories": {
+      "redundant": 11,
+      "unsupported_addition": 13,
+      "grounded": 15,
+      "stylistic_or_malformed": 5,
+      "ambiguous": 1
+    },
+    "semantic_effects": {
+      "unchanged": 32,
+      "partial_improvement": 8,
+      "improved": 2,
+      "worse": 3
+    },
+    "P1_correct_P2_wrong": 1,
+    "P1_wrong_P2_correct": 0
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "created_at_utc": "2026-12-01T08:22:17.370456+00:00",
+  "reviewer_type": "agent",
+  "status": "complete",
+  "evaluator": "Codex Agent, same current task session",
+  "model_version_limitation": "Exact serving revision unavailable; no independent human or model reviewer.",
+  "diagnostic_run_sha256": "697009f47cf0dd1daf96891c324e61c71954f9fc20bdb9041aa526adcc7b6c25",
+  "selection_run_sha256": "00836a838bf3b3c4cee29163558b1b4826500d312ee4f778b72067eefb94889a",
+  "reference_sha256": "bf55d9e3e4a14c8a45a1a4c1d6ab6e5b7cf00643fd14fe69997838147d086f24",
+  "scope": "Post-run assessment of all 12 purposive cases. Labels and preregistered flags unchanged; cause labels may overlap and are hypotheses about observed behavior.",
+  "items": [
+    {
+      "id": "MFR-1165",
+      "automatic_evidence_sufficiency": "uncertain",
+      "checked_evidence_sufficiency": "uncertain",
+      "layer_findings": [
+        "verification_target"
+      ],
+      "reason": "自动和参考均选两边票数，足以否定内嵌比较，但不证明帖文是否作过声称。五组都 FALSE；明确内容核验对象没有进一步改变输出。",
+      "verdicts": {
+        "AA": "FALSE",
+        "RA": "FALSE",
+        "AR": "FALSE",
+        "RR": "FALSE",
+        "T": "FALSE"
+      },
+      "inherited_label": "REFUTED",
+      "pre_registered_ambiguity": "target_ambiguous",
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFI-D-0016",
+      "automatic_evidence_sufficiency": "uncertain",
+      "checked_evidence_sufficiency": "uncertain",
+      "layer_findings": [
+        "time_scope"
+      ],
+      "reason": "自动仅 E1，参考加 E3，均支持离岗/辞职口径区别；2018 截止与 2019 新闻日期的范围仍不明确。五组 FALSE 命中标签不消除该不确定。",
+      "verdicts": {
+        "RA": "FALSE",
+        "AR": "FALSE",
+        "RR": "FALSE",
+        "T": "FALSE",
+        "AA": "FALSE"
+      },
+      "inherited_label": "REFUTED",
+      "pre_registered_ambiguity": "time_uncertain",
+      "automatic_evidence_ids": [
+        "E1"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E3"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFI-D-0008",
+      "automatic_evidence_sufficiency": "uncertain",
+      "checked_evidence_sufficiency": "uncertain",
+      "layer_findings": [
+        "judgment_sensitivity",
+        "scope"
+      ],
+      "reason": "QA 完全相同。自动事实列表为空时 AA/AR 为 TRUE；加入忠实原句作为辅助主张后 RA/RR/T 为 FALSE。没有新增反证，错误不能归因于选证遗漏；可见的是裁决对辅助表示敏感，不能直接断言内部原因。",
+      "verdicts": {
+        "AR": "TRUE",
+        "RR": "FALSE",
+        "T": "FALSE",
+        "AA": "TRUE",
+        "RA": "FALSE"
+      },
+      "inherited_label": "SUPPORTED",
+      "pre_registered_ambiguity": "scope_uncertain",
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFI-D-0026",
+      "automatic_evidence_sufficiency": "uncertain",
+      "checked_evidence_sufficiency": "uncertain",
+      "layer_findings": [
+        "verification_target"
+      ],
+      "reason": "两种证据都含 Yes 和 complete/construct 解释。五组 TRUE，明确宣言内容目标也无变化；对原句说话事件的直接证据仍不足，继承标签一致不等于核验对象问题已解决。",
+      "verdicts": {
+        "RR": "TRUE",
+        "T": "TRUE",
+        "AA": "TRUE",
+        "RA": "TRUE",
+        "AR": "TRUE"
+      },
+      "inherited_label": "SUPPORTED",
+      "pre_registered_ambiguity": "target_ambiguous",
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFI-D-0023",
+      "automatic_evidence_sufficiency": "uncertain",
+      "checked_evidence_sufficiency": "uncertain",
+      "layer_findings": [
+        "evidence_scope",
+        "label_alignment"
+      ],
+      "reason": "所有条件 UNKNOWN。QA 缺少 1.3 万亿的明确统计期间及同口径信息，Agent 认为弃答有依据；继承标签为 REFUTED，因此主分类仍计错，不修改标签或删样本。",
+      "verdicts": {
+        "T": "UNKNOWN",
+        "AA": "UNKNOWN",
+        "RA": "UNKNOWN",
+        "AR": "UNKNOWN",
+        "RR": "UNKNOWN"
+      },
+      "inherited_label": "REFUTED",
+      "pre_registered_ambiguity": "time_uncertain",
+      "automatic_evidence_ids": [
+        "E1"
+      ],
+      "checked_evidence_ids": [
+        "E1"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFR-2797",
+      "automatic_evidence_sufficiency": "sufficient",
+      "checked_evidence_sufficiency": "sufficient",
+      "layer_findings": [
+        "no_residual_error"
+      ],
+      "reason": "自动 E2 已含不足以致死的明确反驳，参考增加 E3 是补充而非必需。五组 FALSE；与参考 ID 集不相同不能算选证失败。补全起火地点条件未改变标签。",
+      "verdicts": {
+        "AA": "FALSE",
+        "RA": "FALSE",
+        "AR": "FALSE",
+        "RR": "FALSE",
+        "T": "FALSE"
+      },
+      "inherited_label": "REFUTED",
+      "pre_registered_ambiguity": "clear",
+      "automatic_evidence_ids": [
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFR-1255",
+      "automatic_evidence_sufficiency": "sufficient",
+      "checked_evidence_sufficiency": "sufficient",
+      "layer_findings": [
+        "no_residual_error"
+      ],
+      "reason": "自动与参考均为 E1；No 和同一改建事项的问题共同构成反驳。原自动抽取解析失败，但完整原文一直在判断输入中，五组仍正确；不能从此推论所有抽取失败都无害。",
+      "verdicts": {
+        "RA": "FALSE",
+        "AR": "FALSE",
+        "RR": "FALSE",
+        "T": "FALSE",
+        "AA": "FALSE"
+      },
+      "inherited_label": "REFUTED",
+      "pre_registered_ambiguity": "clear",
+      "automatic_evidence_ids": [
+        "E1"
+      ],
+      "checked_evidence_ids": [
+        "E1"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFI-D-0029",
+      "automatic_evidence_sufficiency": "uncertain",
+      "checked_evidence_sufficiency": "uncertain",
+      "layer_findings": [
+        "evidence_scope"
+      ],
+      "reason": "启动与工作经历数量的 QA 没有明确覆盖 paid internships 和全国公司的每项限定；五组 TRUE，补回被遗漏的实习事实没有改善标签，也不能据正确标签给证据充分性满分。",
+      "verdicts": {
+        "AR": "TRUE",
+        "RR": "TRUE",
+        "T": "TRUE",
+        "AA": "TRUE",
+        "RA": "TRUE"
+      },
+      "inherited_label": "SUPPORTED",
+      "pre_registered_ambiguity": "evidence_uncertain",
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFR-2221",
+      "automatic_evidence_sufficiency": "sufficient",
+      "checked_evidence_sufficiency": "sufficient",
+      "layer_findings": [
+        "residual_judgment"
+      ],
+      "reason": "自动已选首个相关法案时间和 Biden 提案人，参考再加早期一般气候立法的区别。原句是 one of the first，不要求唯一最早。五组仍 FALSE；这是给定参考与基准解释下保留的下游裁决错误，Agent 诊断不构成模型能力上限证明。",
+      "verdicts": {
+        "RR": "FALSE",
+        "T": "FALSE",
+        "AA": "FALSE",
+        "RA": "FALSE",
+        "AR": "FALSE"
+      },
+      "inherited_label": "SUPPORTED",
+      "pre_registered_ambiguity": "clear",
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFI-D-0024",
+      "automatic_evidence_sufficiency": "uncertain",
+      "checked_evidence_sufficiency": "uncertain",
+      "layer_findings": [
+        "evidence_scope"
+      ],
+      "reason": "唯一 QA 覆盖金额、家庭/年及人数，但二三级住院与 comprehensive 的宽窄解释仍有歧义。补回人口事实后仍 TRUE；主分类一致并不消除范围不确定。",
+      "verdicts": {
+        "T": "TRUE",
+        "AA": "TRUE",
+        "RA": "TRUE",
+        "AR": "TRUE",
+        "RR": "TRUE"
+      },
+      "inherited_label": "SUPPORTED",
+      "pre_registered_ambiguity": "scope_uncertain",
+      "automatic_evidence_ids": [
+        "E1"
+      ],
+      "checked_evidence_ids": [
+        "E1"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFI-D-0003",
+      "automatic_evidence_sufficiency": "uncertain",
+      "checked_evidence_sufficiency": "uncertain",
+      "layer_findings": [
+        "time_scope"
+      ],
+      "reason": "两边数字均选中，五组 TRUE。自动 Covid-9 引用被拒绝，完整原文仍保留；QA 数字没有明确统计日，Agent 参考中预先标记的时间不确定仍在。",
+      "verdicts": {
+        "AA": "TRUE",
+        "RA": "TRUE",
+        "AR": "TRUE",
+        "RR": "TRUE",
+        "T": "TRUE"
+      },
+      "inherited_label": "SUPPORTED",
+      "pre_registered_ambiguity": "time_uncertain",
+      "automatic_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "checked_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    },
+    {
+      "id": "MFI-D-0022",
+      "automatic_evidence_sufficiency": "insufficient",
+      "checked_evidence_sufficiency": "sufficient",
+      "layer_findings": [
+        "evidence_selection",
+        "judgment_sensitivity"
+      ],
+      "reason": "自动选择 E2 背景和 E3 否认/批评，缺 E4 干预调查的具体反证；AA 为 UNKNOWN。参考改选 E4 后 AR/RR/T 均 FALSE。RA 在未补 E4 时也变 FALSE，虽然命中标签，所用证据仍不足，不能把这次变化全部解释成事实补全带来的可靠收益。",
+      "verdicts": {
+        "RA": "FALSE",
+        "AR": "FALSE",
+        "RR": "FALSE",
+        "T": "FALSE",
+        "AA": "UNKNOWN"
+      },
+      "inherited_label": "REFUTED",
+      "pre_registered_ambiguity": "clear",
+      "automatic_evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "checked_evidence_ids": [
+        "E4"
+      ],
+      "second_pass_note": "再次核对同一原文是否始终在输入、两种证据实际差异、替换主张是否引入额外证据，以及命中标签与证据充分性是否被混淆。"
+    }
+  ]
+}

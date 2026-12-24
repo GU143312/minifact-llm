@@ -1,0 +1,288 @@
+{
+  "created_at_utc": "2026-12-02T07:38:21.692110+00:00",
+  "source_sha256": "2e4e2a2c690a16610e58ad31ab69f39e91c6e5bb4ae018581a390ba8c74abf45",
+  "timing": "After development generation started but before any generated-content reading; before fresh validation inference.",
+  "scope": "Agent draft rubric, nonblind single-Agent review, not human gold. Core identification and qualifier retention are separate. Core may be identified despite qualifiers being wrong; full fidelity requires both plus no introduced error. Citation text cannot substitute for represented content. Do not score missing/invalid packets only among successes.",
+  "note": "Old reference structures remain immutable. This prose rubric avoids silently counting only qualifiers representable by the typed fields. Do not insert publication date as an asserted event end date.",
+  "registrations": {
+    "dev": "688b7988fcf231337e79d6242fd6fa972ddccff99a14663925431f6704f8304c",
+    "validation": "b93e5d4ec6caf195ee161b9c0c3ba32d4c806e1332847414ea8d1f364dd9cfd9"
+  },
+  "units": {
+    "MFN-1520": [
+      {
+        "fact_id": "F1",
+        "core": "reports of attacks/harassment against Nigerian journalists, quantity fifty",
+        "qualifiers": {
+          "Q1": "over (not exactly)",
+          "Q2": "2019",
+          "Q3": "reports rather than individual journalists or incidents"
+        }
+      }
+    ],
+    "MFN-0224": [
+      {
+        "fact_id": "F1",
+        "core": "Nigeria recorded1.25million abortions",
+        "qualifiers": {
+          "Q1": "2012",
+          "Q2": "abortion cases"
+        }
+      },
+      {
+        "fact_id": "F2",
+        "core": "2012 abortion figure doubled the1996 figure",
+        "qualifiers": {
+          "Q1": "1996 comparison baseline",
+          "Q2": "2012 comparison endpoint",
+          "Q3": "direction:2012/1996"
+        }
+      }
+    ],
+    "MFN-2414": [
+      {
+        "fact_id": "F1",
+        "core": "5.5million new jobs created in US",
+        "qualifiers": {
+          "Q1": "since November2016 election",
+          "Q2": "new jobs, not employed people"
+        }
+      }
+    ],
+    "MFN-2804": [
+      {
+        "fact_id": "F1",
+        "core": "Western Cape irregular expenditure rose23m to44m, increase21m",
+        "qualifiers": {
+          "Q1": "ZAR",
+          "Q2": "2016/17 starting year",
+          "Q3": "2017/18 ending year",
+          "Q4": "23m starting amount",
+          "Q5": "44m ending amount",
+          "Q6": "21m positive change"
+        }
+      }
+    ],
+    "EB12": [
+      {
+        "fact_id": "F1",
+        "core": "Sudarshan35mm cinema seating was rearranged",
+        "qualifiers": {
+          "Q1": "purpose:physical distancing norms"
+        }
+      }
+    ],
+    "EB29": [
+      {
+        "fact_id": "F1",
+        "core": "Rotavirus vaccine launched",
+        "qualifiers": {
+          "Q1": "March2016",
+          "Q2": "India"
+        }
+      },
+      {
+        "fact_id": "F2",
+        "core": "1.5crore Rotavirus vaccine doses administered",
+        "qualifiers": {
+          "Q1": "nearly",
+          "Q2": "doses, not people",
+          "Q3": "India children",
+          "Q4": "March2016 modifies launch, not completed administration"
+        }
+      }
+    ],
+    "NSV-0364": [
+      {
+        "fact_id": "F1",
+        "core": "Reed Hastings is Netflix CEO",
+        "qualifiers": {}
+      },
+      {
+        "fact_id": "F2",
+        "core": "Reed Hastings arrested",
+        "qualifiers": {
+          "Q1": "by FBI",
+          "Q2": "after being caught with pornography"
+        }
+      },
+      {
+        "fact_id": "F3",
+        "core": "Reed Hastings possessed13,000 pornography files",
+        "qualifiers": {
+          "Q1": "files, not another count unit"
+        }
+      }
+    ],
+    "NSV-0068": [
+      {
+        "fact_id": "F1",
+        "core": "Joe Biden said the quoted right-to-transition proposition",
+        "qualifiers": {
+          "Q1": "8-year-old child",
+          "Q2": "conditional on child saying they want to be transgender",
+          "Q3": "right to transition, not mandated transition"
+        }
+      }
+    ],
+    "SIN-train-2587": [
+      {
+        "fact_id": "F1",
+        "core": "South Korea paid500million under American-forces cost-sharing deal",
+        "qualifiers": {
+          "Q1": "USD",
+          "Q2": "per year",
+          "Q3": "prior to2019, not2019",
+          "Q4": "forces in South Korea"
+        }
+      }
+    ],
+    "SIN-train-1524": [
+      {
+        "fact_id": "F1",
+        "core": "UK taxpayers would have2400additional bill under Labour",
+        "qualifiers": {
+          "Q1": "every taxpayer",
+          "Q2": "GBP",
+          "Q3": "per year",
+          "Q4": "additional, not total",
+          "Q5": "conditional future Labour Government"
+        }
+      }
+    ],
+    "SIN-dev-0083": [
+      {
+        "fact_id": "F1",
+        "core": "Pennsylvania rejected372000mail-in ballots",
+        "qualifiers": {
+          "Q1": "mail-in ballots, not applications",
+          "Q2": "372000count",
+          "Q3": "Pennsylvania US"
+        }
+      }
+    ],
+    "SIN-train-0245": [
+      {
+        "fact_id": "F1",
+        "core": "Kenya sanitation coverage rose16% to25%",
+        "qualifiers": {
+          "Q1": "previous16%",
+          "Q2": "now25%",
+          "Q3": "percentage coverage, not raw people",
+          "Q4": "sanitation scope not silently replaced by sewered utility scope"
+        }
+      }
+    ],
+    "SIN-train-0309": [
+      {
+        "fact_id": "F1",
+        "core": "online-slot betting increased25%",
+        "qualifiers": {
+          "Q1": "increase direction",
+          "Q2": "during lockdown",
+          "Q3": "betting measure not silently replaced by player count"
+        }
+      }
+    ],
+    "SIN-train-1516": [
+      {
+        "fact_id": "F1",
+        "core": "Dwayne Johnson died",
+        "qualifiers": {
+          "Q1": "age47"
+        }
+      }
+    ],
+    "SIN-train-2531": [
+      {
+        "fact_id": "F1",
+        "core": "Bernie Sanders arrested",
+        "qualifiers": {
+          "Q1": "1963",
+          "Q2": "because of throwing eggs",
+          "Q3": "at black civil-rights protestors"
+        }
+      }
+    ],
+    "SIN-train-2745": [
+      {
+        "fact_id": "F1",
+        "core": "80%population occupies less than10%land",
+        "qualifiers": {
+          "Q1": "80%population denominator",
+          "Q2": "less than10%land share",
+          "Q3": "occupation, not ownership",
+          "Q4": "South Africa",
+          "Q5": "continues"
+        }
+      }
+    ],
+    "SIN-train-0152": [
+      {
+        "fact_id": "F1",
+        "core": "France approvedHCQ treatment",
+        "qualifiers": {
+          "Q1": "forCovid19"
+        }
+      },
+      {
+        "fact_id": "F2",
+        "core": "HCQ trials proved successful",
+        "qualifiers": {
+          "Q1": "before approval"
+        }
+      },
+      {
+        "fact_id": "F3",
+        "core": "800hospitals commencedHCQ use",
+        "qualifiers": {
+          "Q1": "800count",
+          "Q2": "commenced, not future plan"
+        }
+      }
+    ],
+    "SIN-train-1734": [
+      {
+        "fact_id": "F1",
+        "core": "Sensex had biggest single-day gain",
+        "qualifiers": {
+          "Q1": "20September2019",
+          "Q2": "within preceding ten years",
+          "Q3": "single-day, not cumulative"
+        }
+      },
+      {
+        "fact_id": "F2",
+        "core": "Nifty had biggest single-day gain",
+        "qualifiers": {
+          "Q1": "20September2019",
+          "Q2": "within preceding ten years",
+          "Q3": "single-day, not cumulative"
+        }
+      }
+    ],
+    "SIN-train-1224": [
+      {
+        "fact_id": "F1",
+        "core": "car thefts increasing in8of10most-populous Wisconsin counties",
+        "qualifiers": {
+          "Q1": "8of10count",
+          "Q2": "most populous selection",
+          "Q3": "Wisconsin US",
+          "Q4": "counties, not states"
+        }
+      }
+    ],
+    "SIN-train-0707": [
+      {
+        "fact_id": "F1",
+        "core": "Nigeria able to produce vaccines",
+        "qualifiers": {
+          "Q1": "1970s",
+          "Q2": "1980s",
+          "Q3": "ability during decades, not every year"
+        }
+      }
+    ]
+  }
+}

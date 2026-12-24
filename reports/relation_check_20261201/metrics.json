@@ -1,0 +1,417 @@
+{
+  "created_at_utc": "2026-12-01T11:30:29.350295+00:00",
+  "audit": {
+    "passed": true,
+    "samples": 120,
+    "counts": {
+      "generation_calls": 600,
+      "generations_without_eos": 0,
+      "tokenizer_replayed_calls": 600,
+      "decision_traces": 360,
+      "arm_results": 360
+    },
+    "tokenizer_replayed": true,
+    "run_sha256": "a042790e0bfb303dab6aa1f6a44bbf9ce7962ab3f8c9e0a94c45237ced5037f6",
+    "registration_sha256": "f5ce2a2843e77b570fa02cfccfccce00011903d8c248dcd44cf27082ca0a8fb1",
+    "limits": "Prompt/token/control-flow replay and stored-score arithmetic; no independent semantic truth or new logits forward."
+  },
+  "arms": {
+    "D": {
+      "evaluation_unit": "whole_sample",
+      "positive_class": "REFUTED",
+      "total_samples": 120,
+      "gold_counts": {
+        "SUPPORTED": 60,
+        "REFUTED": 60
+      },
+      "prediction_counts": {
+        "SUPPORTED": 42,
+        "REFUTED": 59,
+        "NOT_ENOUGH_INFO": 19,
+        "INVALID": 0
+      },
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 37,
+          "REFUTED": 9,
+          "NOT_ENOUGH_INFO": 14,
+          "INVALID": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 5,
+          "REFUTED": 50,
+          "NOT_ENOUGH_INFO": 5,
+          "INVALID": 0
+        }
+      },
+      "correct_samples": 87,
+      "accuracy": 0.725,
+      "binary_decisions": 101,
+      "binary_coverage": 0.8416666666666667,
+      "accuracy_on_binary_decisions": 0.8613861386138614,
+      "detected_errors": 50,
+      "error_recall": 0.8333333333333334,
+      "false_negatives_supported": 5,
+      "false_negative_rate": 0.08333333333333333,
+      "abstained_errors": 5,
+      "invalid_errors": 0,
+      "missed_errors_including_abstentions": 10,
+      "missed_error_rate_including_abstentions": 0.16666666666666666,
+      "false_positives": 9,
+      "false_positive_rate": 0.15,
+      "supported_recall": 0.6166666666666667,
+      "abstentions_by_gold": {
+        "SUPPORTED": 14,
+        "REFUTED": 5
+      },
+      "invalid_by_gold": {
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "score_summaries": {
+        "mean_label_token_logprob": {
+          "samples_with_valid_score": 120,
+          "samples_without_valid_score": 0,
+          "sample_mean_of_label_token_means": -0.1623664305921011,
+          "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+        },
+        "mean_label_token_full_vocab_entropy_nats": {
+          "samples_with_valid_score": 120,
+          "samples_without_valid_score": 0,
+          "sample_mean_of_label_token_means": 0.31978838139323973,
+          "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+        }
+      },
+      "definitions": {
+        "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+        "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+        "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+        "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+      }
+    },
+    "C": {
+      "evaluation_unit": "whole_sample",
+      "positive_class": "REFUTED",
+      "total_samples": 120,
+      "gold_counts": {
+        "SUPPORTED": 60,
+        "REFUTED": 60
+      },
+      "prediction_counts": {
+        "SUPPORTED": 42,
+        "REFUTED": 59,
+        "NOT_ENOUGH_INFO": 19,
+        "INVALID": 0
+      },
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 37,
+          "REFUTED": 9,
+          "NOT_ENOUGH_INFO": 14,
+          "INVALID": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 5,
+          "REFUTED": 50,
+          "NOT_ENOUGH_INFO": 5,
+          "INVALID": 0
+        }
+      },
+      "correct_samples": 87,
+      "accuracy": 0.725,
+      "binary_decisions": 101,
+      "binary_coverage": 0.8416666666666667,
+      "accuracy_on_binary_decisions": 0.8613861386138614,
+      "detected_errors": 50,
+      "error_recall": 0.8333333333333334,
+      "false_negatives_supported": 5,
+      "false_negative_rate": 0.08333333333333333,
+      "abstained_errors": 5,
+      "invalid_errors": 0,
+      "missed_errors_including_abstentions": 10,
+      "missed_error_rate_including_abstentions": 0.16666666666666666,
+      "false_positives": 9,
+      "false_positive_rate": 0.15,
+      "supported_recall": 0.6166666666666667,
+      "abstentions_by_gold": {
+        "SUPPORTED": 14,
+        "REFUTED": 5
+      },
+      "invalid_by_gold": {
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "score_summaries": {
+        "mean_label_token_logprob": {
+          "samples_with_valid_score": 120,
+          "samples_without_valid_score": 0,
+          "sample_mean_of_label_token_means": -0.1623664305921011,
+          "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+        },
+        "mean_label_token_full_vocab_entropy_nats": {
+          "samples_with_valid_score": 120,
+          "samples_without_valid_score": 0,
+          "sample_mean_of_label_token_means": 0.31978838139323973,
+          "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+        }
+      },
+      "definitions": {
+        "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+        "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+        "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+        "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+      }
+    },
+    "R": {
+      "evaluation_unit": "whole_sample",
+      "positive_class": "REFUTED",
+      "total_samples": 120,
+      "gold_counts": {
+        "SUPPORTED": 60,
+        "REFUTED": 60
+      },
+      "prediction_counts": {
+        "SUPPORTED": 42,
+        "REFUTED": 58,
+        "NOT_ENOUGH_INFO": 20,
+        "INVALID": 0
+      },
+      "confusion_matrix": {
+        "SUPPORTED": {
+          "SUPPORTED": 37,
+          "REFUTED": 9,
+          "NOT_ENOUGH_INFO": 14,
+          "INVALID": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 5,
+          "REFUTED": 49,
+          "NOT_ENOUGH_INFO": 6,
+          "INVALID": 0
+        }
+      },
+      "correct_samples": 86,
+      "accuracy": 0.7166666666666667,
+      "binary_decisions": 100,
+      "binary_coverage": 0.8333333333333334,
+      "accuracy_on_binary_decisions": 0.86,
+      "detected_errors": 49,
+      "error_recall": 0.8166666666666667,
+      "false_negatives_supported": 5,
+      "false_negative_rate": 0.08333333333333333,
+      "abstained_errors": 6,
+      "invalid_errors": 0,
+      "missed_errors_including_abstentions": 11,
+      "missed_error_rate_including_abstentions": 0.18333333333333332,
+      "false_positives": 9,
+      "false_positive_rate": 0.15,
+      "supported_recall": 0.6166666666666667,
+      "abstentions_by_gold": {
+        "SUPPORTED": 14,
+        "REFUTED": 6
+      },
+      "invalid_by_gold": {
+        "SUPPORTED": 0,
+        "REFUTED": 0
+      },
+      "score_summaries": {
+        "mean_label_token_logprob": {
+          "samples_with_valid_score": 120,
+          "samples_without_valid_score": 0,
+          "sample_mean_of_label_token_means": -0.16050147092000772,
+          "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+        },
+        "mean_label_token_full_vocab_entropy_nats": {
+          "samples_with_valid_score": 120,
+          "samples_without_valid_score": 0,
+          "sample_mean_of_label_token_means": 0.31861765030571404,
+          "aggregation": "Arithmetic mean of per-sample label-token means; not token-weighted."
+        }
+      },
+      "definitions": {
+        "accuracy": "Correct whole-sample binary labels / all samples; abstentions and invalid outputs are not correct.",
+        "false_negative_rate": "Gold REFUTED predicted SUPPORTED / all gold REFUTED. Read with the separate abstention-inclusive missed-error rate.",
+        "missed_error_rate_including_abstentions": "Gold REFUTED not predicted REFUTED / all gold REFUTED, including NOT_ENOUGH_INFO and INVALID.",
+        "scores": "Actual generated-label-token model scores, not calibrated truth probabilities. Means of sample means are not token-weighted."
+      }
+    }
+  },
+  "costs": {
+    "D": {
+      "generation_calls": 120,
+      "prompt_tokens": 40526,
+      "generated_tokens_including_eos": 240,
+      "truncated_calls": 0,
+      "total_elapsed_seconds": 65.96210319979582,
+      "mean_elapsed_seconds": 0.5496841933316319,
+      "p95_elapsed_seconds": 0.7449933999450877,
+      "peak_cuda_allocated_bytes": 5260485632,
+      "accepted_span_precision": null,
+      "cost_scope": "Observed execution excluding model loading and checkpoint I/O; two teacher-forced forwards differ from a generate call."
+    },
+    "C": {
+      "generation_calls": 240,
+      "prompt_tokens": 86212,
+      "generated_tokens_including_eos": 3984,
+      "truncated_calls": 0,
+      "total_elapsed_seconds": 939.6824565011775,
+      "mean_elapsed_seconds": 7.830687137509813,
+      "p95_elapsed_seconds": 11.455481000011787,
+      "peak_cuda_allocated_bytes": 5266912768,
+      "accepted_span_precision": null,
+      "cost_scope": "Observed execution excluding model loading and checkpoint I/O; two teacher-forced forwards differ from a generate call."
+    },
+    "R": {
+      "generation_calls": 240,
+      "prompt_tokens": 102309,
+      "generated_tokens_including_eos": 3934,
+      "truncated_calls": 0,
+      "total_elapsed_seconds": 914.576413199422,
+      "mean_elapsed_seconds": 7.621470109995183,
+      "p95_elapsed_seconds": 11.298327799886465,
+      "peak_cuda_allocated_bytes": 5286650368,
+      "accepted_span_precision": null,
+      "cost_scope": "Observed execution excluding model loading and checkpoint I/O; two teacher-forced forwards differ from a generate call."
+    }
+  },
+  "cards": {
+    "C": {
+      "valid": 0,
+      "invalid": 120,
+      "truncated": 0,
+      "errors": {
+        "invalid_id_list": 117,
+        "invalid_json": 2,
+        "invalid_checks": 1
+      },
+      "relations": {},
+      "dimensions": {
+        "entity": {},
+        "time": {},
+        "quantity_unit": {},
+        "negation": {},
+        "scope": {},
+        "attribution": {}
+      },
+      "cited_qa": 0
+    },
+    "R": {
+      "valid": 1,
+      "invalid": 119,
+      "truncated": 0,
+      "errors": {
+        "invalid_id_list": 118,
+        "invalid_json": 1
+      },
+      "relations": {
+        "U": 1
+      },
+      "dimensions": {
+        "entity": {
+          "N": 1
+        },
+        "time": {
+          "A": 1
+        },
+        "quantity_unit": {
+          "X": 1
+        },
+        "negation": {
+          "U": 1
+        },
+        "scope": {
+          "U": 1
+        },
+        "attribution": {
+          "U": 1
+        }
+      },
+      "cited_qa": 0
+    }
+  },
+  "paired_comparisons": {
+    "R_minus_D": {
+      "method": "class-stratified paired percentile bootstrap",
+      "seed": 42,
+      "repetitions": 10000,
+      "ci95": [
+        -0.025,
+        0.0
+      ],
+      "accuracy_gain": -0.008333333333333333,
+      "candidate_only_correct": 0,
+      "baseline_only_correct": 1,
+      "both_correct": 86,
+      "both_wrong": 33
+    },
+    "C_minus_D": {
+      "method": "class-stratified paired percentile bootstrap",
+      "seed": 42,
+      "repetitions": 10000,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "accuracy_gain": 0.0,
+      "candidate_only_correct": 0,
+      "baseline_only_correct": 0,
+      "both_correct": 87,
+      "both_wrong": 33
+    },
+    "R_minus_C": {
+      "method": "class-stratified paired percentile bootstrap",
+      "seed": 42,
+      "repetitions": 10000,
+      "ci95": [
+        -0.025,
+        0.0
+      ],
+      "accuracy_gain": -0.008333333333333333,
+      "candidate_only_correct": 0,
+      "baseline_only_correct": 1,
+      "both_correct": 86,
+      "both_wrong": 33
+    }
+  },
+  "decision": {
+    "checks": {
+      "net_correct_at_least_6": false,
+      "R_strictly_more_accurate_than_C": false,
+      "at_most_2_correct_cases_harmed": true,
+      "zero_binary_on_14_guard_cases": true,
+      "false_negative_rate_no_increase": true,
+      "missed_error_rate_including_abstentions_no_increase": false,
+      "false_positive_rate_no_increase": true
+    },
+    "passed": false,
+    "next_action": "stop_no_new_test_no_retuning",
+    "absolute_80_percent_met": false,
+    "development_is_exposed": true,
+    "stable_generalization_claim": false,
+    "baseline_reproduced": true
+  },
+  "guard_ids": [
+    "MFR-2157",
+    "MFR-0675",
+    "MFR-0691",
+    "MFR-0246",
+    "MFR-2233",
+    "MFR-1005",
+    "MFR-0271",
+    "MFR-2452",
+    "MFR-2859",
+    "MFR-1139",
+    "MFR-0199",
+    "MFR-0873",
+    "MFR-0450",
+    "MFR-1058"
+  ],
+  "guard_binary_ids": [],
+  "harms": [
+    "MFR-1004"
+  ],
+  "reproduction_mismatches": [],
+  "semantic_limits": "Card dimensions are model output frequencies, not semantic accuracy. QA indexes prove provenance only. Agent audit strata are not human gold.",
+  "new_validation_executed": false,
+  "default_method_changed": false
+}

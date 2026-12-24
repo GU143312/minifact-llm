@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>MiniFact · 关键事实与证据充分性</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1a3440;--dim:#526874;--bg:#f3f6f6;--line:#d9e2e3;--accent:#006d68;--accent2:#d9f0ec;--clay:#a04224;--rule:#122c36;--num:ui-monospace,Consolas,monospace}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.65 "Segoe UI","Microsoft Yahei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#112f3a;color:#fff;border-bottom:5px solid #b7dbcf}
+.wrap{width:min(1180px,94%);margin:auto}header .wrap{padding:30px 0 33px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#a2e0d0;font-size:14px;letter-spacing:.1em}.mark{font-size:22px;color:white;font-weight:700;letter-spacing:.02em}
+.mark span{color:#a8e7cf}.tag{letter-spacing:.06em}
+h1{text-wrap:balance;font-size:clamp(25px,3.1vw,39px);line-height:1.35;letter-spacing:.01em;margin:.54em 0 .18em;font-weight:650}
+h2{font-weight:650;font-size:clamp(21px,2.2vw,28px);line-height:1.4;margin:0 0 .65em}
+h3{font-size:18px;line-height:1.5;margin:12px 0}
+p{margin:.56em 0}.sub{color:#d6e4e7;margin:0}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.23em}
+.picker{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:17px 0}
+button,select{font:inherit;color:inherit;border-radius:6px;cursor:pointer;min-height:43px;padding:5px 13px;background:white;border:1px solid #96adb0}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #008891;outline-offset:3px}
+.picker label{font-size:14px;color:var(--dim)}
+.picker select{font-weight:650;min-width:230px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{padding:5px 14px;border-color:#c3d1d3;font-size:14px}
+button:hover{background:#f6fcfb}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.right{margin-left:auto}
+section,.sheet{background:#fff;border:1px solid var(--line);border-radius:11px;padding:clamp(15px,2.5vw,30px);margin:0 0 20px;box-shadow:0 2px 4px #18394a06}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--accent);margin:0 0 .6em}
+.small,small{color:var(--dim);font-size:14px}
+.compare{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:22px 0 26px}
+.metric{min-width:0;padding-right:16px;border-right:1px solid var(--line)}
+.metric:last-child{border:0;padding-right:0}
+.big{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin:8px 0 5px;font-size:16px}
+.big strong{font-weight:650;font-size:clamp(27px,3vw,38px);line-height:1.4;letter-spacing:-.04em}
+.big span{color:var(--dim);font:14px var(--num)}
+.track{height:9px;background:#e4eded;position:relative;border-radius:3px;margin-bottom:7px}
+.track i{display:block;height:100%;border-radius:2px;background:var(--accent)}
+.track i.fail{background:#b45534}.track b{display:block;position:absolute;height:17px;background:#1b3a47;top:-4px;width:2px}
+.change{font-size:14px;font-weight:650}.good{color:var(--accent)}.bad{color:var(--clay)}
+.note{border-left:4px solid var(--accent);padding:11px 15px;background:#eff7f6;font-size:15px}
+.shelf{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.shelf>*,.pair>*{min-width:0}.scroll{max-width:100%;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-size:13px;font-weight:650;color:var(--dim);background:#f3f6f7}
+td,th{text-align:right;white-space:nowrap;padding:9px;border-bottom:1px solid var(--line);line-height:1.5}
+td:first-child,th:first-child{text-align:left}
+td button{min-height:31px;display:inline-block;background:transparent;border-color:transparent;padding:3px 5px;text-align:left}
+tr.selected td{background:#e7f5f1}
+summary{cursor:pointer;color:var(--accent);font-weight:650;padding:12px 0}
+.bars{display:flex;height:16px;overflow:hidden;border-radius:3px;background:var(--bg)}
+.bars i:nth-child(1){background:#087a74}.bars i:nth-child(2){background:#c6d2d4}.bars i:nth-child(3){background:#ddac62}
+.unit{margin:14px 0}.together{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:5px}
+.pair{display:grid;grid-template-columns:45% 1fr;gap:20px}
+footer{padding:0 0 40px;display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:970px){.shelf,.pair{grid-template-columns:1fr;gap:12px}.compare{grid-template-columns:repeat(2,1fr);gap:18px}.metric:nth-child(2n){border:0}.right{margin-left:0}.picker{gap:8px}header .wrap{padding:20px 0}}
+@media(max-width:550px){body{font-size:15px}.wrap{width:94%}.compare{gap:16px 12px}.picker select{width:100%}.metric{padding-right:7px}.big{gap:4px;line-height:1.4}.small,small,.change{font-size:13px}.row{gap:6px}.tag{font-size:12px}.metric h3{font-size:16px;margin:0 0 6px}.track{margin:10px 0}.big strong{font-size:26px}header .wrap{padding:14px 0}td,th{font-size:13px;padding:7px}.picker button{padding:6px 9px}.picker label{display:none}}
+@media print{body{background:white;font-size:12px}.wrap{width:100%}header{background:white;color:var(--ink)}.sub,.brand,.mark,.mark span{color:var(--ink)}.right,footer{display:none}.compare{grid-template-columns:repeat(4,1fr)}section{box-shadow:none;break-inside:avoid}.scroll{overflow:visible}td,th{font-size:11px;padding:4px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><div class="mark">Mini<span>Fact</span></div><span class="tag">研究记录　/　2026.12</span></div>
+<h1>答对多少条，漏检多少条？</h1>
+<p class="sub">同一批声明，分开核对来源裁决、证据充分性和提取质量。所有弃答与无效输出都留在分母里。</p></div></header>
+<main class="wrap">
+<div class="picker"><label for="method">查看方法</label><select id="method" aria-label="选择要查看的核查方法"></select><div class="row right" id="quick"></div></div>
+<section id="home">
+<div class="kicker">01　独立新闻　/　400 条</div>
+<h2 id="headline"></h2><p class="small" id="methodNote"></p>
+<div id="numbers" class="compare" aria-live="polite"></div>
+<div class="note" id="message"></div>
+<p class="small">横线上的短竖标为绝对要求。准确率要高于 80%，其他三项均越低越好。假判真已包含在未检出中。未检出还包含证据不足和无效输出。</p>
+<div class="shelf">
+<div><h3>同题变化和不确定性</h3><div id="difference"></div></div>
+<div><h3>再看另外 200 条反例</h3><div id="risk"></div><p class="small">与平衡组不重合。全部为假，单列漏检。</p></div>
+</div>
+<details open><summary>全部方法的分项结果</summary>
+<p class="small">点方法名切换。分子都是题数。D 为同题基线，K 为预先指定的主候选，其他读法分别用于对照或补充分析。</p>
+<div class="scroll" id="all"></div></details>
+</section>
+<section>
+<div class="kicker">02　分辨材料缺口　/　原新闻中的 40 对</div>
+<h2>给更多材料，够不够回答？</h2>
+<div class="shelf"><div><div id="access"></div>
+<p class="small">深绿为可判支持或反驳，灰色为材料不足，黄色为有歧义。三次保留全部 80 条。核读为同一 Agent 所作，不能代替独立人审。</p></div><div>
+<h3 id="focusName"></h3><div class="scroll" id="grounded"></div><p class="small" id="why"></p></div></div>
+<p id="focus" class="note"></p>
+</section>
+<section>
+<div class="kicker">03　读懂原句　/　历史诊断</div><h2>找到原文和提全事实相差多少？</h2>
+<div class="pair"><div><h3>60 条已确认的英文原句</h3><div id="structure"></div><p class="small">Agent 预填后两人复核确认，本次由 Agent 对齐。位置按模型提出的引文计数，事实与限定各用自己的分母。</p></div>
+<div><h3>120 条新标注中的同判部分</h3><div class="scroll" id="review"></div><p class="small">91 条由两位中文核读者同判。其中 59 条与早期英文核读一致，进一步排除明显判词后余 37 条。其余 29 条分歧不作真值。各列显示吻合数，三列有重叠。</p></div></div>
+</section>
+<section>
+<div class="kicker">04　同题删除对照　/　200 篇有明确依据的科学文摘</div><h2>拿走关键句，比删掉其他句子影响更大吗？</h2>
+<div class="shelf"><div class="scroll" id="control"></div><div><h3>限定只能选两句</h3>
+<div id="selection"></div><p class="small">只有选全一套参考句才计入。推断打分和给模型的检索材料分开统计。</p></div></div>
+<p class="small">表内只对比每个方法在完整文摘上原本答对的题。两种处理删除相同数量的句子。转为不足说明判断受材料影响，不能断言剩下的材料一定无法判定。科学文摘只供机制诊断。</p>
+</section>
+<section>
+<div class="kicker">05　历史回查　/　上轮 Snopes 的同一批材料</div>
+<h2>把新流程放回旧题，会发生什么？</h2>
+<p>使用原来的 304 条平衡新闻与另外 577 条反例。上轮 A1 在 304 条上答对 234 条。点方法名可回到上方，查看它在新新闻上的结果。</p>
+<div class="scroll" id="oldResults"></div>
+<p id="oldChange" class="note"></p>
+<p class="small">D、C、A0 至 A2 沿用上轮记录。P、K、G 在同样的输入上重新生成。旧题已经看过，不能放进新题的分母。</p>
+</section>
+<section>
+<div class="kicker">06　事后推算　/　新新闻的 400 条主组</div>
+<h2>只从已有答案里选，最多可以检出多少反例？</h2>
+<p>假设可以先看所有正确答案，再为每组相同的模型输出选一次。相同组合必须选同一结论。这个限制只适用于不看原文、证据和分数的确定性规则。</p>
+<div class="shelf"><div>
+<label for="family">可以从哪些答案里选</label>
+<select id="family" style="display:block;max-width:100%;width:100%;margin:8px 0">
+<option value="controls">D、C 两项</option><option value="same_two">原两段的 12 项</option>
+<option value="including_archive" selected>再加上轮的 3 项，共 15 项</option>
+<option value="any_search_view">再加其他检索材料，共 51 项</option>
+</select>
+<label for="fpCap">允许最多误报 <strong id="capValue">37</strong> 条真例，共 200 条</label>
+<input id="fpCap" type="range" min="0" max="200" value="37" step="1" style="width:100%;accent-color:var(--accent);margin:14px 0 12px">
+<div class="row"><button type="button" id="atBaseline">同题 D 的上限</button><button type="button" id="atAbsolute">25% 绝对上限</button></div>
+</div><div aria-live="polite" id="upper"></div></div>
+<p id="explainLimit" class="note"></p>
+<p class="small">这里只限制真判假，观察反例未检出的最好情况。没有同时要求假判真、准确率或置信界达标。在给定限制下连这个理想情况都做不到，才可排除这种选择方案。上限不是可部署系统的成绩。</p>
+</section>
+<footer><a href="REPORT.md">完整报告</a><a href="scores.csv">下载分项表</a><a href="PROTOCOL.md">预先约定</a><a href="REPRODUCE.md">复算说明</a></footer>
+</main>
+<script id="payload" type="application/json">{"archive":{"A0":[231,33,33,40,121,121],"A1":[234,31,31,39,134,134],"A2":[115,70,141,4,311,528],"C":[187,61,67,41,236,253],"D":[122,56,100,23,189,367],"G":[45,20,152,0,79,575],"K":[81,35,152,0,151,575],"P":[47,19,152,0,74,569]},"both":{"V":1,"W":0},"bounds":{"any_search_view":{"any_refute":{"R":179,"S":157},"both_directions":{"R":143,"S":146},"mixed_cases":22,"mixed_patterns":6,"patterns":370,"selection_only":{"detections_by_fp":[171,173,175,176,176,176,176,176,176,178,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179,179],"fp_limit":37,"max_correct":364,"max_detected":179,"min_fp_for_miss_limit":0,"min_missed":21,"miss_limit":30},"singletons":354,"unrestricted_label":{"detections_by_fp":[190,192,194,195,196,197,197,197,197,197,198,199,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200],"fp_limit":37,"max_correct":392,"max_detected":200,"min_fp_for_miss_limit":0,"min_missed":0,"miss_limit":30}},"controls":{"any_refute":{"R":134,"S":99},"both_directions":{"R":13,"S":18},"mixed_cases":400,"mixed_patterns":7,"patterns":7,"selection_only":{"detections_by_fp":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,51,51,51,51,51,51,51,56,56,56,56,59,59,59,59,59,59,59,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,121,121,121,121,121,121,121,126,126,126,126,129,129,129,129,129,129,129,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134,134],"fp_limit":37,"max_correct":220,"max_detected":59,"min_fp_for_miss_limit":null,"min_missed":141,"miss_limit":30},"singletons":0,"unrestricted_label":{"detections_by_fp":[0,0,0,0,0,0,0,5,5,5,5,8,8,8,8,8,8,8,13,13,13,13,13,13,13,13,51,51,51,51,51,51,51,56,56,56,56,59,59,59,59,59,59,59,64,64,64,64,64,64,64,64,64,67,67,70,70,70,70,70,70,70,75,79,79,79,79,79,79,79,84,84,84,84,87,87,87,87,87,87,87,121,121,121,121,121,121,121,126,126,126,126,129,129,129,129,129,129,129,134,134,134,134,134,134,134,134,134,137,137,137,137,140,140,140,140,140,140,149,149,149,149,149,149,149,154,154,154,154,157,157,157,157,157,157,157,162,162,162,162,162,162,162,162,162,165,165,165,165,168,168,168,168,168,168,168,173,173,173,173,173,173,176,176,176,176,176,176,176,181,181,181,181,184,184,184,184,184,184,184,189,189,189,189,189,189,189,189,189,192,192,192,192,195,195,195,195,195,195,195,200],"fp_limit":37,"max_correct":240,"max_detected":59,"min_fp_for_miss_limit":156,"min_missed":141,"miss_limit":30}},"including_archive":{"any_refute":{"R":171,"S":140},"both_directions":{"R":127,"S":126},"mixed_cases":172,"mixed_patterns":35,"patterns":224,"selection_only":{"detections_by_fp":[101,107,112,115,117,120,122,124,126,128,130,132,134,136,138,140,141,143,145,146,147,149,150,151,152,153,154,155,155,156,157,157,158,158,159,159,160,160,160,161,162,163,164,165,165,166,167,167,168,168,169,169,170,170,170,170,170,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171,171],"fp_limit":37,"max_correct":326,"max_detected":160,"min_fp_for_miss_limit":52,"min_missed":40,"miss_limit":30},"singletons":161,"unrestricted_label":{"detections_by_fp":[115,121,126,129,132,134,137,139,141,143,145,147,149,151,153,155,157,158,160,162,163,164,166,167,168,169,170,171,172,173,174,175,175,176,177,177,178,179,179,180,180,181,181,182,182,183,184,185,185,186,187,187,188,189,189,190,190,191,191,192,192,193,193,193,194,194,194,194,195,195,195,196,196,196,197,197,197,197,198,198,198,198,199,199,199,199,199,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200],"fp_limit":37,"max_correct":344,"max_detected":179,"min_fp_for_miss_limit":26,"min_missed":21,"miss_limit":30}},"same_two":{"any_refute":{"R":148,"S":110},"both_directions":{"R":62,"S":43},"mixed_cases":259,"mixed_patterns":36,"patterns":148,"selection_only":{"detections_by_fp":[59,62,64,66,68,70,71,74,76,78,80,82,83,85,87,88,90,91,93,95,96,98,100,101,103,104,105,106,107,107,109,110,112,113,114,115,116,117,117,119,120,122,123,124,125,126,126,127,128,128,129,129,129,129,131,132,133,134,135,136,136,138,139,141,142,143,144,145,145,146,147,147,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148,148],"fp_limit":37,"max_correct":265,"max_detected":117,"min_fp_for_miss_limit":null,"min_missed":83,"miss_limit":30},"singletons":96,"unrestricted_label":{"detections_by_fp":[79,82,84,86,88,90,92,94,96,98,100,102,104,105,107,109,110,112,113,115,117,118,120,122,123,125,126,127,129,130,131,132,133,134,135,136,138,139,140,141,142,143,144,145,146,148,149,150,151,152,153,154,155,156,157,157,158,159,159,160,160,161,162,162,163,164,165,167,168,169,170,171,172,173,174,175,176,176,177,178,178,179,179,180,181,181,182,183,183,184,184,185,185,186,186,187,187,188,188,188,189,189,190,190,191,191,191,192,192,192,193,193,193,193,194,194,194,194,195,195,195,195,196,196,196,196,197,197,197,197,198,198,198,198,199,199,199,199,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200],"fp_limit":37,"max_correct":303,"max_detected":139,"min_fp_for_miss_limit":70,"min_missed":61,"miss_limit":30}}},"cis":{"A0":{"lost":30,"pair":{"accuracy":[0.305,0.42],"fp":[0.08,0.24],"missed":[-0.41,-0.24],"strict":[0.145,0.295]},"risk":{"fp":{"added":50,"removed":18,"upper":0.2617485788737728},"missed":{"added":13,"removed":78,"upper":-0.21340382561142512},"strict":{"added":56,"removed":12,"upper":0.31630478331112477}},"row":{"accuracy":[0.3,0.4225],"fp":[0.08,0.24],"missed":[-0.41,-0.24],"strict":[0.145,0.295]},"won":175},"A1":{"lost":33,"pair":{"accuracy":[0.3025,0.4225],"fp":[0.065,0.225],"missed":[-0.395,-0.225],"strict":[0.16,0.31]},"risk":{"fp":{"added":48,"removed":19,"upper":0.24713667592201927},"missed":{"added":15,"removed":77,"upper":-0.196540299963206},"strict":{"added":59,"removed":12,"upper":0.33203917942442707}},"row":{"accuracy":[0.3,0.425],"fp":[0.065,0.225],"missed":[-0.395,-0.225],"strict":[0.16,0.31]},"won":178},"A2":{"lost":59,"pair":{"accuracy":[-0.02,0.08],"fp":[-0.2,-0.085],"missed":[0.18,0.31],"strict":[0.285,0.42]},"risk":{"fp":{"added":6,"removed":34,"upper":-0.056544996531190383},"missed":{"added":53,"removed":4,"upper":0.32639452632906174},"strict":{"added":72,"removed":1,"upper":0.4305873649908505}},"row":{"accuracy":[-0.0175,0.08],"fp":[-0.2,-0.08],"missed":[0.18,0.31],"strict":[0.285,0.425]},"won":71},"C":{"lost":15,"pair":{"accuracy":[0.2175,0.3225],"fp":[0.18,0.335],"missed":[-0.41,-0.26],"strict":[0.095,0.215]},"risk":{"fp":{"added":62,"removed":11,"upper":0.3513047859683194},"missed":{"added":8,"removed":75,"upper":-0.23042187999162433},"strict":{"added":36,"removed":5,"upper":0.2322149306931649}},"row":{"accuracy":[0.2175,0.3225],"fp":[0.18,0.33],"missed":[-0.415,-0.255],"strict":[0.095,0.215]},"won":123},"G":{"lost":81,"pair":{"accuracy":[-0.1775,-0.08],"fp":[-0.24,-0.13],"missed":[0.23,0.36],"strict":[-0.005,0.12]},"risk":{"fp":{"added":0,"removed":37,"upper":-0.11545331982462537},"missed":{"added":59,"removed":0,"upper":0.36342313331791054},"strict":{"added":26,"removed":15,"upper":0.14206952678632012}},"row":{"accuracy":[-0.175,-0.0775],"fp":[-0.24,-0.135],"missed":[0.23,0.36],"strict":[-0.01,0.115]},"won":30},"G2":{"lost":81,"pair":{"accuracy":[-0.1775,-0.08],"fp":[-0.24,-0.13],"missed":[0.23,0.36],"strict":[-0.005,0.12]},"risk":{"fp":{"added":0,"removed":37,"upper":-0.11545331982462537},"missed":{"added":59,"removed":0,"upper":0.36342313331791054},"strict":{"added":26,"removed":15,"upper":0.14206952678632012}},"row":{"accuracy":[-0.175,-0.0775],"fp":[-0.24,-0.135],"missed":[0.23,0.36],"strict":[-0.01,0.115]},"won":30},"I":{"lost":47,"pair":{"accuracy":[0.0575,0.1675],"fp":[-0.055,0.085],"missed":[-0.085,0.08],"strict":[0.185,0.33]},"risk":{"fp":{"added":27,"removed":24,"upper":0.11188892468703582},"missed":{"added":36,"removed":36,"upper":0.11101216853561025},"strict":{"added":61,"removed":9,"upper":0.3530873823067662}},"row":{"accuracy":[0.0575,0.1675],"fp":[-0.055,0.085],"missed":[-0.085,0.085],"strict":[0.185,0.335]},"won":92},"K":{"lost":77,"pair":{"accuracy":[-0.15,-0.055],"fp":[-0.24,-0.13],"missed":[0.23,0.36],"strict":[0.03,0.155]},"risk":{"fp":{"added":0,"removed":37,"upper":-0.11545331982462537},"missed":{"added":59,"removed":0,"upper":0.36342313331791054},"strict":{"added":30,"removed":12,"upper":0.17577474977506724}},"row":{"accuracy":[-0.15,-0.0525],"fp":[-0.24,-0.135],"missed":[0.23,0.36],"strict":[0.025,0.155]},"won":36},"K2":{"lost":77,"pair":{"accuracy":[-0.15,-0.055],"fp":[-0.24,-0.13],"missed":[0.23,0.36],"strict":[0.03,0.155]},"risk":{"fp":{"added":0,"removed":37,"upper":-0.11545331982462537},"missed":{"added":59,"removed":0,"upper":0.36342313331791054},"strict":{"added":30,"removed":12,"upper":0.17577474977506724}},"row":{"accuracy":[-0.15,-0.0525],"fp":[-0.24,-0.135],"missed":[0.23,0.36],"strict":[0.025,0.155]},"won":36},"N":{"lost":53,"pair":{"accuracy":[0.0075,0.1125],"fp":[-0.1,0.04],"missed":[0.025,0.175],"strict":[0.2,0.355]},"risk":{"fp":{"added":21,"removed":27,"upper":0.06513160379260508},"missed":{"added":40,"removed":20,"upper":0.20006699833553432},"strict":{"added":66,"removed":10,"upper":0.37559509486094633}},"row":{"accuracy":[0.005,0.115],"fp":[-0.1,0.035],"missed":[0.025,0.175],"strict":[0.205,0.355]},"won":77},"P":{"lost":89,"pair":{"accuracy":[-0.2525,-0.1725],"fp":[-0.24,-0.13],"missed":[0.23,0.36],"strict":[-0.16,-0.06]},"risk":{"fp":{"added":0,"removed":37,"upper":-0.11545331982462537},"missed":{"added":59,"removed":0,"upper":0.36342313331791054},"strict":{"added":3,"removed":25,"upper":-0.039344059911104345}},"row":{"accuracy":[-0.255,-0.17],"fp":[-0.24,-0.135],"missed":[0.23,0.36],"strict":[-0.16,-0.065]},"won":4},"P2":{"lost":89,"pair":{"accuracy":[-0.2525,-0.1725],"fp":[-0.24,-0.13],"missed":[0.23,0.36],"strict":[-0.16,-0.06]},"risk":{"fp":{"added":0,"removed":37,"upper":-0.11545331982462537},"missed":{"added":59,"removed":0,"upper":0.36342313331791054},"strict":{"added":3,"removed":25,"upper":-0.039344059911104345}},"row":{"accuracy":[-0.255,-0.17],"fp":[-0.24,-0.135],"missed":[0.23,0.36],"strict":[-0.16,-0.065]},"won":4},"V":{"lost":79,"pair":{"accuracy":[-0.195,-0.105],"fp":[-0.22,-0.11],"missed":[0.17,0.305],"strict":[-0.14,-0.04]},"risk":{"fp":{"added":2,"removed":35,"upper":-0.0893697423764721},"missed":{"added":53,"removed":6,"upper":0.3207826365363635},"strict":{"added":5,"removed":23,"upper":-0.01693902256545099}},"row":{"accuracy":[-0.1975,-0.1025],"fp":[-0.225,-0.11],"missed":[0.165,0.305],"strict":[-0.14,-0.04]},"won":19},"W":{"lost":75,"pair":{"accuracy":[-0.1725,-0.0775],"fp":[-0.215,-0.105],"missed":[0.15,0.29],"strict":[-0.08,0.02]},"risk":{"fp":{"added":3,"removed":35,"upper":-0.08181612885599931},"missed":{"added":52,"removed":8,"upper":0.3091529446626593},"strict":{"added":11,"removed":17,"upper":0.04598172580365567}},"row":{"accuracy":[-0.1725,-0.0775],"fp":[-0.22,-0.105],"missed":[0.15,0.29],"strict":[-0.08,0.02]},"won":25}},"cited":{"I":{"correct":131,"count":400,"direction":{"R":{"main":{"R":57,"S":8,"U":9},"n":74,"only":{"R":59,"S":3,"U":12}},"S":{"main":{"R":7,"S":41,"U":16},"n":64,"only":{"R":7,"S":32,"U":25}}},"fits":195,"full":138,"hit_on_fit":138,"issued":200,"n":200,"with_correct_vote":98},"K":{"correct":61,"count":68,"direction":{"R":{"main":{"S":7},"n":7,"only":{"R":1,"S":3,"U":3}},"S":{"main":{"S":33,"U":1},"n":34,"only":{"S":29,"U":5}}},"fits":195,"full":41,"hit_on_fit":41,"issued":57,"n":200,"with_correct_vote":33},"K2":{"correct":61,"count":71,"direction":{"R":{"main":{"S":7},"n":7,"only":{"R":1,"S":3,"U":3}},"S":{"main":{"S":33,"U":1},"n":34,"only":{"S":29,"U":5}}},"fits":195,"full":41,"hit_on_fit":41,"issued":60,"n":200,"with_correct_vote":33},"N":{"correct":134,"count":400,"direction":{"R":{"main":{"R":56,"S":10,"U":9},"n":75,"only":{"R":59,"S":3,"U":13}},"S":{"main":{"R":7,"S":44,"U":10},"n":61,"only":{"R":5,"S":34,"U":22}}},"fits":195,"full":136,"hit_on_fit":136,"issued":200,"n":200,"with_correct_vote":100}},"control":{"C":[170,2,13,13,2],"D":[74,11,32,24,3],"G":[40,2,16,14,0],"G2":[40,2,17,15,0],"I":[131,7,49,46,4],"K":[61,4,27,24,1],"K2":[61,4,28,25,1],"N":[134,8,53,50,5],"P":[61,9,22,20,7],"P2":[61,9,38,30,1],"V":[115,11,61,53,3],"W":[122,13,59,51,5]},"coverage":{"diverse":140,"gap":0,"lead":104,"lex":147,"main":200,"only":200,"sham":200,"target":141},"extraction":12,"focus":{"lost":28,"single":36,"split":16},"methods":{"A0":{"after":[61,29],"before":[55,9],"changes":[10,4],"floor":88,"main":[255,76,76,69],"risk":[53,53],"skipped":[0,0]},"A1":{"after":[58,29],"before":[56,9],"changes":[10,8],"floor":88,"main":[255,79,79,66],"risk":[59,59],"skipped":[0,0]},"A2":{"after":[29,19],"before":[23,8],"changes":[9,3],"floor":199,"main":[122,103,190,9],"risk":[100,175],"skipped":[166,0]},"C":{"after":[47,29],"before":[43,9],"changes":[15,11],"floor":103,"main":[218,63,74,88],"risk":[42,61],"skipped":[31,0]},"D":{"after":[22,17],"before":[20,7],"changes":[8,6],"floor":211,"main":[110,32,141,37],"risk":[26,133],"skipped":[221,0]},"G":{"after":[13,10],"before":[10,3],"changes":[8,5],"floor":262,"main":[59,43,200,0],"risk":[32,200],"skipped":[293,5]},"G2":{"after":[13,10],"before":[10,3],"changes":[8,5],"floor":262,"main":[59,43,200,0],"risk":[32,200],"skipped":[296,2]},"I":{"after":[32,21],"before":[27,8],"changes":[13,8],"floor":166,"main":[155,84,141,40],"risk":[78,143],"skipped":[121,0]},"K":{"after":[24,19],"before":[12,4],"changes":[12,0],"floor":252,"main":[69,50,200,0],"risk":[39,200],"skipped":[276,5]},"K2":{"after":[24,19],"before":[12,4],"changes":[12,0],"floor":252,"main":[69,50,200,0],"risk":[39,200],"skipped":[279,2]},"N":{"after":[33,23],"before":[21,8],"changes":[14,2],"floor":187,"main":[134,88,161,31],"risk":[78,150],"skipped":[147,0]},"P":{"after":[15,12],"before":[2,2],"changes":[13,0],"floor":296,"main":[25,10,200,0],"risk":[11,199],"skipped":[82,283]},"P2":{"after":[15,12],"before":[2,2],"changes":[13,0],"floor":296,"main":[25,10,200,0],"risk":[11,199],"skipped":[365,0]},"V":{"after":[25,19],"before":[9,4],"changes":[16,0],"floor":271,"main":[50,14,188,4],"risk":[15,191],"skipped":[331,1]},"W":{"after":[25,19],"before":[12,5],"changes":[14,1],"floor":261,"main":[60,26,185,5],"risk":[19,184],"skipped":[307,2]}},"nested":{"C":[83,53,31],"D":[71,49,31],"G":[20,14,10],"G2":[20,14,10],"I":[64,41,27],"K":[42,25,17],"K2":[42,25,17],"N":[62,40,24],"P":[44,30,18],"P2":[48,34,22],"V":[46,35,21],"W":[48,40,22]},"oldShift":[14,167,9],"readings":[[10,2,61,7],[11,2,60,7],[43,7,24,6]],"risks":{"A0":{"lost":null,"pair":{"missed":[-0.475,-0.32],"strict":[0.06,0.21]},"risk":{"missed":{"added":7,"removed":87,"upper":-0.2944360708186744},"strict":{"added":45,"removed":18,"upper":0.23502535151266835}},"row":{"missed":[-0.475,-0.32],"strict":[0.06,0.21]},"won":null},"A1":{"lost":null,"pair":{"missed":[-0.45,-0.29],"strict":[0.09,0.24]},"risk":{"missed":{"added":10,"removed":84,"upper":-0.26071632008970425},"strict":{"added":50,"removed":17,"upper":0.265666914699612}},"row":{"missed":[-0.45,-0.29],"strict":[0.09,0.24]},"won":null},"A2":{"lost":null,"pair":{"missed":[0.135,0.285],"strict":[0.295,0.445]},"risk":{"missed":{"added":54,"removed":12,"upper":0.30576863679384725},"strict":{"added":80,"removed":6,"upper":0.4603768715306993}},"row":{"missed":[0.135,0.285],"strict":[0.295,0.445]},"won":null},"C":{"lost":null,"pair":{"missed":[-0.435,-0.285],"strict":[0.025,0.135]},"risk":{"missed":{"added":7,"removed":79,"upper":-0.25598399345408596},"strict":{"added":24,"removed":8,"upper":0.1558475421696417}},"row":{"missed":[-0.435,-0.285],"strict":[0.025,0.135]},"won":null},"G":{"lost":null,"pair":{"missed":[0.27,0.4],"strict":[-0.02,0.085]},"risk":{"missed":{"added":67,"removed":0,"upper":0.4049966413494097},"strict":{"added":18,"removed":12,"upper":0.1071242545803388}},"row":{"missed":[0.27,0.4],"strict":[-0.02,0.085]},"won":null},"G2":{"lost":null,"pair":{"missed":[0.27,0.4],"strict":[-0.02,0.085]},"risk":{"missed":{"added":67,"removed":0,"upper":0.4049966413494097},"strict":{"added":18,"removed":12,"upper":0.1071242545803388}},"row":{"missed":[0.27,0.4],"strict":[-0.02,0.085]},"won":null},"I":{"lost":null,"pair":{"missed":[-0.03,0.13],"strict":[0.19,0.335]},"risk":{"missed":{"added":40,"removed":30,"upper":0.15867684106773772},"strict":{"added":60,"removed":8,"upper":0.3512250664645207}},"row":{"missed":[-0.03,0.13],"strict":[0.19,0.335]},"won":null},"K":{"lost":null,"pair":{"missed":[0.27,0.4],"strict":[0.015,0.12]},"risk":{"missed":{"added":67,"removed":0,"upper":0.4049966413494097},"strict":{"added":21,"removed":8,"upper":0.13859389655302223}},"row":{"missed":[0.27,0.4],"strict":[0.015,0.12]},"won":null},"K2":{"lost":null,"pair":{"missed":[0.27,0.4],"strict":[0.015,0.12]},"risk":{"missed":{"added":67,"removed":0,"upper":0.4049966413494097},"strict":{"added":21,"removed":8,"upper":0.13859389655302223}},"row":{"missed":[0.27,0.4],"strict":[0.015,0.12]},"won":null},"N":{"lost":null,"pair":{"missed":[0.0,0.17],"strict":[0.19,0.33]},"risk":{"missed":{"added":46,"removed":29,"upper":0.19529777201077336},"strict":{"added":59,"removed":7,"upper":0.34923760741949117}},"row":{"missed":[0.0,0.17],"strict":[0.19,0.33]},"won":null},"P":{"lost":null,"pair":{"missed":[0.265,0.395],"strict":[-0.12,-0.03]},"risk":{"missed":{"added":66,"removed":0,"upper":0.3998292603330549},"strict":{"added":4,"removed":19,"upper":-0.00775600063522397}},"row":{"missed":[0.265,0.395],"strict":[-0.12,-0.03]},"won":null},"P2":{"lost":null,"pair":{"missed":[0.265,0.395],"strict":[-0.12,-0.03]},"risk":{"missed":{"added":66,"removed":0,"upper":0.3998292603330549},"strict":{"added":4,"removed":19,"upper":-0.00775600063522397}},"row":{"missed":[0.265,0.395],"strict":[-0.12,-0.03]},"won":null},"V":{"lost":null,"pair":{"missed":[0.22,0.36],"strict":[-0.1,-0.015]},"risk":{"missed":{"added":61,"removed":3,"upper":0.370763696912217},"strict":{"added":4,"removed":15,"upper":0.007830805352803782}},"row":{"missed":[0.22,0.36],"strict":[-0.1,-0.015]},"won":null},"W":{"lost":null,"pair":{"missed":[0.185,0.325],"strict":[-0.08,0.005]},"risk":{"missed":{"added":58,"removed":7,"upper":0.3440019262638718},"strict":{"added":6,"removed":13,"upper":0.029089918048047947}},"row":{"missed":[0.185,0.325],"strict":[-0.08,0.005]},"won":null}},"structure":[[69,81],[59,81],[48,81],[118,154],[126,133]]}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),data=JSON.parse($('payload').textContent);
+const all=data.methods,baseline=all.D, names={
+ D:'3B 直判', C:'已有 4B 组合',K:'逐项生成',P:'直接生成',G:'严格检查引用',
+ V:'轮换选项',W:'轮换选项加清单',N:'整句推断',I:'独立逐项推断',
+ A0:'旧信号重新拟合',A1:'上轮引文评分',A2:'上轮明确引证',P2:'直接生成 · 宽解析',
+ K2:'逐项生成 · 宽解析',G2:'严格检查 · 宽解析'
+};
+const intro={
+ D:'Qwen2.5-3B-Instruct 读取相同声明和两段原始材料。衡量增益时使用它在当前样本的判决。',
+ C:'冻结的 Qwen3.5-4B 两种读数加自然语言推断信号。沿用原模型和阈值。',
+ K:'先从原句提取必要事实，再保留完整原句和两段证据，逐项生成判断与引用，最后给出整句结论。',
+ P:'与 K 使用同一个 4B 模型和相同材料，直接生成整句结论。',
+ G:'有完整支持链才给出支持。要明确判假，还需要能够定位到冲突项。',
+ V:'4B 分别在三种选项顺序下评分，按各类的平均对数概率选择答案。',
+ W:'读法同 V。增加只从原句产生的核对清单。',
+ N:'自然语言推断模型直接核对整句。',I:'同一推断模型逐条核查提取项。任何一项冲突则反驳，全部得到支持才支持。',
+ A0:'沿用上一轮在 Snopes 通用域对旧信号拟合的参数和阈值。',
+ A1:'沿用上一轮在 Snopes 得分最高的方法，加入各段引文的立场与依据评分。',
+ A2:'上一轮的查证对照，同时要求能指出同方向的依据。',
+ P2:'对 P 的同一份生成结果，额外接受只有一个类别字母的结尾。',
+ K2:'对 K 的同一份结果放宽格式限制。保留全部原始分母。',
+ G2:'对 G 放宽解析条件，再检验各条引用是否合规。'
+};
+const labels=['准确率','假判真','未检出','真判假'],sizes=[400,200,200,200],cap=[80,10,15,25];
+const keys=Object.keys(names);
+const fraction=(n,d)=>n+'/'+d;
+const decimal=x=>Number(x.toFixed(2)).toString();
+const percent=(n,d)=>decimal(100*n/d)+'%';
+const signed=x=>(x>0?'+':'')+decimal(x);
+const ci=it=>it.map(v=>signed(100*v)).join(' 至 ');
+const line=(left,right)=>'<div class="together"><span>'+left+'</span><b>'+right+'</b></div>';
+const track=(n,d,label)=>'<div class="unit">'+line(label,fraction(n,d))+'<div class="track"><i style="width:'+percent(n,d)+'"></i></div></div>';
+const button=(m,text,current)=>'<button type="button" data-code="'+m+'" aria-pressed="'+(current===m)+'">'+text+'</button>';
+const table=(heads,rows)=>'<table><thead><tr>'+heads.map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+
+ rows.map(r=>'<tr'+(r[0]===$('method').value?' class="selected"':'')+'>'+r.slice(1).map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const listing=(ids,m,fn)=>ids.map(k=>[k,button(k,k+'　'+names[k],m),...fn(k)]);
+function metric(m,i){
+ const v=all[m].main[i],d=sizes[i],diff=100*(v-baseline.main[i])/d,ok=i?v*100<=d*cap[i]:v*100>d*cap[i];
+ const tone=!diff?'':((i?diff<0:diff>0)?'good':'bad');
+ return '<div class="metric"><h3>'+labels[i]+'</h3><div class="big"><strong>'+percent(v,d)+'</strong><span>'+fraction(v,d)+'</span></div>'+
+ '<div class="track"><i class="'+(ok?'':'fail')+'" style="width:'+percent(v,d)+'"></i><b style="left:'+cap[i]+'%"></b></div>'+
+ '<div class="change '+tone+'">'+(m==='D'?'当前基线':'比 D '+signed(diff)+' 个百分点')+'</div><small>要求 '+(i?'≤ ':'&gt; ')+cap[i]+'%</small></div>';
+}
+function change(c){
+ return ['strict','missed'].map((k,i)=>{const v=c.risk[k];return line(labels[i+1]+' · 新增 / 消除',v.added+' / '+v.removed)+
+  '<p class="small">风险差的单侧 95% 上界 '+signed(100*v.upper)+' 个百分点</p>'}).join('');
+}
+function render(m){
+ archiveTable(m);
+ const a=all[m],bc=data.cis[m],rc=data.risks[m];
+ $('method').value=m;
+ $('quick').innerHTML=['D','C','K','A1'].map(k=>button(k,{D:'基线 D',C:'已有组合 C',K:'主候选 K',A1:'旧评分 A1'}[k],m)).join('');
+ $('headline').textContent=m+'　'+names[m]+' · '+(m==='D'?'同题基线':m==='K'?'预定主候选':'对照分析');
+ $('methodNote').textContent=intro[m]+' 200 条真例和 200 条反例各按来源裁决计分。';
+ $('numbers').innerHTML=[0,1,2,3].map(i=>metric(m,i)).join('');
+ $('message').textContent='400 条中有 '+a.skipped[0]+' 条判为证据不足，'+a.skipped[1]+' 条无效。'+(m==='D'?
+ '准确率目标严格高于 80%，至少需要答对 321 条。':
+ '如果每次改判都改对，要满足准确率、同题增益及三项风险的点估计要求，至少还需改对 '+a.floor+' 条。此下限未计入不确定性与人审。');
+ $('difference').innerHTML=bc?(line('改对 / 新增错误',bc.won+' / '+bc.lost)+line('准确率差 · 按配对',ci(bc.pair.accuracy))+
+ line('准确率差 · 按单条',ci(bc.row.accuracy))+'<p class="small">相对 D 的双侧 95% 区间，单位为百分点。来自 10,000 次配对重抽。</p>'+change(bc)):
+ '<p>其他方法都对照这一批 D 的判决。切换方法可以查看改对、新增错误、准确率差的区间及风险差上界。</p>';
+ $('risk').innerHTML=a.risk.map((n,i)=>line(labels[i+1],fraction(n,200)+' · '+percent(n,200))).join('')+(rc?change(rc):'');
+ $('all').innerHTML=table(['方法','答对 / 400','准确率','假判真 / 200','未检出 / 200','真判假 / 200','额外假判真 / 200','额外未检出 / 200'],
+   listing(keys,m,k=>{let t=all[k];return [t.main[0],percent(t.main[0],400),...t.main.slice(1),...t.risk]}));
+ $('focusName').textContent=m+' 在 80 条上的表现';
+ $('grounded').innerHTML=table(['材料','对上来源','且材料同向'],[['','原配两段',...a.before],['','定向补查后',...a.after]]);
+ $('why').textContent='补查后按来源裁决改对 '+a.changes[0]+' 条，改错 '+a.changes[1]+' 条。最后一列要求 Agent 读到的材料也指向同一结论。即便三者相同，也无法据此断言模型使用了这份依据。';
+ $('review').innerHTML=table(['读法','双人 / 91','三方 / 59','无判词 / 37'],listing(keys.filter(k=>data.nested[k]),m,k=>data.nested[k]));
+ $('control').innerHTML=table(['读法','原答对','删其他后转不足','删关键后转不足'],
+  listing(keys.filter(k=>data.control[k]),m,k=>data.control[k].slice(0,3)));
+}
+$('method').innerHTML=keys.map(k=>'<option value="'+k+'">'+k+'　'+names[k]+'</option>').join('');
+$('method').addEventListener('change',e=>render(e.target.value));
+document.addEventListener('click',e=>{
+ const el=e.target.closest('button[data-code]');
+ if(!el)return;
+ const choice=el.dataset.code;
+ const jump=!$('quick').contains(el);
+ render(choice);
+ if(jump){$('method').focus({preventScroll:true});window.scrollTo(0,0)}
+ else $('quick').querySelector('[data-code="'+choice+'"]').focus({preventScroll:true});
+});
+$('access').innerHTML=data.readings.map(([s,r,u,a],i)=>'<div class="unit">'+
+  line(['只看两段','看完原候选','原两段加外查'][i],'可判 '+(s+r)+' / 80')+
+  '<div class="bars">'+[s+r,u,a].map(n=>'<i style="width:'+percent(n,80)+'"></i>').join('')+'</div>'+
+  '<small>支持 '+s+'　反驳 '+r+'　不足 '+u+'　歧义 '+a+'</small></div>').join('');
+$('focus').textContent='每题核对一个重点，'+data.focus.single+' 条可在单项中找到，'+data.focus.split+' 条分散，'+data.focus.lost+
+' 条遗漏或错配。10 条能核实转述却不能认同其内容的例子中，把两问都答对的有 V '+data.both.V+' 条、W '+data.both.W+' 条。';
+$('structure').innerHTML=data.structure.map(([n,d],i)=>track(n,d,['找到对应的事实','独立表达','独立且保留完整条件','保留限定','可在原文逐字定位'][i])).join('');
+$('selection').innerHTML=['lex','diverse','target'].map((k,i)=>track(data.coverage[k],200,['词项相似度','另顾及未覆盖词','再加提取清单'][i])).join('')+
+ ['N','I'].map(k=>track(data.cited[k].full,200,names[k]+'排序')).join('')+
+ '<p class="small">在另一批 400 条新闻上，后两种词项策略选出的材料只有 '+data.extraction+' 条不同。</p>';
+const codeList=['D','C','A0','A1','A2','P','K','G'];
+function archiveTable(m){
+ $('oldResults').innerHTML=table(['方法','答对 / 304','准确率','假判真 / 152','未检出 / 152','真判假 / 152','额外假判真 / 577','额外未检出 / 577'],
+   listing(codeList,m,key=>{const [n,...rest]=data.archive[key];return [n,percent(n,304),...rest]}));
+}
+function showBound(){
+ const n=Number($('fpCap').value),key=$('family').value,group=data.bounds[key],point=group.selection_only;
+ const max=point.detections_by_fp[n],min=point.min_fp_for_miss_limit;
+ $('capValue').textContent=n;
+ $('atBaseline').setAttribute('aria-pressed',String(n===baseline.main[3]));
+ $('atAbsolute').setAttribute('aria-pressed',String(n===50));
+ $('upper').innerHTML=line('不同的答案组合',group.patterns+' 种')+
+   line('同一组合内同时有真、假的题数',group.mixed_cases+' / 400')+
+   (max===null?'<p class="bad">所有可选答案都判假的真例，已超过当前允许的误报数。</p>':
+     '<div class="unit">'+line('最多明确检出',fraction(max,200))+
+     '<div class="track"><i style="width:'+percent(max,200)+'"></i><b style="left:85%"></b></div></div>'+
+     line('最少漏检',(200-max)+' 条，目标 ≤30 条'))+
+   '<div class="small">竖线表示至少需要检出 170 条。</div>';
+ $('explainLimit').textContent=(min===null?'即使不限制误报，也无法检出 170 条反例。':
+   '要检出至少 170 条反例，这种选法至少会把 '+min+' 条真例判假。'+
+   (min>n?'目前设定的误报上限不够。':'在这两项限制下仍有理论空间，不能据此证明能做到。'))+
+   '有 '+group.singletons+' 个组合各只出现一次。';
+}
+$('fpCap').oninput=showBound;
+$('family').onchange=showBound;
+$('atBaseline').onclick=()=>{$('fpCap').value=baseline.main[3];showBound()};
+$('atAbsolute').onclick=()=>{$('fpCap').value=50;showBound()};
+$('oldChange').textContent='从 A1 到 K，旧错题里改对 '+data.oldShift[0]+' 条，之前正确又改错 '+data.oldShift[1]+
+    ' 条。前一轮 Agent 在 70 道旧错题里认为 54 条依据不足，K 在这 54 条里和来源相符 '+data.oldShift[2]+' 条。';
+showBound();
+render('K');
+</script></body></html>

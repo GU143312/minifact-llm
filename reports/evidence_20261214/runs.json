@@ -1,0 +1,591 @@
+{
+  "head": "2bd605500150c7c8dda433e499c19cba7d2702a0ae3c44bf939c9460b019e62f",
+  "versions": {
+    "Q4": {
+      "torch": "2.10.0+cu128",
+      "transformers": "5.27.1",
+      "accelerate": "1.15.0",
+      "tokenizers": "0.23.3",
+      "numpy": "2.4.6",
+      "huggingface_hub": "2.7.0",
+      "safetensors": "0.8.0"
+    },
+    "R4": {
+      "torch": "2.10.0+cu128",
+      "transformers": "5.27.1",
+      "accelerate": "1.15.0",
+      "tokenizers": "0.23.3",
+      "numpy": "2.4.6",
+      "huggingface_hub": "2.7.0",
+      "safetensors": "0.8.0"
+    },
+    "NLI": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2",
+      "numpy": "2.4.6"
+    },
+    "baseline": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "accelerate": "1.15.0",
+      "tokenizers": "0.22.2",
+      "numpy": "2.4.6"
+    }
+  },
+  "baseline": {
+    "schema_version": 1,
+    "model_id": "Qwen/Qwen2.5-3B-Instruct",
+    "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "seed": 42,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "use_cache": true,
+    "sdpa_backend": "MATH"
+  },
+  "other": {
+    "newer": {
+      "repo_id": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+    },
+    "NLI": {
+      "repo_id": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+      "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7"
+    }
+  },
+  "stages": {
+    "development": {
+      "n": 1058,
+      "start": {
+        "utc": "2026-12-14T06:12:43.762875+00:00",
+        "digest": "65bed978117b3c2fafe75c54c8eacc32a0f96538399393a1d783d40c15a4739a"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T06:22:58.643018+00:00",
+          "digest": "28584c4f419ab57044539ff7fa0a1009b48260490550b57387444db2232ebee4",
+          "seconds": 525.488762697205
+        },
+        "NLI": {
+          "utc": "2026-12-14T06:26:05.881924+00:00",
+          "digest": "d74e47d6d3c2a50c148cecc077cfaad520f19aec64bd51a1afa613e6f307c87a",
+          "seconds": 157.53826961107552
+        },
+        "newer": {
+          "utc": "2026-12-14T06:58:07.753871+00:00",
+          "digest": "5a5303925f822d8d81f2e03ca48d8a8e5b067d3b72e76428e6bec04f17ce0592",
+          "seconds": 1849.7913069976494
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T06:58:11.545416+00:00",
+        "digest": "1ac121972b4a81ff6dd23a16d142809e6857b7b4e7a2021341003e5a9ad0c94a"
+      },
+      "choice": {
+        "utc": "2026-12-14T06:59:12.063817+00:00",
+        "digest": "7bd4367de4dc8bb47e815ee8bec3dcd12628bc9d93345589640b2cfccbaef336"
+      }
+    },
+    "news": {
+      "n": 700,
+      "start": {
+        "utc": "2026-12-14T06:59:20.228786+00:00",
+        "digest": "8ee1245e165331ea431496f54c82b67988242f6c7b9aaadee009ea5de27eecc3"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T07:05:40.035270+00:00",
+          "digest": "cda1377d9591cddf937ca4e3d6adf090d0c12a9d78d827421a6a3457954fcc9e",
+          "seconds": 348.7672962024808
+        },
+        "NLI": {
+          "utc": "2026-12-14T07:07:26.304898+00:00",
+          "digest": "b4ae5ffde22c9f7416f2fb8d4920bb1b841c20d6d8c92f4f2c4ae59fd0a547a9",
+          "seconds": 83.44561869325116
+        },
+        "newer": {
+          "utc": "2026-12-14T07:27:21.573025+00:00",
+          "digest": "1384dcb296e5d05e0bec9a6017ce49d8c7e1b8136c7ac7737c5968cf4417dfce",
+          "seconds": 1150.7013100953773
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T07:27:24.580599+00:00",
+        "digest": "e95e1beccc439faf5e664e6825c5cad3c0a186e1b688dbb4ea28d4ffc6106e4f"
+      },
+      "prediction": {
+        "utc": "2026-12-14T07:27:28.989817+00:00",
+        "digest": "9af54fbd97566505020b5d936263adbce8d9ccde7e9d6a614621b3ae7bfd46d9"
+      },
+      "score": {
+        "utc": "2026-12-14T07:27:34.429031+00:00",
+        "digest": "cabaa80e228f394d6ef25244f4c3005e1b97163261e6eb962c4169b55a17a748"
+      }
+    },
+    "contrast": {
+      "n": 720,
+      "start": {
+        "utc": "2026-12-14T07:15:55.857070+00:00",
+        "digest": "e0e74b13abe12a6d6c0fd8a99434a14c134f834a192d71593c0201e186578856"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T07:35:59.995541+00:00",
+          "digest": "8c716a5e965822e4fbeda936800bedf26b444d8a5274f96978b8f3e381ce09a1",
+          "seconds": 448.4791322015226
+        },
+        "NLI": {
+          "utc": "2026-12-14T07:39:02.044176+00:00",
+          "digest": "00e93f8b6c6d03935f4c3c794eb1ed0ff10c8c97bf97a45d0401b622d21a109f",
+          "seconds": 157.49890550412238
+        },
+        "newer": {
+          "utc": "2026-12-14T08:00:51.877071+00:00",
+          "digest": "d3925be0e48c8ed55c39cb049895ff3be0697878a04f3e9fc0d9ffc400b07976",
+          "seconds": 1264.6367526049726
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T08:00:55.221498+00:00",
+        "digest": "3d4085adb8acd5650bdf751854bd05f281a30f1972cc1519e25ef8b1a8b25c3f"
+      },
+      "prediction": {
+        "utc": "2026-12-14T08:00:59.245456+00:00",
+        "digest": "595635cd62c94e5aa9da29238a7ae775c78943e2dfcc700513a62e1182d2ba07"
+      },
+      "score": {
+        "utc": "2026-12-14T08:01:01.975231+00:00",
+        "digest": "46d094ec58fd0d2e476388c493c8f1dd7822d011187a70d8271d136265d22f07"
+      }
+    },
+    "series": {
+      "n": 294,
+      "start": {
+        "utc": "2026-12-14T07:38:40.063578+00:00",
+        "digest": "2a4a5e816a0b80c6d0b0463bcc30c81c5796c10c56119f351157cd0e5f545823"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T08:04:43.725739+00:00",
+          "digest": "f5520c02354d1d94b946f46eb076cdd05f85c1b6db675d8526298dc16b6751ef",
+          "seconds": 164.81049510324374
+        },
+        "NLI": {
+          "utc": "2026-12-14T08:05:59.065394+00:00",
+          "digest": "f869cb7d74f68c7d55fb059d89bf6eec98edd060891b0a189e25297887cb64c0",
+          "seconds": 59.65187900559977
+        },
+        "newer": {
+          "utc": "2026-12-14T08:15:39.258047+00:00",
+          "digest": "9c1f7fb455f91bcb4f051e62fc0786f8ce978071e03f741ec1aa082608d22d72",
+          "seconds": 542.626336900983
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T08:15:41.637166+00:00",
+        "digest": "214b26a0307d8c992d2f0b75140d2ea523978a987b49abfbaf21fe8cc5cab689"
+      },
+      "prediction": {
+        "utc": "2026-12-14T08:15:47.185916+00:00",
+        "digest": "22062fbb9f74a2d8b89c5686eddf53bb4e51d2d5f8065d9d5347c5f1a8d213ff"
+      },
+      "score": {
+        "utc": "2026-12-14T09:50:46.347022+00:00",
+        "digest": "3e5addb26d64ed4c67067a5d5ce2ca4baef8885bc0c416821b06490fb3f37893"
+      }
+    },
+    "checks": {
+      "n": 1537,
+      "start": {
+        "utc": "2026-12-14T07:48:12.060247+00:00",
+        "digest": "75230784cb44eb0e019a52c6de1705c1eb46ec762a51760022df68001ac24f22"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T08:35:31.734797+00:00",
+          "digest": "d1727c4a304388cc1dac5f312e769cfca531d30ee945c0399b95a21b2c77ceee",
+          "seconds": 1136.7849786020815
+        },
+        "NLI": {
+          "utc": "2026-12-14T08:49:43.801898+00:00",
+          "digest": "a22aadf01631bc38915077493d1c77b5083ed77f29f35bbe39a41c90c6b40749",
+          "seconds": 811.1628793100826
+        },
+        "newer": {
+          "utc": "2026-12-14T09:50:21.686779+00:00",
+          "digest": "f87bef46c8e08df9f2b67151e9dd35d6661148641cb35faf271b8cbf3ef8ac4e",
+          "seconds": 3572.849661789369
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T09:50:27.225826+00:00",
+        "digest": "9b5ad9e2bb7281fe290d95606561a0be22382ceb593c1f7e6bd0c8c957ca11d4"
+      },
+      "prediction": {
+        "utc": "2026-12-14T09:50:38.989728+00:00",
+        "digest": "149bb79793b0350fcf56cf2d16a46dc7cec5cf9ae23d86a9876dd40110bb4d0f"
+      },
+      "score": {
+        "utc": "2026-12-14T09:51:01.884147+00:00",
+        "digest": "093200499059bfd4713f397719fd1d4d30b8aba5420750ce271cc334d924eb9d"
+      }
+    },
+    "supplement": {
+      "n": 1664,
+      "start": {
+        "utc": "2026-12-14T08:32:44.397193+00:00",
+        "digest": "830248322bdc88a410cb8fa7d99ea8eacc4b7828c4742bf83a267300f16fd382"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T10:06:13.880176+00:00",
+          "digest": "4dbed17522e45efeccf3d3a0cfea280b57e2bd565580f0836ad2700c73e8ed3d",
+          "seconds": 875.4329462908208
+        },
+        "NLI": {
+          "utc": "2026-12-14T10:12:40.062126+00:00",
+          "digest": "bb816928ebedf1ee6680fd09cdb457933f7883799563f0b41b404d47fa56f3a7",
+          "seconds": 344.74356740061194
+        },
+        "newer": {
+          "utc": "2026-12-14T11:06:12.712752+00:00",
+          "digest": "ddc75e4d953fa0341ff95730fc5ddb329e64a01f360e4a90a757f4f658d0dcb6",
+          "seconds": 3148.806358001195
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T11:06:19.815966+00:00",
+        "digest": "bbec45c28769e99b97960c264e12a0388a1b528f294723d9e92784c90966780a"
+      },
+      "prediction": {
+        "utc": "2026-12-14T11:06:30.902069+00:00",
+        "digest": "45a66464acc705acec10925a178e25120a0d135a08ee1b7d662049681618623b"
+      },
+      "score": {
+        "utc": "2026-12-14T11:06:39.887264+00:00",
+        "digest": "b2d79724fa20c5631f4486ed6bf37f6c10a4aaef93e6fd06bc57b1462341e291"
+      }
+    },
+    "pieces": {
+      "n": 1954,
+      "start": {
+        "utc": "2026-12-14T09:57:32.970861+00:00",
+        "digest": "dbf152b87f6736dbc354b447e72f53082eca91a028849be67910982991d56850"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T11:26:01.838715+00:00",
+          "digest": "f82ae9272096d94029d9fd138f9957dee8190f9e75fe3357ba723fbf3beed786",
+          "seconds": 1080.302176601719
+        },
+        "NLI": {
+          "utc": "2026-12-14T11:30:46.412251+00:00",
+          "digest": "1d2f76c8189f8ed49e1a7f746234bb709d6539ce973dfa94d8799c7cd0abf7ad",
+          "seconds": 181.212423407007
+        },
+        "newer": {
+          "utc": "2026-12-14T17:19:08.848726+00:00",
+          "digest": "0c7d42397d68dfab6490730a916cefa33c1745cbddd5135b7b6b0c4db18a6395",
+          "seconds": 3608.9956746944226
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T17:19:55.196490+00:00",
+        "digest": "6c2ac927d59225ec6e9c42382668c528a99d60554c3a42b1255cb7e5140f1adb"
+      },
+      "prediction": {
+        "utc": "2026-12-14T17:20:02.459360+00:00",
+        "digest": "17a69f69832efcf7b1464d2fe2da1aae740ce76b575c8b9f8ce939761caebaff"
+      },
+      "score": {
+        "utc": "2026-12-14T17:20:06.188931+00:00",
+        "digest": "282f4ecdc1e14e5217c85749693623262bd81af683083037ba079e93972f2682"
+      }
+    },
+    "transformed": {
+      "n": 300,
+      "start": {
+        "utc": "2026-12-14T10:24:34.720965+00:00",
+        "digest": "5c9dcf3276f82ac99b8447a897001d8b8dadd62c8a57d0c5be2f83bae5403043"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T17:23:42.339010+00:00",
+          "digest": "59f88c4dd5057f9da6270e375184b5e1a056e0d83feed635752890a1411eb7c1",
+          "seconds": 177.8275329931639
+        },
+        "NLI": {
+          "utc": "2026-12-14T17:25:02.184076+00:00",
+          "digest": "f8dc548d3aa8b6b58974fa7d25db1a8239617b2ca20eb7f06860d503644d5896",
+          "seconds": 64.24830850120634
+        },
+        "newer": {
+          "utc": "2026-12-14T17:35:26.469423+00:00",
+          "digest": "1408e7154f0279f4c1d90c25c3d18317d08ac2bc0271c6975c9421d8751fbf3e",
+          "seconds": 583.3106329976581
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T17:35:37.011573+00:00",
+        "digest": "665d173bd3323e0fb7002573c012596b4f295c4ab88b56db5d5729ae40d20f64"
+      },
+      "prediction": {
+        "utc": "2026-12-14T17:36:01.502739+00:00",
+        "digest": "f6e4ca1471545656e4efa5b3cbea8a495eeece7759fb4425815100fb2b07de97"
+      },
+      "score": {
+        "utc": "2026-12-14T17:36:04.799619+00:00",
+        "digest": "e3c193843755b44d919f6ae619d54bdfadf18c6758c09d7d4019dd9ba12a11ae"
+      }
+    },
+    "revisions": {
+      "n": 1112,
+      "start": {
+        "utc": "2026-12-14T12:08:49.272548+00:00",
+        "digest": "862d975adfc9b548fc31c71951a58f1316825772d996c00a96b15dc7c49cc733"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T17:45:50.734312+00:00",
+          "digest": "33975e275a74df76dce15737477f714e78ac7c0c8a6ed8799fe15b9ee0a10b99",
+          "seconds": 500.26430260716006
+        },
+        "NLI": {
+          "utc": "2026-12-14T17:47:08.298192+00:00",
+          "digest": "d8c60c176bebf77a8ed19fbf86f12cb0b9ff8b8cfda36f21867ab3057369ca13",
+          "seconds": 48.689526004716754
+        },
+        "newer": {
+          "utc": "2026-12-14T18:16:07.012512+00:00",
+          "digest": "594136c7d44d525d2e085c14e56140ae1bb933b920bd70c1cb1a2e651539cb12",
+          "seconds": 1675.4549275045283
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T18:16:10.586000+00:00",
+        "digest": "c2563bd9d0f9fdf1aaf2ee800fa61204a18a8110033a31ca975d3a2d6a1532b5"
+      },
+      "prediction": {
+        "utc": "2026-12-14T18:16:15.083313+00:00",
+        "digest": "e8a103bc78361fdcc22a9060fd83a555c79483f3e6e5080fc917cf75073ff028"
+      },
+      "score": {
+        "utc": "2026-12-14T18:16:23.792485+00:00",
+        "digest": "bc550861affa445e5ce539ebbad66e4f53ea39219954048bf7499be3503d8c67"
+      }
+    },
+    "indices": {
+      "n": 3452,
+      "start": {
+        "utc": "2026-12-14T17:27:18.373481+00:00",
+        "digest": "808b0546b0a46996b5d7b65287ca3879a9aa64cca356627932bfdb66bf9a43b5"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T18:45:58.762313+00:00",
+          "digest": "3cd6eba64a581cf421f7b08517aba0d5a201c84c8cb87fa3dc7c2af19ba7ef4b",
+          "seconds": 1685.938429503236
+        },
+        "NLI": {
+          "utc": "2026-12-14T18:57:07.111231+00:00",
+          "digest": "217806d138afa6c6c9320db4ca6d907bc18b731d5a410d0bbf00133076558e20",
+          "seconds": 597.5177093036473
+        },
+        "newer": {
+          "utc": "2026-12-14T20:32:25.737857+00:00",
+          "digest": "ddba434de5ece0c59203a1b12fc55d302e9720024321258d516c6bc6cd2ac545",
+          "seconds": 5586.935234703589
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T20:33:58.197337+00:00",
+        "digest": "a534b3c2e8f1dafe09b3120fe035beb0a4d065d97f5e7a795873b99c16162095"
+      },
+      "prediction": {
+        "utc": "2026-12-14T20:34:38.789895+00:00",
+        "digest": "72d11d7d2011aadc466a101557cbe28916672877ccb0d7b11ce209bb74e8f0c1"
+      },
+      "score": {
+        "utc": "2026-12-14T20:34:47.092409+00:00",
+        "digest": "2de4b006dd5552930e795240d87396d0e09fad742c278f717489933e7fa96ddb"
+      }
+    },
+    "caution": {
+      "n": 1342,
+      "start": {
+        "utc": "2026-12-14T18:28:37.389503+00:00",
+        "digest": "015fa702f638ac88df278cad21d682dec85654ca8bcb799eaf1827fa802e01b0"
+      },
+      "measurements": {
+        "baseline": {
+          "utc": "2026-12-14T20:46:14.695394+00:00",
+          "digest": "756977ebce6dbc14960ac82e1bf3dc7bd3f94fa2b1eeb76d96de51c62e75522e",
+          "seconds": 591.5699471919797
+        },
+        "NLI": {
+          "utc": "2026-12-14T20:47:48.103881+00:00",
+          "digest": "a91a531311b14024da997c52c40b95609177ef2b4e7e509dcf9c205e06679f8e",
+          "seconds": 59.91496038902551
+        },
+        "newer": {
+          "utc": "2026-12-14T21:22:22.350328+00:00",
+          "digest": "33c92860d5266c24da2366fe908d7594fd24da628c7cc6f9acfbd414c3f9c6b3",
+          "seconds": 2003.5365608944558
+        }
+      },
+      "sealed": {
+        "utc": "2026-12-14T21:22:54.087155+00:00",
+        "digest": "b93c854b88414cc2520be4a665c32f073cd6843b61e4dbe4b1a41d3c724b079a"
+      },
+      "prediction": {
+        "utc": "2026-12-14T21:22:59.337400+00:00",
+        "digest": "116d08bb4b9c0aa7c609c16c0e47fd3368be8b84d6e5e472287a7b439fee129f"
+      },
+      "score": {
+        "utc": "2026-12-14T21:23:11.618615+00:00",
+        "digest": "04ebcb2709d8b17faeda243c20f3b5c804db1a3470b9a2a5af9436d6039f480f"
+      }
+    }
+  },
+  "notes": {
+    "history_draw": {
+      "utc": "2026-12-14T06:04:28.219710+00:00",
+      "digest": "5a412c902d95ec1b77168933e1ebdf9a4e0f06cc3a5425647635a6347d268f34"
+    },
+    "history_read": {
+      "utc": "2026-12-14T06:31:23.898512+00:00",
+      "digest": "3070db755eb4975efdd4563c18c3f17271580106c65ba375c7848120915b0bc8"
+    },
+    "history_link": {
+      "utc": "2026-12-14T06:33:37.041744+00:00",
+      "digest": "9d788eb3c3be5dd39dfa7f33116331b3c1b0839952dcae6094c4b3c5232dd69c"
+    },
+    "news_draw": {
+      "utc": "2026-12-14T09:11:07.831549+00:00",
+      "digest": "ca3df386b69b1957ad52ad2fd3af3384fb36c62326f757b92724a5e0ca4e98e7"
+    },
+    "news_read": {
+      "utc": "2026-12-14T09:22:11.589050+00:00",
+      "digest": "ba9b7985d8f705fed749d4a075bba7e106ea7cba896e113ecf72a2f5f5bece5f"
+    },
+    "more_read": {
+      "utc": "2026-12-14T09:37:10.889926+00:00",
+      "digest": "f6de375d554bf2fcfdc783863bb8d9210f0b2e9146cd24f5d9a75867bdcb47be"
+    },
+    "more_link": {
+      "utc": "2026-12-14T11:07:07.538222+00:00",
+      "digest": "19b6c45250692079c8723e39f1aa0eecca529df410c54324772d580edd4ba229"
+    },
+    "pieces_draw": {
+      "utc": "2026-12-14T09:45:02.595967+00:00",
+      "digest": "ae6781d62449c20ef8ab9457f3d02b72572e7f9eed9bc73c3b93e9dc021d072d"
+    },
+    "pieces_read": {
+      "utc": "2026-12-14T09:51:29.709479+00:00",
+      "digest": "b583d22a1c3e3fb694c67b07cc1f9308d3cef6e320dc93e901932c0f38d002ac"
+    },
+    "joint": {
+      "utc": "2026-12-14T10:02:45.574491+00:00",
+      "digest": "2e0474f72f5f808ca162bae30357a86c0e50fe0e3ddba8c6e1634a89c340d3d7"
+    },
+    "preserve_plan": {
+      "utc": "2026-12-14T10:04:23.102305+00:00",
+      "digest": "3d1c2e26dbe4717c6767bd131952e1d35f54bc246710184dcafd31e8b152aec0"
+    },
+    "preserve_check": {
+      "utc": "2026-12-14T11:09:36.968567+00:00",
+      "digest": "83d227d4b114bd104594950030b5d307f03c6b01d8c2310b320309d05414a1e2"
+    },
+    "comparison_plan": {
+      "utc": "2026-12-14T10:38:38.263817+00:00",
+      "digest": "dc6e0501dd1d380e41f270f87e578951d699fd9fe0cdaaae828c4da2d6b84a89"
+    },
+    "comparison_check": {
+      "utc": "2026-12-14T11:10:27.458137+00:00",
+      "digest": "8b2cf4e42094d31cb3ee28b99ee31a226e333d3c3125e09c17501c6a7c4c3b0a"
+    },
+    "channels": {
+      "utc": "2026-12-14T11:10:14.073559+00:00",
+      "digest": "da54e263f2670f596ab3beb2b512d4e65634097eb59fac010fd5efc57a03e587"
+    },
+    "scope": {
+      "utc": "2026-12-14T08:55:55.425034+00:00",
+      "digest": "a134f0c602ed9141345d99798d278ac90f5998a2858c305df70e22baf43ef355"
+    },
+    "pilot": {
+      "utc": "2026-12-14T10:46:53.100955+00:00",
+      "digest": "3c4048827b165d3e493db1ca817c3b29eac8c9662a7009e2564ba3cc136336fc"
+    },
+    "basis_plan": {
+      "utc": "2026-12-14T10:56:34.800344+00:00",
+      "digest": "cc54eb39df7b91da62362f0a8b95b450daa6987a215c0c4a030cfeb6ab8eddf4"
+    },
+    "basis_check": {
+      "utc": "2026-12-14T11:07:40.585009+00:00",
+      "digest": "3df7e343697bcfe795d820e8c57bce1b2f1832e7c9747e9a292e1413dcb7eb1e"
+    },
+    "target_draw": {
+      "utc": "2026-12-14T11:18:30.687761+00:00",
+      "digest": "6bd73cca556455b51825ee186f25c2dd3a56366641e068685afb95e26b325594"
+    },
+    "target_read": {
+      "utc": "2026-12-14T11:29:09.387855+00:00",
+      "digest": "8d8724496ee8487bbd9a506bfd6f8e6925d42038606bc4725f43e45d662f9cae"
+    },
+    "target_link": {
+      "utc": "2026-12-14T11:32:03.739942+00:00",
+      "digest": "f74c72e5d71549c0fd3b2a81f54cbc6fd65163550b369e0bd1ccc608840291d4"
+    },
+    "pool_draw": {
+      "utc": "2026-12-14T11:38:21.268692+00:00",
+      "digest": "2aa3b134aa129c22c2e335de8331a450e904b4e521f2396028538df7b4ea0830"
+    },
+    "pool_read": {
+      "utc": "2026-12-14T11:40:38.047228+00:00",
+      "digest": "4f1870e9975928906009803bc1935641ec01ab7f5377047af71a24c90ed2edb9"
+    },
+    "pool_link": {
+      "utc": "2026-12-14T11:42:38.246403+00:00",
+      "digest": "bd12554324ea344b6de752055b995f1beaf6bb9f58dbeda57e4bc217ae5b9118"
+    },
+    "remaining_plan": {
+      "utc": "2026-12-14T18:00:35.254215+00:00",
+      "digest": "7d0c4a14340fb18c0eac05c2fa4a8e23ee9c99646e03166849b36b2555316c48"
+    },
+    "remaining_read": {
+      "utc": "2026-12-14T18:04:26.338528+00:00",
+      "digest": "72199c9a70cb8e07133f8d8a11d2634033c0c1016e1e5e43a2fc172d92f5dd88"
+    },
+    "remaining_score": {
+      "utc": "2026-12-14T18:04:27.522340+00:00",
+      "digest": "efb7845630eab123f1ccf606b483de113ce1ad35c466ebea9e045cbee8679b24"
+    },
+    "default_draw": {
+      "utc": "2026-12-14T20:38:57.019419+00:00",
+      "digest": "b97a00d1d56d69e205b4966b7c954a910129e574a65317133163d08eeca3626a"
+    },
+    "default_read": {
+      "utc": "2026-12-14T20:42:39.842431+00:00",
+      "digest": "bafe17d6754ab85adc91c6e3e078727d4eb66f6040ee3575250f81ca518c714a"
+    },
+    "default_link": {
+      "utc": "2026-12-14T20:42:40.744472+00:00",
+      "digest": "b3c4022cbc9d3ed288b1e44b34a183269b000d22e052e4a4117e8fad315b9927"
+    },
+    "requests": {
+      "utc": "2026-12-14T11:04:14.991856+00:00",
+      "digest": "a4af1963e99d35bad2dd1a4f770964f4559f570e950887d53c89fb6aaca6a90e"
+    },
+    "request_comparison": {
+      "utc": "2026-12-14T11:07:43.772167+00:00",
+      "digest": "11926814351e683b0b6b892469f4b13760fb8ab416ed11568386d0e577c35edd"
+    }
+  }
+}

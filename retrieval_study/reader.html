@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>MiniFact · 检索、判断与漏检风险</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:74px}
+:root{--ink:#142f39;--hint:#51666b;--paper:#f4f6f4;--line:#d7e1df;--good:#086859;--warn:#ab472c;--mint:#a7eaca;--baseline:#697d92;--shade:#e9efec}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;text-wrap:pretty}
+.wrap{width:min(1120px,93%);margin:auto}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4vw,52px);line-height:1.24;letter-spacing:-.04em;margin:15px 0 20px;font-weight:700}
+h2{font-size:clamp(24px,3vw,34px);letter-spacing:-.02em}h3{font-size:19px}p+p{margin-top:10px}a{color:var(--good);text-underline-offset:4px}
+button,input,select{font:inherit;border:1px solid #b9cdca;border-radius:7px;color:var(--ink);background:white;padding:8px 13px;min-width:0;max-width:100%;cursor:pointer}
+button{font-weight:600}input{cursor:text}button:hover,select:hover{border-color:var(--good);background:#f2f9f6}
+button[aria-pressed=true]{color:white;border-color:var(--ink);background:var(--ink)}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #db8a24;outline-offset:3px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}.nav{display:flex;align-items:center;gap:22px;min-height:62px;overflow-x:auto;white-space:nowrap}
+.nav a{color:var(--hint);font-size:14px;text-decoration:none;font-weight:600;padding:10px 0}.nav a:hover{text-decoration:underline}
+.nav .logo{margin-right:auto;color:var(--ink);font-size:21px;letter-spacing:-.8px}.logo:before{content:"";display:inline-block;background:var(--good);width:13px;height:14px;border-radius:3px 3px 0;margin-right:8px;box-shadow:inset 0 -5px #ef9b68}
+header{background:#10313b;color:white}header .wrap{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:6%;padding:52px 0}
+header p{color:#dce9e6;line-height:1.8}.tag,.mono{font:600 13px/1.5 Consolas,monospace;letter-spacing:.05em}
+.tag{color:var(--good);margin-bottom:6px}header .tag{color:var(--mint)}header strong{color:var(--mint)}
+.peak{border-left:1px solid #476067;padding:4px 0 4px 32px}.peak p{font-size:14px}.peak b{color:#ffc494;font:600 36px/1.4 "Segoe UI",sans-serif;letter-spacing:-1px}
+svg{display:block;width:100%;max-height:150px}svg text{font:14px "Segoe UI",sans-serif;fill:#d9f2eb}
+section{margin-top:46px}section>p{max-width:970px;color:var(--hint);margin-top:6px}
+.box{background:white;border:1px solid var(--line);border-radius:13px;padding:24px;margin:17px 0 0}
+.row,.choices,.controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.row{justify-content:space-between}.controls{align-items:end;gap:20px;margin:16px 0}.controls label{display:flex;flex-direction:column;gap:4px;color:var(--hint);font-size:14px;font-weight:600}.controls select,.controls input{font-size:15px;font-weight:400}
+.choices button{font-size:14px}.info{color:var(--hint);font-size:14px}.rule{padding:15px 18px;background:#ebf4f0;color:#1d4f4a;border-radius:7px;margin-top:18px}
+.good{color:var(--good)}.bad{color:var(--warn)}.statline{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:15px 0;font-size:14px;color:var(--hint)}
+.dot{display:inline-block;vertical-align:middle;height:11px;width:11px;border-radius:2px;margin-right:6px;background:var(--baseline)}.dot.cand{background:var(--good)}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px}.measure{border-top:1px solid var(--line);padding:13px 0 5px}.measure .row b{font-weight:600}
+.track{display:grid;grid-template-columns:minmax(0,1fr) 135px;gap:8px;align-items:center;margin:7px 0}
+.track span{height:13px;border-radius:3px;background:#edf1f1}.track i{display:block;height:100%;background:var(--baseline);border-radius:3px}.track .cand{background:var(--good)}
+.track em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-size:14px}
+.delta{font-size:14px}.tabular{font-variant-numeric:tabular-nums}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.figure{display:flex;gap:12px;align-items:center;margin:18px 0}.rail{flex:1;background:#edf1f1;border-radius:3px;height:20px}.rail i{display:block;height:100%;background:var(--good);border-radius:3px}.figure strong{min-width:58px;text-align:right}.figure span{width:102px;font-size:15px}
+.ask{display:grid;grid-template-columns:1fr 1fr 1fr;background:#f2f6f4;gap:13px;padding:15px;border-radius:8px;margin:14px 0}.ask strong{display:block;font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:16px 0}
+.cell{border:1px solid var(--line);border-radius:10px;padding:15px;background:#f5f8f7}
+.cell strong{font:650 26px/1.55 "Segoe UI",sans-serif}.cell .mono{color:var(--good)}.cell:last-child{background:#fff7ee}
+.table-wrap{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);white-space:nowrap}thead{color:var(--hint);background:#f3f6f5}th:first-child,td:first-child{text-align:left}
+.deck{margin-top:14px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}.list{max-height:516px;overflow:auto;scrollbar-width:thin;border-top:1px solid var(--line)}
+.list button{display:flex;gap:9px;width:100%;align-items:baseline;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;font-size:14px;font-weight:500;padding:13px 9px;line-height:1.45}.list button span{font:13px/1.7 Consolas,monospace;color:var(--hint)}.list button[aria-pressed=true] span{color:var(--mint)}
+#detail{min-width:0}#detail h3{font-size:22px}#detail .body{margin:13px 0}.src{margin:11px 0 0;border-top:1px solid var(--line);padding-top:12px}.src p{margin-top:4px;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.src a{font-weight:600;font-size:15px}.rubric{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.rubric div{background:#f0f5f3;padding:12px;border-radius:7px}.rubric b{display:block;font-size:17px}#status{font-weight:600}
+details+details{border-top:1px solid var(--line)}details{padding:15px 0}summary{cursor:pointer;font-weight:650}details>p{margin:8px 0;color:var(--hint)}
+footer{font-size:14px;color:var(--hint);padding:32px 0 52px}
+@media(max-width:820px){header .wrap,.split,.deck{grid-template-columns:1fr;gap:12px}.peak{padding-left:0;border:0;padding-top:14px}.peak svg{max-width:395px}svg text{font-size:13px}.nav{gap:10px}.list{max-height:156px}.box{padding:17px}.metrics{grid-template-columns:1fr}.split{gap:0}.deck{gap:23px}header .wrap{padding:32px 0}section{margin-top:33px}}
+@media(max-width:630px){body{font-size:15px}.wrap{width:92%}.controls{gap:9px}.controls label{width:100%}.nav{min-height:52px;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;text-align:center;white-space:normal}.nav .logo{display:none}.nav a{font-size:12px;letter-spacing:-.5px}.nav a[href="#method"]{display:none}.grid{gap:8px}.cell{padding:11px}.track{grid-template-columns:minmax(0,1fr) 120px}.track em{font-size:13px}.choices button{padding:8px}.ask,.rubric{gap:5px;font-size:13px;padding:9px}.rubric b{font-size:15px}.rubric div{padding:8px}.rubric{padding:0}.ask strong{font-size:20px}.figure span{width:95px}.row h3{max-width:100%}.row button{padding:7px}.figure{gap:7px}.delta{font-size:13px}}
+@media print{nav,.choices,.list,button{display:none}header{color:var(--ink);background:white}header p,header strong,header .tag{color:var(--ink)}.peak{display:none}.deck,header .wrap{display:block}section{break-inside:avoid}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav"><a href="#home" class="logo">MiniFact</a><a href="#outcomes">答对与漏检</a><a href="#search">证据覆盖</a><a href="#mix">句子对照</a><a href="#bindings">数字配对</a><a href="#records">逐题补查</a><a href="#method">读数说明</a></div></nav>
+<header id="home"><div class="wrap">
+<div><div class="tag">MINIFACT　/　2026.12.15　/　证据实验</div>
+<h1>找到相似的句子，<br>足够判断新闻真假吗？</h1>
+<p>400 条数字新闻，逐题检查原材料和两种新检索结果。核读者在 <strong>55 条</strong>中找到足以支持原标签的依据。模型答对和证据够用要分开看。</p></div>
+<div class="peak"><h3>候选增多时，反驳信号更常排第一</h3><b>50 → 134</b><p>200 条数字真例中，首句反驳分最高的题数</p>
+<svg id="spark" viewBox="0 0 360 128" role="img" aria-label="候选从一条增加到十条，数字真例中首句局部模型偏向反驳的题数从五十增至一百三十四"></svg>
+<p>横轴为候选句数。这里看首句分数，最终判决见下方。</p></div></div></header>
+<main class="wrap">
+<section id="outcomes">
+<div class="tag">01　/　同题比较</div><h2>多答对几条，代价是什么？</h2>
+<p>D 用 3B 直判。C 综合 4B 的两种读法和文本推断，分数不明确时沿用 D。切换样本或判决器时，两边始终比较同一批题。</p>
+<div class="box">
+<div id="groups" class="choices" aria-label="样本组"></div>
+<div class="controls"><label>对照<select id="base"></select></label><label>比较<select id="candidate"></select></label></div>
+<div id="results" aria-live="polite"></div>
+</div>
+</section>
+<section id="search">
+<div class="tag">02　/　材料本身</div><h2>检索多找到了哪些依据？</h2>
+<p>数字组按完整主张核读，气候组只对照作者逐句标注。两张图的判断标准不同，覆盖数不能直接比较。</p>
+<div class="split">
+<div class="box"><h3>数字新闻 · 400 条</h3><div id="qt"></div><p class="info">O 换 H 新增 16 条、失去 9 条。换 P 新增 18 条、失去 11 条。H 与 P 各 38 条，只有 27 条是同一题。</p></div>
+<div class="box"><h3>气候主张 · 392 条</h3><div id="cf"></div><p class="info">H 换 P 净少 32 条。其中真例少了 35 条，假例多了 3 条。未归入原题五句的材料，仍可能提供新的信息。</p></div>
+</div>
+<div class="box"><h3>把挑选范围扩大，首条会发生什么变化？</h3>
+<div class="controls"><label>查看组别<select id="direction"></select></label><label>参与竞争的相关材料<select id="length"></select></label></div><div id="compete" aria-live="polite"></div></div>
+</section>
+<section id="mix"><div class="tag">03　/　相同主张</div><h2>关键句旁边添一句，结果会变吗？</h2>
+<p>R 是作者标成与主张标签同向的句子，N 是作者标成信息不足的句子。用同一对句子构造四个输入，位置从左往右读。重复一句没有增加来源。</p>
+<div class="box"><div class="controls"><label>判决器<select id="judge"><option value="C">C　冻结组合</option><option value="D">D　3B 直判</option></select></label>
+<label>投票条件<select id="votes"><option value="0">全部可配对 · 347</option><option value="2">两句各至少 2 票且一致 · 55</option><option value="3">两句各至少 3 票且一致 · 13</option></select></label></div>
+<div id="cross" aria-live="polite"></div><div id="voting" aria-live="polite"></div></div>
+</section>
+<section id="bindings"><div class="tag">04　/　数字对应测试</div><h2>两个数都出现时，能分清各自指什么吗？</h2>
+<p>每份供核查的材料有两个同单位的数值。下面故意对调数值，另加一个材料没说的条件。每列都有一次支持、一次反驳和一次证据不足。共 19 组改写题，单独测试对应关系。</p>
+<div class="box">
+<div class="controls">
+<label>判决器<select id="bindModel"><option value="C">C　冻结组合</option><option value="D">D　3B 直判</option></select></label>
+<label>提供的证据<select id="bindInput"><option value="X">原始英文摘记</option><option value="AB">人工整理 · 先第一行</option><option value="BA">人工整理 · 先第二行</option></select></label>
+<label>查看题组<select id="bindCase"></select></label></div>
+<div id="bindDisplay" aria-live="polite"></div>
+</div>
+</section>
+<section id="records"><div class="tag">05　/　查回原始记录</div><h2>36 条旧错题与 3 条另查错放</h2>
+<p>36 条里，完整读法能判断 6 条。允许补充时间、分母等假设后能判断 22 条。下方保留原标签和两种读法。本组全部选自已知错题，不能据改对数推算净提升。中文问题是简述，模型只读英文。</p>
+<div class="box"><div class="controls">
+<label>题号或主题<input type="search" id="query" placeholder="例如 590146 或 年薪"></label>
+<label>核验点<select id="type"><option value="">全部 39 条</option><option value="NUY">原清单 36 条</option><option value="N">数值</option><option value="U">单位或口径</option><option value="Y">时间</option><option value="D">另查错放</option></select></label>
+<label>查看变化<select id="filter"><option value="">全部情况</option><option value="direct">完整句可判</option><option value="needs">补完假设才可判</option><option value="open">仍缺依据</option><option value="conflict">有读法和标签相反</option><option value="shift">补查后 C 改判</option><option value="mask">遮掉数字后 C 改判</option><option value="none">沿用原包</option></select></label><button type="button" id="clear">清除筛选</button>
+</div><div class="row"><div id="status" class="info" role="status"></div><div class="choices"><button id="prev">上一条</button><button id="next">下一条</button></div></div>
+<div class="deck"><div id="list" class="list" aria-label="查证清单"></div><article id="detail"></article></div>
+</div>
+</section>
+<section id="method"><div class="tag">06　/　解读范围</div><h2>这轮能说明什么？</h2>
+<div class="box" style="padding-top:6px;padding-bottom:6px">
+<details open><summary>验收同时看两种漏检和真例误报</summary><p>准确率须严格超过 80%，相对起始 D 和同材料 D 均至少多 5 个百分点，配对差值区间下界大于零。假判真、含弃答未检出、真判假不超过 10%、15%、25%，且均不劣于对照。漏检还看新增与修正后的风险上界。数字组另验 300 条假例。单组达标也不自动替换现有流程。</p></details>
+<details><summary>每个字母代表什么材料</summary><p>O 是原始检索包。B 用 BM25 词法检索。H 结合词法与向量后按相关性重排。P 在 H 前十中选局部推断分高的材料。M 保留 O 第一段再补 H。带 1 表示只用首句。Q1 和 L1 只在原来五句里排，依次按相关性或局部推断分选取。保守拦截仅在首句反驳分至少 0.8 且 P 的 D、C 同判假时覆盖起始 D。</p></details>
+<details><summary>没有材料时也会判假吗？</summary><p>把 392 条气候主张的证据换成空材料提示。3B 有 374 条选择不足。其中 295 条由组合分类器改为反驳，16 条改为支持。组合分类器只有在中间分数段沿用 3B，缺依据时也可能给出明确结论。这里无法据此判断模型内部怎样理解证据。</p></details>
+<details><summary>哪些结论还不能下</summary><p>数字组为历史回归，气候组为项目内新增的单领域材料。原始五句可能相互关联。一个 Agent 核读不等于双人复核，即使同一人重看一致也不能证明答案正确。外包试标没有并入结果。这里只显示公开研究摘要，未收录原始新闻或人类回执。</p></details>
+</div></section>
+</main>
+<footer class="wrap row"><span>MiniFact-LLM　·　离线结果页　·　仅点击来源链接时需要网络</span><a href="#home">返回顶部 ↑</a></footer>
+<noscript>页面需要启用 JavaScript。也可阅读项目目录中的 REPORT.md。</noscript>
+<script type="application/json" id="data">@@PAYLOAD@@</script>
+<script>
+'use strict'
+const el = id => document.getElementById(id)
+const data = JSON.parse(el('data').textContent)
+const text = x => String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const fmt = (n,d) => (n*100/d).toFixed(1)+'%'
+const fraction = (n,d) => `${n}/${d} · ${fmt(n,d)}`
+const sign = n => n > 0 ? '+'+n : String(n)
+const count = (arr,fn) => arr.filter(fn).length
+const keys = {S:'支持', R:'反驳', I:'不足', A:'歧义','-':'无效'}
+const parts = {N:'数值',U:'单位或口径',Y:'时间',D:'另查错放'}
+const groups={main:'数字新闻 · 400',binary:'气候主张 · 392',extra:'额外假例 · 300',nei:'原标不足 · 160'}
+const arm={O:'原始材料',B:'词法检索',H:'相关性',P:'推断分重排',M:'原首段和新检索',H1:'相关性第一句',P1:'推断分第一句',Q1:'原五句按相关性',L1:'原五句按推断分',N1:'作者标为不足',E:'空材料提示'}
+const title = k => k==='guard'?'保守拦截':k[0]+' ＋ '+k.slice(1)+'　'+arm[k.slice(1)]
+const opts = (id,pairs,initial) => {el(id).replaceChildren(...pairs.map(([k,v])=>new Option(v,k)));el(id).value=initial}
+const chosen=id=>el(id).value
+function scene(){
+ const pts=data.prefix.main.S.map((y,i)=>[20+([1,2,3,5,10][i]-1)*320/9,105-y*.6,y,[1,2,3,5,10][i]])
+ el('spark').innerHTML=`<path d="M20,100 L340,100" stroke="#658187" fill="none"/><polyline points="${pts.map(([x,y])=>x+','+y).join(' ')}" fill="none" stroke="#a7eaca" stroke-width="3"/>`+pts.map(([x,y,v,k])=>`<g text-anchor="middle"><circle cx="${x}" cy="${y}" r="4" fill="#a7eaca"/><text x="${x}" y="${y-9}">${v}</text><text x="${x}" y="119">${k}</text></g>`).join('')
+}
+let active='main'
+function section(k){
+ active=k
+ const start=k==='main'||k==='extra'?'DO':'DB'
+ const list=k==='nei'?data.nei:data.metrics[k]
+ opts('base',[...new Set([start,'DP',...Object.keys(list)])].map(z=>[z,title(z)]),start)
+ opts('candidate',Object.keys(list).map(z=>[z,title(z)]),'CP')
+ Array.from(el('groups').children).forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.key===k)))
+ render()
+}
+function measure(name,a,b,n,higher=true){
+ const d=b-a
+ const cls=d===0||higher===null?'': (d>0)===higher?'good':'bad'
+ const draw=(v,kind)=>`<div class="track"><span><i class="${kind}" style="width:${100*v/n}%"></i></span><em>${fraction(v,n)}</em></div>`
+ return `<div class="measure"><div class="row"><b>${name}</b><span class="delta ${cls}">${d===0?'无变化':sign(d)+' 条'}</span></div>${draw(a,'')}${draw(b,'cand')}</div>`
+}
+function evidenceCount(g,b,y){
+ const count=data.joint[g]?.[b]
+ if(!Number.isInteger(count))return ''
+ const term=g==='main'?'单个 Agent 读完整包后也得到原方向':'包内含基准标为同向的句子'
+ return `<p class="info" style="margin-top:12px">比较组答对的 ${y.correct} 条中，有 <b>${count} 条</b>${term}。这里只统计同时发生的两件事，无法判断模型实际采用了哪条依据。</p>`
+}
+function limits(g,n){
+ const dataForGroup=data.limits[g]
+ if(!dataForGroup)return ''
+ const codes=Object.keys(dataForGroup)
+ const best=Math.max(...codes.map(k=>dataForGroup[k].upper))
+ const goal=Math.floor(n*4/5)+1
+ const tr=codes.map(k=>{
+   const z=dataForGroup[k]
+   return `<tr><th scope="row">${k}　${arm[k]}</th><td>${fraction(z.upper,n)}</td><td>${z.min_fp??'无解'}</td><td>${z.safe_upper??'无解'}</td></tr>`
+ }).join('')
+ return `<details id="boundary"><summary>只调 C 的两个阈值，最多答对 ${best} / ${n} 条</summary><p>这是看过结果后的数学上限。每行固定一种材料，保持分数和直判不变，穷举所有分界。准确率过线至少要对 ${goal} 条。即使允许事先知道答案，得分最高的一行还差 ${goal-best} 条。</p><div class="table-wrap"><table><thead><tr><th>材料</th><th>不限风险上限</th><th>最少真判假</th><th>三项合格上限</th></tr></thead><tbody>${tr}</tbody></table></div><p class="info">最少真判假一列先要求假判真不超过 10%，含弃答未检出不超过 15%。末列再要求真判假不超过 25%。无解表示不存在满足这些条件的分界。本表只看该组的绝对风险。</p></details>`
+}
+function uncertainty(g,a,b){
+ const ci=data.intervals[g]?.[a+'-'+b]
+ if(!ci)return ''
+ const names={accuracy:'准确率',strict:'假判真',missed:'含弃答未检出',fp:'真判假'}
+ const fixed=z=>z.map(v=>(v*100).toFixed(1).replace('-0.0','0.0')).join(' 至 ')
+ const tr=Object.keys(ci.row).map(k=>`<tr><th scope="row">${names[k]}</th><td>${fixed(ci.row[k])}</td><td>${fixed(ci.group[k])}</td></tr>`).join('')
+ return `<details class="ci"><summary>看配对差值的 95% 区间</summary><div class="table-wrap"><table><thead><tr><th>比较减对照</th><th>按题</th><th>按来源</th></tr></thead><tbody>${tr}</tbody></table></div><p class="info">单位为百分点，同一批题重采样一万次。准确率希望上升，两种漏检和真判假希望下降。区间跨过零时，变化的方向仍不确定。分组按核查网站或首条原配文章，不能排除跨来源的重复。</p></details>`
+}
+function render(){
+ const g=active,a=chosen('base'),b=chosen('candidate'),rows=data.labels[g],n=rows.length
+ const z=g==='nei'?data.nei:data.metrics[g],x=z[a],y=z[b]
+ const neg=rows.filter(r=>r.y==='R'),pos=rows.filter(r=>r.y==='S')
+ let bits=[],detail='',limit=''
+ const pairs=(where,fn)=>[count(where,r=>!fn(r,a)&&fn(r,b)),count(where,r=>fn(r,a)&&!fn(r,b))]
+ const moved=count(rows,r=>r[a]!==r[b])
+ if(g==='nei'){
+   bits.push(measure('保留证据不足',x.abstain,y.abstain,n),measure('改判支持',x.returned_true,y.returned_true,n,null),measure('改判反驳',x.returned_false,y.returned_false,n,null),measure('给出二元结论',x.decided,y.decided,n,null))
+   detail=`有 ${moved} 条判决不同。这些主张的原五句均标为不足。全库可能找出新材料，不能把所有二元结论直接视为错误。`
+ }else{
+   if(g!=='extra'){
+     const [won,lost]=pairs(rows,(r,s)=>r[s]===r.y)
+     bits.push(measure('整体答对 ↑',x.correct,y.correct,n))
+     const gap=Math.max(0,Math.floor(4*n/5)+1-y.correct)
+     const best=data.bounds[g]
+     detail=`改对 ${won} 条，改错 ${lost} 条，净变化 ${sign(won-lost)} 条。${gap?'比较组距离严格超过 80% 还差 '+gap+' 条正确判断。':'比较组已超过 80% 的准确率线，还需同时检查风险。'} `
+     limit=`<div class="ask"><div>固定 D<strong>${best.D} / ${n}</strong></div><div>固定 C<strong>${best.C} / ${n}</strong></div><div>可换 D、C<strong>${best.DC} / ${n}</strong></div></div><p class="info">以上为事先知道答案时，从 B、H、P 的已有判决中逐题挑出的最多正确数。只用来判断现有选择的空间，无法在实际核查时这样挑。</p>`
+   }
+   bits.push(measure('假判真 ↓',x.strict,y.strict,neg.length,false),measure('假例未明确判假 ↓',x.missed,y.missed,neg.length,false))
+   if(pos.length)bits.push(measure('真判假 ↓',x.fp,y.fp,pos.length,false))
+   const [added,fixed]=pairs(neg,(r,s)=>r[s]==='S')
+   const [miss,back]=pairs(neg,(r,s)=>r[s]!=='R')
+   detail+=`假判真新增 ${added} 条、修正 ${fixed} 条。含弃答未检出新增 ${miss} 条、修正 ${back} 条。`
+   if(pos.length){
+     const [addedFP,fixedFP]=pairs(pos,(r,s)=>r[s]==='R')
+     detail+=`真判假新增 ${addedFP} 条、修正 ${fixedFP} 条。`
+   }
+   if(g==='extra')detail+=' 这一组只有假例，单独检查漏检。'
+   if(b==='CP'&&g!=='extra')detail+=` 预定主方案按两种固定基线${g==='main'?'及额外假例':''}检验，${data.passed[g]?'达到数值要求':'未通过全部验收条件'}。`
+ }
+ el('results').innerHTML=`<div class="statline"><span><i class="dot"></i>${title(a)}</span><span><i class="dot cand"></i>${title(b)}</span><span>${g==='nei'?'原标不足 '+n:'真例 '+pos.length+'　假例 '+neg.length}</span></div><div class="metrics">${bits.join('')}</div><p class="info">弃答 ${x.abstain} → ${y.abstain} 条，输出无效 ${x.invalid} → ${y.invalid} 条。${g==='nei'?'':'假例未明确判假包含假判真、弃答和无效。'}</p><p class="rule">${detail}</p>${evidenceCount(g,b,y)}${uncertainty(g,a,b)}${limit}${limits(g,n)}`
+}
+function bar(title,count,n){
+ return `<div class="figure"><span>${title}</span><div class="rail"><i style="width:${100*count/n}%"></i></div><strong>${count} 条</strong><b>${fmt(count,n)}</b></div>`
+}
+function compete(){
+ const g=chosen('direction'),k=chosen('length'),i=[1,2,3,5,10].indexOf(Number(k))
+ const table=data.prefix[g],n=data.labels[g].length/Object.keys(table).length
+ el('compete').innerHTML=Object.entries(table).map(([t,counts])=>bar(({S:'真例',R:'假例',I:'原标不足'})[t]+' · '+n,counts[i],n)).join('')+`<p class="info">在相同相关性排名的前 ${k} 条中，按支持、反驳两列分数中的较高值挑首句。条形显示首句三类分数中反驳最高的题数。分数没有做概率校准，这里没有改动模型的判决。</p>`
+}
+function crossover(){
+ voteNote()
+ const m=chosen('judge'), x=data.mix[chosen('votes')][m], n=x.n
+ const cells=[['RR','同向句重复'],['RN','同向句在前'],['NR','同向句在后'],['NN','不足句重复']]
+ const body=cells.map(([k,label])=>`<div class="cell"><div class="mono">${k}　${label}</div><strong>${x.as_labeled[k]} / ${n}</strong>　${fmt(x.as_labeled[k],n)}<p class="info">${k==='NN'?'应返回不足，与原二元标签相同 '+x.original[k]+' 条':'按原二元标签判断，返回不足 '+x.calls[k].nei+' 条'}</p></div>`).join('')
+ el('cross').innerHTML=`<div class="row"><h3>按作者标注规则判对的条数</h3><span class="info">仅给 R 时答对 ${x.original.R1} / ${n}</span></div><div class="grid">${body}</div><p class="rule">四种输入都符合上述规则的有 <b>${x.all_four} / ${n}</b>。仅给 N 时，${x.calls.N1.nei} 条保留不足。把材料清空后为 ${x.calls.E.nei} 条。</p><p class="info">前三格要求答对原标签，NN 要求保留不足。四格使用同一批题，不能当成四份独立样本。${n<60?'此筛选下题数较少，比例容易波动。':''}</p>`
+}
+function voteNote(){
+ const subset=chosen('votes'), m=chosen('judge')
+ if(subset==='0'){
+   const names={no_vote:'没有一票',minority_or_half:'有票但未过半',majority:'过半数'}
+   const tr=Object.entries(names).map(([k,name])=>{
+     const item=data.voting[k]
+     return `<tr><th scope="row">${name}</th><td>${fraction(item[m].kept,item.n)}</td><td>${fraction(item[m].both,item.n)}</td></tr>`
+   }).join('')
+   el('voting').innerHTML=`<details open><summary>投票打平也会被记作“证据不足”</summary><p class="info">这 347 句 N 中有 217 句最高票并列。其中 59 句没有人投不足。下表按实际投不足的比例分组，分别看 ${m} 读到一句 N 或一句 R 的表现。</p><div class="table-wrap"><table><thead><tr><th>投不足的票</th><th>N 判不足</th><th>N、R 分别都对</th></tr></thead><tbody>${tr}</tbody></table></div></details>`
+ }else{
+   const stat=data.recheck[subset]
+   el('voting').innerHTML=`<p class="info">只给主张与指定的一句，按完整主张的要求重读。一个 Agent 在 ${stat.same_r} / ${stat.n} 条 R 上复现了作者方向，在 ${stat.same_n} / ${stat.n} 条 N 上仍判不足。这组复读无法确定原标注的正确率。</p>`
+ }
+}
+let filtered=[], at=0
+const direct=x=>x==='S'||x==='R'
+const tests={
+ '':()=>true,direct:x=>direct(x.grade),needs:x=>!direct(x.grade)&&direct(x.conditional),
+ open:x=>!direct(x.conditional), conflict:x=>[x.grade,x.conditional].some(t=>direct(t)&&t!==x.truth),
+ shift:x=>x.pred.C.O!==x.pred.C.X, mask:x=>x.pred.C.X!==x.pred.C.Z, none:x=>!x.n
+}
+function searchCards(){
+ const q=chosen('query').trim().toLowerCase(),p=chosen('type'),accept=tests[chosen('filter')]
+ filtered=data.cards.filter(x=>(!p||p.includes(x.category))&&accept(x)&&(x.id+' '+x.title+' '+x.prompt+' '+x.summary).toLowerCase().includes(q))
+ el('list').innerHTML=filtered.map((x,i)=>`<button type="button" data-i="${i}"><span>${text(x.id)}</span>${text(x.title)}</button>`).join('')
+ el('list').scrollTop=0
+ openCard(0)
+}
+function openCard(index){
+ if(index<0 || index>=filtered.length&&filtered.length)return
+ at=index
+ const c=filtered[at], n=filtered.length
+ el('status').textContent=n?`第 ${at+1} / ${n} 条　·　其中完整句可判 ${count(filtered,x=>direct(x.grade))} 条`:'没有找到匹配的题目'
+ el('prev').disabled=at<=0
+ el('next').disabled=at>=n-1
+ if(!c){el('detail').innerHTML='<p class="info">可以换个关键词，或清除筛选。</p>';return}
+ const list=el('list')
+ Array.from(list.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===at)))
+ const selected=list.children[at], a=selected.getBoundingClientRect(),l=list.getBoundingClientRect()
+ if(a.bottom>l.bottom)list.scrollTop+=a.bottom-l.bottom
+ if(a.top<l.top)list.scrollTop-=l.top-a.top
+ const rub=[['原标签',c.truth],['完整核读',c.grade],['条件读法',c.conditional]].map(([label,v])=>`<div>${label}<b class="${direct(v)&&v!==c.truth?'bad':''}">${keys[v]}</b></div>`).join('')
+ const outputs=Object.entries(c.pred).map(([m,vals])=>`<tr><th scope="row">${m==='D'?'D · 3B':'C · 组合'}</th>${['O','H','P','X','Z'].map(a=>`<td>${keys[vals[a]]}</td>`).join('')}</tr>`).join('')
+ const link=(url,name)=>`<a href="${text(url)}" target="_blank" rel="noreferrer noopener">${text(name)} ↗</a>`
+ const source=c.citations.map(v=>`<div class="src"><div class="info">${text(v.date)}　·　${v.early?'纳入摘记':'日期不满足要求，未给模型'}</div>${link(v.url,v.name)} ${v.dated_by?' · '+link(v.dated_by,'日期依据'):''}<p lang="en">${text(v.brief)}</p></div>`).join('')
+ el('detail').innerHTML=`<div class="tag">${text(c.id)}　/　${parts[c.category]}　/　第 ${c.batch} 批</div><h3>${text(c.title)}</h3><p style="margin-top:10px">${text(c.prompt)}</p><div class="rubric">${rub}</div><p class="body">${text(c.summary)}</p><div class="table-wrap"><table><thead><tr><th>判决器</th><th>原包</th><th>H</th><th>P</th><th>补查</th><th>遮数</th></tr></thead><tbody>${outputs}</tbody></table></div><p class="info">${c.n?'补查只给合时的英文摘记。遮数将摘记里的数字和日期替换为 [number]，原主张不变。':'没有合时材料，补查和遮数两列均沿用原包。'}</p><p class="info">截点依据${c.basis==='P'?'核查稿网址':'上游元信息'}，只收录早于 ${text(c.cutoff)} 的材料。仅知月份或年份时按月末或年末处理。</p>${source}`
+}
+el('list').addEventListener('click',e=>{const b=e.target.closest('button');if(b)openCard(+b.dataset.i)})
+el('prev').onclick=()=>openCard(at-1)
+el('next').onclick=()=>openCard(at+1)
+el('clear').onclick=()=>{for(const k of ['query','type','filter'])el(k).value='';searchCards()}
+el('query').addEventListener('input',searchCards)
+for(const [k,v] of Object.entries(groups)){
+ const btn=document.createElement('button')
+ btn.type='button';btn.textContent=v;btn.dataset.key=k;btn.onclick=()=>section(k);el('groups').append(btn)
+}
+for(const [id,fn] of Object.entries({base:render,candidate:render,direction:compete,length:compete,judge:crossover,votes:crossover,type:searchCards,filter:searchCards}))el(id).addEventListener('change',fn)
+opts('direction',Object.entries(groups),'main')
+opts('length',[1,2,3,5,10].map(n=>[n,n+' 条']),'10')
+el('qt').innerHTML=data.hits.main.map((x,i)=>bar(['O 原包','H 相关性','P 推断分'][i],x,400)).join('')
+el('cf').innerHTML=data.hits.binary.map((x,i)=>bar(['B 词法','H 相关性','P 推断分'][i],x,392)).join('')
+function bindGrid(){
+ const judge=chosen('bindModel'),input=chosen('bindInput')
+ const grid=data.probes.tables[input][judge], sample=data.probes.items[Number(chosen('bindCase'))]
+ const z=sample.results[input][judge]
+ const matrix={Aa:'S',Ab:'R',Ba:'R',Bb:'S',Ca:'I',Cb:'I'}
+ const ref=sample.keys.map((key,i)=>{
+  const cells=sample.values.map((value,j)=>{
+   const k='ABC'[i]+'ab'[j], y=matrix[k]
+   const good=y===z[k]
+   return `<td><span class="${good?'good':'bad'}">${good?'✓':'×'} ${keys[z[k]]}</span><br><small>应为${keys[y]}</small></td>`
+  }).join('')
+  return `<tr><th scope="row" style="white-space:normal;min-width:100px;max-width:340px">${text(key)}</th>${cells}</tr>`
+ }).join('')
+ const item=data.cards.find(x=>x.id===sample.source)
+ const rows=input==='BA'?[1,0]:[0,1]
+ const note=input==='X'?item.citations.filter(z=>z.early).map(v=>text(v.brief)).join('<br>'):rows.map(i=>text(sample.title)+' | '+text(sample.keys[i])+' = '+text(sample.values[i])).join('<br>')
+ el('bindDisplay').innerHTML=`<div class="ask"><div>已给数值判对<strong>${grid.s+grid.r} / 76</strong></div><div>缺项时保留不足<strong>${grid.no_info} / 38</strong></div><div>整组六题全对<strong>${grid.whole_six} / 19</strong></div></div><p class="info">38 条错配题中假判真 ${grid.strict} 条，含弃答未检出 ${grid.missed} 条。38 条正确配对中真判假 ${grid.fp} 条。</p><h3 style="margin-top:18px">${text(item.title)}</h3><p class="info" lang="en">${text(sample.title)}</p><div class="table-wrap"><table aria-label="每个条件配两个数字的判断"><thead><tr><th>条件与测试值</th><th>${text(sample.values[0])}</th><th>${text(sample.values[1])}</th></tr></thead><tbody>${ref}</tbody></table></div><p class="info">每格单独提问。上行为模型输出，下行为按当前材料应有的判断。第三行材料没有给出对应值。</p><details><summary>看模型读到的证据</summary><p lang="en">${note}</p></details><a href="#r${text(sample.source)}" class="info">查看这组资料的来源与日期 ↘</a>`
+}
+opts('bindCase',data.probes.items.map((v,i)=>[i,(i+1)+' · '+data.cards.find(x=>x.id===v.source).title]),'0')
+for(const x of ['bindModel','bindInput','bindCase'])el(x).addEventListener('change',bindGrid)
+bindGrid()
+function fromHash(){
+ const part=location.hash.match(/^#r([a-f0-9]{6})$/)
+ if(!part)return
+ el('type').value='';el('filter').value='';el('query').value=part[1]
+ searchCards()
+ el('records').scrollIntoView()
+}
+scene();section('main');compete();crossover();searchCards();fromHash()
+window.addEventListener('hashchange',fromHash)
+</script>
+</body>
+</html>

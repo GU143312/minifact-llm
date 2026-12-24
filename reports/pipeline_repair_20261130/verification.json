@@ -1,0 +1,79 @@
+{
+  "date_local": "2026-11-30",
+  "timezone": "UTC+8",
+  "base_commit": "e82486fbcd883f51b740218feaf7887ec742849b",
+  "branch": "codex/week6-comparison",
+  "new_work_committed_at_verification": false,
+  "python": "E:/MiniFact-LLM-runtime/.venv/Scripts/python.exe",
+  "checks": [
+    {
+      "command": "$env:MINIFACT_TEST_TOKENIZER='E:/MiniFact-LLM-runtime/hf-cache/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1'; & $py -X utf8 -B -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "result": "304 tests passed, zero skipped; 25.795 seconds",
+      "local_evidence": "unit-tests-final.txt"
+    },
+    {
+      "command": "node --test tests/annotation_app.test.cjs",
+      "exit_code": 0,
+      "result": "7 tests passed"
+    },
+    {
+      "command": "& $py -X utf8 -B scripts/build_testset.py --check",
+      "exit_code": 0,
+      "result": "Dataset labels and 3 derived files passed"
+    },
+    {
+      "command": "& $py -X utf8 -B scripts/validate_phase1.py",
+      "exit_code": 0,
+      "result": "60 samples, 18 fact-checker domains, 142 questions, 151 answers; input/gold projection check passed"
+    },
+    {
+      "command": "& $py -X utf8 -B scripts/build_phase3_testset.py --check",
+      "exit_code": 0,
+      "result": "110 samples; 60 REFUTED, 50 SUPPORTED"
+    },
+    {
+      "command": "& $py -X utf8 -B scripts/build_improvement_data.py --check",
+      "exit_code": 0,
+      "result": "32 development and 80 holdout samples validated"
+    },
+    {
+      "command": "& $py -X utf8 -B scripts/next_eval.py check --bundle data/next_eval_v1",
+      "exit_code": 0,
+      "result": "Candidate bundle valid; human readiness not asserted"
+    },
+    {
+      "command": "& $py -X utf8 -B scripts/next_eval.py check --bundle data/next_eval_v2",
+      "exit_code": 0,
+      "result": "Candidate bundle valid; human readiness not asserted"
+    },
+    {
+      "command": "& $py -X utf8 -B scripts/benchmark_eval.py check-data --bundle data/pipeline_repair_v1",
+      "exit_code": 0,
+      "result": "56 development and 120 test samples validated"
+    },
+    {
+      "command": "& $py -X utf8 -B scripts/benchmark_eval.py audit --freeze work/pipeline_repair_20261130/dev_v1.freeze.json --run E:/MiniFact-LLM-runtime/experiments/pipeline_repair_20261130/dev_v1.run.json --cache-dir E:/MiniFact-LLM-runtime/hf-cache --output E:/MiniFact-LLM-runtime/experiments/pipeline_repair_20261130/dev_v1.audit.json",
+      "exit_code": 0,
+      "result": "224 arm results, 729 generations/tokenizer replays, 395 decision traces, 45 feedback transitions; passed"
+    }
+  ],
+  "additional_evidence": {
+    "dataset_reconstruction": "All 6 delivered JSON files reproduced byte for byte from pinned upstream and recorded screening decisions",
+    "old_source_contract": "32 files unchanged",
+    "new_source_contract": "42 execution files unchanged",
+    "historical_dev": "64 D/F arm results have identical labels and raw generated text",
+    "boundary": "90 D/E/F arm results have identical labels and raw generated text to the original boundary run",
+    "selection_recovery": "Separate postprocessor passed real validate_selection; original failure preserved; no model rerun",
+    "ai_arithmetic": "Independent recount passed; same Agent judgments, not independent semantic validation"
+  },
+  "limits": [
+    "No new human semantic calibration",
+    "No fresh model-logit forward verification of recorded scores",
+    "No new 120-sample test inference because neither candidate qualified",
+    "No P1/P2 semantic regression on the exposed 60 references because no candidate qualified",
+    "No causal ablation separating P1 format retry from fallback"
+  ],
+  "local_log_directory": "E:/MiniFact-LLM-runtime/experiments/pipeline_repair_20261130",
+  "other_checks_local_log": "required-checks.txt"
+}

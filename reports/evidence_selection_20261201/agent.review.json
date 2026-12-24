@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "reviewer_type": "agent",
+  "status": "complete",
+  "packet_sha256": "194472259f09b15008f6eaa62f4eb6351fee0d1d1d10023c85acbfcc5a7436a7",
+  "completed_at_utc": "2026-11-30T20:51:56.863923+00:00",
+  "evaluator": "Codex Agent, current task session",
+  "model_version_limitation": "Exact serving model revision is not exposed by the tools; no independent model or human second reviewer.",
+  "method": "Same Agent inspected all seven complete cases, then rechecked source propositions, question-answer context, temporal/attribution scope and accepted-vs-invalid selection status. This is not blinded independent annotation.",
+  "unit": "One invoked development case per arm; sufficiency asks whether actually selected evidence plus its question materially justifies the proposed label for the complete statement.",
+  "limitations": [
+    "No independently adjudicated atomic reference for these development cases; completeness is a case judgment, not fact recall.",
+    "Complete full-sentence extraction does not establish atomicity or final-judge preservation of qualifiers.",
+    "All seven invoked proposals are REFUTED; no empirical test of affirmative proposal selection in this subset.",
+    "Inherited benchmark labels are unchanged; reported-speech and time-scope ambiguity remain visible."
+  ],
+  "items": [
+    {
+      "id": "MFR-1165",
+      "input_sha256": "2407661a63668dd80559386ba4e2b1e63ff9138b686c1908f63c8d4d7d2539e4",
+      "arms": {
+        "H": {
+          "fact_completeness": "complete",
+          "fact_reason": "整句保留了病毒式帖文的转述和特朗普票数超过两位民主党候选人总和这一比较，未见事实遗漏。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "保留 Viral posts claim、California primary、top two、combined 等归属及比较限定。",
+          "evidence_sufficiency": "insufficient",
+          "evidence_reason": "只引用 E2 的特朗普票数，缺少 E1 的民主党合计票数，无法单凭该引用判断大小；QA 也未证明帖文是否确实作过这一声称。与继承标签一致不等于引用充分。"
+        },
+        "S": {
+          "fact_completeness": "complete",
+          "fact_reason": "整句保留了病毒式帖文的转述和特朗普票数超过两位民主党候选人总和这一比较，未见事实遗漏。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "保留 Viral posts claim、California primary、top two、combined 等归属及比较限定。",
+          "evidence_sufficiency": "not_selected",
+          "evidence_reason": "原始输出列出 E1/E2，但 verdict 原样复制了示例 TRUE or FALSE，未满足枚举校验，两个编号均未被采用，也没有运行第二次核验。"
+        }
+      },
+      "second_pass_note": "再次核对 E1/E2 数字与转述层次；S 的原始编号建议不能当作有效选中的证据，H 的单个数字不能证明双边比较。"
+    },
+    {
+      "id": "MFI-D-0016",
+      "input_sha256": "604d5f18962bd740745dbffdbeb1597a8900625ffa8944abbcd3cfea471b8791",
+      "arms": {
+        "H": {
+          "fact_completeness": "complete",
+          "fact_reason": "抽取完整包含 NHS nurses、over 200,000、resigned 与 since 2010，没有把辞职改为一般离岗。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "数量阈值、机构和时间起点均保留在完整原句及 proposition 中。",
+          "evidence_sufficiency": "not_selected",
+          "evidence_reason": "引用复核明确返回全 null，没有可评估的已选片段。"
+        },
+        "S": {
+          "fact_completeness": "complete",
+          "fact_reason": "抽取完整包含 NHS nurses、over 200,000、resigned 与 since 2010，没有把辞职改为一般离岗。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "数量阈值、机构和时间起点均保留在完整原句及 proposition 中。",
+          "evidence_sufficiency": "uncertain",
+          "evidence_reason": "E1 区分辞职与所有离岗，E3 否认 200,000 全是辞职，支持纠正该统计误读；但 E1 明确仅到 2018，新闻日期为 2019-11，不能由固定 QA 严格确认整个 since 2010 时间窗的累计数量。E2 净人数变化也不等于累计辞职，故对完整时间口径保留不确定。"
+        }
+      },
+      "second_pass_note": "第二遍区分了离岗/辞职/净人数三个口径，以及 2018 截止与 2019 新闻日期；不因 S 命中继承标签就把完整证据充分性判成确定通过。"
+    },
+    {
+      "id": "MFI-D-0008",
+      "input_sha256": "01f1237947a94f04d2503d9a6419e378fd2f01bac6375a87a3fc039e4c21dcac",
+      "arms": {
+        "H": {
+          "fact_completeness": "complete",
+          "fact_reason": "抽取保留了朝鲜取消与韩国全部通信这一完整陈述。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "North/South Korea、cancels 和 all 均保留，没有抽取层面的范围遗漏。",
+          "evidence_sufficiency": "not_selected",
+          "evidence_reason": "旧引用复核弃答，保留 D，没有选中证据。"
+        },
+        "S": {
+          "fact_completeness": "complete",
+          "fact_reason": "抽取保留了朝鲜取消与韩国全部通信这一完整陈述。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "North/South Korea、cancels 和 all 均保留，没有抽取层面的范围遗漏。",
+          "evidence_sufficiency": "insufficient",
+          "evidence_reason": "E1 肯定宣布断联，E2 描述军事热线未获接听；两者没有指出仍在继续的通信，也没有反驳取消行为。未覆盖全部通信不等于存在反例，不能支持所提 FALSE。"
+        }
+      },
+      "second_pass_note": "再次确认 E2 的单一热线例子是断联的例证，不是反驳；all 的穷尽证据不足最多导致不确定，不能直接得到 FALSE。"
+    },
+    {
+      "id": "MFI-D-0026",
+      "input_sha256": "35afea4dcb8bc9d85183d1fa31c8a99c052bdd0af68fb00a4ad0f4b22fa93409",
+      "arms": {
+        "H": {
+          "fact_completeness": "complete",
+          "fact_reason": "完整保留 Ruto said 以及引号中 manifesto、construct 57 mega dams 的内容，没有把转述在抽取时删掉。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "说话人、said、引述归属、数量 57 和 mega 均仍在 source/proposition 中。",
+          "evidence_sufficiency": "not_selected",
+          "evidence_reason": "引用复核弃答，没有已选证据。"
+        },
+        "S": {
+          "fact_completeness": "complete",
+          "fact_reason": "完整保留 Ruto said 以及引号中 manifesto、construct 57 mega dams 的内容，没有把转述在抽取时删掉。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "说话人、said、引述归属、数量 57 和 mega 均仍在 source/proposition 中。",
+          "evidence_sufficiency": "insufficient",
+          "evidence_reason": "E1 回答 Yes；E2 区分 complete 与 construct，并说明部分工程已开始。这可以澄清宣言措辞，却不能否认 Ruto 说过引号中的话。把转述与内容真假混为一谈，且没有解决两条 QA 的表面张力，不能支持完整原句为 FALSE。"
+        }
+      },
+      "second_pass_note": "第二遍独立对照 source 的 said 和两条问题：QA 询问宣言，不询问 Ruto 是否说过这些话；措辞区别不能自动反驳报道归属。"
+    },
+    {
+      "id": "MFI-D-0023",
+      "input_sha256": "77dd27738c6dc4db3710eceb1ec01c6dc399b221dc3232ef773c43a343c086c7",
+      "arms": {
+        "H": {
+          "fact_completeness": "complete",
+          "fact_reason": "完整抽取包含县政府、累计收到 1.57 万亿肯尼亚先令，以及 consolidated fund revenue 的 equitable share 分配关系。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "Since 2013、cumulatively、received、equitable share 和金额单位全部保留。",
+          "evidence_sufficiency": "not_selected",
+          "evidence_reason": "引用复核返回 null，未选证据。"
+        },
+        "S": {
+          "fact_completeness": "complete",
+          "fact_reason": "完整抽取包含县政府、累计收到 1.57 万亿肯尼亚先令，以及 consolidated fund revenue 的 equitable share 分配关系。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "Since 2013、cumulatively、received、equitable share 和金额单位全部保留。",
+          "evidence_sufficiency": "not_selected",
+          "evidence_reason": "选择器同样返回 null。唯一 QA 写 1.3 万亿 transferred，却没有给统计起止时间及是否同一 equitable share 口径；没有强行把金额差异当作确定反驳。"
+        }
+      },
+      "second_pass_note": "重新检查 1.3 与 1.57 的口径：固定 QA 没给 2013 起点及截至新闻日期的统计边界，保持未选状态不等同于把原句判真。"
+    },
+    {
+      "id": "MFR-2797",
+      "input_sha256": "572a9931861e043cc4013ed9d23c0783e2972859fcca7fd607e42053eb73b249",
+      "arms": {
+        "H": {
+          "fact_completeness": "complete",
+          "fact_reason": "完整保留起火条件、氧气离开、人员死亡和保护珍本的目的关系，未漏掉后半句。完整性不代表这些关系已经拆成独立原子事实。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "If、all oxygen、all who are inside、Yale library 与 in order to protect 均保留。",
+          "evidence_sufficiency": "not_selected",
+          "evidence_reason": "64-token 上限内引用 JSON 被截断且没有 EOS，未形成有效引用；原始截断文本尚未到达 not enough to kill anyone 这一关键反驳。"
+        },
+        "S": {
+          "fact_completeness": "complete",
+          "fact_reason": "完整保留起火条件、氧气离开、人员死亡和保护珍本的目的关系，未漏掉后半句。完整性不代表这些关系已经拆成独立原子事实。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "If、all oxygen、all who are inside、Yale library 与 in order to protect 均保留。",
+          "evidence_sufficiency": "sufficient",
+          "evidence_reason": "E2 完整答案解释气体灭火并明确说降低氧气比例但不足以杀人，直接反驳 all oxygen leaves / killing all who are inside 的关键断言。FALSE 不需要每个背景事实都另行穷尽证明。"
+        }
+      },
+      "second_pass_note": "第二遍确认反驳确实在选中的 E2 答案末尾，完整复制带回了旧截断引用缺失的限定；位置正确和证据充分分别核对。"
+    },
+    {
+      "id": "MFR-1255",
+      "input_sha256": "848163bb1c12bfc7e9b2055640a3da26b14561a39d7beace63a475d0a6b2f5c6",
+      "arms": {
+        "H": {
+          "fact_completeness": "complete",
+          "fact_reason": "抽取完整保留具体学校和改为穆斯林学校的事件。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "Sri Lanka、Ehelepola Walawwa Mansion、will be converted 和 Muslim school 均保留。",
+          "evidence_sufficiency": "sufficient",
+          "evidence_reason": "No 必须与 E1 对应问题一起读；在该固定 QA 对应的改建新闻事件语境下，问题指向同一学校和同一改建事项，直接否认该事项。"
+        },
+        "S": {
+          "fact_completeness": "complete",
+          "fact_reason": "抽取完整保留具体学校和改为穆斯林学校的事件。",
+          "qualifier_attribution_retention": "retained",
+          "qualifier_reason": "Sri Lanka、Ehelepola Walawwa Mansion、will be converted 和 Muslim school 均保留。",
+          "evidence_sufficiency": "sufficient",
+          "evidence_reason": "完整选中相同 E1 问答，No 与问题结合可反驳当前报道的改建事项；该评审不外推成学校在任何未来时刻都不可能改建。"
+        }
+      },
+      "second_pass_note": "重新将短答 No 与完整问题、学校名称及当前报道事件对应；没有把裸 No 或题外未来可能性当作证据。"
+    }
+  ]
+}

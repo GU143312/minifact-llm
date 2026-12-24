@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniFact · 证据与抽取核对</title>
+<style>
+:root {--ink:#1a3043;--slate:#526478;--mint:#00695c;--line:#d6e0e4;--soft:#ebf5f1}
+* {box-sizing:border-box}
+body {margin:0;background:#f3f6f7;color:var(--ink);font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main {max-width:1060px;margin:auto;padding:16px}
+header,.row,nav {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header {justify-content:space-between;padding:4px 0 12px}
+h1,h2,h3,p {margin:5px 0 10px}
+h1 {font-size:21px} h2 {font-size:18px} h3 {font-size:16px}
+small,.sub {font-size:14px;color:var(--slate)}
+section,details {background:white;border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}
+details {padding:10px 16px}summary{cursor:pointer;font-weight:600}
+button,select,input,textarea {font:inherit;color:inherit;background:white;border:1px solid #bcccd0;border-radius:7px;padding:7px 11px}
+button,select,label {cursor:pointer} button:hover,select:focus {border-color:var(--mint)}button:disabled {opacity:.5;cursor:default}
+.main {background:var(--mint);border-color:var(--mint);color:white;font-weight:600}
+input[type=checkbox] {width:18px;height:18px;vertical-align:middle;accent-color:var(--mint)}
+input[type=text] {max-width:160px} textarea{width:100%;min-height:72px}
+#source {font:600 20px/1.52 Georgia,"Times New Roman",serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.quote {display:block;white-space:pre-wrap;overflow-wrap:anywhere;padding:10px 13px;border-left:3px solid #71ae99;background:#f1f7f6;margin-bottom:8px}
+p,.answer {white-space:pre-wrap;overflow-wrap:anywhere}
+.qa,.part {border-top:1px solid var(--line);padding:10px 0}
+.qa:first-child {border:0} .qa .answer{color:#304c61}
+.badge,.choice {border-radius:7px;padding:4px 10px;background:var(--soft);color:var(--mint);font-weight:600}
+.choice {padding:10px 18px;border:1px solid var(--line);background:white;color:var(--ink)}
+.choice[aria-pressed=true] {background:var(--mint);color:white}
+.muted {background:#fff5e0;color:#794e0c}
+footer {position:sticky;bottom:0;padding:12px 0;background:#f3f6f7;border-top:1px solid var(--line)}
+progress {width:100%;height:10px;accent-color:var(--mint)}
+.warn {color:#9b3415} .ok {color:#00695c} #state {font-weight:600}
+.flex {flex:1} .tiny {font-size:14px} #labels {align-items:stretch}
+@media(max-width:660px){main{padding:8px}section{padding:13px}#source{font-size:18px}.choice{padding:8px}button{padding:7px 9px}}
+</style>
+<main>
+<header><h1>MiniFact　<span id="who"></span> · 逐条核对</h1><span id="total"></span></header>
+<nav>
+<select id="group" aria-label="任务"><option value="priority">① 旧分歧 · 8</option><option value="relation">② 新闻与证据 · 102</option><option value="alignment">③ 主张对齐 · 60</option></select>
+<select id="index" aria-label="跳到题目"></select>
+<button id="todo">下一条未确认</button>
+<span class="flex"></span><button id="load">导入进度</button><input type="file" hidden id="file" accept=".json"><button id="save">导出记录</button>
+</nav>
+<progress id="progress" max="170" value="0"></progress>
+<details id="guide" open><summary>怎么核对</summary>
+<p>第一、二组先独立做。只看这条原句、背景和下面的问答，写一句理由，注明关键的 E 编号。不要搜索、看同伴答案或把问题里的猜测当成证据。支持要覆盖所有关键点。反驳要有至少一个必要条件冲突。题意清楚但少了证据，选证据不足。存在影响结论的不同读法，或证据直接冲突无法消解，选有歧义。</p>
+<p>第三组已有 Agent 草稿，请逐项纠正。主张是一件能核对的事。比如“小陈周一买两本书，又退了一本”，买和退是两件可分别确认的事。“又退了一本”单独看缺主语。看它有没有用上下文补全，再判断能否独立成立。忠实要求保留原意，不遗漏重要限制，不额外编造。不要判断新闻本身真假。核心事实和日期、数量等限制分开勾选。被拒的项也判断独立和忠实，但不计入程序实际覆盖。没有预测时仍核对空包。</p>
+<p class="sub">每次修改会取消本题确认。未全部做完也可随时导出，再用“导入进度”继续。浏览器清理数据可能丢失进度。各自使用自己的 A 或 B 包，完成前别互看。只能确认自己亲自核对的条目。页面完全离线。</p>
+</details>
+<details id="person"><summary>填写者和先前接触情况（导出时填写）</summary>
+<div class="row"><input type="text" id="code" placeholder="个人代号，不用真名" aria-label="个人代号">
+<select id="exposure" aria-label="先前接触"><option value="">此前看过本轮答案吗</option><option value="none">未看过</option><option value="some">看过部分案例或汇总</option><option value="all">看过完整答案</option><option value="unsure">不确定</option></select></div>
+<label><input id="consent" type="checkbox"> 我只确认亲自核对的条目，记录真实接触情况，未与另一位审阅者交换本轮判断。</label></details>
+<section><div class="row"><span class="badge" id="id"></span><span id="status"></span><span class="flex"></span><span class="sub" id="meta"></span></div><h2>需要核对的完整原句</h2><div id="source" lang="en"></div></section>
+<section id="content"></section>
+<section id="controls"><div id="labels" class="row"></div>
+<label for="why" id="whyLabel"></label><textarea id="why" placeholder="请在这里写下判断依据"></textarea></section>
+<footer><div class="row"><button id="prev">上一条</button><button id="next">下一条</button><span id="state" class="flex tiny" aria-live="polite"></span><button id="confirm" class="main">确认并继续</button></div></footer>
+</main>
+<script type="application/json" id="data">__PACKET__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const {slot,hash,items:allItems}=JSON.parse($("data").textContent);
+const carried=slot==="A"?8:0;
+const items=allItems.slice(carried);
+if(carried){
+ $("group").querySelector('[value=priority]').remove();
+ $("group").options[0].textContent="① 新闻与证据 · 102";
+ $("group").options[1].textContent="② 主张对齐 · 60";
+ $("progress").max=items.length;
+ const note=document.createElement("div");note.className="badge";
+ note.textContent="已沿用 12 月 1 日的 8 条初审和 2 条补充说明。这些题无需重填。下方只统计新项目。";
+ $("guide").before(note);
+ const guide=$("guide").querySelectorAll("p");
+ guide[0].textContent=guide[0].textContent.replace("第一、二组","第一组");
+ guide[1].textContent=guide[1].textContent.replace("第三组","第二组");
+}
+const storage="minifact-review-"+slot+"-"+hash;
+let local={slot,hash,answers:{},reviewer:"",exposure:""},i=0;
+const clone=x=>JSON.parse(JSON.stringify(x));
+const msg=(s,bad=false)=>{$("state").textContent=s;$("state").className="flex tiny "+(bad?"warn":"ok")};
+const node=(tag,txt,cls="")=>{let x=document.createElement(tag);x.textContent=txt;x.className=cls;return x};
+const current=()=>items[i],ans=()=>local.answers[current().key];
+function store(){try{localStorage.setItem(storage,JSON.stringify(local))}catch(e){msg("未能本地保存，请导出记录。",true)}}
+function edited(){ans().confirmed=false;delete ans().at;msg("改动后请确认本题");store();sync()}
+function sync(){
+ let k=items.filter(x=>local.answers[x.key]?.confirmed).length;
+ $("progress").value=k;$("total").textContent="已确认 "+k+" / "+items.length;
+ $("status").textContent=ans()?.confirmed?"已确认":"待确认";
+ $("status").className=ans()?.confirmed?"ok":"warn";
+ $("index").replaceChildren();
+ for(let j=0;j<items.length;j++)if(items[j].kind===current().kind){
+   let op=node("option",(local.answers[items[j].key]?.confirmed?"✓ ":"○ ")+items[j].key);
+   op.value=j;op.selected=j===i;$("index").append(op);
+ }
+ $("prev").disabled=i===0;$("next").disabled=i===items.length-1;
+}
+function checkbox(box,text,val,fn){
+ const label=node("label",""),c=node("input","");c.type="checkbox";c.checked=val;
+ c.onchange=()=>{fn(c.checked);edited()};label.append(c,document.createTextNode(text));box.append(label);return c;
+}
+function choices(){
+ let holder=$("labels");holder.replaceChildren();
+ if(current().kind==="alignment")return;
+ for(let [v,t] of Object.entries({S:"支持",R:"反驳",I:"证据不足",A:"有歧义"})){
+   let b=node("button",t,"choice");b.setAttribute("aria-pressed",String(ans().label===v));
+   b.onclick=()=>{ans().label=v;edited();choices()};holder.append(b);
+ }
+}
+function align(x,box){
+ box.append(node("span","Agent 预填 · 请独立核对","badge muted"),node("h2","原句的参考主张"));
+ x.facts.forEach(f=>box.append(node("p",f.fact_id+"　"+f.proposition)));
+ if(!x.predictions.length)box.append(node("p","程序没有读到有效列表。请按空包确认。本条错误代码为 "+x.errors.join("、"),"warn"));
+ x.predictions.forEach((p,j)=>{
+  const div=node("div","","part"),v=ans().values[j],r=p.item;
+  div.append(node("h3","输出 "+(j+1)+"　"+(p.accepted?"已接受　原文 ["+p.span.join(", ")+")":"已拒绝")));
+  div.append(node("div",r?.quote||JSON.stringify(r),"quote"));
+  if(r?.proposition)div.append(node("p","实际改写　"+r.proposition));
+  if(r?.context_quotes?.length)div.append(node("p","补充原文　"+r.context_quotes.join(" / ")));
+  let flags=node("div","","row");
+  checkbox(flags,"能单独核对一件事",v.atomic,b=>v.atomic=b);
+  checkbox(flags,"忠实保留原意",v.faithful,b=>v.faithful=b);
+  div.append(flags,node("p","勾选实际覆盖的核心事实，再勾选其中保留的限制。","sub"));
+  for(let f of x.facts){
+    let fd=node("div","","part"),qrow=node("div","","row tiny"),id=f.fact_id;
+    checkbox(fd,id+" "+f.proposition,v.fact_ids.includes(id),b=>{
+      if(b)v.fact_ids.push(id);else{v.fact_ids=v.fact_ids.filter(t=>t!==id);v.retained_qualifiers=v.retained_qualifiers.filter(q=>q[0]!==id)}
+      render(false);
+    });
+    for(let q of f.qualifiers){
+      let pair=[id,q.qualifier_id],match=a=>a[0]===id&&a[1]===q.qualifier_id;
+      const c=checkbox(qrow,q.text,v.retained_qualifiers.some(match),b=>{if(b)v.retained_qualifiers.push(pair);else v.retained_qualifiers=v.retained_qualifiers.filter(a=>!match(a))});
+      c.disabled=!v.fact_ids.includes(id);
+    }
+    fd.append(qrow);div.append(fd);
+  }
+  box.append(div);
+ });
+}
+function render(top=true){
+ const x=current(),isA=x.kind==="alignment";
+ if(!ans())local.answers[x.key]={confirmed:false,reason:"",...(isA?{values:clone(x.draft)}:{label:""})};
+ $("group").value=x.kind;$("id").textContent=x.key;$("source").textContent=x.source;
+ $("meta").textContent=Object.values(x.context||{}).filter(Boolean).join(" · ");
+ let box=$("content");box.replaceChildren();
+ if(isA)align(x,box);else{
+  box.append(node("h2","给定的证据"));
+  x.evidence.forEach((e,j)=>{let d=node("div","","qa");d.append(node("h3","E"+(j+1)+"　"+e.question),node("div",e.answer,"answer"));box.append(d)});
+ }
+ choices();$("whyLabel").textContent=isA?"备注或拿不准之处（可留空）":"判断理由（必填，请写出 E 编号）";
+ $("why").value=ans().reason;sync();
+ if(top)window.scrollTo(0,0);
+}
+function go(j){if(j<0||j>=items.length)return;i=j;msg("");render()}
+$("prev").onclick=()=>go(i-1);$("next").onclick=()=>go(i+1);
+$("index").onchange=e=>go(Number(e.target.value));
+$("group").onchange=e=>go(items.findIndex(x=>x.kind===e.target.value));
+$("why").oninput=e=>{ans().reason=e.target.value;edited()};
+$("todo").onclick=()=>{for(let j=1;j<=items.length;j++){let k=(i+j)%items.length;if(!local.answers[items[k].key]?.confirmed){go(k);return}}msg("已全部核对，可以导出。")};
+$("confirm").onclick=()=>{
+ const a=ans();
+ if(current().kind!=="alignment"&&(!a.label||!a.reason.trim()||!current().evidence.some((_,j)=>new RegExp("E"+(j+1)+"(?![0-9])","i").test(a.reason)))){msg("请选择类别，并在理由中写出本题的 E 编号。",true);return}
+ a.confirmed=true;a.at=new Date().toISOString();store();sync();
+ if(i<items.length-1)go(i+1);else msg("本题已确认。请检查剩余题目并导出。");
+};
+function updateFields(){$("code").value=local.reviewer||"";$("exposure").value=local.exposure||"";$("consent").checked=false}
+$("code").oninput=()=>{local.reviewer=$("code").value.trim();store()};
+$("exposure").onchange=()=>{local.exposure=$("exposure").value;store()};
+$("save").onclick=()=>{
+ const signed=$("consent").checked&&local.reviewer&&local.exposure;
+ if(!signed&&!confirm("尚未填写代号、接触情况或亲自核对声明。仅导出进度，不能作为正式回收，可以吗？")){$("person").open=true;return}
+ const out={...local,attested:!!signed,exported_at:new Date().toISOString()};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:"application/json"}));
+ const a=node("a","");a.href=url;a.download="MiniFact_"+slot+(signed?"_核对记录":"_进度")+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+$("load").onclick=()=>$("file").click();
+$("file").onchange=async e=>{
+ try{
+  const v=JSON.parse(await e.target.files[0].text());
+  if(v.slot!==slot||v.hash!==hash||typeof v.answers!=="object"||!v.answers)throw Error();
+  for(let [key,a] of Object.entries(v.answers)){
+    let x=allItems.find(x=>x.key===key);if(!x||typeof a.reason!=="string"||typeof a.confirmed!=="boolean")throw Error();
+    if(x.kind==="alignment"&&(!Array.isArray(a.values)||a.values.length!==x.predictions.length||a.values.some(r=>!Array.isArray(r.fact_ids)||!Array.isArray(r.retained_qualifiers))))throw Error();
+  }
+  if(!confirm("以这份进度替换本页面已保存的进度？"))return;
+  local=v;updateFields();store();render();$("todo").click();
+ }catch(err){msg("导入失败。请用同一版本、同一审阅代号的记录。",true)}
+ finally{e.target.value=""}
+};
+$("who").textContent="审阅 "+slot;
+try{let v=JSON.parse(localStorage.getItem(storage));if(v&&v.hash===hash&&v.slot===slot)local=v}catch(e){}
+updateFields();
+const resumeAt=items.findIndex(t=>!local.answers[t.key]?.confirmed);
+if(resumeAt>=0)i=resumeAt;
+render();
+</script>
+</html>

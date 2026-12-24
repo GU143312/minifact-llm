@@ -1,0 +1,982 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-30T20:46:01.854542+00:00",
+  "run_sha256": "245dcb827a83787c5d80c94b2ff089b6eb266177ff2ad700e7a4fbef080a4d73",
+  "cases": [
+    {
+      "id": "MFR-1165",
+      "source": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+      "context": {
+        "claim_date": "2020-03-04",
+        "speaker": "President Trump Fans",
+        "location_ISO_code": "US"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "How many votes did Biden and Sanders combined get in the 2020 California primaries",
+          "answer": "They both combined for 1, 842, 471 votes"
+        },
+        {
+          "id": "E2",
+          "question": "How many votes did Trump get in the 2020 California Primaries s",
+          "answer": "He got 1, 486, 415 votes"
+        }
+      ],
+      "arms": {
+        "H": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 135,
+                "proposition": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "approved": true,
+            "error": null,
+            "citation": {
+              "verdict": "FALSE",
+              "evidence_id": "E2",
+              "quote": "He got 1, 486, 415 votes"
+            }
+          },
+          "selected_evidence": [],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "REFUTED",
+          "termination_reason": "hidden_review_approved",
+          "decision_source": "candidate",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":\"FALSE\",\"evidence_id\":\"E2\",\"quote\":\"He got 1, 486, 415 votes\"}",
+              "ended_with_eos": true
+            }
+          ]
+        },
+        "S": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 135,
+                "proposition": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": false,
+            "selected": [],
+            "error": "label_not_proposed_binary"
+          },
+          "selected_evidence": [],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "SUPPORTED",
+          "termination_reason": "selection_empty_or_invalid",
+          "decision_source": "direct",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":\"TRUE or FALSE\",\"evidence_ids\":[\"E1\",\"E2\"]}",
+              "ended_with_eos": true
+            }
+          ]
+        }
+      },
+      "input_sha256": "2407661a63668dd80559386ba4e2b1e63ff9138b686c1908f63c8d4d7d2539e4"
+    },
+    {
+      "id": "MFI-D-0016",
+      "source": "Over 200,000 NHS nurses have resigned since 2010.",
+      "context": {
+        "claim_date": "2019-11-01",
+        "speaker": "Full Fact",
+        "location_ISO_code": "GB"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "How many nurses have voluntary resigned from 2010-2018?",
+          "answer": "Over the eight years from 2010 to 2018, just under 97,000 of the 200,000 nurses and health visitors had ‘voluntary resignation’ recorded as a reason for leaving."
+        },
+        {
+          "id": "E2",
+          "question": "Does the NHS now have 200,000 fewer nurses than in 2010?",
+          "answer": "No"
+        },
+        {
+          "id": "E3",
+          "question": "Is the figure quoted of 200,000 just for resignations?",
+          "answer": "No"
+        }
+      ],
+      "arms": {
+        "H": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Over 200,000 NHS nurses have resigned since 2010.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Over 200,000 NHS nurses have resigned since 2010.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 49,
+                "proposition": "Over 200,000 NHS nurses have resigned since 2010.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "selected_evidence": [],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "SUPPORTED",
+          "termination_reason": "hidden_review_not_approved",
+          "decision_source": "direct",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}",
+              "ended_with_eos": true
+            }
+          ]
+        },
+        "S": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Over 200,000 NHS nurses have resigned since 2010.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Over 200,000 NHS nurses have resigned since 2010.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 49,
+                "proposition": "Over 200,000 NHS nurses have resigned since 2010.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "selected": [
+              {
+                "id": "E1",
+                "question": "How many nurses have voluntary resigned from 2010-2018?",
+                "answer": "Over the eight years from 2010 to 2018, just under 97,000 of the 200,000 nurses and health visitors had ‘voluntary resignation’ recorded as a reason for leaving.",
+                "answer_start_idx": 0,
+                "answer_end_idx": 161
+              },
+              {
+                "id": "E2",
+                "question": "Does the NHS now have 200,000 fewer nurses than in 2010?",
+                "answer": "No",
+                "answer_start_idx": 0,
+                "answer_end_idx": 2
+              },
+              {
+                "id": "E3",
+                "question": "Is the figure quoted of 200,000 just for resignations?",
+                "answer": "No",
+                "answer_start_idx": 0,
+                "answer_end_idx": 2
+              }
+            ],
+            "error": null
+          },
+          "selected_evidence": [
+            {
+              "id": "E1",
+              "question": "How many nurses have voluntary resigned from 2010-2018?",
+              "answer": "Over the eight years from 2010 to 2018, just under 97,000 of the 200,000 nurses and health visitors had ‘voluntary resignation’ recorded as a reason for leaving.",
+              "answer_start_idx": 0,
+              "answer_end_idx": 161
+            },
+            {
+              "id": "E2",
+              "question": "Does the NHS now have 200,000 fewer nurses than in 2010?",
+              "answer": "No",
+              "answer_start_idx": 0,
+              "answer_end_idx": 2
+            },
+            {
+              "id": "E3",
+              "question": "Is the figure quoted of 200,000 just for resignations?",
+              "answer": "No",
+              "answer_start_idx": 0,
+              "answer_end_idx": 2
+            }
+          ],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "REFUTED",
+          "termination_reason": "selected_evidence_confirmed",
+          "decision_source": "selected_evidence_check",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":\"FALSE\",\"evidence_ids\":[\"E1\",\"E2\",\"E3\"]}",
+              "ended_with_eos": true
+            },
+            {
+              "role": "verify",
+              "raw_response": "FALSE",
+              "ended_with_eos": true
+            }
+          ]
+        }
+      },
+      "input_sha256": "604d5f18962bd740745dbffdbeb1597a8900625ffa8944abbcd3cfea471b8791"
+    },
+    {
+      "id": "MFI-D-0008",
+      "source": "North Korea cancels all communication with South Korea.",
+      "context": {
+        "claim_date": "2020-06-09",
+        "speaker": "Alexander Smith, Yuliya Talmazan",
+        "location_ISO_code": "KP"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "Did North Korea declare it was cutting communication with South Korea around June 2020?",
+          "answer": "Yes"
+        },
+        {
+          "id": "E2",
+          "question": "Did North Korea actually stop communicating with South Korea as it announced it would?",
+          "answer": "South Korea confirmed that North Korea did not answer its military hotline for the first time since it was restored in 2018, according to a defense ministry spokeswoman."
+        }
+      ],
+      "arms": {
+        "H": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "North Korea cancels all communication with South Korea.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "North Korea cancels all communication with South Korea.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 55,
+                "proposition": "North Korea cancels all communication with South Korea.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "selected_evidence": [],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "SUPPORTED",
+          "termination_reason": "hidden_review_not_approved",
+          "decision_source": "direct",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}",
+              "ended_with_eos": true
+            }
+          ]
+        },
+        "S": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "North Korea cancels all communication with South Korea.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "North Korea cancels all communication with South Korea.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 55,
+                "proposition": "North Korea cancels all communication with South Korea.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "selected": [
+              {
+                "id": "E1",
+                "question": "Did North Korea declare it was cutting communication with South Korea around June 2020?",
+                "answer": "Yes",
+                "answer_start_idx": 0,
+                "answer_end_idx": 3
+              },
+              {
+                "id": "E2",
+                "question": "Did North Korea actually stop communicating with South Korea as it announced it would?",
+                "answer": "South Korea confirmed that North Korea did not answer its military hotline for the first time since it was restored in 2018, according to a defense ministry spokeswoman.",
+                "answer_start_idx": 0,
+                "answer_end_idx": 169
+              }
+            ],
+            "error": null
+          },
+          "selected_evidence": [
+            {
+              "id": "E1",
+              "question": "Did North Korea declare it was cutting communication with South Korea around June 2020?",
+              "answer": "Yes",
+              "answer_start_idx": 0,
+              "answer_end_idx": 3
+            },
+            {
+              "id": "E2",
+              "question": "Did North Korea actually stop communicating with South Korea as it announced it would?",
+              "answer": "South Korea confirmed that North Korea did not answer its military hotline for the first time since it was restored in 2018, according to a defense ministry spokeswoman.",
+              "answer_start_idx": 0,
+              "answer_end_idx": 169
+            }
+          ],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "REFUTED",
+          "termination_reason": "selected_evidence_confirmed",
+          "decision_source": "selected_evidence_check",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":\"FALSE\",\"evidence_ids\":[\"E1\",\"E2\"]}",
+              "ended_with_eos": true
+            },
+            {
+              "role": "verify",
+              "raw_response": "FALSE",
+              "ended_with_eos": true
+            }
+          ]
+        }
+      },
+      "input_sha256": "01f1237947a94f04d2503d9a6419e378fd2f01bac6375a87a3fc039e4c21dcac"
+    },
+    {
+      "id": "MFI-D-0026",
+      "source": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+      "context": {
+        "claim_date": "2019-04-10",
+        "speaker": "William Ruto",
+        "location_ISO_code": "KE"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "In 2017, did the Kenyan Government manifesto say they would construct 57 mega dams?",
+          "answer": "Yes"
+        },
+        {
+          "id": "E2",
+          "question": "In 2017, did the Kenyan Government manifesto say they would construct 57 mega dams?",
+          "answer": "The wording was actually \"complete 57 mega dams\". Some of the dams had previously started construction."
+        }
+      ],
+      "arms": {
+        "H": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 91,
+                "proposition": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "selected_evidence": [],
+          "direct_verdict": "NOT_ENOUGH_INFO",
+          "candidate_verdict": "REFUTED",
+          "verdict": "NOT_ENOUGH_INFO",
+          "termination_reason": "hidden_review_not_approved",
+          "decision_source": "direct",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}",
+              "ended_with_eos": true
+            }
+          ]
+        },
+        "S": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 91,
+                "proposition": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "selected": [
+              {
+                "id": "E1",
+                "question": "In 2017, did the Kenyan Government manifesto say they would construct 57 mega dams?",
+                "answer": "Yes",
+                "answer_start_idx": 0,
+                "answer_end_idx": 3
+              },
+              {
+                "id": "E2",
+                "question": "In 2017, did the Kenyan Government manifesto say they would construct 57 mega dams?",
+                "answer": "The wording was actually \"complete 57 mega dams\". Some of the dams had previously started construction.",
+                "answer_start_idx": 0,
+                "answer_end_idx": 103
+              }
+            ],
+            "error": null
+          },
+          "selected_evidence": [
+            {
+              "id": "E1",
+              "question": "In 2017, did the Kenyan Government manifesto say they would construct 57 mega dams?",
+              "answer": "Yes",
+              "answer_start_idx": 0,
+              "answer_end_idx": 3
+            },
+            {
+              "id": "E2",
+              "question": "In 2017, did the Kenyan Government manifesto say they would construct 57 mega dams?",
+              "answer": "The wording was actually \"complete 57 mega dams\". Some of the dams had previously started construction.",
+              "answer_start_idx": 0,
+              "answer_end_idx": 103
+            }
+          ],
+          "direct_verdict": "NOT_ENOUGH_INFO",
+          "candidate_verdict": "REFUTED",
+          "verdict": "REFUTED",
+          "termination_reason": "selected_evidence_confirmed",
+          "decision_source": "selected_evidence_check",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":\"FALSE\",\"evidence_ids\":[\"E1\",\"E2\"]}",
+              "ended_with_eos": true
+            },
+            {
+              "role": "verify",
+              "raw_response": "FALSE",
+              "ended_with_eos": true
+            }
+          ]
+        }
+      },
+      "input_sha256": "35afea4dcb8bc9d85183d1fa31c8a99c052bdd0af68fb00a4ad0f4b22fa93409"
+    },
+    {
+      "id": "MFI-D-0023",
+      "source": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+      "context": {
+        "claim_date": "2019-06-28",
+        "speaker": "Wycliffe Oparanya",
+        "location_ISO_code": "KE"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "How much money have county Governments in Kenya cumulatively received  from the consolidated fund revenue budget?",
+          "answer": "National-Treasury-on-County-Fiscal-Transfers shows KSh1.3 trillion transferred to counties in Kenya."
+        }
+      ],
+      "arms": {
+        "H": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 171,
+                "proposition": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "approved": false,
+            "error": null,
+            "citation": null
+          },
+          "selected_evidence": [],
+          "direct_verdict": "NOT_ENOUGH_INFO",
+          "candidate_verdict": "REFUTED",
+          "verdict": "NOT_ENOUGH_INFO",
+          "termination_reason": "hidden_review_not_approved",
+          "decision_source": "direct",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":null,\"evidence_id\":null,\"quote\":null}",
+              "ended_with_eos": true
+            }
+          ]
+        },
+        "S": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 171,
+                "proposition": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "selected": [],
+            "error": null
+          },
+          "selected_evidence": [],
+          "direct_verdict": "NOT_ENOUGH_INFO",
+          "candidate_verdict": "REFUTED",
+          "verdict": "NOT_ENOUGH_INFO",
+          "termination_reason": "selection_empty_or_invalid",
+          "decision_source": "direct",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":null,\"evidence_ids\":null}",
+              "ended_with_eos": true
+            }
+          ]
+        }
+      },
+      "input_sha256": "77dd27738c6dc4db3710eceb1ec01c6dc399b221dc3232ef773c43a343c086c7"
+    },
+    {
+      "id": "MFR-2797",
+      "source": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+      "context": {
+        "claim_date": "2018-11-12",
+        "speaker": "Michael Vincent",
+        "location_ISO_code": "US"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "Does Yale have a rare book library?",
+          "answer": "Yes"
+        },
+        {
+          "id": "E2",
+          "question": "Does the Beinecke Library have a fire-extinguishing system removes the air from the book stacks dooming anyone inside to a slow death by asphyxiation?",
+          "answer": "There is a kernal of truth to this. Instead of water sprinklers that would harm the rare books collections, a combination of halon and Inergen gases would be pumped into the stacks to stop the combustion process, and thus the spread of fire.\n\nThey do lower the percentage of oxygen, but not enough to kill anyone."
+        },
+        {
+          "id": "E3",
+          "question": "What is Inergen?",
+          "answer": "Inergen is a breathable fire extinguishing agent."
+        }
+      ],
+      "arms": {
+        "H": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 134,
+                "proposition": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": false,
+            "approved": false,
+            "error": "missing_eos",
+            "citation": null
+          },
+          "selected_evidence": [],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "SUPPORTED",
+          "termination_reason": "hidden_review_not_approved",
+          "decision_source": "direct",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":\"FALSE\",\"evidence_id\":\"E2\",\"quote\":\"There is a kernal of truth to this. Instead of water sprinklers that would harm the rare books collections, a combination of halon and Inergen gases would be pumped into the stacks to stop the combustion process, and thus the spread",
+              "ended_with_eos": false
+            }
+          ]
+        },
+        "S": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 134,
+                "proposition": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "selected": [
+              {
+                "id": "E2",
+                "question": "Does the Beinecke Library have a fire-extinguishing system removes the air from the book stacks dooming anyone inside to a slow death by asphyxiation?",
+                "answer": "There is a kernal of truth to this. Instead of water sprinklers that would harm the rare books collections, a combination of halon and Inergen gases would be pumped into the stacks to stop the combustion process, and thus the spread of fire.\n\nThey do lower the percentage of oxygen, but not enough to kill anyone.",
+                "answer_start_idx": 0,
+                "answer_end_idx": 313
+              }
+            ],
+            "error": null
+          },
+          "selected_evidence": [
+            {
+              "id": "E2",
+              "question": "Does the Beinecke Library have a fire-extinguishing system removes the air from the book stacks dooming anyone inside to a slow death by asphyxiation?",
+              "answer": "There is a kernal of truth to this. Instead of water sprinklers that would harm the rare books collections, a combination of halon and Inergen gases would be pumped into the stacks to stop the combustion process, and thus the spread of fire.\n\nThey do lower the percentage of oxygen, but not enough to kill anyone.",
+              "answer_start_idx": 0,
+              "answer_end_idx": 313
+            }
+          ],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "REFUTED",
+          "termination_reason": "selected_evidence_confirmed",
+          "decision_source": "selected_evidence_check",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":\"FALSE\",\"evidence_ids\":[\"E2\"]}",
+              "ended_with_eos": true
+            },
+            {
+              "role": "verify",
+              "raw_response": "FALSE",
+              "ended_with_eos": true
+            }
+          ]
+        }
+      },
+      "input_sha256": "572a9931861e043cc4013ed9d23c0783e2972859fcca7fd607e42053eb73b249"
+    },
+    {
+      "id": "MFR-1255",
+      "source": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+      "context": {
+        "claim_date": "2020-02-11",
+        "speaker": "රොබින් හුඩ් - Robin Hood",
+        "location_ISO_code": "LK"
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "question": "Is Sri Lanka's Ehelepola Walawwa Mansion school being converted into a Muslim school?",
+          "answer": "No"
+        }
+      ],
+      "arms": {
+        "H": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 84,
+                "proposition": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "approved": true,
+            "error": null,
+            "citation": {
+              "verdict": "FALSE",
+              "evidence_id": "E1",
+              "quote": "No"
+            }
+          },
+          "selected_evidence": [],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "REFUTED",
+          "termination_reason": "hidden_review_approved",
+          "decision_source": "candidate",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":\"FALSE\",\"evidence_id\":\"E1\",\"quote\":\"No\"}",
+              "ended_with_eos": true
+            }
+          ]
+        },
+        "S": {
+          "extraction": {
+            "raw_items": [
+              {
+                "quote": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+                "proposition": null,
+                "context_quotes": []
+              }
+            ],
+            "accepted": [
+              {
+                "claim": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+                "quote_index": 0,
+                "start_idx": 0,
+                "end_idx": 84,
+                "proposition": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+                "proposition_status": "literal_quote_unverified_semantics",
+                "context_dependencies": [],
+                "guard_flags": [],
+                "semantic_status": "not_independently_verified"
+              }
+            ],
+            "rejected": [],
+            "errors": []
+          },
+          "fallback_to_D": false,
+          "evidence_review": {
+            "valid": true,
+            "selected": [
+              {
+                "id": "E1",
+                "question": "Is Sri Lanka's Ehelepola Walawwa Mansion school being converted into a Muslim school?",
+                "answer": "No",
+                "answer_start_idx": 0,
+                "answer_end_idx": 2
+              }
+            ],
+            "error": null
+          },
+          "selected_evidence": [
+            {
+              "id": "E1",
+              "question": "Is Sri Lanka's Ehelepola Walawwa Mansion school being converted into a Muslim school?",
+              "answer": "No",
+              "answer_start_idx": 0,
+              "answer_end_idx": 2
+            }
+          ],
+          "direct_verdict": "SUPPORTED",
+          "candidate_verdict": "REFUTED",
+          "verdict": "REFUTED",
+          "termination_reason": "selected_evidence_confirmed",
+          "decision_source": "selected_evidence_check",
+          "review_outputs": [
+            {
+              "role": "feedback",
+              "raw_response": "{\"verdict\":\"FALSE\",\"evidence_ids\":[\"E1\"]}",
+              "ended_with_eos": true
+            },
+            {
+              "role": "verify",
+              "raw_response": "FALSE",
+              "ended_with_eos": true
+            }
+          ]
+        }
+      },
+      "input_sha256": "848163bb1c12bfc7e9b2055640a3da26b14561a39d7beace63a475d0a6b2f5c6"
+    }
+  ],
+  "scope": "All invoked H/S development reviews; no independent atomic gold; not blinded to prior model outputs."
+}

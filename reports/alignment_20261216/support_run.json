@@ -1,0 +1,102 @@
+{
+  "model": "lytang/MiniCheck-Flan-T5-Large",
+  "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+  "files": {
+    "added_tokens.json": "4b1c1345a66fdd00264819c5adfc3142debfbd3b03767a04f95a39ac2277ca21",
+    "config.json": "d8e91aa8739d845d2572fa8db9cb6523d06208c14fedb8f7623f49283a305653",
+    "generation_config.json": "3c4ec6a75c47200afbecd413ee6719007f701821d07b6c11a6c30237d3f9c854",
+    "special_tokens_map.json": "47389dd56434a0d7d32f736ba34e895b331461980af760e955b62d5c39912626",
+    "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+    "tokenizer.json": "ece24e1e7d9b5a26f4e68a9519b6ea1451474811b52a9da419c9145f1f458fc0",
+    "tokenizer_config.json": "284a01dc7b81f159449b96cd0d8814f6da64bbdb59833fe3b8398ea36a860550",
+    "pytorch_model.bin": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0"
+  },
+  "runtime": {
+    "torch": "2.10.0+cu128",
+    "transformers": "4.57.6",
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cuda": "12.8",
+    "dtype": "bfloat16",
+    "params": 783150080
+  },
+  "control": "abdde91cf95135018ceed8be8442eb50cf2b79daabac7e0f76e6f0810a4f5172",
+  "protocol_sha256": "c4493bf4b94e48fed2bdfddc651a458ce1fc10676ea6f6384c0df52e11414306",
+  "utc": "2026-12-16T02:03:29.472807+00:00",
+  "phases": {
+    "edits_test": {
+      "packet_count": 1472,
+      "unique": 17534,
+      "partial": 0,
+      "spans": 2283,
+      "probes": 376,
+      "drops": 15003,
+      "longest": 1595,
+      "chunks": 3813,
+      "utc": "2026-12-16T10:03:11.499426+00:00",
+      "seconds": 6873.515128180385,
+      "peak_bytes": 2589237760,
+      "measurements": "b288cb4782c2857902638e0e3a621cd380ad53126aa0b13e1fee8d4d7c65bd23",
+      "results": "5bcf1e3a66a689b519af7a9852e3b15a03b61f988d8ebbd0f3ac5d448600a530"
+    },
+    "news_test": {
+      "packet_count": 900,
+      "unique": 6117,
+      "partial": 32,
+      "spans": 4997,
+      "probes": 0,
+      "drops": 0,
+      "longest": 2030,
+      "chunks": 2190,
+      "utc": "2026-12-16T12:39:23.855238+00:00",
+      "seconds": 9302.497436399572,
+      "peak_bytes": 2589254144,
+      "measurements": "54cb449064ddffb5bea6aa52623627f9eea3e22442ebcdbc5aef800902ba86ad",
+      "results": "481d70ad148907e409ec60832792426ce8f4eac8dc07c1a85c3226763f47958f"
+    },
+    "news_reserve": {
+      "packet_count": 540,
+      "unique": 3853,
+      "partial": 36,
+      "spans": 2970,
+      "probes": 0,
+      "drops": 0,
+      "longest": 2025,
+      "chunks": 1345,
+      "utc": "2026-12-16T14:01:13.830988+00:00",
+      "seconds": 4878.805914910976,
+      "peak_bytes": 2576260608,
+      "measurements": "d386b52e53268631550e51bacb7b231918aeea34a4a4a562ee0149dca5e31353",
+      "results": "d3009b39f8efb1ee74603ab807d14f5542f3b2adca2074ad0a3b41768ae119f0"
+    },
+    "focus_test": {
+      "packet_count": 473,
+      "unique": 479,
+      "partial": 6,
+      "spans": 473,
+      "probes": 0,
+      "drops": 0,
+      "longest": 2012,
+      "chunks": 79,
+      "utc": "2026-12-16T14:03:32.407520+00:00",
+      "seconds": 136.62719290005043,
+      "peak_bytes": 2448266240,
+      "measurements": "6a08044217d1621bfa56d45e579f84c7a7bedb7f6380137c0ea78086372e1563",
+      "results": "8c4e31e842277995c1ccbf9fa9969a9288dc7dd3598566713ba4b53dfd314ab8"
+    },
+    "claims_test": {
+      "packet_count": 1185,
+      "unique": 1201,
+      "partial": 0,
+      "spans": 1193,
+      "probes": 0,
+      "drops": 0,
+      "longest": 1099,
+      "chunks": 173,
+      "utc": "2026-12-16T14:04:56.149993+00:00",
+      "seconds": 79.62761099962518,
+      "peak_bytes": 2418916864,
+      "measurements": "761eeec47b4b178603eab9003cf419285be86a21fc9a5d0d68c5823ec3756e79",
+      "results": "704654a322d7a57050c2c80b34812db1bb034d721a4f2f054eb9cdaa274b1ff0"
+    }
+  }
+}

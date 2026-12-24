@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MiniFact · 证据与判决</title>
+<style>
+:root{--paper:#f7f7f4;--surface:#fff;--ink:#142e36;--muted:#4c646a;--line:#dae3e3;--dark:#122f39;--good:#006953;--ok:#137560;--alert:#ac4424;--orange:#c45431;--blue:#255c9c;--accent:#135a58;--mist:#e4f3ef;--blush:#ffefe6;--sky:#e7eff7;--num:ui-monospace,"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;text-rendering:optimizeLegibility}
+body,button,select,input{font-variant-numeric:tabular-nums}button,select,input{font:inherit;color:inherit}button,select{cursor:pointer}button{border:0;background:none;padding:7px 12px;border-radius:7px;text-align:center;font-weight:600}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #d08820;outline-offset:3px}button:hover:not(:disabled){background:#e0ebe9}button:disabled{cursor:default;opacity:.45}
+a{color:var(--accent);text-underline-offset:3px}p,h1,h2,h3{margin:0}p+p{margin-top:9px}strong{font-weight:650}h1{font-size:clamp(24px,2.35vw,34px);line-height:1.35;letter-spacing:.01em}h2{font-size:21px;letter-spacing:.01em}h3{font-size:16px}small,.small{font-size:13px}span,small{overflow-wrap:anywhere}b{font-weight:650}
+.wrap{max-width:1260px;margin:auto;padding:0 34px}header{background:var(--dark);color:white}.identity,.flex,.shelf,.segments,nav,.filters,.pages{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.identity{justify-content:space-between;padding-block:15px}.brand{display:flex;gap:12px;align-items:center}.name{font-weight:700;letter-spacing:-.045em;font-size:24px}.dot{color:#85e5c2}.mark{width:26px;height:27px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px;transform:skewY(-9deg)}.mark i{background:#98ebce;border-radius:2px}.mark i:nth-child(2),.mark i:nth-child(3){background:#5baaa5}.mark i:last-child{background:transparent;border:2px solid #9ce4d6}.meta{font-size:13px;color:#cbdfdf}.meta b{color:#aae7d6;margin-right:12px}.brand-sub{display:inline-block;margin-left:6px;padding-left:16px;border-left:1px solid #506c73;color:#e0efef;font-size:15px;font-weight:500;letter-spacing:.08em}
+nav{gap:18px;flex-wrap:nowrap;overflow:auto;scrollbar-width:thin}nav button{color:#ccdcde;padding:11px 2px 12px;border-radius:0;flex:none;border-bottom:3px solid transparent;line-height:1.5;font-weight:500}nav button:hover:not(:disabled){background:transparent;color:white}nav button[aria-current="page"]{color:white;border-color:#83e0c2;font-weight:650}.bar{background:white;box-shadow:0 1px 0 var(--line)}.shelf{justify-content:space-between;min-height:71px;gap:10px;padding:12px 0}.shelf span,.sub,.muted{color:var(--muted)}.shelf .caption{font-size:13px}.segments{gap:3px;background:#edf2f2;padding:4px;border-radius:9px}.segments button{padding:6px 15px;font-size:14px}.segments button[aria-pressed=true],.segments button[aria-pressed=true]:hover{background:white;color:var(--accent);box-shadow:0 1px 4px #12313b26}.field{display:flex;align-items:center;gap:8px;font-size:14px}.field>span{font-size:13px;color:var(--muted)}select,input{background:white;border:1px solid #becdcf;border-radius:7px;min-height:37px;padding:6px 10px;font-size:14px;max-width:100%}input{cursor:text}
+main{padding-top:30px!important;padding-bottom:20px!important}.sub{font-size:14px}.lead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:0 0 21px}.lead .sub{margin-top:6px;max-width:890px}.eyebrow{letter-spacing:.13em;font-size:12px;font-weight:700;color:var(--good);margin-bottom:6px}.flag{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:4px 10px;border-radius:5px;background:var(--mist);color:var(--good);font-weight:650}.flag.fail{color:var(--alert);background:var(--blush)}.flag.fail:before,.flag.pass:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}.flag.info{background:var(--sky);color:var(--blue)}.flag.gray{background:#eef1f2;color:var(--muted)}
+.cards,.split,.explore{display:grid;gap:15px}.cards{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:17px}.split{grid-template-columns:1fr 1fr}.split>*{min-width:0}.explore{grid-template-columns:minmax(355px,38%) minmax(0,1fr);align-items:start}.box,.card{background:white;border:1px solid var(--line);border-radius:13px;padding:21px;min-width:0;box-shadow:0 2px 4px #163d4503}.box+.box,section+section,.box+.split,.split+.box,.split+.split,details+.box{margin-top:17px}.split>.box+.box,.explore>.box+.box{margin-top:0}
+.card{padding:18px 19px}.cardstat{display:flex;gap:0 13px;flex-wrap:wrap}.cardstat span{white-space:nowrap}.top,.pair{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}.top{margin-bottom:12px;align-items:center}.pair{gap:5px}.big{font-size:31px;letter-spacing:-.045em;line-height:1.3;font-weight:650;margin:8px 0}.big small{letter-spacing:0;color:var(--muted);font-weight:400}.positive{color:var(--good)}.negative{color:var(--alert)}.meter{position:relative;height:8px;border-radius:3px;margin:16px 0;background:#e9efef}.meter i{display:block;background:var(--ok);height:100%;border-radius:3px}.meter.bad i{background:var(--orange)}.meter b{display:block;position:absolute;top:-4px;width:2px;height:16px;background:var(--dark)}.insight{color:var(--muted);font-size:14px;line-height:1.8;background:#eff5f3;padding:14px 17px;border-left:3px solid #418c77;border-radius:3px;margin-top:15px}.insight b{color:var(--ink)}
+.twrap{max-width:100%;overflow:auto;scrollbar-width:thin}table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:14px}th,td{padding:10px 12px;border-bottom:1px solid #e3e9e9}th{text-align:right;font-size:13px;background:#f3f6f5;color:var(--muted);font-weight:550}th:first-child,td:first-child{text-align:left}td{font-family:var(--num)}td:first-child{font-family:inherit;font-weight:550}tbody tr:last-child>td{border-bottom:0}tbody tr:hover{background:#f6faf9}.boldrow{background:#edf7f3;color:#164f44}.boldrow td{font-weight:650}td small{font-family:"Segoe UI","Microsoft YaHei",system-ui;color:var(--muted);font-weight:400}td small{white-space:nowrap}.label{font-size:13px;color:var(--muted);font-weight:500}
+.rule{display:grid;grid-template-columns:115px minmax(80px,1fr) 70px;align-items:center;gap:13px;padding:8px 0}.rule strong{font-family:var(--num);font-size:14px;text-align:right}.barbg{height:10px;background:#e9f0ed;border-radius:3px;position:relative;overflow:hidden}.barbg i{display:block;height:100%;background:#649a9b;border-radius:3px}.rule:nth-of-type(2) i{background:var(--ok)}.rule span{font-size:14px}.separator{border:none;border-top:1px solid var(--line);margin:15px 0}summary{cursor:pointer;color:var(--accent);font-weight:600;margin:8px 0}.answer{padding:2px 7px;text-align:center;font-size:13px;background:#eff1f3;border-radius:4px;color:#475c66;font-family:"Segoe UI","Microsoft YaHei",system-ui}.S{background:var(--mist);color:var(--good)}.R{background:#fcece3;color:#95401d}.A{color:#644b88;background:#f1ebfa}.X{color:#852a37;background:#f9e7eb}
+.filters{margin-bottom:16px}.list{display:flex;flex-direction:column;gap:5px}.list button{display:grid;grid-template-columns:52px repeat(3,1fr);gap:5px;text-align:center;padding:9px 7px;border:1px solid transparent;font-weight:400;align-items:center}.list button.active{border:1px solid #469a84;background:#f0faf7}.list button b{font:600 14px var(--num)}.list .answer{font-size:12px;padding-inline:2px;white-space:nowrap}.list-head{display:grid;grid-template-columns:52px repeat(3,1fr);gap:5px;padding:7px;font-size:13px;text-align:center;color:var(--muted);background:#f3f6f5;border-radius:6px}.pages{justify-content:space-between;margin-top:15px;gap:4px;font-size:13px}.pages button,button.outline{border:1px solid var(--line);padding:5px 12px;background:white;color:var(--accent)}
+.reading{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.75 Georgia,"Times New Roman",serif;margin:10px 0;color:#142e36}.claim{font-weight:bold;font-size:18px}.passage{padding:12px 0;border-top:1px solid var(--line)}.passage h3{font-size:14px}.reading mark{background:#ffebae;color:inherit;padding:2px 0}.note{background:#f4f7f7;padding:10px 14px;border-radius:6px;margin:7px 0;font-size:14px}.local{color:#7d3f13;background:#fff0dd;border-radius:5px;padding:3px 7px}.empty{color:var(--muted);padding:35px 0;text-align:center}footer{color:var(--muted);font-size:13px;margin:17px 0 34px}footer .top{border-top:1px solid var(--line);padding:16px 0;margin:0}footer a{margin-left:17px}
+.quick{margin-top:12px;gap:7px;font-size:14px}.factbar{margin:23px 0 14px}.citation{color:var(--accent);overflow-wrap:anywhere}.factbar>.flex{gap:8px}
+@media(max-width:510px){nav{font-size:13px;gap:0;justify-content:space-between}nav button{padding-inline:0}#factnav>.field span{display:none}.factbar button.outline{padding:6px 9px}#factnav{gap:5px}.factbar select{padding-inline:6px}}
+[hidden]{display:none!important}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.explore,.split{grid-template-columns:minmax(0,1fr)}.shelf{gap:8px}.caption{display:none}.list{display:grid;grid-template-columns:1fr 1fr}.list-head{display:none}.wrap{padding-inline:24px}}
+@media(max-width:650px){body{font-size:14px}.wrap{padding-inline:14px}.brand-sub{font-size:13px}.identity{gap:4px}.identity>.meta{font-size:12px}.shelf{padding-block:10px}.segments{max-width:100%}.segments button{font-size:13px;padding:6px 10px;flex:auto}.shelf .segments{width:100%}main{padding-top:21px!important}.lead{gap:9px}.cards{gap:9px}.box{padding:14px}.card{padding:13px}.big{font-size:25px}.barbg{height:8px}.card h3{font-size:14px}.card .flag{padding-inline:5px;font-size:12px}.card .small{font-size:12px}.pair{gap:3px}.list{display:flex}.list-head{display:grid}.field{flex-wrap:wrap}.filters{gap:8px}td,th{padding:9px 8px}h2{font-size:18px}.rule{grid-template-columns:100px 1fr 65px;gap:8px}.meta b{margin-right:3px}nav{gap:15px}.explore{display:block}.explore .box+.box{margin-top:14px}.top{gap:8px}.insight{padding:10px 13px}.reading{font-size:16px}.tableHint{display:block}}
+@media(min-width:371px) and (max-width:488px){.cardstat{display:block}.cardstat span{display:block}.card .meter{margin:12px 0}.card .pair{min-height:28px}}
+@media(max-width:370px){.cards{grid-template-columns:1fr}.segments button{font-size:12px}.list button{padding:6px 0}.small{font-size:12px}}
+.matrix table{table-layout:fixed;white-space:normal;margin:8px 0}
+.matrix th,.matrix td{font-size:13px;padding:10px 7px;line-height:1.4;text-align:center;word-break:normal}
+.matrix th:first-child{width:21%;text-align:left}
+.matrix td b{font-size:19px;font-family:var(--num);color:var(--good)}
+.matrix td span{font-size:12px;color:var(--muted)}
+.matrix .barbg{margin:4px auto 0;height:5px;width:88%}
+.matrix.loss td b{color:var(--alert)}
+.matrix.loss .barbg i{background:var(--orange)}
+@media(max-width:570px){.matrix th,.matrix td{padding:7px 2px;font-size:12px}.matrix td b{font-size:15px}.matrix td span{font-size:11px}}
+@media print{body{background:white;color:#111}header,.bar,.filters,button,footer{display:none}.box,.card{box-shadow:none;break-inside:avoid}main{max-width:none}.cards{grid-template-columns:repeat(4,1fr)}.split{display:block}.twrap{overflow:visible}td,th{font-size:10px;padding:5px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="identity"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="name">MiniFact<span class="dot">.</span></div><span class="brand-sub">证据与判决</span></div><div class="meta"><b id="privacy"></b>2026.12 · 1,200 条留出新闻</div></div>
+<nav aria-label="研究各项结果"><button data-page="home">新闻验收</button><button data-page="evidence">证据与选段</button><button data-page="direction">关系判断</button><button data-page="facts">关键事实</button><button data-page="browse">逐题核对</button></nav>
+</div></header>
+<div class="bar"><div class="wrap"><div class="shelf" id="controls"></div></div></div>
+<main id="main" class="wrap"></main>
+<footer class="wrap"><div class="top"><p>MiniFact · 所有计算均在本地完成。研究结果不作为医疗或法律建议。</p><span id="docs"></span></div></footer>
+<script type="application/json" id="payload">__EMBEDDED__</script>
+<script>
+'use strict';
+const src=JSON.parse(document.getElementById('payload').textContent);
+const $=id=>document.getElementById(id), main=$('main'), ctrl=$('controls');
+const nameOf={D:'D · 3B 直判',C:'C · 4B 组合',A:'A · 旧评分',N:'N · 整句推断',X:'X · 本轮候选'};
+const viewName={lex:'词项选段',focus:'综合选段',pair:'复读选段',anchor:'要害段单读',other:'另一段单读',reverse:'复读两段换序',pool:'全部候选段'};
+const titleOf={article:'配套核查稿',search:'短搜索材料'};
+const ans={S:'支持',R:'反驳',U:'不足',X:'无效',A:'歧义'};
+const votes=['D','C','A','N','X'];
+let current='home',dataset='article',base='lex',reader='C',mode='all',scope='main',filter='',active='',index=0,tag='focus';
+const escape=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const pct=(a,n)=>n?(100*a/n).toFixed(2)+'%':'—';
+const change=(v,unit='')=>(v>0?'+':'')+v+unit;
+const pp=x=>change((100*x).toFixed(2),' 个百分点');
+const badge=(label,t='')=>'<span class="flag '+t+'">'+label+'</span>';
+const answer=x=>x?'<span class="answer '+x+'">'+ans[x]+'</span>':'—';
+const note=s=>'<div class="insight">'+s+'</div>';
+const rule=(label,value,n)=>'<div class="rule"><span>'+label+'</span><div class="barbg"><i style="width:'+100*value/n+'%"></i></div><strong>'+value+'/'+n+'</strong></div>';
+const box=(heading,body,small='')=>'<article class="box"><div class="top"><h2>'+heading+'</h2><span class="small muted">'+small+'</span></div>'+body+'</article>';
+const split=(a,b)=>'<section class="split">'+a+b+'</section>';
+const heading=(tag,text,subtitle,extra='')=>'<div class="lead"><div><div class="eyebrow">'+tag+'</div><h1>'+text+'</h1><p class="sub">'+subtitle+'</p></div>'+extra+'</div>';
+const table=(cols,rows)=>'<div class="twrap" tabindex="0"><table><thead><tr>'+cols.map(v=>'<th scope="col">'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr class="'+(r.bold?'boldrow':'')+'">'+(r.fields||r).map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const select=(id,title,opts,value)=>'<label class="field"><span>'+title+'</span><select id="'+id+'">'+Object.entries(opts).map(([k,v])=>'<option value="'+k+'" '+(k===value?'selected':'')+'>'+v+'</option>').join('')+'</select></label>';
+const cases=()=>src.data[dataset];
+const choice=()=>'<div class="segments" role="group" aria-label="新闻材料">'+Object.entries(titleOf).map(([k,v])=>'<button data-data="'+k+'" aria-pressed="'+(dataset===k)+'">'+v+'</button>').join('')+'</div>';
+const model=()=>select('reader','诊断方法',nameOf,reader);
+const reference=()=>select('base','对照材料',{lex:'D · 词项两段',focus:'D · 综合两段'},base);
+
+
+function card(title,v,n,lim,ref,higher=false){
+ const hit=higher?v>=lim:v<=lim;
+ const pc=higher?pct(v,n):v+'<small> / '+n+'</small>';
+ return '<div class="card"><div class="pair"><h3>'+title+'</h3>'+badge(hit?'达线':'未达线',hit?'pass':'fail')+'</div><div class="big">'+pc+'</div>'+
+ '<div class="small muted cardstat"><span>'+(higher?v+' / '+n+' 正确':pct(v,n))+'</span><span>对照 '+ref+' 条</span></div>'+
+ '<div class="meter '+(hit?'':'bad')+'"><i style="width:'+Math.min(100,v*100/n)+'%"></i><b style="left:'+Math.min(100,lim*100/n)+'%"></b></div>'+
+ '<span class="small muted">要求'+(higher?'至少':'至多')+' '+lim+' 条</span></div>';
+}
+function summary(){
+ const data=cases(), a=data.panels.balanced,b=data.panels.risk;
+ const g=a.checks[base],other=b.checks[base],d=g.baseline,x=g.actual,h=a.need, c=h.ceilings;
+ const outcome=data.accepted?'通过数值检验，仍需独立复核':'尚未同时满足准确率和风险要求';
+ const entry=heading('01　/　'+titleOf[dataset]+'　·　400 条主组和 200 条额外反例',outcome,
+ '平衡主组分别有 200 条真例和 200 条反例。下列四张卡使用两种 D 对照中更严格的条数要求。切换对照可以查看同题得失。',badge('X · 综合两段','info'));
+ const cards='<section class="cards">'+card('主组准确率',x.correct,400,h.target,d.correct,true)+card('假判真',x.strict,200,c.strict,d.strict)+card('未检出',x.missed,200,c.missed,d.missed)+card('真判假',x.fp,200,c.fp,d.fp)+'</section>';
+ const list=[['D','lex'],['D','focus'],['C','focus'],['A','focus'],['N','focus'],['X','lex'],['X','focus']];
+ const rows=list.map(([m,v])=>{
+  const s=a.scores[v][m],q=b.scores[v][m];
+  return {bold:m==='X'&&v==='focus',fields:[nameOf[m]+'　<small>'+viewName[v]+'</small>',s.correct,pct(s.correct,400),s.strict,s.missed,s.fp,s.abstain+s.invalid,q.strict,q.missed]};
+ });
+ const gap=h.minimum+b.need.minimum;
+ const overall=box('同一批题上的数值',table(['方法和材料','答对','准确率','假判真','未检出','真判假','不足或无效','额外假判真','额外未检出'],rows)+
+ note('<b>未检出已包含假判真。</b> 反例判为支持、不足或无效都算未检出。真例被判反驳计入误报。额外反例只看两种风险，最后两列各以 200 条为分母。')+
+ '<p class="small muted" style="margin-top:12px">假设每改一题都能改对，X 距离两组点估计要求至少还需处理 '+gap+' 条，其中主组 '+h.minimum+' 条，额外反例 '+b.need.minimum+' 条。还需要同时满足下方不确定性要求。</p>','额外反例单列在最后两栏');
+ const z=g.changes,ci=a=>a.map(x=>(100*x).toFixed(2)).join(' 至 ');
+ const comp=box('哪些题改对，哪些改错',rule('原错后对',z.correct.new,400)+rule('原对后错',z.correct.removed,400)+
+ '<hr class="separator"><p>净变化 <b>'+change(z.correct.diff,' 条')+'</b>，准确率变化 <b>'+pp(z.correct.diff/400)+'</b>。</p>'+
+ table(['重抽单位','差值 95% 区间，百分点'],[['按标签分层',ci(z.row.accuracy)],['按配对',ci(z.pair.accuracy)],[dataset==='article'?'按署名':'按网站',ci(z.cluster.accuracy)]])+
+ '<p class="sub">逐条和配对区间的下限都须大于 0。同题净增至少 20 条，准确率须严格超过 80%。</p>',viewName[base]+' D → 综合 X');
+ const riskrows=[];
+ for(const [label,part] of [['主组',g],['额外',other]])for(const [k,title] of [['strict','假判真'],['missed','未检出']]){
+  const f=part.changes[k];
+  riskrows.push([label+title,f.new,f.removed,change(f.diff),'<span class="'+(f.upper<=0?'positive':'negative')+'">'+change((f.upper*100).toFixed(2))+'</span>']);
+ }
+ const risks=box('风险下降有多少把握',table(['风险','新增','消除','净增','上界，百分点'],riskrows)+
+ '<p class="sub">新增和消除按同一批反例核对。最后一列为 X 相对 D 的单侧 95% 保守上界。只有上界不高于零，才通过对应的风险差检验。</p>'+
+ note('额外反例的绝对要求为假判真 ≤20，未检出 ≤30，还须分别不超过两种 D。当前两项上限为 <b>'+b.need.ceilings.strict+'</b> 和 <b>'+b.need.ceilings.missed+'</b> 条。'), '每项 200 条反例');
+ const otherData=src.data[dataset==='article'?'search':'article'],w=otherData.panels.balanced.scores.focus.X;
+ return entry+cards+overall+split(comp,risks)+box('把选段和判定分开看',
+ '<p>平衡主组中，综合选段改变了 <b>'+a.changes+'/400</b> 条的输入。保持 D 不变，正确数变化 <b>'+change(a.selector.D.net.diff)+'</b>。保持 X 不变，正确数变化 <b>'+change(a.selector.X.net.diff)+'</b>。两种方法都用综合两段，X 相对 D 的答对数变化为 <b>'+change(x.correct-a.scores.focus.D.correct)+'</b> 条。</p>'+
+ '<p>固定 X 的方向分数，允许对着答案选择任意两个分界，并遍历登记的保留规则，满足两组条数条件仍至少需另改 <b>'+data.ceiling+'</b> 条。这个事后推算只衡量改阈值的空间。</p>'+
+ note('另一组的 X 答对 '+w.correct+'/400。两批的事件与来源不同，分数差无法单独识别材料的作用。可在“证据与选段”查看同一句话更换材料的结果。')+
+ '<details><summary>方法代号和判定边界</summary><p>D 为 Qwen2.5-3B-Instruct 直判。C 使用 Qwen3.5-4B 双提示及推断读数，在部分区间回退到 D。A 为历史线性评分。N 为整包材料的三类自然语言推断。X 结合旧分数、遮挡前后读数差和历史方向分数，使用开发区选定的单一配置。语言模型权重均保持冻结。所有方法均无法读取来源裁决。</p></details>');
+}
+function evidence(){
+ const d=cases(),m=src.matched[reader],v=m.scores,z=m.paired.correct;
+ const lead=heading('02　/　充分性与检索','加一段文字，还是补上关键依据','先在同一批 256 道旧题上更换材料。再看两组留出新闻中各抽取的 100 题。两种分析都用于解释结果。',badge(nameOf[reader],'info'));
+ const sets={two:'两段搜索',more:'三段搜索',sham:'两段加错配稿',plus:'两段加配套稿',review:'仅配套核查段'};
+ const right=box('换一段材料',Object.entries(sets).map(([k,label])=>rule(label,v[k].correct,256)).join('')+
+ note('三段搜索 → 两段加配套稿，原错后对 <b>'+z.new+'</b> 条，原对后错 <b>'+z.removed+'</b> 条，净变化 <b>'+change(z.diff)+'</b> 条。')+
+ '<p class="sub" style="margin-top:10px">'+(m.masked!==null?'只给核查段并隐去原句，仍与来源一致 '+m.masked+'/256。核查段可能重复原话。':'X 使用缺原句的读数作为特征，不报告其单独作答的准确率。')+'</p>','答对数 / 256');
+ const info=box('只改变核查段的位置',table(['加在核查段旁的文字','核查段在前','在后','差值'],[
+ ['同一题搜索段',v.first.correct,v.plus.correct,change(m.position.same)],
+ ['别题搜索段',v.foreign_first.correct,v.foreign_last.correct,change(m.position.foreign)]] )+
+ '<p class="sub">单看核查段答对，前面放上同题两段后答错 '+(m.lost.lost||0)+' 条，移到开头能找回 '+(m.lost.recovered_by_order||0)+' 条。两种顺序都要看同一批题，篇幅相近也可能有语义干扰。</p>'+
+ note('<b>48 题复读</b>　可明确判断的数量从三段搜索的 '+src.review.more.usable+' 条，到换入核查段的 '+src.review.plus.usable+' 条。只给核查段为 '+src.review.review.usable+' 条。由同一 Agent 复读。'),'同题观察');
+ const rows=['lex','focus','pair','anchor','other','reverse'].map(k=>{
+  const r=d.read[k],p=r.m[reader];
+  return {bold:k==='pair',fields:[viewName[k],r.usable,r.counts.U||0,r.counts.A||0,p.s,p.a+' / '+r.usable,p.u+' / '+(r.counts.U||0)]};
+ });
+ const lead2=box(titleOf[dataset]+' · 100 题复读',table(['材料','读为可判','读为不足','有歧义','模型对齐来源','可判时同向','不足时停下'],rows)+
+ '<p class="sub">同一 Agent 先读混排后的两段，再读所有可选段，选两段重新给模型。复读者可能记得前文。数字来自不同分母，包含额外反例。原作者的裁决与当前材料能否证明它分开看。</p>'+
+ note('读完整个候选池，能作明确判断 <b>'+((d.pool.R||0)+(d.pool.S||0))+'/100</b>。复读两段和全池得出相同明确方向 <b>'+d.stable+'/100</b>。词项、综合两种自动选段分别保留复读者指定要害段 <b>'+d.overlap.lex+'</b>、<b>'+d.overlap.focus+'</b> 次。'),'诊断样本');
+ const tr=[];
+ for(const [k,label] of [['balanced','主组反例'],['risk','额外反例']])for(const q of ['focus','pool']){
+  const v=d.budget[k][q].interval;
+  tr.push([label,viewName[q],v.unknown+' / '+v.draws,v.lower+' / 200',v.exceeds?'高于 30':'未排除达标']);
+ }
+ const low=box('缺证据时停下，会漏掉多少来源反例',table(['样本','给定材料','读为不足','推算单侧下界','对照 30 条上限'],tr)+
+ '<p class="sub">若复读为不足的题都应停下，它们按原始口径会计为未检出。下界假定散列抽样近似随机，按有限总体不放回抽样计算，八项共同校正。它没有消除复读者可能误判的问题。</p>');
+ const at=votes.indexOf(reader),cross=[];
+ for(const y of ['R','S']){
+  for(const a of ['R','S','U','A']){
+   const observed=d.cases.filter(r=>r.y===y&&r.readings?.focus===a);
+   if(!observed.length)continue;
+   const n=v=>observed.filter(r=>r.focus[at]===v).length;
+   cross.push([answer(y),answer(a),observed.length,n('R'),n('S'),n('U')+n('X')]);
+  }
+ }
+ const inspectShortcuts={strongmiss:'有反证仍漏检',unsupported:'材料不足仍判假',falsealarm:'有支持却误报'};
+ const shortcuts=Object.entries(inspectShortcuts).map(([k,v])=>{
+  const n=d.cases.filter(r=>mismatch(r,k)).length;
+  return '<button class="outline" data-issue="'+k+'" '+(n?'':'disabled')+'>'+v+' · '+n+'</button>';
+ }).join('');
+ const detail=box('哪些错误有足够依据纠正',table(['来源','材料复读','题数','模型反驳','模型支持','模型不足或无效'],cross)+
+ '<p class="sub">同一批 100 题，均用综合两段。来源与复读都反驳时，模型未能反驳更直接指向判断环节。材料被读为不足时，即使碰巧猜中来源，也不能证明据此可以核实主张。</p>'+
+ '<div class="flex quick"><span class="small muted">逐题查看 X</span>'+shortcuts+'</div>',nameOf[reader]);
+ return lead+split(right,info)+lead2+detail+low;
+}
+
+
+let quantity='all',quantityMeasure='perfect';
+const unitChoices={all:'全部 24 组',mass:'货运质量 12 组',distance:'距离 12 组'};
+const measureChoices={perfect:'每组四格全对',SS:'支持判对',RR:'反证检出',RS:'反证判成支持',correct:'全部单题答对'};
+function matrix(){
+ const a=src.quantity[quantity][reader];
+ const t=quantity==='distance'?['千米','米']:quantity==='mass'?['公吨','千克']:['大单位','小单位'];
+ const labels={L:t[0],P:t[1],G:t[1]+'带逗号'},keys=Object.keys(labels);
+ const n=a.LL.n,need=quantityMeasure;
+ const value=k=>need==='perfect'||need==='correct'?a[k][need]:(a[k].confusion[need]||0);
+ const total=need==='perfect'?n/4:need==='correct'?n:n/2;
+ const cells=keys.map(i=>'<tr><th scope="row">'+labels[i]+'</th>'+keys.map(j=>{
+  const v=value(i+j),w=100*v/total;
+  return '<td><b>'+v+'</b><span> / '+total+'</span><div class="barbg"><i style="width:'+w+'%"></i></div></td>';
+ }).join('')+'</tr>').join('');
+ const example=quantity==='distance'?'3 千米、3000 米、3,000 米':'3 公吨、3000 千克、3,000 千克';
+ const legend='读法示例　'+example+'。每个场景用两句相反主张和高低两份记录交叉。';
+ return '<p class="sub">'+legend+'单元格内为'+measureChoices[need]+'的次数，'+(need==='RS'?'越少越好。':'越多越好。')+'</p>'+
+ '<div class="matrix '+(need==='RS'?'loss':'')+'"><table aria-label="不同计量写法的判断，原句为行，材料为列"><thead><tr><th>原句 ↓<br>材料 →</th>'+
+ keys.map(k=>'<th scope="col">'+labels[k]+'</th>').join('')+'</tr></thead><tbody>'+cells+'</tbody></table></div>'+
+ '<p class="sub">只把年份改为次年，应该回答不足。两边都用'+t[0]+'时，正确保留 '+a.outside_L.correct+'/'+n+' 次。材料换成带逗号的'+t[1]+'时，正确保留 '+a.outside_G.correct+'/'+n+' 次。同一场景反复使用，只看变化。</p>';
+}
+function quantities(){
+ return box('换个单位或加逗号会怎样',
+ '<div class="flex">'+select('quantity','场景',unitChoices,quantity)+select('quantityMeasure','指标',measureChoices,quantityMeasure)+'</div>'+
+ '<div id="matrixBody" aria-live="polite">'+matrix()+'</div>','追加控制 · 独立于新闻验收');
+}
+function cutLimits(){
+ const data=src.bound;
+ return box('四格都答对，还差在哪里',
+ rule('当前判断',data.perfect,136)+rule('共用一条分界',data.shared,136)+rule('每组单独画线',data.local,136)+
+ '<p class="sub">只看 X 在 136 组冲突题上的分数。后两项允许先看答案，是理论上限。若某一组内支持的分数比反驳还低，单独调线也救不回这组。</p>','X · 事后诊断');
+}
+function direction(){
+ const m=src.mechanics[reader];
+ const lead=heading('03　/　关系与核查对象','判断能否跟着事实改变','两条主张和两份材料交叉得到四格。改变主张和改变证据分开检查，只有四格都判对才算该组完整。',badge(nameOf[reader],'info'));
+ const rows=Object.entries({conflict:'有明确冲突',quantified:'其中两句均含数字',other:'其余冲突',missing:'信息不足'}).map(([k,title])=>{
+  const d=m.groups[k];
+  return [title,d.n,d.correct+' / '+d.n,pct(d.correct,d.n),d.evidence+' / '+2*d.n,d.claim+' / '+2*d.n];
+ });
+ const q=box('真实百科修订',table(['类型','组数','四格全对','占比','只换证据，两格都对','只换主张，两格都对'],rows)+
+ '<p class="sub">来自 200 组 VitaminC 修订，136 组支持与反驳交叉，64 组支持与不足交叉。“两句均含数字”也可能同时改变了对象。算术能力单独比较。</p>','留出 · 共 800 格');
+ const numeric=Object.entries({year:'公历年',relative:'相对年份',scale:'千克与公吨',unit:'船只类型',population:'百分比分母'}).map(([k,title])=>{
+  const r=m.numbers[k];
+  return [title,r.single+' / 24',r.first+' / 24',r.last+' / 24',r.unclear+' / 48'];
+ });
+ const n=box('数量和参照条件',table(['只改一类条件','单独给有效记录','有效记录在前','有效记录在后','错条件时保留不足'],numeric)+
+ '<p class="sub">前三列要求给同一主张分别换成支持和反驳的记录时，两次都判断正确。后两种顺序会混入一条对象或时间不对、数值相反的记录。最后一列只给错条件的材料。</p>','12 个虚构地点 · 共 960 次判断');
+ const speech=box('说过一句话，内容就一定属实吗',rule('发言记录在前',m.hearing[0],48)+rule('独立记录在前',m.hearing[1],48)+
+ '<p class="sub">在同一份材料里，证词和现场记录互相冲突。分别询问“他是否这样说过”和“现场是否如此”，要求两问都对。同一模板重复使用，不能按独立新闻解释。</p>','虚构听证会');
+ const trace=box('真实事件改成一对相反陈述',rule('补上关键句',m.repairs[1],26)+rule('关键句放最前',m.repairs[2],26)+rule('叠加旧搜索段',m.repairs[3],26)+
+ '<p class="sub">在 26 个可构造对照的事件上，两句话都判对才计一次。只给背景和旁支时，模型保留不足 '+m.missing+'/52 次。6 对对应原句，10 对针对转述内容，10 对针对旁证。</p>'+
+ '<p class="sub"><b>再删掉关键句。</b> 在原来两问都对的 '+m.repairs[1]+' 对中，两问都改为不足 '+m.stops[2]+' 对，仅一问改为不足 '+m.stops[1]+' 对，两问仍下结论 '+m.stops[0]+' 对。</p>','Agent 摘写');
+ return lead+q+(reader==='X'?cutLimits():'')+n+quantities()+split(speech,trace)+note('<b>旧双人复核仅作开发参照。</b> '+nameOf[reader]+' 在反馈前双方同判题中对上 '+m.human+'/91，补正后为 '+m.updated+'/98，剔除待裁决或理由有问题的同判题后为 '+m.strict+'/92。补正后两人都选不足的 8 条中，模型保留了 '+m.withheld+' 条不足。仍有 22 条分歧。这里的控制题、复读和旧新闻不计入新新闻的验收分母。');
+}
+let factSet='all',factPos=0;
+const factTitles={main:'原句直判',extracted:'自动清单',reviewed:'确认清单'};
+function mergeFacts(items,j){
+ const marks=items.map(v=>j<0?v.agent:v.labels[j]);
+ if(marks.includes('R'))return 'R';
+ if(marks.every(x=>x==='S'))return 'S';
+ return marks.includes('A')?'A':'U';
+}
+function factCases(){
+ const j=votes.indexOf(reader);
+ return src.atomic.rows.map((r,n)=>{
+  const a=mergeFacts(r.extracted,j),b=mergeFacts(r.reviewed,j);
+  return {...r,n,a,b,id:'P'+String(n+1).padStart(2,'0')};
+ });
+}
+function factFilter(){
+ const rows=factCases();
+ const group={
+  all:r=>true,multi:r=>r.reviewed.length>1,one:r=>r.reviewed.length===1,
+  incomplete:r=>r.intact.includes('0'),
+  missing:r=>r.reviewed.some(q=>q.agent==='U'),
+  changed:r=>r.a!==r.b,loss:r=>r.a===r.truth&&r.b!==r.truth,
+  gain:r=>r.a!==r.truth&&r.b===r.truth,miss:r=>r.truth==='R'&&r.b!=='R'
+ };
+ return rows.filter(group[factSet]);
+}
+function facts(){
+ const u=src.atomic.units[reader].all,d=u.decision;
+ const header=heading('04　/　旧题回放','把原句拆成主张，核查会更准吗','主张是一件可以查证的事。一个句子可以包含几件事。自动清单由旧 4B 模型提取，确认清单由两人分别核对 Agent 初稿后确认。两份清单都逐条交给同一个判断器。',badge('不计入新新闻验收','gray'));
+ const rows=factCases(),j=votes.indexOf(reader);
+ const scores=Object.entries(factTitles).map(([k,title])=>{
+   let ok=0,strict=0,missed=0,fp=0;
+   for(const row of rows){
+     const a=k==='main'?row.main[0].labels[j]:mergeFacts(row[k],j);
+     ok+=a===row.truth;strict+=row.truth==='R'&&a==='S';missed+=row.truth==='R'&&a!=='R';fp+=row.truth==='S'&&a==='R';
+   }
+   return [title,ok+' / 60',strict,missed,fp];
+ });
+ const cohort=box('按整句来源裁决计分',table(['输入','答对','假判真','未检出','真判假'],scores)+
+  '<p class="sub">30 条真例、30 条反例。清单里一条明确反驳就判整句反驳，所有主张都支持才判支持，其余保留不足。</p>',nameOf[reader]);
+ const evidence=box('按 81 项确认主张逐项核对',
+  rule('有依据时判对',d.correct,d.n)+rule('有反证时检出',d.r-d.missed,d.r)+rule('缺证据时保留',u.retained,u.agent.U)+
+  '<p class="sub">这里由同一 Agent 单独核读每项依据，结果只供诊断。两人确认了要查的主张，没有为每项单独判真假。</p>','参照本次核读');
+ const filter=select('factSet','回放范围',{all:'全部 60 句',multi:'多项事实',one:'一项事实',incomplete:'自动提取不完整',missing:'确认清单有缺证据项',changed:'换清单后改判',gain:'换清单后改对',loss:'换清单后改错',miss:'确认清单仍漏检'},factSet);
+ return header+split(cohort,evidence)+note('<b>读表提醒</b>　每格都重新读相同的问答，只换需要核对的文字。自动生成的 133 行中，126 行能准确定位引文。另按参考清单计数，81 项中有 48 项被独立、忠实且完整地表达。')+
+ '<div class="top factbar">'+filter+'<div class="flex" id="factnav"></div></div><div id="factcase" aria-live="polite"></div>';
+}
+function factRefresh(){
+ const rows=factFilter(),j=votes.indexOf(reader);
+ if(!rows.length){$('factnav').innerHTML='';$('factcase').innerHTML='<div class="box empty">当前读法在这个范围内没有样本，可切换回全部 60 句。</div>';return}
+ factPos=Math.min(rows.length-1,Math.max(0,factPos));
+ const r=rows[factPos];
+ const nav=select('factJump','题号',Object.fromEntries(rows.map((v,p)=>[p,v.id])),String(factPos));
+ $('factnav').innerHTML='<span class="small muted">'+(factPos+1)+' / '+rows.length+'</span>'+nav+
+   '<button class="outline" data-fstep="-1" '+(factPos===0?'disabled':'')+'>上一题</button><button class="outline" data-fstep="1" '+(factPos+1===rows.length?'disabled':'')+'>下一题</button>';
+ const cache=src.private?.facts,local=cache?.original[r.n];
+ const atom=(v,i,k)=>{
+   const t=cache?.items[v.i],q=k==='extracted'?local?.quotes[i]:null;
+   const tag=k==='reviewed'?badge(r.intact[i]==='1'?'自动提取完整':'自动提取有缺损',r.intact[i]==='1'?'':'gray'):'';
+   let text='<div class="passage"><div class="top"><span class="muted small">'+(k==='main'?'原句':'第 '+(i+1)+' 项')+' · 材料编号 '+v.i+'</span>'+tag+
+     '<span>模型 '+answer(v.labels[j])+'　复读 '+answer(v.agent)+'</span></div>';
+   if(t){
+    text+='<p class="reading" lang="en">'+escape(t.parts[0])+'<mark>'+escape(t.parts[1])+'</mark>'+escape(t.parts[2])+'</p>';
+    if(q)text+='<div class="small citation">原句引文　<q lang="en">'+escape(q.quote)+'</q>　'+q.positions.map(([a,b])=>'['+a+', '+b+')').join('　')+'</div>';
+    text+='<p class="note">'+escape(t.note)+(t.refs==='-'?'':'　依据 '+escape(t.refs.split('').join('、')))+'</p>';
+   }
+   return text+'</div>';
+ };
+ const profile=votes.map((m,x)=>({bold:x===j,fields:[nameOf[m],answer(r.main[0].labels[x]),answer(mergeFacts(r.extracted,x)),answer(mergeFacts(r.reviewed,x))]}));
+ profile.push(['Agent 复读',answer(r.main[0].agent),answer(mergeFacts(r.extracted,-1)),answer(mergeFacts(r.reviewed,-1))]);
+ let d=table(['方法','原句直判','自动清单','确认清单'],profile);
+ if(local){
+  d+=atom(r.main[0],0,'main')+'<details><summary>查看共同使用的 '+local.evidence.length+' 份问答</summary>';
+  d+=local.evidence.map((e,i)=>'<div class="passage"><div class="small muted">问答 '+(i+1)+'</div><div class="reading" lang="en"><b>'+escape(e.question)+'</b></div><div class="reading" lang="en">'+escape(e.answer)+'</div></div>').join('')+'</details>';
+ }else d+='<p class="sub">相同编号代表文字、语境与问答都相同。匿名页省略原文与复读笔记。</p>';
+ const part=k=>box(factTitles[k]+' · '+r[k].length+' 项',r[k].map((v,i)=>atom(v,i,k)).join(''),'模型合并　'+answer(k==='extracted'?r.a:r.b));
+ $('factcase').innerHTML=box(r.id+'　整句来源裁决　'+answer(r.truth),d,'人工确认 '+r.reviewed.length+' 项主张')+split(part('extracted'),part('reviewed'))+
+ note('“复读”指 Agent 本次仅看给定材料的判断，和历史来源裁决各自独立计分。'+(local?'黄色是复读定位的关键短语。原句引文下标从 0 开始，右端不含。':'')+'自动提取有缺损包括漏提、合并、语义变化或限定不全。');
+}
+const filters={all:'全部判断',changed:'D 与 X 不同',error:'X 与来源不符',new:'D 对而 X 错',fixed:'D 错而 X 对',strict:'假判真',missed:'全部未检出',fp:'真判假',unclear:'X 保留不足',judged:'有复读记录',unknown:'综合两段被读为不足',opposite:'复读方向和来源相反',strongmiss:'来源和复读反驳，X 漏检',unsupported:'复读不足，X 反驳',falsealarm:'来源和复读支持，X 反驳'};
+function mismatch(r,key){
+ const v=r.readings?.focus,x=r.focus[4];
+ if(key==='strongmiss')return r.y==='R'&&v==='R'&&x!=='R';
+ if(key==='unsupported')return v==='U'&&x==='R';
+ if(key==='falsealarm')return r.y==='S'&&v==='S'&&x==='R';
+ return false;
+}
+function chooseRows(){
+ const text=filter.trim().toLowerCase();
+ return cases().cases.filter(r=>{
+  const d=r[base][0],x=r.focus[4],y=r.y,v=r.readings?.focus;
+  const matches={all:true,changed:d!==x,error:x!==y,new:d===y&&x!==y,fixed:d!==y&&x===y,
+  strict:y==='R'&&x==='S',missed:y==='R'&&x!=='R',fp:y==='S'&&x==='R',unclear:x==='U',
+  judged:!!v,unknown:v==='U',opposite:['S','R'].includes(v)&&v!==y};
+  if((scope==='main'&&r.risk)||(scope==='risk'&&!r.risk))return false;
+  return (matches[mode]||mismatch(r,mode))&&(!text||r.i.toLowerCase().includes(text)||
+     (src.private&&src.private[r.i].claim.toLowerCase().includes(text)));
+ });
+}
+function inputs(r){
+ if(!src.private)return note('匿名页只保留判决和样本编号，不含新闻正文、阅读备注或个人回执。');
+ const row=src.private[r.i];
+ const opts={focus:'综合两段',lex:'词项两段'};
+ if(row.summary)opts.manual='复读两段';
+ opts.pool='所有可选段落';
+ if(!(tag in opts))tag='focus';
+ const list=tag==='manual'?[row.a,row.b]:tag==='pool'?row.passages.map((v,i)=>i):row[tag];
+ const report=row.reports?.[tag];
+ const match=report?.span;
+ const cut=(text,part)=>part&&text.includes(part)?text.split(part).map(escape).join('<mark>'+escape(part)+'</mark>'):escape(text);
+ const paragraph=(i,n)=>{
+  const focus=row.focus.includes(i),lex=row.lex.includes(i);
+  let body=escape(row.passages[i]);
+  if(i===row.a&&['manual','pool'].includes(tag))body=cut(row.passages[i],row.span.text);
+  return '<div class="passage"><div class="flex"><h3>段 '+(n+1)+' <span class="label">· 原段 '+(i+1)+'</span></h3>'+
+    (lex?badge('词项','gray'):'')+(focus?badge('综合','info'):'')+
+    (row.a===i?badge('复读要害'):'')+(row.b===i?badge('复读搭配','gray'):'')+
+    '</div><div class="reading" lang="en">'+body+'</div></div>';
+ };
+ let content='<hr class="separator"><div class="top"><h3>原句和材料</h3>'+select('tag','查看',opts,tag)+'</div>';
+ content+='<p class="reading claim" lang="en">'+cut(row.claim,match)+'</p>';
+ if(report)content+='<div class="note">第一遍复读　'+escape(report.note)+' '+(report.ref==='-'?'':'（所引段序 '+escape(report.ref.split('').join('、'))+'）')+'</div>';
+ if(row.summary&&['manual','pool'].includes(tag))content+='<div class="note">第二遍复读　'+escape(row.summary)+(tag==='manual'?' 本页按要害段、搭配段展示，模型输入按词项顺序，另测反序。':'')+'</div>';
+ return content+list.map(paragraph).join('');
+}
+function inspect(r){
+ if(!r)return '<p class="empty">当前没有符合条件的记录</p>';
+ const extra=[];
+ if(r.number)extra.push('有数字');
+ if(r.media)extra.push('提及图像或视频');
+ if(r.swap)extra.push('两种自动选段不同');
+ const detail='<div class="top"><h2>'+r.i+'　'+(r.risk?'额外反例':'平衡主组')+'</h2><span>来源裁决　'+answer(r.y)+'</span></div><p class="small muted">'+extra.join(' · ')+'</p>';
+ const rows=votes.map((m,i)=>({bold:m==='X',fields:[nameOf[m],answer(r.lex[i]),answer(r.focus[i]),...(r.manual?[answer(r.manual[i])]:[])]}));
+ if(r.readings)rows.push(['Agent 复读',answer(r.readings.lex),answer(r.readings.focus),answer(r.readings.pair)]);
+ return detail+'<div style="margin-top:12px">'+table(['方法','词项两段','综合两段',...(r.manual?['复读两段']:[])],rows)+'</div>'+
+ (r.readings?'<p class="small" style="margin-top:14px">复读全部候选段　'+answer(r.pool)+'　要害段单读　'+answer(r.readings.anchor)+'　另一段单读　'+answer(r.readings.other)+'</p>':'')+
+ inputs(r);
+}
+function refresh(){
+ const list=chooseRows(),limit=10;
+ if(index>=list.length)index=0;
+ const items=list.slice(index,index+limit);
+ if(!items.some(r=>r.i===active))active=items[0]?.i||'';
+ const r=items.find(q=>q.i===active);
+ $('tally').textContent=list.length+' 条';
+ $('rows').innerHTML=items.map(u=>'<button data-row="'+u.i+'" class="'+(active===u.i?'active':'')+'" aria-pressed="'+(active===u.i)+'"><b>'+u.i+'</b>'+answer(u.y)+answer(u[base][0])+answer(u.focus[4])+'</button>').join('')||'<p class="empty">没有结果</p>';
+ $('pages').innerHTML='<button data-shift="-10" '+(index?'':'disabled')+'>上一页</button><span>'+(items.length?(index+1)+'–'+(index+items.length):0)+' / '+list.length+'</span><button data-shift="10" '+(index+limit<list.length?'':'disabled')+'>下一页</button>';
+ $('detail').innerHTML=inspect(r);
+}
+function browse(){
+ const label=src.private?'按编号或原句检索':'按编号检索';
+ return heading('05　/　'+titleOf[dataset],'同一题上，谁改对了','左侧对照 D 使用当前选择的材料，X 使用综合两段。来源裁决、模型判断和两次 Agent 复读各自保留。')+
+ '<div class="filters">'+select('scope','范围',{main:'主组 400',risk:'额外反例 200',all:'全部 600'},scope)+select('mode','筛选',filters,mode)+'<input id="filter" type="search" autocomplete="off" aria-label="'+label+'" placeholder="'+label+'" value="'+escape(filter)+'"><button class="outline" data-clear>重置</button></div>'+
+ '<div class="explore"><article class="box"><div class="top"><h2>样本</h2><span id="tally" class="muted" aria-live="polite"></span></div><div class="list-head"><span>编号</span><span>来源</span><span>D</span><span>X</span></div><div class="list" id="rows"></div><div class="pages" id="pages"></div></article><article class="box" id="detail" aria-live="polite"></article></div>';
+}
+function draw(){
+ document.querySelectorAll('nav button').forEach(el=>el.setAttribute('aria-current',el.dataset.page===current?'page':'false'));
+ ctrl.innerHTML=current==='facts'?'<span>60 句 · 81 项确认主张</span>'+model():(current==='direction'?'<span>四格、数量与转述控制题</span>':choice())+'<div class="flex">'+(current==='evidence'||current==='direction'?model():reference())+'</div>';
+ main.innerHTML='<div id="'+current+'">'+({home:summary,evidence,direction,facts,browse})[current]()+'</div>';
+ if(current==='facts')factRefresh();
+ if(current==='browse')refresh();
+}
+function clear(){index=0;active='';tag='focus'}
+document.addEventListener('click',event=>{
+ const b=event.target.closest('button');
+ if(!b)return;
+ if(b.dataset.page){current=b.dataset.page;draw();return}
+ if(b.dataset.data){dataset=b.dataset.data;clear();filter='';draw();return}
+ if(b.dataset.issue){
+  current='browse';mode=b.dataset.issue;scope='all';filter='';clear();draw();
+  $('mode').focus({preventScroll:true});$('main').scrollIntoView({block:'start'});return
+ }
+ if(b.dataset.fstep){factPos+=Number(b.dataset.fstep);factRefresh();return}
+ if(b.dataset.row){
+  active=b.dataset.row;refresh();
+  document.querySelector('button[data-row="'+active+'"]')?.focus({preventScroll:true});
+  if(window.innerWidth<=1000)$('detail').scrollIntoView({block:'start'});return
+ }
+ if(b.dataset.shift){index+=Number(b.dataset.shift);refresh();return}
+ if(b.hasAttribute('data-clear')){mode='all';scope='main';filter='';clear();draw()}
+});
+document.addEventListener('change',e=>{
+ const v=e.target.value;
+ switch(e.target.id){
+ case 'reader':reader=v;factPos=0;break;
+ case 'quantity':quantity=v;$('matrixBody').innerHTML=matrix();return;
+ case 'quantityMeasure':quantityMeasure=v;$('matrixBody').innerHTML=matrix();return;
+ case 'factSet':factSet=v;factPos=0;factRefresh();return;
+ case 'factJump':factPos=Number(v);factRefresh();return;
+ case 'base':base=v;clear();break;
+ case 'scope':scope=v;clear();refresh();return;
+ case 'mode':mode=v;clear();refresh();return;
+ case 'tag':tag=v;refresh();$('tag')?.focus({preventScroll:true});return;
+ default:return
+ }
+ draw();
+});
+document.addEventListener('input',e=>{if(e.target.id==='filter'){filter=e.target.value;clear();refresh()}});
+$('privacy').innerHTML=src.private?'<span class="local">仅限本机 · 含原文</span>':'匿名结果 · 离线版';
+$('docs').innerHTML=src.private?'原文、复读记录与出处仅供本地核对。':'<a href="REPORT.md">研究报告</a><a href="scores.csv">分项数据</a><a href="TRACE.md">32 条追溯</a>';
+draw();
+</script>
+</body>
+</html>

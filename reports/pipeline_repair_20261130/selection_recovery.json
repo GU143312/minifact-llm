@@ -1,0 +1,24 @@
+{
+  "state": "completed_with_no_qualified_candidate",
+  "updated_at_utc": "2026-11-29T18:25:45.548665+00:00",
+  "original_failure": {
+    "status_artifact": "development.status.json",
+    "status_sha256": "ad538ed4455d8771e5c85ef2361ff01df2ca3ac608f7ccdffaa641a9e64af58c",
+    "log_artifact": "candidate_selection.log",
+    "log_sha256": "0220a8bccedb06cd6e73d434e7ec0db5ea15cb9041b1c206a07ff192d1463535",
+    "cause": "Frozen select entry point required repository-local raw artifact paths."
+  },
+  "remedy": "Separate postprocessor supports external run paths; same audited metrics and selection rule.",
+  "postprocessor": {
+    "file": "scripts/select_pipeline_repair.py",
+    "sha256": "4ce3049514962c6396f7405c817f7b92f60e33a0383d44432c81f8eb0129829d",
+    "reason": "Support external raw artifacts while retaining v1 frozen execution bytes."
+  },
+  "selection_sha256": "40945bfa3e22732b0c1b32428b5db167b7176293311e97f357afed5758d2887e",
+  "execution_source_contract_42_unchanged": true,
+  "original_source_contract_32_unchanged": true,
+  "inference_rerun": false,
+  "new_test_inference_started": false,
+  "selected_arm": null,
+  "original_failure_preserved": true
+}

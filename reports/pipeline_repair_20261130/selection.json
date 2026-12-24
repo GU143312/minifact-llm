@@ -1,0 +1,30 @@
+{
+  "created_at_utc": "2026-11-29T18:21:04.244495+00:00",
+  "run_sha256": "2dbffb1e2a1e9a915eca814c5024d1e9603a5eb17a0cb903c50502b8ddd8591a",
+  "freeze_sha256": "f6e168242b8e119e1b331b57817d96973ef9313575c58fb5bfc8b0fe4d1cae77",
+  "metrics_sha256": "6ca315036a1df9471eae8b62c79484442c68f8fa4455144cf77b37b58c667349",
+  "selected_arm": null,
+  "checks": {
+    "P1": {
+      "accuracy_strictly_above_D": false,
+      "false_negative_rate": true,
+      "missed_error_rate_including_abstentions": true,
+      "false_positive_rate": false
+    },
+    "P2": {
+      "accuracy_strictly_above_D": false,
+      "false_negative_rate": true,
+      "missed_error_rate_including_abstentions": true,
+      "false_positive_rate": false
+    }
+  },
+  "test_may_run": false,
+  "rule": "Strictly higher dev accuracy; no increase in each risk. Tie: accuracy, generated tokens, elapsed time, arm name.",
+  "postprocessor": {
+    "file": "scripts/select_pipeline_repair.py",
+    "sha256": "4ce3049514962c6396f7405c817f7b92f60e33a0383d44432c81f8eb0129829d",
+    "reason": "Support external raw artifacts while retaining v1 frozen execution bytes."
+  },
+  "run_artifact": "dev_v1.run.json",
+  "freeze_artifact": "dev_v1.freeze.json"
+}

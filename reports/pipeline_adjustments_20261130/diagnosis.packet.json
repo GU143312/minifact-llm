@@ -1,0 +1,3102 @@
+{
+  "created_at_utc": "2026-11-29T18:34:56.110729+00:00",
+  "run_sha256": "2dbffb1e2a1e9a915eca814c5024d1e9603a5eb17a0cb903c50502b8ddd8591a",
+  "scope": "Exposed development diagnosis, not held-out semantic evaluation",
+  "feedback_causal_limit": "P1/P2 differ in feedback and resulting prompts/cost; no isolated replay of intermediate final verdicts.",
+  "samples": [
+    {
+      "id": "MFR-1165",
+      "source": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "D": "SUPPORTED",
+        "F": "SUPPORTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+          "proposition": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+              "proposition": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+              "repair": "add 'in the California primary election' to clarify the context"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+              "proposition": "Viral posts claim President Donald Trump received more votes in the California primary than the top two Democratic candidates combined.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-2255",
+      "source": "The South African Government have recently built 4 million houses.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "The South African Government have recently built 4 million houses.",
+          "proposition": "The South African Government have recently built 4 million houses.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "The South African Government have recently built 4 million houses.",
+              "proposition": "The South African Government have recently built 4 million houses.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "The South African Government have recently built 4 million houses.",
+              "repair": "Add missing year or timeframe"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "The South African Government have recently built 4 million houses.",
+              "proposition": "The South African Government have recently built 4 million houses.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-1050",
+      "source": "Novel coronavirus could live up to 3 days, depending on the surface.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "SUPPORTED",
+        "F": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [
+        "P1",
+        "P2"
+      ],
+      "P1_claims": [
+        {
+          "quote": "Novel coronavirus could live up to 3 days",
+          "proposition": "Novel coronavirus could live up to 3 days",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Novel coronavirus could live up to 3 days",
+              "proposition": "Novel coronavirus could live up to 3 days",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Novel coronavirus could live up to 3 days",
+              "repair": "add 'depending on the surface'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Novel coronavirus could live up to 3 days",
+              "proposition": "Novel coronavirus could live up to 3 days",
+              "context_dependencies": []
+            },
+            {
+              "quote": "depending on the surface",
+              "proposition": "Novel coronavirus could live up to 3 days, depending on the surface.",
+              "context_dependencies": [
+                {
+                  "claim": "Novel coronavirus could live up to 3 days",
+                  "quote_index": 0,
+                  "start_idx": 0,
+                  "end_idx": 41
+                }
+              ]
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-2115",
+      "source": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+          "proposition": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+              "proposition": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+              "repair": "add 'accidentally' after 'leaked'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+              "proposition": "Former Vice President Joe Biden leaked the names of US Navy SEAL Team 6 families to Al Qaeda.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0012",
+      "source": "Man accused of sexual Harassment of minor girls is a muslim.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "is a muslim.",
+          "proposition": "is a muslim.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "is a muslim.",
+              "proposition": "is a muslim.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "is a muslim.",
+              "repair": "add 'former' before 'muslim'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Man accused of sexual Harassment of minor girls is a muslim.",
+              "proposition": "Man accused of sexual Harassment of minor girls is a muslim.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0004",
+      "source": "A rare yellow turtle was spotted in Balasore, Odisha.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "F": "SUPPORTED",
+        "P1": "SUPPORTED",
+        "P2": "SUPPORTED",
+        "D": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "A rare yellow turtle was spotted in Balasore, Odisha.",
+          "proposition": "A rare yellow turtle was spotted in Balasore, Odisha.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "invalid_json",
+            "no_accepted_claims"
+          ]
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "A rare yellow turtle was spotted in Balasore, Odisha.",
+              "proposition": "A rare yellow turtle was spotted in Balasore, Odisha.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-2221",
+      "source": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+          "proposition": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+              "proposition": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+              "repair": "add specific year of introduction"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+              "proposition": "Joe Biden was one of the first to introduce a climate change bill to the US Houses of Congress.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0006",
+      "source": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO",
+        "F": "NOT_ENOUGH_INFO",
+        "P1": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+          "proposition": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+              "proposition": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+              "repair": "add that the increase is not certain or guaranteed"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+              "proposition": "An Expansion of Mail-in Ballots would increase the chance of theft in the USA.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0016",
+      "source": "Over 200,000 NHS nurses have resigned since 2010.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "D": "SUPPORTED",
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Over 200,000 NHS nurses have resigned",
+          "proposition": "Over 200,000 NHS nurses have resigned",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Over 200,000 NHS nurses have resigned",
+              "proposition": "Over 200,000 NHS nurses have resigned",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Over 200,000 NHS nurses have resigned",
+              "repair": "add 'since 2010'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Over 200,000 NHS nurses have resigned",
+              "proposition": "Over 200,000 NHS nurses have resigned",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-2469",
+      "source": "Joe biden said The Trump budget cuts $845 billion, almost a trillion dollar cut in Medicare.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "The Trump budget cuts $845 billion",
+          "proposition": "The Trump budget cuts $845 billion",
+          "context_dependencies": []
+        },
+        {
+          "quote": "almost a trillion dollar cut in Medicare",
+          "proposition": "The Trump budget cuts almost a trillion dollar cut in Medicare",
+          "context_dependencies": [
+            {
+              "claim": "$845 billion",
+              "quote_index": 0,
+              "start_idx": 37,
+              "end_idx": 49
+            }
+          ]
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "The Trump budget cuts $845 billion",
+              "proposition": "The Trump budget cuts $845 billion",
+              "context_dependencies": []
+            },
+            {
+              "quote": "almost a trillion dollar cut in Medicare",
+              "proposition": "The Trump budget cuts almost a trillion dollar cut in Medicare",
+              "context_dependencies": [
+                {
+                  "claim": "$845 billion",
+                  "quote_index": 0,
+                  "start_idx": 37,
+                  "end_idx": 49
+                }
+              ]
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "The Trump budget cuts $845 billion, almost a trillion dollar cut in Medicare.",
+              "repair": "correct $845 billion to $845 billion and add 'in' before 'Medicare'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "The Trump budget cuts $845 billion, almost a trillion dollar cut in Medicare.",
+              "proposition": "The Trump budget cuts $845 billion, almost a trillion dollar cut in Medicare.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0010",
+      "source": "Nigeria's debt had been paid off by the time former President Obasanjo and VP Abubakar exited office in 2007.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO",
+        "F": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Nigeria's debt had been paid off",
+          "proposition": "Nigeria's debt had been paid off",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Nigeria's debt had been paid off",
+              "proposition": "Nigeria's debt had been paid off",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Nigeria's debt had been paid off",
+              "repair": "add 'by the time former President Obasanjo and VP Abubakar exited office in 2007'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Nigeria's debt had been paid off",
+              "proposition": "Nigeria's debt had been paid off",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0009",
+      "source": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+          "proposition": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+              "proposition": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+              "repair": "add attribution: Professor Tasuku Honjo said that coronavirus is “not natural”."
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+              "proposition": "Professor Tasuku Honjo said that coronavirus is “not natural”.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0008",
+      "source": "North Korea cancels all communication with South Korea.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "D": "SUPPORTED",
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [
+        "P1",
+        "P2"
+      ],
+      "P1_claims": [
+        {
+          "quote": "North Korea cancels all communication with South Korea.",
+          "proposition": "North Korea cancels all communication with South Korea.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "invalid_json",
+            "no_accepted_claims"
+          ]
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "North Korea cancels all communication with South Korea.",
+              "proposition": "North Korea cancels all communication with South Korea.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0026",
+      "source": "Kenya’s deputy president Ruto said ‘We put it in our manifesto, to construct 57 mega dams…”",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "F": "NOT_ENOUGH_INFO",
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "We put it in our manifesto, to construct 57 mega dams…",
+          "proposition": "We put it in our manifesto, to construct 57 mega dams…",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "We put it in our manifesto, to construct 57 mega dams…",
+              "proposition": "We put it in our manifesto, to construct 57 mega dams…",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "We put it in our manifesto, to construct 57 mega dams…",
+              "repair": "add missing number 57 after 'construct'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "We put it in our manifesto, to construct 57 mega dams…",
+              "proposition": "We put it in our manifesto, to construct 57 mega dams…",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-1254",
+      "source": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+          "proposition": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+              "proposition": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+              "repair": "additionally specify the conditions under which it is effective"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+              "proposition": "A bowl of “freshly” boiled garlic water cures ‘Wuhan’s coronavirus.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-2382",
+      "source": "Donald trump claims Mexico only this week started to detain thousands of Central Americans at its southern border.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Donald trump claims Mexico only this week started to detain thousands of Central Americans at its southern border.",
+          "proposition": "Donald trump claims Mexico only this week started to detain thousands of Central Americans at its southern border.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Donald trump claims Mexico only this week started to detain thousands of Central Americans at its southern border.",
+              "proposition": "Donald trump claims Mexico only this week started to detain thousands of Central Americans at its southern border.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "only this week",
+              "repair": "change to 'just this year'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "only this week",
+              "proposition": "just this year",
+              "context_dependencies": [
+                {
+                  "claim": "only this week",
+                  "quote_index": 0,
+                  "start_idx": 27,
+                  "end_idx": 41
+                }
+              ]
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0021",
+      "source": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth, and affirms all the hard work we do on our states roads.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "D": "SUPPORTED",
+        "F": "SUPPORTED",
+        "P1": "SUPPORTED",
+        "P2": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth",
+          "proposition": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth",
+              "proposition": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth",
+              "repair": "add 'in the U.S. national highway system'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth",
+              "proposition": "West Virginia highways move up twenty places in the U.S national highway system to place sixteenth",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0029",
+      "source": "South Africa have launched the Youth Employment Service, which is placing unemployed youth in paid internships in companies across the country.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "South Africa have launched the Youth Employment Service",
+          "proposition": "South Africa have launched the Youth Employment Service",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "South Africa have launched the Youth Employment Service",
+              "proposition": "South Africa have launched the Youth Employment Service",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "South Africa have launched the Youth Employment Service",
+              "repair": "add 'is placing unemployed youth in paid internships in companies across the country'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "South Africa have launched the Youth Employment Service",
+              "proposition": "South Africa have launched the Youth Employment Service",
+              "context_dependencies": []
+            },
+            {
+              "quote": "which is placing unemployed youth in paid internships in companies across the country",
+              "proposition": "which is placing unemployed youth in paid internships in companies across the country",
+              "context_dependencies": [
+                {
+                  "claim": "which is placing unemployed youth in paid internships in companies across the country",
+                  "quote_index": 0,
+                  "start_idx": 57,
+                  "end_idx": 142
+                }
+              ]
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0028",
+      "source": "Buncombe County Sheriff Quentin Miller says an ICE detainer request is not a valid warrant.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "SUPPORTED",
+        "F": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [
+        "P1",
+        "P2"
+      ],
+      "P1_claims": [
+        {
+          "quote": "an ICE detainer request is not a valid warrant.",
+          "proposition": "an ICE detainer request is not a valid warrant.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "an ICE detainer request is not a valid warrant.",
+              "proposition": "an ICE detainer request is not a valid warrant.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "an ICE detainer request is not a valid warrant.",
+              "repair": "clarify that ICE detainer request is not a warrant but a request for ICE to hold the individual"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "an ICE detainer request is not a valid warrant.",
+              "proposition": "an ICE detainer request is not a valid warrant.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-0439",
+      "source": "In the Indian marketplace, Livfavir, manufactured by Livealth Biopharma, is cheaper than Glenmark's Fabiflu.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Livfavir, manufactured by Livealth Biopharma, is cheaper than Glenmark's Fabiflu.",
+          "proposition": "Livfavir, manufactured by Livealth Biopharma, is cheaper than Glenmark's Fabiflu.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "invalid_json",
+            "no_accepted_claims"
+          ]
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Livfavir, manufactured by Livealth Biopharma, is cheaper than Glenmark's Fabiflu.",
+              "proposition": "Livfavir, manufactured by Livealth Biopharma, is cheaper than Glenmark's Fabiflu.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0002",
+      "source": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "D": "NOT_ENOUGH_INFO",
+        "F": "NOT_ENOUGH_INFO",
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+          "proposition": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+              "proposition": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+              "repair": "add 'in 2023' to specify the time scope"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+              "proposition": "world bank currently rates Nigeria as one of ten top performing countries on its Doing Business Index.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-0766",
+      "source": "NASCAR ELIMINATED PRE-RACE PRAYERS, MILITARY FLYOVERS AND NATIONAL ANTHEM PERFORMANCES",
+      "gold": "REFUTED",
+      "verdicts": {
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "NASCAR ELIMINATED PRE-RACE PRAYERS",
+          "proposition": "NASCAR ELIMINATED PRE-RACE PRAYERS",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "NASCAR ELIMINATED PRE-RACE PRAYERS",
+              "proposition": "NASCAR ELIMINATED PRE-RACE PRAYERS",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "NASCAR ELIMINATED PRE-RACE PRAYERS",
+              "repair": "add 'MILITARY FLYOVERS AND NATIONAL ANTHEM PERFORMANCES'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "NASCAR ELIMINATED PRE-RACE PRAYERS",
+              "proposition": "NASCAR ELIMINATED PRE-RACE PRAYERS",
+              "context_dependencies": []
+            },
+            {
+              "quote": "MILITARY FLYOVERS AND NATIONAL ANTHEM PERFORMANCES",
+              "proposition": "NASCAR ELIMINATED PRE-RACE PRAYERS, MILITARY FLYOVERS AND NATIONAL ANTHEM PERFORMANCES",
+              "context_dependencies": [
+                {
+                  "claim": "ELIMINATED PRE-RACE PRAYERS, MILITARY FLYOVERS AND NATIONAL ANTHEM PERFORMANCES",
+                  "quote_index": 0,
+                  "start_idx": 7,
+                  "end_idx": 86
+                }
+              ]
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0027",
+      "source": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO",
+        "F": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+          "proposition": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+              "proposition": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+              "repair": "add 'in the United States' to specify the country"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+              "proposition": "Since 1973 the income of the bottom 90% of Americans didn't budge.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-2840",
+      "source": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P2": "SUPPORTED",
+        "D": "SUPPORTED",
+        "F": "SUPPORTED",
+        "P1": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+          "proposition": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+              "proposition": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+              "repair": "add 'in' after 'ensure'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+              "proposition": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) was ‘launched to ensure good health of mother and child’.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-2460",
+      "source": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "D": "SUPPORTED",
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [
+        "P1",
+        "P2"
+      ],
+      "P1_claims": [
+        {
+          "quote": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+          "proposition": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+              "proposition": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+              "repair": "Add 'per day' to the end of the sentence."
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+              "proposition": "Each person [in Nigeria] generates an average of 0.65 kg of waste per day",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-0307",
+      "source": "US Businesses that refuse any legal tender can be fined and sued.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "F": "NOT_ENOUGH_INFO",
+        "P1": "SUPPORTED",
+        "P2": "SUPPORTED",
+        "D": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "US Businesses that refuse any legal tender can be fined and sued.",
+          "proposition": "US Businesses that refuse any legal tender can be fined and sued.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "US Businesses that refuse any legal tender can be fined and sued.",
+              "proposition": "US Businesses that refuse any legal tender can be fined and sued.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "US Businesses that refuse any legal tender can be fined and sued.",
+              "repair": "clarify that refusal of legal tender is illegal"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "US Businesses that refuse any legal tender can be fined and sued.",
+              "proposition": "US Businesses that refuse any legal tender can be fined and sued.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-0495",
+      "source": "Public Health England issued new guidance that encourages the public to consider taking vitamin D supplements during community lockdownds due to COVID19",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO",
+        "F": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Public Health England issued new guidance",
+          "proposition": "Public Health England issued new guidance",
+          "context_dependencies": []
+        },
+        {
+          "quote": "that encourages the public to consider taking vitamin D supplements",
+          "proposition": "that encourages the public to consider taking vitamin D supplements",
+          "context_dependencies": []
+        },
+        {
+          "quote": "during community lockdownds due to COVID19",
+          "proposition": "during community lockdownds due to COVID19",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Public Health England issued new guidance",
+              "proposition": "Public Health England issued new guidance",
+              "context_dependencies": []
+            },
+            {
+              "quote": "that encourages the public to consider taking vitamin D supplements",
+              "proposition": "that encourages the public to consider taking vitamin D supplements",
+              "context_dependencies": []
+            },
+            {
+              "quote": "during community lockdownds due to COVID19",
+              "proposition": "during community lockdownds due to COVID19",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "that encourages the public to consider taking vitamin D supplements during community lockdownds due to COVID19",
+              "repair": "add 'Public Health England' before 'issued new guidance'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "that encourages the public to consider taking vitamin D supplements during community lockdownds due to COVID19",
+              "proposition": "that encourages the public to consider taking vitamin D supplements during community lockdownds due to COVID19",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0003",
+      "source": "The USA has only 4% of the worlds population but has 25% of the worlds Covid-19 Cases.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P2": "SUPPORTED",
+        "D": "SUPPORTED",
+        "F": "SUPPORTED",
+        "P1": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "no_accepted_claims",
+            "no_literal_match"
+          ]
+        },
+        {
+          "round": 2,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "no_accepted_claims",
+            "no_literal_match"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MFR-0302",
+      "source": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "D": "SUPPORTED",
+        "F": "SUPPORTED",
+        "P1": "SUPPORTED",
+        "P2": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+          "proposition": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+              "proposition": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+              "repair": "addition of 'in the UK' to specify the lockdown location"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+              "proposition": "Matt Hancock claimed that the UK covid-19 lockdown began on 16th March 2020.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0023",
+      "source": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+          "proposition": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+              "proposition": "Since 2013, County Governments in Kenya have cumulatively received KSh1.57 trillion worth of the equitable share of the allocation of the consolidated fund revenue budget.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": false,
+            "actionable": false,
+            "issue": null,
+            "error": "missing_eos"
+          },
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0030",
+      "source": "According to a 2017 Doctors Without Borders Report, more than 30 percent of women are sexually assaulted on the trek to the border.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "more than 30 percent of women are sexually assaulted on the trek to the border.",
+          "proposition": "more than 30 percent of women are sexually assaulted on the trek to the border.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "more than 30 percent of women are sexually assaulted on the trek to the border.",
+              "proposition": "more than 30 percent of women are sexually assaulted on the trek to the border.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "According to a 2017 Doctors Without Borders Report, more than 30 percent of women are sexually assaulted on the trek to the border.",
+              "repair": "add year 2017 to the report source"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "According to a 2017 Doctors Without Borders Report",
+              "proposition": "According to a 2017 Doctors Without Borders Report",
+              "context_dependencies": []
+            },
+            {
+              "quote": "more than 30 percent of women are sexually assaulted on the trek to the border.",
+              "proposition": "more than 30 percent of women are sexually assaulted on the trek to the border.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0024",
+      "source": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year to around 50 crore people.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P2": "SUPPORTED",
+        "D": "SUPPORTED",
+        "F": "SUPPORTED",
+        "P1": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+          "proposition": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+              "proposition": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+              "repair": "add 'around 50 crore people' to the end"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+              "proposition": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year",
+              "context_dependencies": []
+            },
+            {
+              "quote": "around 50 crore people",
+              "proposition": "Ayushman Bharat provides comprehensive health coverage up to Rs. 5 lakh per family per year to around 50 crore people.",
+              "context_dependencies": [
+                {
+                  "claim": "around 50 crore people",
+                  "quote_index": 0,
+                  "start_idx": 95,
+                  "end_idx": 117
+                }
+              ]
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0018",
+      "source": "ERNEST HEMINGWAY SAID, WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+      "gold": "REFUTED",
+      "verdicts": {
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+          "proposition": "WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+              "proposition": "WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+              "repair": "add attribution 'ERNEST HEMINGWAY'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+              "proposition": "WE ARE ALL BROKEN — THAT’S HOW THE LIGHT GETS IN",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0032",
+      "source": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "F": "NOT_ENOUGH_INFO",
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+          "proposition": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+              "proposition": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+              "repair": "Add 'in' after 'local' to 'The question of Almajiris’ lack of primary or basic education are all local government problems.'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+              "proposition": "The question of Almajiris’ lack of primary or basic education are all local government problems.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-2372",
+      "source": "Not all North Caroline teachers get a duty free lunch break.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO",
+        "F": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "no_accepted_claims",
+            "no_literal_match"
+          ]
+        },
+        {
+          "round": 2,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "no_accepted_claims",
+            "no_literal_match"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0031",
+      "source": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P2": "SUPPORTED",
+        "D": "SUPPORTED",
+        "F": "NOT_ENOUGH_INFO",
+        "P1": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+          "proposition": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+              "proposition": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+              "repair": "add missing unit for jobs (e.g., 'new jobs')"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+              "proposition": "Expanding Medicaid would bring 40,000 jobs to North Carolina.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0022",
+      "source": "President Trump fully co-operated with the investigation into Russian interference in the 2016 U.S presidential campaign.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "President Trump fully co-operated with the investigation into Russian interference in the 2016 U.S presidential campaign.",
+          "proposition": "President Trump fully co-operated with the investigation into Russian interference in the 2016 U.S presidential campaign.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "invalid_json",
+            "no_accepted_claims"
+          ]
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "President Trump fully co-operated with the investigation into Russian interference in the 2016 U.S presidential campaign.",
+              "proposition": "President Trump fully co-operated with the investigation into Russian interference in the 2016 U.S presidential campaign.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-0234",
+      "source": "Ghanan government presented inconsistent data about the Free Senior High School programme in the 2020 Mid-year review budget.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "F": "NOT_ENOUGH_INFO",
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Ghanan government presented inconsistent data",
+          "proposition": "Ghanan government presented inconsistent data",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Ghanan government presented inconsistent data",
+              "proposition": "Ghanan government presented inconsistent data",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Ghanan government presented inconsistent data",
+              "repair": "correct 'Ghanan' to 'Ghanaan'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Ghanan government presented inconsistent data",
+              "proposition": "Ghanan government presented inconsistent data",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0007",
+      "source": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P1": "SUPPORTED",
+        "P2": "SUPPORTED",
+        "D": "SUPPORTED",
+        "F": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+          "proposition": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+              "proposition": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+              "repair": "add missing country name 'Nigeria'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+              "proposition": "President Muhammadu Buhari of Nigeria said Nigeria is now rated as one of the top ten reforming countries.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0019",
+      "source": "Science fiction and popular science writer Isaac Asimov said your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+          "proposition": "your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+              "proposition": "your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Science fiction and popular science writer Isaac Asimov said your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+              "repair": "Add attribution 'Science fiction and popular science writer Isaac Asimov said'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+              "proposition": "your assumptions are your windows on the world.Scrub them off every once in a while, or the light won’t come in.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-2797",
+      "source": "If a fire starts in the Yale library, all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+      "gold": "REFUTED",
+      "verdicts": {
+        "D": "SUPPORTED",
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+          "proposition": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+              "proposition": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+              "repair": "clarify that oxygen levels decrease, not leave"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+              "proposition": "all the oxygen leaves the building killing all who are inside in order to protect the rare books",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0001",
+      "source": "Ghana's economy previously grew at 3.4% under the form President Mahama's government and on average, for three successive years, at 7% per year with the current administration.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "F": "NOT_ENOUGH_INFO",
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Ghana's economy previously grew at 3.4% under the form President Mahama's government",
+          "proposition": "Ghana's economy previously grew at 3.4% under the form President Mahama's government",
+          "context_dependencies": []
+        },
+        {
+          "quote": "and on average, for three successive years, at 7% per year with the current administration.",
+          "proposition": "and on average, for three successive years, at 7% per year with the current administration.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Ghana's economy previously grew at 3.4% under the form President Mahama's government",
+              "proposition": "Ghana's economy previously grew at 3.4% under the form President Mahama's government",
+              "context_dependencies": []
+            },
+            {
+              "quote": "and on average, for three successive years, at 7% per year with the current administration.",
+              "proposition": "and on average, for three successive years, at 7% per year with the current administration.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "and on average, for three successive years, at 7% per year with the current administration.",
+              "repair": "clarify current administration"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "and on average, for three successive years, at 7% per year with the current administration.",
+              "proposition": "and on average, for three successive years, at 7% per year with the current administration.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0014",
+      "source": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+          "proposition": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+              "proposition": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+              "repair": "add 'for' after 'House Speaker Nancy Pelosi'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+              "proposition": "House Speaker Nancy Pelosi approved $4.8 million in impeachment-related consulting fees to the Clinton Foundation.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0011",
+      "source": "The U.S. Centers for Disease Control and Prevention are planning, in the next 10 days, to change guidance and advise Americans to wear masks in everyday life.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "The U.S. Centers for Disease Control and Prevention are planning",
+          "proposition": "The U.S. Centers for Disease Control and Prevention are planning",
+          "context_dependencies": []
+        },
+        {
+          "quote": "to change guidance and advise Americans to wear masks in everyday life.",
+          "proposition": "to change guidance and advise Americans to wear masks in everyday life.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "The U.S. Centers for Disease Control and Prevention are planning",
+              "proposition": "The U.S. Centers for Disease Control and Prevention are planning",
+              "context_dependencies": []
+            },
+            {
+              "quote": "to change guidance and advise Americans to wear masks in everyday life.",
+              "proposition": "to change guidance and advise Americans to wear masks in everyday life.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "The U.S. Centers for Disease Control and Prevention are planning, in the next 10 days, to change guidance and advise Americans to wear masks in everyday life.",
+              "repair": "add 'in the next 10 days'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "The U.S. Centers for Disease Control and Prevention are planning, in the next 10 days, to change guidance and advise Americans to wear masks in everyday life.",
+              "proposition": "The U.S. Centers for Disease Control and Prevention are planning, in the next 10 days, to change guidance and advise Americans to wear masks in everyday life.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0013",
+      "source": "Over the past two years, climate and weather disaster damage has cost the U.S. over $400 billion.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "D": "NOT_ENOUGH_INFO",
+        "F": "NOT_ENOUGH_INFO",
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Over the past two years, climate and weather disaster damage has cost the U.S. over $400 billion.",
+          "proposition": "Over the past two years, climate and weather disaster damage has cost the U.S. over $400 billion.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "invalid_json",
+            "no_accepted_claims"
+          ]
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Over the past two years, climate and weather disaster damage has cost the U.S. over $400 billion.",
+              "proposition": "Over the past two years, climate and weather disaster damage has cost the U.S. over $400 billion.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0005",
+      "source": "In June 2020, Nigerian debt servicing obligations stood at N943.12 billion.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "F": "SUPPORTED",
+        "P1": "SUPPORTED",
+        "P2": "SUPPORTED",
+        "D": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Nigerian debt servicing obligations stood at N943.12 billion",
+          "proposition": "Nigerian debt servicing obligations stood at N943.12 billion",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Nigerian debt servicing obligations stood at N943.12 billion",
+              "proposition": "Nigerian debt servicing obligations stood at N943.12 billion",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Nigerian debt servicing obligations stood at N943.12 billion",
+              "repair": "add month June 2020"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Nigerian debt servicing obligations stood at N943.12 billion",
+              "proposition": "Nigerian debt servicing obligations stood at N943.12 billion",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-0772",
+      "source": "Gloves shouldn’t be worn in public because if you are wearing the same set of gloves all over town you are only spreading germs everywhere you go.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO",
+        "F": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Gloves shouldn’t be worn in public",
+          "proposition": "Gloves shouldn’t be worn in public",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Gloves shouldn’t be worn in public",
+              "proposition": "Gloves shouldn’t be worn in public",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Gloves shouldn’t be worn in public",
+              "repair": "clarify that the statement is about wearing the same set of gloves"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Gloves shouldn’t be worn in public",
+              "proposition": "Gloves shouldn’t be worn in public",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-0620",
+      "source": "The Instagram algorithm is merging #BlackOutTuesday posts with the #BlackLivesMatter hashtag.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "The Instagram algorithm is merging #BlackOutTuesday posts with the #BlackLivesMatter hashtag.",
+          "proposition": "The Instagram algorithm is merging #BlackOutTuesday posts with the #BlackLivesMatter hashtag.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "invalid_json",
+            "no_accepted_claims"
+          ]
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "The Instagram algorithm is merging #BlackOutTuesday posts with the #BlackLivesMatter hashtag.",
+              "proposition": "The Instagram algorithm is merging #BlackOutTuesday posts with the #BlackLivesMatter hashtag.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-0907",
+      "source": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+      "gold": "REFUTED",
+      "verdicts": {
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+          "proposition": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+              "proposition": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+              "repair": "clarify that the attacks were on healthcare workers, not just Muslims"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+              "proposition": "Dr. Vandana Tiwari has died in the attacks of Muslims in UP when she went to screen them for COVID-19",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-0800",
+      "source": "A satire website posted a story that AOC Proposed Ending Social Security Benefits After Age 75",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "F": "SUPPORTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED",
+        "D": "SUPPORTED"
+      },
+      "D_correct_candidate_wrong": [
+        "P1",
+        "P2"
+      ],
+      "P1_claims": [
+        {
+          "quote": "AOC Proposed Ending Social Security Benefits After Age 75",
+          "proposition": "AOC Proposed Ending Social Security Benefits After Age 75",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "AOC Proposed Ending Social Security Benefits After Age 75",
+              "proposition": "AOC Proposed Ending Social Security Benefits After Age 75",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "AOC Proposed Ending Social Security Benefits After Age 75",
+              "repair": "Add missing 'satire' before 'website'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "AOC Proposed Ending Social Security Benefits After Age 75",
+              "proposition": "AOC Proposed Ending Social Security Benefits After Age 75",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0017",
+      "source": "Kenyan President Kenyatta in national day speech stated Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P1": "NOT_ENOUGH_INFO",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "NOT_ENOUGH_INFO",
+        "F": "NOT_ENOUGH_INFO"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+          "proposition": "Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+              "proposition": "Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+              "repair": "add 'the' before 'port'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+              "proposition": "Under this administration … at Kilindini we have more than doubled the volume of cleared cargo passing [through] the port annually.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0015",
+      "source": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "REFUTED",
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+          "proposition": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+              "proposition": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+              "repair": "Add 'was provided' to the sentence"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+              "proposition": "Access to antiretroviral therapy in the South African public health sector was given to 45,500 patients in 2004.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0020",
+      "source": "Lewis Carroll once wrote, “You know what the issue is with this world? Everyone wants a magical solution to their problems, and everyone refuses to believe in magic.”",
+      "gold": "REFUTED",
+      "verdicts": {
+        "D": "REFUTED",
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "You know what the issue is with this world? Everyone wants a magical solution to their problems, and everyone refuses to believe in magic.",
+          "proposition": "You know what the issue is with this world? Everyone wants a magical solution to their problems, and everyone refuses to believe in magic.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "You know what the issue is with this world? Everyone wants a magical solution to their problems, and everyone refuses to believe in magic.",
+              "proposition": "You know what the issue is with this world? Everyone wants a magical solution to their problems, and everyone refuses to believe in magic.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": false,
+            "issue": null,
+            "error": null
+          },
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFI-D-0025",
+      "source": "US House Speaker Nancy Pelosi said, “Waiting hours longer in the waiting room will allow you to make new friends.” This is regarding emergency care waits.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "F": "REFUTED",
+        "P1": "REFUTED",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [
+        "P2"
+      ],
+      "P1_claims": [
+        {
+          "quote": "Waiting hours longer in the waiting room will allow you to make new friends.",
+          "proposition": "Waiting hours longer in the waiting room will allow you to make new friends.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "Waiting hours longer in the waiting room will allow you to make new friends.",
+              "proposition": "Waiting hours longer in the waiting room will allow you to make new friends.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "Waiting hours longer in the waiting room will allow you to make new friends.",
+              "repair": "add information about emergency care context"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Waiting hours longer in the waiting room will allow you to make new friends.",
+              "proposition": "Waiting hours longer in the waiting room will allow you to make new friends.",
+              "context_dependencies": [
+                {
+                  "claim": "This is regarding emergency care waits.",
+                  "quote_index": 0,
+                  "start_idx": 115,
+                  "end_idx": 154
+                }
+              ]
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-1330",
+      "source": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked via a WhatsApp account used by Saudi Crown Prince Mohammed bin Salman.",
+      "gold": "SUPPORTED",
+      "verdicts": {
+        "P1": "REFUTED",
+        "P2": "NOT_ENOUGH_INFO",
+        "D": "SUPPORTED",
+        "F": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [
+        "P1",
+        "P2"
+      ],
+      "P1_claims": [
+        {
+          "quote": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked",
+          "proposition": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [
+            {
+              "quote": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked",
+              "proposition": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": {
+            "valid": true,
+            "actionable": true,
+            "issue": {
+              "quote": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked",
+              "repair": "add 'via a WhatsApp account used by Saudi Crown Prince Mohammed bin Salman'"
+            },
+            "error": null
+          },
+          "feedback_used": true,
+          "validation_issues": []
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked",
+              "proposition": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked",
+              "context_dependencies": []
+            },
+            {
+              "quote": "via a WhatsApp account used by Saudi Crown Prince Mohammed bin Salman",
+              "proposition": "was hacked via a WhatsApp account used by Saudi Crown Prince Mohammed bin Salman",
+              "context_dependencies": [
+                {
+                  "claim": "iPhone belonging to Amazon CEO and Washington Post owner Jeff Bezos was hacked",
+                  "quote_index": 0,
+                  "start_idx": 0,
+                  "end_idx": 78
+                }
+              ]
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    },
+    {
+      "id": "MFR-1255",
+      "source": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+      "gold": "REFUTED",
+      "verdicts": {
+        "P2": "REFUTED",
+        "D": "SUPPORTED",
+        "F": "REFUTED",
+        "P1": "REFUTED"
+      },
+      "D_correct_candidate_wrong": [],
+      "P1_claims": [
+        {
+          "quote": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+          "proposition": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+          "context_dependencies": []
+        }
+      ],
+      "P2_rounds": [
+        {
+          "round": 1,
+          "claims": [],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": [
+            "invalid_json",
+            "no_accepted_claims"
+          ]
+        },
+        {
+          "round": 2,
+          "claims": [
+            {
+              "quote": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+              "proposition": "Sri Lanka's Ehelepola Walawwa Mansion school will be converted into a Muslim school.",
+              "context_dependencies": []
+            }
+          ],
+          "feedback": null,
+          "feedback_used": false,
+          "validation_issues": []
+        }
+      ]
+    }
+  ]
+}

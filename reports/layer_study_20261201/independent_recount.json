@@ -1,0 +1,142 @@
+{
+  "diagnostic": {
+    "passed": true,
+    "method": "Independent direct counting from public per-sample ledger; no phase3 scoring helper.",
+    "metrics_sha256": "0ac1daf45642fdc840a91815278bff54eaada215fe5156aaf6755169deb5fb52",
+    "arms": {
+      "AA": {
+        "total_samples": 12,
+        "correct_samples": 9,
+        "accuracy": 0.75,
+        "false_negative_rate": 0.0,
+        "missed_error_rate_including_abstentions": 0.3333333333333333,
+        "false_positive_rate": 0.16666666666666666
+      },
+      "RA": {
+        "total_samples": 12,
+        "correct_samples": 9,
+        "accuracy": 0.75,
+        "false_negative_rate": 0.0,
+        "missed_error_rate_including_abstentions": 0.16666666666666666,
+        "false_positive_rate": 0.3333333333333333
+      },
+      "AR": {
+        "total_samples": 12,
+        "correct_samples": 10,
+        "accuracy": 0.8333333333333334,
+        "false_negative_rate": 0.0,
+        "missed_error_rate_including_abstentions": 0.16666666666666666,
+        "false_positive_rate": 0.16666666666666666
+      },
+      "RR": {
+        "total_samples": 12,
+        "correct_samples": 9,
+        "accuracy": 0.75,
+        "false_negative_rate": 0.0,
+        "missed_error_rate_including_abstentions": 0.16666666666666666,
+        "false_positive_rate": 0.3333333333333333
+      },
+      "T": {
+        "total_samples": 12,
+        "correct_samples": 9,
+        "accuracy": 0.75,
+        "false_negative_rate": 0.0,
+        "missed_error_rate_including_abstentions": 0.16666666666666666,
+        "false_positive_rate": 0.3333333333333333
+      }
+    }
+  },
+  "test": {
+    "passed": true,
+    "method": "Independent direct counting from public per-sample ledger; no phase3 scoring helper.",
+    "metrics_sha256": "339f5105472f89a193e0093ed738abe2fd7564fc2a96a04a2ea1d56227b332d3",
+    "arms": {
+      "D": {
+        "total_samples": 120,
+        "correct_samples": 87,
+        "accuracy": 0.725,
+        "false_negative_rate": 0.08333333333333333,
+        "missed_error_rate_including_abstentions": 0.16666666666666666,
+        "false_positive_rate": 0.15
+      },
+      "F": {
+        "total_samples": 120,
+        "correct_samples": 73,
+        "accuracy": 0.6083333333333333,
+        "false_negative_rate": 0.0,
+        "missed_error_rate_including_abstentions": 0.13333333333333333,
+        "false_positive_rate": 0.23333333333333334
+      },
+      "H": {
+        "total_samples": 120,
+        "correct_samples": 87,
+        "accuracy": 0.725,
+        "false_negative_rate": 0.08333333333333333,
+        "missed_error_rate_including_abstentions": 0.16666666666666666,
+        "false_positive_rate": 0.16666666666666666
+      }
+    }
+  },
+  "half_1": {
+    "passed": true,
+    "method": "Independent direct counting from public per-sample ledger; no phase3 scoring helper.",
+    "metrics_sha256": "60d64e6af7f4eac027304cb8be2435c8b19b0f105e7e820c22d16019bee68f3a",
+    "arms": {
+      "D": {
+        "total_samples": 60,
+        "correct_samples": 43,
+        "accuracy": 0.7166666666666667,
+        "false_negative_rate": 0.06666666666666667,
+        "missed_error_rate_including_abstentions": 0.13333333333333333,
+        "false_positive_rate": 0.13333333333333333
+      },
+      "F": {
+        "total_samples": 60,
+        "correct_samples": 35,
+        "accuracy": 0.5833333333333334,
+        "false_negative_rate": 0.0,
+        "missed_error_rate_including_abstentions": 0.13333333333333333,
+        "false_positive_rate": 0.23333333333333334
+      },
+      "H": {
+        "total_samples": 60,
+        "correct_samples": 43,
+        "accuracy": 0.7166666666666667,
+        "false_negative_rate": 0.06666666666666667,
+        "missed_error_rate_including_abstentions": 0.13333333333333333,
+        "false_positive_rate": 0.13333333333333333
+      }
+    }
+  },
+  "half_2": {
+    "passed": true,
+    "method": "Independent direct counting from public per-sample ledger; no phase3 scoring helper.",
+    "metrics_sha256": "061a661c5426d11bf947744f55c3a974bc99a5dc3156d3aadccdadd3c6c9a09b",
+    "arms": {
+      "D": {
+        "total_samples": 60,
+        "correct_samples": 44,
+        "accuracy": 0.7333333333333333,
+        "false_negative_rate": 0.1,
+        "missed_error_rate_including_abstentions": 0.2,
+        "false_positive_rate": 0.16666666666666666
+      },
+      "F": {
+        "total_samples": 60,
+        "correct_samples": 38,
+        "accuracy": 0.6333333333333333,
+        "false_negative_rate": 0.0,
+        "missed_error_rate_including_abstentions": 0.13333333333333333,
+        "false_positive_rate": 0.23333333333333334
+      },
+      "H": {
+        "total_samples": 60,
+        "correct_samples": 44,
+        "accuracy": 0.7333333333333333,
+        "false_negative_rate": 0.1,
+        "missed_error_rate_including_abstentions": 0.2,
+        "false_positive_rate": 0.2
+      }
+    }
+  }
+}

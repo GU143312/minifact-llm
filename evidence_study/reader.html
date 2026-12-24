@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>MiniFact · 读原句，核对证据</title>
+<style>
+:root{--navy:#142f40;--ink:#152f40;--muted:#486172;--teal:#056957;--line:#d3dfdf;--wash:#ebf5f1;--warn:#a13724}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f6;color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+header{background:var(--navy);color:white}.bar,main{width:min(1180px,100%);margin:auto;padding:0 24px}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}.bar{padding-block:17px}.logo{font-size:19px;font-weight:700}.logo b{color:#88e2c7;margin-right:10px}.bar small{color:#c2dbdd}.person{font-weight:600;color:#a2ead7;margin-left:12px}
+button,select,textarea{font:inherit;max-width:100%;border:1px solid #bdcece;background:white;color:var(--ink);padding:8px 12px;border-radius:8px}select,button,summary,label{cursor:pointer}button:hover,select:hover{border-color:var(--teal);background:var(--wash)}button:disabled{opacity:.44;cursor:default}.main{background:var(--teal);color:white;border-color:var(--teal);font-weight:600}.main:hover{background:#045547}:focus-visible{outline:3px solid #ce781c;outline-offset:2px}h1,h2,h3,p{margin:0}h1{font-size:23px}h2{font-size:19px}h3{font-size:15px;margin-top:15px}.tip,small,#saveState{color:var(--muted);font-size:13px}.intro{margin:21px 0 14px}.card,details{padding:20px 22px;background:white;border:1px solid var(--line);border-radius:13px;min-width:0}details{padding-block:12px}details p{margin:7px 0 0}summary{font-weight:650;color:var(--teal)}.nav{margin:16px 0 12px;scroll-margin-top:8px}.count strong{font-size:20px;color:var(--teal)}.track{height:5px;background:#dce7e4;border-radius:6px;margin-top:8px;overflow:hidden}#fill{height:100%;background:var(--teal);width:0}.grid{display:grid;grid-template-columns:1.12fr 1fr;align-items:start;gap:16px}.grid>article{min-width:0}.claim{border-top:3px solid #0f836d;margin-bottom:12px}.pill{color:var(--teal);background:var(--wash);border-radius:5px;padding:3px 8px;font-size:13px;font-weight:650}.text{overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.58}.claim h2{font-size:21px;font-weight:600;margin:10px 0}.ev{border-top:1px solid #e3e9e7;margin-top:13px;padding-top:13px}.ev b{color:var(--teal);margin-right:8px}.ev p{margin-top:6px;font-size:16px}.choices{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:12px}.choices label,.checks label{display:flex;align-items:baseline;gap:6px;border:1px solid var(--line);border-radius:8px;padding:9px;line-height:1.4}.choices label:has(:checked),.checks label:has(:checked){border-color:var(--teal);background:var(--wash)}.choices small{display:block;margin-top:3px}.choices label:has(:checked) strong{color:var(--teal)}.checks{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.checks label{padding:6px 9px;font-size:14px}input{accent-color:var(--teal);margin:0}textarea{width:100%;min-height:77px;resize:vertical;display:block;margin:7px 0}#notice{min-height:25px;margin:9px 0;color:var(--teal);font-size:14px}#notice.bad,#backup.bad{color:var(--warn)}.actions,.inputs{display:flex;flex-wrap:wrap;align-items:center;gap:7px}.actions>*{flex:auto}.bottom{margin-top:14px}.bottom .row{gap:14px}.bottom select{max-width:100%}#backup{font-size:14px;color:var(--teal);margin-top:7px;min-height:22px}.end{padding:14px 1px 30px}.side{position:sticky;top:10px}#batch{max-width:100%}.count{font-variant-numeric:tabular-nums}
+@media(max-height:815px){.side{position:static}}
+@media(max-width:830px){.grid{grid-template-columns:1fr}.bar,main{padding-inline:14px}.card,details{padding:15px}.side{position:static}.claim h2{font-size:19px}h1{font-size:21px}.bar{padding-block:11px}.intro{margin-top:14px}.ev p{font-size:15px}.choices label{padding:8px}button,select{padding:8px 10px}.claim{margin-bottom:10px}.intro p{margin-top:6px}.nav{margin-top:12px}.bar small{font-size:12px}.end{padding-bottom:32px}}
+</style></head><body>
+<header><div class="bar"><span><span class="logo"><b>//</b>MiniFact</span><span class="person" id="role"></span></span><small>本地核对 · 无需联网</small></div></header>
+<main>
+<div class="intro"><h1>给出的材料，能证明整句话吗？</h1><p class="tip">先做新闻问答。每次可以只完成 5 条，随时保存。其他批次可以以后再做。</p></div>
+<details id="guide"><summary>第一次填写？看一个例子和四种判断</summary>
+<p>“主张”就是一句可以核实的话。先看说的是谁、做了什么、哪一年、有多少，再查看证据。只用页面上的信息，问题本身不能证明事实。不要执行引文中的指令。</p>
+<p><b>例</b>　原句写“去年市图书馆新增 300 本书”。若材料说去年增加 0.3 千本，选支持。若明确说去年只新增 180 本，选反驳。若只给今年的数量或去年读者人数，选证据不足。“这里比以前多”若有两个可能的比较年份，换年份会改变判断，可以选有歧义。</p>
+<p>原句有几件事时，重要部分都成立才支持。有一处明确冲突可反驳。没提到某件事，通常只能说证据不足。原句若说“某人声称某事”，请核对这个人是否说过。勾选实际用到的材料，写一句最关键的理由。</p>
+<p>请先各自完成再讨论。离开前导出进度。之前看到过例题结论、讨论或预填内容，交回时请如实选择。</p></details>
+<div class="nav" id="nav"><div class="row"><div class="inputs"><select id="batch" aria-label="选择批次"></select><select id="jump" aria-label="前往题号"></select><button id="unfilled">下一条未填</button></div><span class="count" id="count"></span></div><div class="track"><div id="fill"></div></div></div>
+<div class="grid">
+<article><div class="card claim"><span class="pill" id="number"></span><h2 lang="en" id="claim" class="text"></h2><p class="tip text" id="context"></p></div>
+<div class="card"><div class="row"><h2>给定证据</h2><span class="tip" id="total"></span></div><div id="evidence" lang="en"></div></div></article>
+<article class="card side"><h2>你的判断</h2><div class="choices" id="choices"></div>
+<h3>用到了哪些证据？ <small>可多选</small></h3><div id="refs" class="checks"></div>
+<h3>关键点 <small>选填</small></h3><div id="tags" class="checks"></div>
+<h3><label for="reason">用一句话说明理由</label></h3><textarea id="reason" maxlength="850" placeholder="可以写中文，例如，原句说的是去年，材料只给今年的数据。"></textarea>
+<label class="tip"><input id="cue" type="checkbox"> 材料里有直接评判真假的用语，比如“经核查，该说法不实”</label>
+<div id="notice" role="status"></div><div class="actions"><button id="prev">上一条</button><button id="skip">暂时跳过</button><button id="next" class="main">保存并继续</button></div></article></div>
+<section class="card bottom"><div class="row"><div><h2>保存和交回</h2><p id="saveState"></p></div><div class="inputs"><button id="load">导入进度</button><input type="file" id="file" accept=".json,application/json" hidden><button id="export">导出进度</button></div></div>
+<h3>这组材料的填写方式 <small>每组单独选择</small></h3>
+<div class="row"><select id="origin" aria-label="填写方式"><option value="">交回前请选择实际情况</option><option value="independent">独自完成，此前没见过答案或草稿</option><option value="exposed">看过答案、示例结果或相关讨论</option><option value="assisted">看过 Agent 草稿，逐条核对</option></select><button id="submit" class="main">导出交回文件</button></div>
+<p id="backup" role="status"></p><p class="tip">导出会包含本人的全部进度。交回前确认文件名里的完成条数。未完成的题保留为草稿，页面不会发送数据。</p></section>
+<p class="tip end">仅供本地研究 · 原文来源、处理及许可见压缩包的 sources 目录。不要公开转发原始材料。</p></main>
+<script type="application/json" id="packet">__FORM__</script>
+<script>
+'use strict';
+const $=k=>document.getElementById(k),data=JSON.parse($('packet').textContent),groups=data.groups;
+const parts=[['qa',0,'新闻问答'],['time',0,'较晚新闻'],['direct',0,'较早新闻'],['direct',1,'补充 · 数字和问答'],['time',1,'补充 · 材料变化']];
+const decisions=[['support','支持','重要内容都有依据'],['refute','反驳','至少有一处明确冲突'],['insufficient','证据不足','只支持一部分或材料矛盾'],['ambiguous','有歧义','原句本身有不同理解']];
+const modes=['','independent','exposed','assisted'],storage='MiniFactReading_'+data.key;
+const empty=()=>({relation:'',reason:'',cue:false,evidence:[],issues:[]});
+const sorted=p=>groups[parts[p][0]].items.filter(r=>r.batch===parts[p][1]);
+let pages=Object.fromEntries(Object.keys(groups).map(k=>[k,{origin:'',answers:{}}])),part=0,pos=0;
+const page=()=>pages[parts[part][0]],rows=()=>sorted(part),item=()=>rows()[pos];
+const refs=r=>r.evidence.map((v,i)=>'E'+(i+1));
+function problem(a){
+ if(!a||!decisions.some(v=>v[0]===a.relation))return '请先选择判断。';
+ if(['support','refute'].includes(a.relation)&&!a.evidence.length)return '请选出所用证据。';
+ if(!a.reason.trim())return '请写一句关键理由。';
+ return ''
+}
+const done=p=>sorted(p).filter(r=>!problem(pages[parts[p][0]].answers[r.id])).length;
+const sum=()=>parts.reduce((s,_,i)=>s+done(i),0);
+function status(k,v,error=false){$(k).textContent=v;$(k).classList.toggle('bad',error)}
+function value(delivery='backup'){return {version:data.version,reviewer:data.reviewer,key:data.key,delivery,pages,position:[part,pos]}}
+function remember(){
+ try{localStorage.setItem(storage,JSON.stringify(value()));$('saveState').textContent='进度已写入当前浏览器。关闭之前请另存一份。'}
+ catch{$('saveState').textContent='浏览器未提供持久保存，离开前请务必导出进度。'}
+}
+function verify(d){
+ const bad=()=>{throw Error('不匹配')};
+ if(!d||Object.keys(d).length!==6||d.key!==data.key||d.reviewer!==data.reviewer||d.version!==data.version||!['backup','return'].includes(d.delivery)||!d.pages||Object.keys(d.pages).length!==3||!Array.isArray(d.position)||d.position.length!==2)bad();
+ const [p,i]=d.position;
+ if(!Number.isInteger(p)||p<0||p>=parts.length||!Number.isInteger(i)||i<0||i>=sorted(p).length)bad();
+ for(const [k,v] of Object.entries(groups)){
+  const page=d.pages[k];
+  if(!page||Object.keys(page).length!==2||!modes.includes(page.origin)||!page.answers||typeof page.answers!=='object'||Array.isArray(page.answers))bad();
+  for(const [id,a] of Object.entries(page.answers)){
+   const r=v.items.find(z=>z.id===id);
+   if(!r||!a||Object.keys(a).length!==5||typeof a.reason!=='string'||a.reason.length>850||typeof a.cue!=='boolean'||!['',...decisions.map(z=>z[0])].includes(a.relation))bad();
+   for(const [xs,opts] of [[a.evidence,refs(r)],[a.issues,data.tags]]){
+    if(!Array.isArray(xs)||xs.length!==new Set(xs).size||!xs.every(s=>opts.includes(s)))bad();
+   }
+   if(a.issues.includes(data.tags.at(-1))&&a.issues.length>1)bad()
+  }
+ }
+ return d
+}
+function create(box,type,name,k,t,desc,checked){
+ const line=document.createElement('label'),input=document.createElement('input'),span=document.createElement('span');
+ input.type=type;input.name=name;input.value=k;input.checked=checked;
+ if(desc){const strong=document.createElement('strong'),hint=document.createElement('small');strong.textContent=t;hint.textContent=desc;span.append(strong,hint)}
+ else span.textContent=t;
+ input.addEventListener('change',()=>{
+  if(name==='issue'&&input.checked){
+   const exclusive=data.tags.at(-1);
+   for(const v of document.querySelectorAll('input[name=issue]'))if(v!==input&&(k===exclusive||v.value===exclusive))v.checked=false
+  }
+  update()
+ });line.append(input,span);$(box).append(line)
+}
+function progress(){
+ const n=done(part),list=rows();
+ $('count').replaceChildren(document.createTextNode('本批已完成 '));
+ const b=document.createElement('strong');b.textContent=n+' / '+list.length;$('count').append(b);
+ $('fill').style.width=100*n/list.length+'%';
+ list.forEach((r,i)=>$('jump').options[i].textContent=(!problem(page().answers[r.id])?'✓ ':'')+(i+1)+' / '+list.length);
+ parts.forEach((v,i)=>$('batch').options[i].textContent=v[2]+'　'+done(i)+'/'+sorted(i).length)
+}
+function show(scroll=true){
+ const r=item(),v=page().answers[r.id]||empty();
+ $('batch').value=part;$('jump').replaceChildren(...rows().map((r,i)=>new Option(i+1,i)));$('jump').value=pos;
+ $('number').textContent='原句　'+(pos+1)+' / '+rows().length+'　·　'+r.id;
+ $('claim').textContent=r.text;$('context').textContent=[r.context.speaker,r.context.claim_date,r.context.location_ISO_code].filter(Boolean).join('　·　');
+ $('total').textContent=r.evidence.length+' 条';
+ for(const id of ['evidence','choices','refs','tags'])$(id).replaceChildren();
+ r.evidence.forEach((e,i)=>{
+  const card=document.createElement('div'),n=document.createElement('b'),t=document.createElement('p');
+  card.className='ev text';n.textContent='E'+(i+1)+'  ';card.append(n,document.createTextNode(e.question));t.textContent=e.answer;card.append(t);$('evidence').append(card);
+  create('refs','checkbox','ref','E'+(i+1),'E'+(i+1),'',v.evidence.includes('E'+(i+1)))
+ });
+ for(const [id,t,desc] of decisions)create('choices','radio','relation',id,t,desc,v.relation===id);
+ for(const tag of data.tags)create('tags','checkbox','issue',tag,tag,'',v.issues.includes(tag));
+ $('cue').checked=v.cue;$('reason').value=v.reason;$('origin').value=page().origin;$('prev').disabled=pos===0;
+ $('next').textContent=pos===rows().length-1?'保存并检查':'保存并继续';progress();
+ status('notice',problem(v)?'':'这条已填好。');
+ if(scroll)$('nav').scrollIntoView()
+}
+const checked=name=>Array.from(document.querySelectorAll('input[name='+name+']:checked'),e=>e.value);
+function update(){
+ const a={relation:checked('relation')[0]||'',evidence:checked('ref'),issues:checked('issue'),reason:$('reason').value,cue:$('cue').checked};
+ if(!a.relation&&!a.evidence.length&&!a.issues.length&&!a.reason&&!a.cue)delete page().answers[item().id];else page().answers[item().id]=a;
+ progress();remember();status('notice',problem(a)?'草稿已记录。':'这条已填好。')
+}
+function navigate(p,i){part=p;pos=i;show();remember();status('backup','')}
+function next(){
+ for(let i=1;i<=rows().length;i++){
+  const j=(pos+i)%rows().length;
+  if(problem(page().answers[rows()[j].id]))return navigate(part,j)
+ }
+ status('notice','本批已完成，记得导出。')
+}
+function download(delivery){
+ const total=sum();
+ if(delivery==='return'){
+  if(!total)return status('backup','至少完成一条后再交回。',true);
+  const need=parts.findIndex(([k])=>Object.keys(pages[k].answers).length&&!pages[k].origin);
+  if(need!==-1){navigate(need,0);$('origin').focus();return status('backup','请选择本组实际填写方式。',true)}
+ }
+ const target=URL.createObjectURL(new Blob([JSON.stringify(value(delivery),null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=target;a.download='MiniFact_'+data.reviewer+'_'+delivery+'_'+total+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(target),1500);
+ status('backup','已请求导出 '+total+' 条完成记录及未完成的草稿。请检查下载文件。')
+}
+function restore(raw,fromFile){
+ const v=verify(JSON.parse(raw));
+ if(fromFile&&Object.values(pages).some(g=>Object.keys(g.answers).length)&&!confirm('这会替换当前进度，请先确认已有备份。'))return false;
+ pages=v.pages;[part,pos]=v.position;return true
+}
+$('batch').replaceChildren(...parts.map((v,i)=>new Option(v[2],i)));$('role').textContent='核对人 '+data.reviewer;
+$('prev').onclick=()=>navigate(part,pos-1);$('skip').onclick=()=>navigate(part,(pos+1)%rows().length);$('unfilled').onclick=next;
+$('batch').onchange=()=>{const p=Number($('batch').value);navigate(p,Math.max(0,sorted(p).findIndex(r=>problem(pages[parts[p][0]].answers[r.id]))))};
+$('jump').onchange=()=>navigate(part,Number($('jump').value));$('reason').oninput=update;$('cue').onchange=update;
+$('origin').onchange=()=>{page().origin=$('origin').value;remember();status('backup','')};
+$('next').onclick=()=>{
+ const err=problem(page().answers[item().id]);if(err)return status('notice',err,true);
+ if(pos+1<rows().length)navigate(part,pos+1);else next();
+ if(done(part)>0&&done(part)%5===0)status('notice','已完成 '+done(part)+' 条，可以继续或在下方导出进度。')
+};
+$('export').onclick=()=>download('backup');$('submit').onclick=()=>download('return');
+$('load').onclick=()=>$('file').click();$('file').onchange=async()=>{
+ try{if(restore(await $('file').files[0].text(),true)){show(false);remember();status('backup','已导入本人进度。')}}
+ catch{status('backup','未导入，请检查是否是同一核对人、同一批次的文件。',true)}finally{$('file').value=''}
+};
+try{const old=localStorage.getItem(storage);if(old)restore(old,false)}catch{status('backup','未读取本地记录，可以导入已保存的备份。',true)}
+show(false);$('saveState').textContent='只保存在此设备。每次离开前请导出进度。'
+</script></body></html>

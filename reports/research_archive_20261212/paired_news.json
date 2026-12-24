@@ -1,0 +1,28 @@
+{
+  "news_sha256": "dac83abb69be50edb5395e0815eda315610b83bb3f34f9aa10d9cbd57757bdd0",
+  "by_accepted_claim": {
+    "accepted": {
+      "repaired": 12,
+      "both_correct": 83,
+      "regressed": 35,
+      "both_incorrect": 26
+    },
+    "none": {
+      "both_incorrect": 12,
+      "regressed": 9,
+      "both_correct": 17,
+      "repaired": 6
+    }
+  },
+  "all": {
+    "repaired": 18,
+    "both_correct": 100,
+    "regressed": 44,
+    "both_incorrect": 38
+  },
+  "regressions_by_verdict": {
+    "SUPPORTED -> NOT_ENOUGH_INFO": 29,
+    "SUPPORTED -> REFUTED": 13,
+    "REFUTED -> NOT_ENOUGH_INFO": 2
+  }
+}

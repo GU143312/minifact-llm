@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>MiniFact · 查阅实际依据</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f6f5,#151a1c);--fg:light-dark(#1a303c,#e6eef3);--paper:light-dark(#fff,#20272a);--line:light-dark(#d4dcdf,#465157);--dim:light-dark(#49626c,#afc2ca);--ax:light-dark(#126572,#86ded4);--mark:light-dark(#875129,#ffc896);--wash:color-mix(in srgb,var(--ax) 14%,var(--paper));--amber:color-mix(in srgb,var(--mark) 20%,var(--paper))}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.65 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:var(--fg);background:var(--bg)}
+main{max-width:1290px;margin:auto;padding:22px clamp(12px,4vw,54px)}
+header,nav,.strip,.key,.direction{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,.strip{justify-content:space-between}
+header small,.dim,small,.direction{color:var(--dim)}
+h1,h2,p{margin:0}
+h1{font-size:25px;line-height:1.35}
+h2{font-size:17px;margin:0 0 10px}
+p{overflow-wrap:anywhere}
+.subtitle{color:var(--ax);font-weight:600}
+button,select{min-height:42px;font:inherit;font-size:15px;padding:6px 11px;border:1px solid var(--line);border-radius:7px;color:var(--fg);background:var(--paper);max-width:100%}
+button:hover{border-color:var(--ax)}
+button[disabled]{opacity:.4}
+nav{margin:20px 0}
+.direction{margin-left:auto}
+label{display:flex;align-items:center;gap:8px;max-width:100%;min-width:0}
+#idx{font-variant-numeric:tabular-nums;min-width:70px;text-align:center}
+.strip{background:var(--wash);padding:12px 16px;border-radius:9px}
+.key{gap:18px}
+.key b{margin-left:4px}
+#key{font:13px monospace;color:var(--dim)}
+article{display:grid;grid-template-columns:minmax(0, .95fr) minmax(0, 1.2fr);gap:18px;align-items:start;margin-top:15px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px;min-width:0}
+.raw{font:17px/1.72 Georgia,"Times New Roman",serif;overflow-wrap:anywhere;white-space:pre-wrap}
+.inset{margin-top:18px;padding:13px 15px;border-left:3px solid var(--ax);background:var(--wash);overflow-wrap:anywhere}
+summary{font-size:14px;color:var(--ax)}
+.legend{font-size:13px;color:var(--dim);margin-top:18px}
+mark{color:inherit;background:var(--wash);border-radius:2px}
+mark.original{background:var(--amber)}
+mark.chosen{border-bottom:2px solid var(--ax)}
+.refs+.refs{padding-top:15px;margin-top:15px;border-top:1px solid var(--line)}
+.refs h3{font-size:14px;color:var(--dim);margin:0 0 4px}
+.refs .em{color:var(--ax)}
+#code{margin-top:12px;color:var(--dim);font-size:13px}
+footer{font-size:13px;margin:20px 0;color:var(--dim)}
+#none{padding:24px}
+[hidden]{display:none!important}
+@media(max-width:850px){article{grid-template-columns:1fr}.direction{margin-left:0}section{padding:16px}nav{align-items:stretch}}
+@media(max-width:540px){nav label{width:100%;justify-content:space-between}nav select{flex:1;min-width:0}nav{gap:8px}
+select,button{font-size:16px;min-height:44px}.key{display:grid;grid-template-columns:1fr 1fr;width:100%;font-size:14px;gap:6px}h1{font-size:23px}.strip{padding:12px}.direction{width:100%;justify-content:space-between}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="subtitle">MiniFact　/　逐项查阅</div><h1>这条判断，依据在哪里？</h1></div><small>仅供本地研究　·　含公开基准原文，请勿直接上传或转发</small></header>
+<nav aria-label="选择样本">
+<label>材料 <select id="set"></select></label>
+<label id="conditional" hidden>条件 <select id="variant"></select></label>
+<label>范围 <select id="filter"></select></label>
+<button id="twin" hidden type="button">看另一种说法</button>
+<div class="direction"><button id="prev" type="button">上一条</button><span id="idx"></span><button id="next" type="button">下一条</button></div>
+</nav>
+<p id="none" hidden>这个范围内没有符合条件的记录。</p>
+<div id="body">
+<div class="strip" aria-live="polite"><div class="key" id="votes"></div><span id="key"></span></div>
+<article>
+<section>
+<h2 id="claim-title">完整声明</h2><p class="raw" lang="en" id="claim"></p>
+<p class="legend" id="legend"></p>
+<div class="inset" id="why"></div><div id="code"></div>
+</section>
+<section><h2 id="basis">可见引文</h2><div id="evidence"></div></section>
+</article>
+</div>
+<footer>真实新闻按来源结论计分，摘要按原标注相对原文计分，数字对照按展示的记录计分。模型所指的位置可能有误。外部改写来自 Laban 等人的 SummEdits（CC BY 4.0），配对与定位为本项目追加分析。请仅将原文和引文作为研究材料阅读。</footer>
+</main>
+<script id="payload" type="application/json">__LOCAL_RESEARCH_DATA__</script>
+<script>
+"use strict";
+const root=document.getElementById("payload");
+const db=JSON.parse(root.textContent), get=k=>document.getElementById(k);
+const labels={T:"支持",F:"反驳",U:"不足",invalid:"无效",A:"歧义"};
+const conditions=[
+  ["全部",()=>true],
+  ["假判真",r=>r.truth==="F"&&r.vote==="T"],
+  ["含弃答未检出",r=>r.truth==="F"&&r.vote!=="F"],
+  ["真判假",r=>r.truth==="T"&&r.vote==="F"],
+  ["不足判成冲突",r=>r.truth==="U"&&r.vote==="F"],
+  ["不足判成支持",r=>r.truth==="U"&&r.vote==="T"],
+  ["改对原来的错题",r=>r.truth!==(r.base||r.d)&&r.vote===r.truth],
+  ["原来正确却改错",r=>r.truth===(r.base||r.d)&&r.vote!==r.truth],
+  ["原三问改对",r=>r.original3&&r.original3!==r.truth&&r.vote===r.truth],
+  ["原三问改错",r=>r.original3&&r.original3===r.truth&&r.vote!==r.truth],
+  ["与纯规则不同",r=>r.rules&&r.rules!==r.vote],
+  ["修订后未能判定",r=>r.original3&&r.truth!=="U"&&r.vote==="U"],
+  ["评分版真判假",r=>r.adapt&&r.truth==="T"&&r.additional==="F"],
+  ["评分版假判真",r=>r.adapt&&r.truth==="F"&&r.additional==="T"],
+  ["试验版补回判断",r=>r.revision&&r.vote==="U"&&r.revision===r.truth&&r.truth!=="U"],
+  ["有支持仍被评分判假",r=>r.basis==="T"&&r.truth==="T"&&r.additional==="F"],
+  ["有反证仍被评分判真",r=>r.basis==="F"&&r.truth==="F"&&r.additional==="T"],
+  ["评分错题 · 缺材料",r=>r.basis==="U"&&r.truth!==r.additional],
+  ["评分错题 · 缺范围或关系",r=>r.basis==="U"&&r.gap==="scope"&&r.truth!==r.additional],
+  ["评分错题 · 含数字标记",r=>r.number&&r.truth!==r.additional],
+  ["评分答对但材料不足",r=>r.basis==="U"&&r.truth===r.additional],
+  ["材料方向与参考相反",r=>(r.basis==="T"||r.basis==="F")&&r.truth!==r.basis],
+  ["原先核读",r=>r.prior===true],
+  ["事后补读",r=>r.prior===false],
+  ["附单段回指复查",r=>!!r.excerpt],
+  ["做过逐词删除",r=>!!r.probe],
+  ["有可核对改动位置",r=>!!r.probe&&r.spans.length===2]
+];
+function make(tag,s,cls=""){const e=document.createElement(tag);e.textContent=s;e.className=cls;return e}
+function option(parent,text,val){const el=make('option',text);el.value=val;get(parent).append(el)}
+db.views.forEach((x,i)=>option("set",x.name,i));
+let rows=[],index=0;
+function colored(s,areas){
+  const frag=document.createDocumentFragment(),chars=Array.from(s);
+  const cuts=[...new Set([0,chars.length,...areas.flatMap(x=>[x[0],x[1]])])].sort((a,b)=>a-b);
+  for(let j=1;j<cuts.length;j++){
+    const l=cuts[j-1],h=cuts[j];
+    const names=areas.filter(x=>x[0]<h&&l<x[1]).map(x=>x[2]).join(" ");
+    frag.append(make(names?"mark":"span",chars.slice(l,h).join(""),names))
+  }
+  return frag
+}
+function actual(){return db.views[+get("set").value]}
+function load(){
+  const view=actual();
+  get("variant").replaceChildren();
+  get("conditional").hidden=!view.modes;
+  get("twin").hidden=!view.twin;
+  get("twin").textContent=view.change||"看另一种说法";
+  for(const [k,name] of Object.entries(view.modes||{}))option("variant",name,k);
+  subset()
+}
+function available(){
+  const view=actual();
+  return !view.modes?view.rows:view.rows.filter(r=>r.variant===get("variant").value)
+}
+function subset(pick=null){
+  const selected=available();
+  get("filter").replaceChildren();
+  conditions.forEach(([s,fn],i)=>{
+    const n=selected.filter(fn).length;
+    if(n>0)option("filter",s+" · "+n,i)
+  });
+  filter(pick)
+}
+function filter(pick=null){
+  rows=available().filter(conditions[+get("filter").value][1]);
+  index=pick?Math.max(0,rows.findIndex(x=>x.short===pick)):0;
+  draw()
+}
+function draw(){
+  const r=rows[index],view=actual();
+  get('prev').disabled=index<=0;
+  get('next').disabled=index>=rows.length-1;
+  get('idx').textContent=(r?index+1:0)+" / "+rows.length;
+  get("none").hidden=!!r;get("body").hidden=!r;
+  if(!r)return;
+  const votes=get("votes"); votes.replaceChildren();
+  const panels=r.base?[["参考",r.truth],["原程序 B",r.base],[view.method,r.vote]]:
+                      [["参考",r.truth],["3B 直判",r.d],["原组合",r.c],[view.method,r.vote]];
+  if(r.original3)panels.push(["原三问",r.original3],["纯规则",r.rules]);
+  if(r.revision)panels.push(["试验版回放",r.revision]);
+  if(r.native)panels.push(["原始推断",r.native]);
+  if(r.adapt)panels.push(["重拟合",r.adapt]);
+  if(r.additional)panels.push(["评分版",r.additional]);
+  panels.forEach(([name,k],i)=>{
+    const value=view.edits&&i===0?(k==="T"?"相符":"不相符"):labels[k];
+    const s=make("span",name);s.append(make("b",value));votes.append(s)
+  });
+  get("key").textContent=r.id;
+  get("claim-title").textContent=view.claim;
+  get("claim").replaceChildren(colored(r.text,r.spans||[]));
+  get("basis").textContent=view.ref;
+  get("legend").textContent=view.note;
+  const why=get('why');why.replaceChildren(make('p',r.reason||view.reason));
+  if(r.audit){why.append(make("p","全部材料 · 单个 Agent "+r.audit,"dim"))}
+  if(r.excerpt){why.append(make("p","只看高亮 · 同一 Agent 事后复查　"+r.excerpt,"dim"))}
+  if(r.seed){
+    const fold=make("details","");
+    fold.append(make("summary","展开原始版本对照 · 模型未读取"),make("p",r.seed,"raw"));why.append(fold)
+  }
+  if(r.after)why.append(make("p",r.after,"dim"));
+  for(const source of r.sources||[])why.append(make("p",source,"dim"));
+  get("code").textContent=r.info||"";
+  const box=get("evidence");box.replaceChildren();
+  db.texts[r.material].forEach((s,i)=>{
+    const area=(r.mark||[]).filter(x=>x[0]===i).map(x=>[x[1],x[2],"selected"]);
+    const div=make("div","","refs");
+    if(!view.article)div.append(make("h3","引文 "+(i+1)+(area.length?(r.sources?" · 新增":" · 供复核"):" "),area.length?"em":""));
+    const para=make("p","","raw");para.lang="en";para.append(colored(s,area));
+    div.append(para);box.append(div);
+  });
+}
+get("set").addEventListener("change",load);
+get("filter").addEventListener("change",()=>filter());
+get("variant").addEventListener("change",()=>subset(rows[index]?.short));
+get("twin").addEventListener("click",()=>{
+  const r=rows[index],t=available().find(x=>x.pair===r.pair&&x.short!==r.short);
+  if(t)subset(t.short)
+});
+get("next").addEventListener("click",()=>{if(index+1<rows.length){index++;draw()}});
+get("prev").addEventListener("click",()=>{if(index){index--;draw()}});
+load();
+</script>
+</body>
+</html>
