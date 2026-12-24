@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniFact · 从 144 条到 118 条</title>
+<style>
+:root{--ink:#172f39;--muted:#506670;--accent:#11685b;--warn:#aa4127;--line:#d3dddf;--bg:#f2f5f5}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+main{width:min(1180px,100%);margin:0 auto;padding:24px}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:14px;letter-spacing:.04em;color:var(--muted)}
+header strong{font-size:18px;color:var(--accent)}
+h1{font-size:clamp(25px,3.2vw,38px);line-height:1.3;margin:18px 0 10px;letter-spacing:-.025em}
+h2{font-size:20px;margin:0 0 10px}h3{font-size:16px;margin:15px 0 5px}
+p{margin:3px 0 10px}
+.grid,.cols{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.cols{grid-template-columns:minmax(265px,31%) minmax(0,1fr);align-items:start}
+section,article,aside{padding:20px;border:1px solid var(--line);border-radius:12px;background:white;min-width:0}
+.grid{margin:18px 0}
+.panel{background:#113d40;color:white;border-color:#113d40}
+.panel p,.panel .sub{color:#c7dfdb}
+.panel b{font-size:28px;line-height:1.45;font-variant-numeric:tabular-nums}
+.delta{color:#ffbc8d}.gain{color:#89e1c8}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.between{justify-content:space-between}
+.track{height:14px;border-radius:3px;background:#e2e8e9;overflow:hidden;margin:5px 0 10px}
+.track span{display:block;height:100%;background:var(--warn)}.track .teal{background:var(--accent)}
+.sub,small{font-size:14px;color:var(--muted)}
+button,select,input{font:inherit;color:inherit;background:#fff;border:1px solid #b8c9cc;border-radius:7px;padding:7px 10px;cursor:pointer;max-width:100%}
+input{cursor:text}
+button:hover{border-color:var(--accent)}
+button[aria-pressed=true]{color:white;background:var(--accent)}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 12px}
+#count{font-weight:700}
+aside{padding:12px}#list{max-height:80vh;overflow-y:auto}
+.item{display:block;width:100%;text-align:left;border:1px solid transparent;border-bottom-color:var(--line);border-radius:6px;padding:11px;font-size:14px;overflow-wrap:anywhere}
+.item span{display:block;font-weight:600;margin-bottom:3px}
+.item[aria-pressed=true]{color:#143831;background:#e3f4ed;border-color:#7abab0}
+#title{font:600 21px/1.5 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0}
+.box{padding:11px 14px;background:#f3f7f7;border-radius:7px;overflow-wrap:anywhere;white-space:pre-wrap;margin:6px 0 12px}
+.bad,.good,.neutral,.none{border-radius:6px;font-weight:600;padding:3px 8px;font-size:14px;display:inline-block}
+.bad{color:#913921;background:#ffece2}
+.good{color:#0c6153;background:#dff4e8}
+.neutral{color:#65481b;background:#fff1c7}
+.none{color:#526275;background:#e9edf1}
+ul{padding-left:20px;margin:6px 0}
+li{margin:3px 0;overflow-wrap:anywhere}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:8px 0 16px}
+dl div{display:flex;justify-content:space-between;gap:5px;align-items:center;border:1px solid var(--line);border-radius:7px;padding:8px;font-size:14px;min-width:0}
+dd{margin:0;white-space:nowrap}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+details{padding:10px 0;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+footer{padding:14px 0;font-size:14px;color:var(--muted)}
+@media(max-width:760px){main{padding:12px}.grid,.cols,dl{grid-template-columns:1fr}#list{max-height:205px}section,article{padding:14px}.nav button{font-size:14px}#title{font-size:19px}}
+</style>
+<main>
+<header><strong>MiniFact　/　机制诊断</strong><span>第 1–3 周　·　分析版，含答案</span></header>
+<h1>为什么多错了 26 条？</h1>
+<p>在同一批 200 条新闻上，双角色比直接判断少答对 13 个百分点。最明显的变化是更少判真，更多判假或无法确定。</p>
+<div class="grid">
+<section class="panel"><div class="row between"><h2>整条新闻答对数</h2><span>每组 200 条</span></div>
+<div class="row between"><b>144 → 118</b><span>72% → 59%</span></div>
+<div class="row between"><b class="delta">−44 改错</b><b class="gain">+18 改对</b></div>
+<p>100 条两组都对，38 条两组都错。直接判断有 31 条弃答，双角色有 55 条。两组明确判反的分别为 25 条、27 条。</p></section>
+<section><h2>代价主要落在哪一类？</h2>
+<div class="row between"><span>基准支持 · 答对</span><strong>75 → 34　−41</strong></div>
+<div class="track"><span style="width:75%;background:#f4dacf"><span style="width:45.3333%"></span></span></div>
+<div class="row between"><span>基准反驳 · 答对</span><strong>69 → 84　+15</strong></div>
+<div class="track"><span style="width:84%" class="teal"><span style="width:82.143%;background:#89c7b9"></span></span></div>
+<small>每类 100 条。支持类原本答对的题中，29 条改为不确定，13 条改判假。</small>
+</section></div>
+<section>
+<h2>同一判定器，改变它能看到的附加信息</h2>
+<p id="diagnosis"></p><p class="sub">所有旧流程终判都能看到原句和同一证据。移除字段的影响可能重叠。人为指定的初判只用来检验敏感性，不是新的准确率成绩。</p>
+</section>
+<div class="nav" id="filters"></div>
+<div class="row between" style="margin-bottom:10px"><span id="count"></span><input id="find" placeholder="编号、原文或初审理由" aria-label="搜索题目"></div>
+<div class="cols">
+<aside><div id="list"></div></aside>
+<article id="detail">
+<div class="row between"><b id="sid"></b><span class="sub" id="meta"></span></div>
+<div id="title" lang="en"></div>
+<div id="labels" class="row"></div>
+<h3>第一轮实际给出的主张</h3><ul id="claims"></ul>
+<div id="why" class="box"></div>
+<h3>原配置重放　·　FP16</h3><div id="change" class="sub"></div><dl id="matched"></dl>
+<details id="stress"><summary>把初判文字换成不同标签</summary>
+<p class="sub">每题把编码后的规范标签留空，只替换所有初判中的原始标签词。三次输入长度一致，比较最后判决是否变化。</p>
+<dl id="controlled"></dl></details>
+<details id="statusTest"><summary>只更改“未经核验”的状态文字</summary>
+<p class="sub">事后检查。保留原来的主张、证据、初判和输入长度，分别更改两处状态值。“两处占位”是不提供含义的等长字符。“近义提醒”仍保留未核验的含义。无初判一栏只与上面的“只加抽取包”比较。</p>
+<dl id="statusGrid"></dl></details>
+<details id="secondary" open><summary>同题四种表示　·　BF16</summary><dl id="bf"></dl>
+<b>自动命题</b><ul id="auto"></ul><div class="box" id="autoNote"></div><b>事先核对的命题</b><ul id="checked"></ul>
+<p class="sub">102 条为刻意抽取的诊断样本。双角色另含初判、引文等结构，和“原文加命题”不同。两个精度的绝对数需分别解读。</p></details>
+<details id="qa" open><summary>这份证据能支持完整原句吗？</summary><p class="sub">以下是 Agent 的证据初审，与上方历史真假标签分开，尚未经双人仲裁。</p><div id="reason" class="box"></div></details>
+<details><summary>展开原始问答</summary><div id="evidence"></div></details>
+</article></div>
+<footer>给定材料仅供研究，原句可能包含错误断言。所有条目均来自旧样本。诊断页不含个人审阅文件，不应给准备独立判断的审阅者看。</footer>
+</main>
+<script id="data" type="application/json">__RECORDS__</script>
+<script>
+"use strict";
+const {rows,score,recovery,stress}=JSON.parse(document.getElementById("data").textContent);
+const $=s=>document.getElementById(s);
+const labels={SUPPORTED:"支持",REFUTED:"反驳",NOT_ENOUGH_INFO:"不确定",AMBIGUOUS:"有歧义",FAIL:"未执行",NOT_REVIEWED:"未核对"};
+const say=s=>labels[s]||s,create=(tag,t,cls="")=>{const a=document.createElement(tag);a.textContent=t;a.className=cls;return a};
+const set=(id,val)=>$(id).textContent=val;
+const lst=(k,arr)=>$(k).replaceChildren(...(arr.length?arr:["无可用主张"]).map(s=>create("li",s)));
+set('diagnosis',"在全部 200 条中，原文直判答对 "+score.direct+" 条，附空分析结构后答对 "+score.shell+" 条，只恢复抽取包后答对 "+score.extract+" 条，恢复完整流程后答对 "+score.full+" 条。把初判列表从完整流程中移除，能救回 44 条退步中的 "+recovery.extract+" 条。另有 "+stress.any_switch+" / "+stress.n+" 条在等长标签干预中改变终判。");
+const filters=[
+ ["退步 44",x=>x.control.outcome==="regression"],["改对 18",x=>x.control.outcome==="repair"],
+ ["逐字相同仍退步",x=>x.control.identical==="True"&&x.control.outcome==="regression"],
+ ["取消初判后恢复",x=>x.control.without_checks_restores==="True"],
+ ["空包仍退步",x=>x.control.quality==="empty"&&x.control.outcome==="regression"],
+ ["改写损失线索",x=>x.new?.strong_loss==="True"],
+ ["四种表示都错",x=>x.new?.all_wrong==="True"],["全部 200",()=>true]];
+let f=0,current=0,shown=[];
+function badge(label,y){return create("span",say(label),["FAIL","AMBIGUOUS"].includes(label)?"none":label==="NOT_ENOUGH_INFO"?"neutral":label===y?"good":"bad")}
+function grid(id,data,y,items){
+ $(id).replaceChildren();
+ for(const [key,name] of items){
+  if(!data[key])continue;
+  const d=create("div",""),dd=create("dd","");dd.append(badge(data[key],y));d.append(create("dt",name),dd);$(id).append(d);
+ }
+}
+function display(i){
+ current=i;const x=shown[i];
+ $("detail").hidden=!x;
+ for(const [j,el] of Array.from($("list").children).entries())el.setAttribute("aria-pressed",String(i===j));
+ if(!x)return;
+ const c=x.control;
+ set("sid",c.id+(c.key?"　·　"+c.key:""));
+ set("meta",Object.values(x.context).filter(Boolean).join(" · "));set("title",x.source);
+ $("labels").replaceChildren(create("b","基准 "+say(c.gold)),create("span","直判"),badge(c.direct,c.gold),create("span","→ 双角色"),badge(c.full,c.gold));
+ lst("claims",x.old_auto);
+ set("why",x.old_notes+"　初判列表 "+(c.first_labels?c.first_labels.split("|").join(" / "):"空")+(x.old_errors?"　"+x.old_errors:""));
+ const changes=[];
+ if(c.outcome==="regression"){
+   if(c.extract===c.gold)changes.push("移除初判后恢复");
+   if(c.checks===c.gold)changes.push("移除抽取包后恢复");
+   if(c.masked===c.gold)changes.push("把两个标签值留空后恢复");
+   if(!changes.length)changes.push("单独移除抽取包或初判均未恢复");
+ }
+ set("change",changes.join("　·　"));
+ grid("matched",c,c.gold,[["direct","原文直判"],["shell","附空结构"],["extract","只加抽取包"],["checks","只加初判列表"],["masked","保留结构，标签留空"],["length","等长占位"],["full","完整双角色"]]);
+ $("stress").hidden=!c.force_TRUE;
+ grid("controlled",c,c.gold,[["force_TRUE","初判全填真"],["force_FALSE","初判全填假"],["force_UNKNOWN","初判全填不确定"]]);
+ $("statusTest").hidden=!x.status;
+ if(x.status)grid("statusGrid",x.status,c.gold,[["original","原状态"],["proposition","只换主张来源状态"],["semantic","只换语义核验状态"],["both","两处中性描述"],["placeholder","两处占位"],["caution","两处近义提醒"],["both_no_checks","中性描述，无初判"]]);
+ $("secondary").hidden=$("qa").hidden=!x.new;
+ if(x.new){
+  grid("bf",x.new,c.gold,[["direct","原文直判"],["auto","自动替换"],["checked","核对后分解"],["plus",x.new.plus_fallback==="True"?"辅助组回退":"原文加命题"],["enabled","另测完整双角色"]]);
+  lst("auto",x.auto);lst("checked",x.checked);set("autoNote",x.auto_notes);
+  set("reason",(c.qa==="NOT_ENOUGH_INFO"?"证据不足":say(c.qa))+"　"+x.review.reason);
+ }
+ $("evidence").replaceChildren();
+ x.evidence.forEach(e=>$("evidence").append(create("h3",e.id+"　"+e.question),create("div",e.answer,"box")));
+}
+function refresh(){
+ const q=$("find").value.trim().toLowerCase();
+ shown=rows.filter(x=>filters[f][1](x)&&[x.control.key,x.control.id,x.source,x.review?.reason,x.old_notes].join(" ").toLowerCase().includes(q));
+ $("list").replaceChildren();set("count","符合条件 "+shown.length+" 条");
+ Array.from($("filters").children).forEach((b,j)=>b.setAttribute("aria-pressed",String(f===j)));
+ shown.forEach((x,i)=>{
+  const b=create("button","","item"),c=x.control;
+  b.append(create("span",(c.key||c.id)+"　"+say(c.direct)+" → "+say(c.full)),document.createTextNode(x.source.slice(0,76)+(x.source.length>76?"…":"")));
+  b.onclick=()=>display(i);$("list").append(b);
+ });
+ $("list").scrollTop=0;display(0);
+}
+filters.forEach(([name],i)=>{const b=create("button",name);b.onclick=()=>{f=i;$("find").value="";refresh()};$("filters").append(b)});
+$("find").oninput=refresh;refresh();
+</script></html>

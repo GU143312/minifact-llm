@@ -1,0 +1,91 @@
+{
+  "code": {
+    "qa_study/__init__.py": "0fb499626391ab429119c75e29ecb564a36891b7a0b18e36c618760ea9d90338",
+    "qa_study/base.py": "0b2b704f3b20aa247cde44a869ff07b87ad19463478d0f744a3182925a3e7396",
+    "qa_study/data.py": "9d3dc0133176523eb9bd243e478d31b69421ca7589e2e855b13d1b1ab079cdd2",
+    "docs/QA_DESIGN.md": "90c90bc90a255580b57f77d818d9c00e7577bdebad0add03366f5e0e7191703e",
+    "docs/QA_METHOD.md": "7b4e594029ab298685789bac9cb11f6b3549a3fc6259a5238be73abcc72e95ff",
+    "scripts/build_improvement_data.py": "890caf33be3d3aaaaa5314321f44547be3ecfb3e4c4ab65428b9d13b539f6c5f",
+    "scripts/curate_phase1.py": "89f5c2cce502f0e33278209777f0f7d368e6ed68ba84a573c2471828bde46c24",
+    "scripts/select_news_structure_validation.py": "617aa6436640b544a53d89219d31315838a59be601df036dd9a4bb6471c64eab",
+    "direct_study/cohorts.py": "ba24e2f2330af9699383be9793c0ebd6db7ba90ca0a73e02baef8db975196a95",
+    "direct_study/overlap.py": "eb1243f9e1f156ed525246c005131c4506dda70e5161f8636c0240f5dbde97f5",
+    "accuracy_study/capacity.py": "726e067ec85bd2f1131eb9b584996f63e4f37370957032c7282a5eae36ab31c1",
+    "reports/mechanism_20261213/exposure.json": "b5ec3fdefd02f573554ff81aa96bd36b0aa65edb71d68880d38611c51f14b1b5",
+    "reports/accuracy_20261214/capacity.json": "215d9213ff5c0948fe42d31eb6487a3db726bc346bb7e95b80b692af97bed75d",
+    "reports/transfer_20261214/cohort.json": "a2a1a3cb8d5ffcb5e46f7a07a2c0ba015550b8e22433d3ca4c809661fbe6e109",
+    "tests/test_qa_data.py": "eef44958304c9b875fbd5076d5875161c805c14f632002d1e82fb2ff07d4f63f"
+  },
+  "audit": {
+    "excluded_positions": 2200,
+    "historical_files": "f831c8eb314a024e10b18863d6c4084c2c8540dd9002be631a0969a35ce0a163",
+    "earlier_unlabeled": {
+      "fit": 1100,
+      "dev": 376,
+      "bridge": 200,
+      "independent": 760,
+      "transfer": 1380
+    },
+    "indexed_claims": 5991,
+    "indexed_articles": 1826,
+    "indexed_passages": 318969,
+    "by_split": {
+      "dev": {
+        "total": 500,
+        "other_review_stratum": 114,
+        "protected": 322,
+        "binary_Refuted": 40,
+        "excluded_visual_text": 2,
+        "not_binary": 16,
+        "excluded_length": 8,
+        "history_link_or_delimiter": 1,
+        "history_same_article": 4,
+        "history_similar_claim": 3,
+        "excluded_non_text_evidence": 13,
+        "binary_Supported": 8,
+        "excluded_editorial_claim_cue": 1,
+        "excluded_no_text_evidence": 1,
+        "excluded_unresolved_opening": 1,
+        "history_shared_passage": 1,
+        "kept_REFUTED": 12,
+        "kept_SUPPORTED": 1
+      },
+      "train": {
+        "total": 3068,
+        "other_review_stratum": 632,
+        "protected": 1878,
+        "not_binary": 120,
+        "binary_Supported": 115,
+        "history_similar_claim": 17,
+        "binary_Refuted": 323,
+        "excluded_non_text_evidence": 57,
+        "excluded_length": 23,
+        "excluded_no_text_evidence": 6,
+        "excluded_visual_text": 9,
+        "history_same_article": 29,
+        "history_same_claim": 1,
+        "history_shared_passage": 7,
+        "excluded_no_filtered_evidence": 2,
+        "excluded_unresolved_opening": 3,
+        "history_link_or_delimiter": 1,
+        "excluded_invalid_date": 13,
+        "kept_SUPPORTED": 66,
+        "kept_REFUTED": 200,
+        "within_same_article": 4
+      }
+    }
+  },
+  "n": 279,
+  "labels": {
+    "extra": {
+      "REFUTED": 145
+    },
+    "main": {
+      "REFUTED": 67,
+      "SUPPORTED": 67
+    }
+  },
+  "packets": "8e76c277bdbf89e432f1431fe9f507a08d6dd2ed7c2478791d85a1648d7894c4",
+  "key": "2e513f750295cddb6b23d0e99ab6ebe29cac80bf8a540c999094f8f9d02dec7f",
+  "review": "40298d682ebdb91f3271f684d60425601d9ba3def9e08d1210b3f994b22a3b6d"
+}

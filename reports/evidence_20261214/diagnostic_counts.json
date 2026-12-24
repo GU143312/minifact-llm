@@ -1,0 +1,1762 @@
+{
+  "scope": "post_hoc_masked_agent_only",
+  "human": 0,
+  "full": {
+    "D": {
+      "true_correct": 293,
+      "true_rejected": 111,
+      "true_undecided": 143,
+      "false_accepted": 66,
+      "false_undetected": 195,
+      "false_correct": 352
+    },
+    "C": {
+      "true_correct": 425,
+      "true_rejected": 101,
+      "true_undecided": 21,
+      "false_accepted": 60,
+      "false_undetected": 73,
+      "false_correct": 474
+    },
+    "n": 1094,
+    "positives": 547,
+    "negatives": 547,
+    "changed_correct_to_wrong": 12,
+    "rescued": 144,
+    "transitions": [
+      {
+        "reference": "REFUTED",
+        "D": "NOT_ENOUGH_INFO",
+        "C": "NOT_ENOUGH_INFO",
+        "path": "defer",
+        "n": 13
+      },
+      {
+        "reference": "REFUTED",
+        "D": "NOT_ENOUGH_INFO",
+        "C": "REFUTED",
+        "path": "direct_f",
+        "n": 93
+      },
+      {
+        "reference": "REFUTED",
+        "D": "NOT_ENOUGH_INFO",
+        "C": "SUPPORTED",
+        "path": "direct_t",
+        "n": 23
+      },
+      {
+        "reference": "REFUTED",
+        "D": "REFUTED",
+        "C": "REFUTED",
+        "path": "defer",
+        "n": 21
+      },
+      {
+        "reference": "REFUTED",
+        "D": "REFUTED",
+        "C": "REFUTED",
+        "path": "direct_f",
+        "n": 318
+      },
+      {
+        "reference": "REFUTED",
+        "D": "REFUTED",
+        "C": "SUPPORTED",
+        "path": "direct_t",
+        "n": 13
+      },
+      {
+        "reference": "REFUTED",
+        "D": "SUPPORTED",
+        "C": "REFUTED",
+        "path": "direct_f",
+        "n": 42
+      },
+      {
+        "reference": "REFUTED",
+        "D": "SUPPORTED",
+        "C": "SUPPORTED",
+        "path": "defer",
+        "n": 9
+      },
+      {
+        "reference": "REFUTED",
+        "D": "SUPPORTED",
+        "C": "SUPPORTED",
+        "path": "direct_t",
+        "n": 15
+      },
+      {
+        "reference": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "C": "NOT_ENOUGH_INFO",
+        "path": "defer",
+        "n": 21
+      },
+      {
+        "reference": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "C": "REFUTED",
+        "path": "direct_f",
+        "n": 43
+      },
+      {
+        "reference": "SUPPORTED",
+        "D": "NOT_ENOUGH_INFO",
+        "C": "SUPPORTED",
+        "path": "direct_t",
+        "n": 79
+      },
+      {
+        "reference": "SUPPORTED",
+        "D": "REFUTED",
+        "C": "REFUTED",
+        "path": "defer",
+        "n": 18
+      },
+      {
+        "reference": "SUPPORTED",
+        "D": "REFUTED",
+        "C": "REFUTED",
+        "path": "direct_f",
+        "n": 28
+      },
+      {
+        "reference": "SUPPORTED",
+        "D": "REFUTED",
+        "C": "SUPPORTED",
+        "path": "direct_t",
+        "n": 65
+      },
+      {
+        "reference": "SUPPORTED",
+        "D": "SUPPORTED",
+        "C": "REFUTED",
+        "path": "direct_f",
+        "n": 12
+      },
+      {
+        "reference": "SUPPORTED",
+        "D": "SUPPORTED",
+        "C": "SUPPORTED",
+        "path": "defer",
+        "n": 16
+      },
+      {
+        "reference": "SUPPORTED",
+        "D": "SUPPORTED",
+        "C": "SUPPORTED",
+        "path": "direct_t",
+        "n": 265
+      }
+    ]
+  },
+  "n_masked": 366,
+  "n_in_prior_draw": 65,
+  "by_panel": {
+    "liar": {
+      "full": {
+        "D": {
+          "true_correct": 110,
+          "true_rejected": 37,
+          "true_undecided": 43,
+          "false_accepted": 24,
+          "false_undetected": 66,
+          "false_correct": 124
+        },
+        "C": {
+          "true_correct": 152,
+          "true_rejected": 32,
+          "true_undecided": 6,
+          "false_accepted": 22,
+          "false_undetected": 24,
+          "false_correct": 166
+        },
+        "n": 380,
+        "positives": 190,
+        "negatives": 190,
+        "changed_correct_to_wrong": 5,
+        "rescued": 47,
+        "transitions": [
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "NOT_ENOUGH_INFO",
+            "path": "defer",
+            "n": 2
+          },
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 32
+          },
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 8
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "defer",
+            "n": 9
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 109
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 6
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 16
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "defer",
+            "n": 2
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 6
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "NOT_ENOUGH_INFO",
+            "path": "defer",
+            "n": 6
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 12
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 25
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "defer",
+            "n": 5
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 10
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 22
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 5
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "defer",
+            "n": 6
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 99
+          }
+        ]
+      },
+      "masked": {
+        "false_alarm": {
+          "n": 32,
+          "S": 8,
+          "R": 1,
+          "I": 20,
+          "A": 3
+        },
+        "undecided": {
+          "n": 6,
+          "S": 0,
+          "R": 0,
+          "I": 4,
+          "A": 2
+        },
+        "control": {
+          "n": 38,
+          "S": 22,
+          "R": 1,
+          "I": 13,
+          "A": 2
+        },
+        "false_accepted": {
+          "n": 22,
+          "S": 0,
+          "R": 9,
+          "I": 11,
+          "A": 2
+        },
+        "foil": {
+          "n": 16,
+          "S": 0,
+          "R": 13,
+          "I": 1,
+          "A": 2
+        },
+        "loss": {
+          "n": 38,
+          "S": 8,
+          "R": 1,
+          "I": 24,
+          "A": 5
+        }
+      }
+    },
+    "time": {
+      "full": {
+        "D": {
+          "true_correct": 140,
+          "true_rejected": 24,
+          "true_undecided": 26,
+          "false_accepted": 23,
+          "false_undetected": 55,
+          "false_correct": 135
+        },
+        "C": {
+          "true_correct": 173,
+          "true_rejected": 15,
+          "true_undecided": 2,
+          "false_accepted": 14,
+          "false_undetected": 20,
+          "false_correct": 170
+        },
+        "n": 380,
+        "positives": 190,
+        "negatives": 190,
+        "changed_correct_to_wrong": 6,
+        "rescued": 39,
+        "transitions": [
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "NOT_ENOUGH_INFO",
+            "path": "defer",
+            "n": 6
+          },
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 25
+          },
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 1
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "defer",
+            "n": 6
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 126
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 3
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 13
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "defer",
+            "n": 5
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 5
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "NOT_ENOUGH_INFO",
+            "path": "defer",
+            "n": 2
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 5
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 19
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "defer",
+            "n": 1
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 3
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 20
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 6
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "defer",
+            "n": 8
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 126
+          }
+        ]
+      },
+      "masked": {
+        "false_alarm": {
+          "n": 15,
+          "S": 7,
+          "R": 1,
+          "I": 4,
+          "A": 3
+        },
+        "undecided": {
+          "n": 2,
+          "S": 1,
+          "R": 0,
+          "I": 1,
+          "A": 0
+        },
+        "control": {
+          "n": 17,
+          "S": 13,
+          "R": 0,
+          "I": 3,
+          "A": 1
+        },
+        "false_accepted": {
+          "n": 14,
+          "S": 0,
+          "R": 13,
+          "I": 0,
+          "A": 1
+        },
+        "foil": {
+          "n": 3,
+          "S": 0,
+          "R": 3,
+          "I": 0,
+          "A": 0
+        },
+        "loss": {
+          "n": 17,
+          "S": 8,
+          "R": 1,
+          "I": 5,
+          "A": 3
+        }
+      }
+    },
+    "quantemp": {
+      "full": {
+        "D": {
+          "true_correct": 12,
+          "true_rejected": 28,
+          "true_undecided": 60,
+          "false_accepted": 7,
+          "false_undetected": 55,
+          "false_correct": 45
+        },
+        "C": {
+          "true_correct": 55,
+          "true_rejected": 38,
+          "true_undecided": 7,
+          "false_accepted": 22,
+          "false_undetected": 27,
+          "false_correct": 73
+        },
+        "n": 200,
+        "positives": 100,
+        "negatives": 100,
+        "changed_correct_to_wrong": 0,
+        "rescued": 43,
+        "transitions": [
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "NOT_ENOUGH_INFO",
+            "path": "defer",
+            "n": 5
+          },
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 29
+          },
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 14
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "defer",
+            "n": 5
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 36
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 4
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 3
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 4
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "NOT_ENOUGH_INFO",
+            "path": "defer",
+            "n": 7
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 23
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 30
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "defer",
+            "n": 5
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 10
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 13
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 12
+          }
+        ]
+      },
+      "masked": {
+        "false_alarm": {
+          "n": 38,
+          "S": 0,
+          "R": 0,
+          "I": 38,
+          "A": 0
+        },
+        "undecided": {
+          "n": 7,
+          "S": 1,
+          "R": 0,
+          "I": 6,
+          "A": 0
+        },
+        "control": {
+          "n": 45,
+          "S": 19,
+          "R": 0,
+          "I": 25,
+          "A": 1
+        },
+        "false_accepted": {
+          "n": 22,
+          "S": 2,
+          "R": 2,
+          "I": 18,
+          "A": 0
+        },
+        "foil": {
+          "n": 23,
+          "S": 0,
+          "R": 1,
+          "I": 22,
+          "A": 0
+        },
+        "loss": {
+          "n": 45,
+          "S": 1,
+          "R": 0,
+          "I": 44,
+          "A": 0
+        }
+      }
+    },
+    "main": {
+      "full": {
+        "D": {
+          "true_correct": 31,
+          "true_rejected": 22,
+          "true_undecided": 14,
+          "false_accepted": 12,
+          "false_undetected": 19,
+          "false_correct": 48
+        },
+        "C": {
+          "true_correct": 45,
+          "true_rejected": 16,
+          "true_undecided": 6,
+          "false_accepted": 2,
+          "false_undetected": 2,
+          "false_correct": 65
+        },
+        "n": 134,
+        "positives": 67,
+        "negatives": 67,
+        "changed_correct_to_wrong": 1,
+        "rescued": 15,
+        "transitions": [
+          {
+            "reference": "REFUTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 7
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "defer",
+            "n": 1
+          },
+          {
+            "reference": "REFUTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 47
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 10
+          },
+          {
+            "reference": "REFUTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "defer",
+            "n": 2
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "NOT_ENOUGH_INFO",
+            "path": "defer",
+            "n": 6
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 3
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "NOT_ENOUGH_INFO",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 5
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "defer",
+            "n": 7
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 5
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "REFUTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 10
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "REFUTED",
+            "path": "direct_f",
+            "n": 1
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "defer",
+            "n": 2
+          },
+          {
+            "reference": "SUPPORTED",
+            "D": "SUPPORTED",
+            "C": "SUPPORTED",
+            "path": "direct_t",
+            "n": 28
+          }
+        ]
+      },
+      "masked": {
+        "false_alarm": {
+          "n": 16,
+          "S": 4,
+          "R": 1,
+          "I": 9,
+          "A": 2
+        },
+        "undecided": {
+          "n": 6,
+          "S": 0,
+          "R": 0,
+          "I": 5,
+          "A": 1
+        },
+        "control": {
+          "n": 22,
+          "S": 6,
+          "R": 2,
+          "I": 13,
+          "A": 1
+        },
+        "false_accepted": {
+          "n": 2,
+          "S": 0,
+          "R": 0,
+          "I": 2,
+          "A": 0
+        },
+        "foil": {
+          "n": 20,
+          "S": 0,
+          "R": 12,
+          "I": 8,
+          "A": 0
+        },
+        "loss": {
+          "n": 22,
+          "S": 4,
+          "R": 1,
+          "I": 14,
+          "A": 3
+        }
+      }
+    }
+  },
+  "arms": {
+    "false_alarm": {
+      "total": {
+        "n": 101,
+        "S": 19,
+        "R": 3,
+        "I": 71,
+        "A": 8
+      },
+      "earlier_sample": {
+        "n": 21,
+        "S": 3,
+        "R": 1,
+        "I": 16,
+        "A": 1
+      },
+      "new_to_draw": {
+        "n": 80,
+        "S": 16,
+        "R": 2,
+        "I": 55,
+        "A": 7
+      },
+      "by_focus": {
+        "N": {
+          "n": 14,
+          "S": 5,
+          "R": 1,
+          "I": 8,
+          "A": 0
+        },
+        "U": {
+          "n": 7,
+          "S": 0,
+          "R": 0,
+          "I": 6,
+          "A": 1
+        },
+        "Y": {
+          "n": 12,
+          "S": 1,
+          "R": 0,
+          "I": 9,
+          "A": 2
+        },
+        "G": {
+          "n": 22,
+          "S": 2,
+          "R": 1,
+          "I": 16,
+          "A": 3
+        },
+        "Q": {
+          "n": 8,
+          "S": 0,
+          "R": 0,
+          "I": 8,
+          "A": 0
+        },
+        "C": {
+          "n": 14,
+          "S": 5,
+          "R": 1,
+          "I": 7,
+          "A": 1
+        },
+        "L": {
+          "n": 10,
+          "S": 5,
+          "R": 0,
+          "I": 4,
+          "A": 1
+        },
+        "E": {
+          "n": 13,
+          "S": 0,
+          "R": 0,
+          "I": 13,
+          "A": 0
+        },
+        "D": {
+          "n": 1,
+          "S": 1,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        }
+      },
+      "numeric": {
+        "n": 33,
+        "S": 6,
+        "R": 1,
+        "I": 23,
+        "A": 3
+      },
+      "by_D": {
+        "SUPPORTED": {
+          "n": 12,
+          "S": 7,
+          "R": 0,
+          "I": 2,
+          "A": 3
+        },
+        "REFUTED": {
+          "n": 46,
+          "S": 8,
+          "R": 2,
+          "I": 33,
+          "A": 3
+        },
+        "NOT_ENOUGH_INFO": {
+          "n": 43,
+          "S": 4,
+          "R": 1,
+          "I": 36,
+          "A": 2
+        }
+      },
+      "by_path": {
+        "direct_t": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "direct_f": {
+          "n": 83,
+          "S": 18,
+          "R": 3,
+          "I": 55,
+          "A": 7
+        },
+        "defer": {
+          "n": 18,
+          "S": 1,
+          "R": 0,
+          "I": 16,
+          "A": 1
+        }
+      }
+    },
+    "undecided": {
+      "total": {
+        "n": 21,
+        "S": 2,
+        "R": 0,
+        "I": 16,
+        "A": 3
+      },
+      "earlier_sample": {
+        "n": 1,
+        "S": 0,
+        "R": 0,
+        "I": 1,
+        "A": 0
+      },
+      "new_to_draw": {
+        "n": 20,
+        "S": 2,
+        "R": 0,
+        "I": 15,
+        "A": 3
+      },
+      "by_focus": {
+        "N": {
+          "n": 2,
+          "S": 1,
+          "R": 0,
+          "I": 1,
+          "A": 0
+        },
+        "U": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "Y": {
+          "n": 4,
+          "S": 0,
+          "R": 0,
+          "I": 4,
+          "A": 0
+        },
+        "G": {
+          "n": 5,
+          "S": 0,
+          "R": 0,
+          "I": 4,
+          "A": 1
+        },
+        "Q": {
+          "n": 1,
+          "S": 0,
+          "R": 0,
+          "I": 1,
+          "A": 0
+        },
+        "C": {
+          "n": 3,
+          "S": 1,
+          "R": 0,
+          "I": 2,
+          "A": 0
+        },
+        "L": {
+          "n": 4,
+          "S": 0,
+          "R": 0,
+          "I": 2,
+          "A": 2
+        },
+        "E": {
+          "n": 2,
+          "S": 0,
+          "R": 0,
+          "I": 2,
+          "A": 0
+        },
+        "D": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        }
+      },
+      "numeric": {
+        "n": 6,
+        "S": 1,
+        "R": 0,
+        "I": 5,
+        "A": 0
+      },
+      "by_D": {
+        "SUPPORTED": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "REFUTED": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "NOT_ENOUGH_INFO": {
+          "n": 21,
+          "S": 2,
+          "R": 0,
+          "I": 16,
+          "A": 3
+        }
+      },
+      "by_path": {
+        "direct_t": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "direct_f": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "defer": {
+          "n": 21,
+          "S": 2,
+          "R": 0,
+          "I": 16,
+          "A": 3
+        }
+      }
+    },
+    "control": {
+      "total": {
+        "n": 122,
+        "S": 60,
+        "R": 3,
+        "I": 54,
+        "A": 5
+      },
+      "earlier_sample": {
+        "n": 24,
+        "S": 10,
+        "R": 1,
+        "I": 12,
+        "A": 1
+      },
+      "new_to_draw": {
+        "n": 98,
+        "S": 50,
+        "R": 2,
+        "I": 42,
+        "A": 4
+      },
+      "by_focus": {
+        "N": {
+          "n": 25,
+          "S": 19,
+          "R": 0,
+          "I": 6,
+          "A": 0
+        },
+        "U": {
+          "n": 1,
+          "S": 0,
+          "R": 0,
+          "I": 1,
+          "A": 0
+        },
+        "Y": {
+          "n": 27,
+          "S": 11,
+          "R": 2,
+          "I": 14,
+          "A": 0
+        },
+        "G": {
+          "n": 19,
+          "S": 3,
+          "R": 0,
+          "I": 13,
+          "A": 3
+        },
+        "Q": {
+          "n": 8,
+          "S": 6,
+          "R": 0,
+          "I": 2,
+          "A": 0
+        },
+        "C": {
+          "n": 15,
+          "S": 8,
+          "R": 1,
+          "I": 6,
+          "A": 0
+        },
+        "L": {
+          "n": 16,
+          "S": 7,
+          "R": 0,
+          "I": 7,
+          "A": 2
+        },
+        "E": {
+          "n": 5,
+          "S": 0,
+          "R": 0,
+          "I": 5,
+          "A": 0
+        },
+        "D": {
+          "n": 6,
+          "S": 6,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        }
+      },
+      "numeric": {
+        "n": 53,
+        "S": 30,
+        "R": 2,
+        "I": 21,
+        "A": 0
+      },
+      "by_D": {
+        "SUPPORTED": {
+          "n": 73,
+          "S": 41,
+          "R": 2,
+          "I": 27,
+          "A": 3
+        },
+        "REFUTED": {
+          "n": 19,
+          "S": 11,
+          "R": 1,
+          "I": 6,
+          "A": 1
+        },
+        "NOT_ENOUGH_INFO": {
+          "n": 30,
+          "S": 8,
+          "R": 0,
+          "I": 21,
+          "A": 1
+        }
+      },
+      "by_path": {
+        "direct_t": {
+          "n": 118,
+          "S": 58,
+          "R": 3,
+          "I": 52,
+          "A": 5
+        },
+        "direct_f": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "defer": {
+          "n": 4,
+          "S": 2,
+          "R": 0,
+          "I": 2,
+          "A": 0
+        }
+      }
+    },
+    "false_accepted": {
+      "total": {
+        "n": 60,
+        "S": 2,
+        "R": 24,
+        "I": 31,
+        "A": 3
+      },
+      "earlier_sample": {
+        "n": 7,
+        "S": 0,
+        "R": 1,
+        "I": 6,
+        "A": 0
+      },
+      "new_to_draw": {
+        "n": 53,
+        "S": 2,
+        "R": 23,
+        "I": 25,
+        "A": 3
+      },
+      "by_focus": {
+        "N": {
+          "n": 7,
+          "S": 0,
+          "R": 4,
+          "I": 3,
+          "A": 0
+        },
+        "U": {
+          "n": 1,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 1
+        },
+        "Y": {
+          "n": 9,
+          "S": 0,
+          "R": 3,
+          "I": 6,
+          "A": 0
+        },
+        "G": {
+          "n": 15,
+          "S": 0,
+          "R": 4,
+          "I": 10,
+          "A": 1
+        },
+        "Q": {
+          "n": 7,
+          "S": 0,
+          "R": 2,
+          "I": 4,
+          "A": 1
+        },
+        "C": {
+          "n": 8,
+          "S": 0,
+          "R": 7,
+          "I": 1,
+          "A": 0
+        },
+        "L": {
+          "n": 8,
+          "S": 0,
+          "R": 4,
+          "I": 4,
+          "A": 0
+        },
+        "E": {
+          "n": 3,
+          "S": 0,
+          "R": 0,
+          "I": 3,
+          "A": 0
+        },
+        "D": {
+          "n": 2,
+          "S": 2,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        }
+      },
+      "numeric": {
+        "n": 17,
+        "S": 0,
+        "R": 7,
+        "I": 9,
+        "A": 1
+      },
+      "by_D": {
+        "SUPPORTED": {
+          "n": 24,
+          "S": 0,
+          "R": 15,
+          "I": 8,
+          "A": 1
+        },
+        "REFUTED": {
+          "n": 13,
+          "S": 0,
+          "R": 5,
+          "I": 6,
+          "A": 2
+        },
+        "NOT_ENOUGH_INFO": {
+          "n": 23,
+          "S": 2,
+          "R": 4,
+          "I": 17,
+          "A": 0
+        }
+      },
+      "by_path": {
+        "direct_t": {
+          "n": 51,
+          "S": 2,
+          "R": 17,
+          "I": 29,
+          "A": 3
+        },
+        "direct_f": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "defer": {
+          "n": 9,
+          "S": 0,
+          "R": 7,
+          "I": 2,
+          "A": 0
+        }
+      }
+    },
+    "foil": {
+      "total": {
+        "n": 62,
+        "S": 0,
+        "R": 29,
+        "I": 31,
+        "A": 2
+      },
+      "earlier_sample": {
+        "n": 12,
+        "S": 0,
+        "R": 7,
+        "I": 5,
+        "A": 0
+      },
+      "new_to_draw": {
+        "n": 50,
+        "S": 0,
+        "R": 22,
+        "I": 26,
+        "A": 2
+      },
+      "by_focus": {
+        "N": {
+          "n": 3,
+          "S": 0,
+          "R": 3,
+          "I": 0,
+          "A": 0
+        },
+        "U": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "Y": {
+          "n": 5,
+          "S": 0,
+          "R": 2,
+          "I": 3,
+          "A": 0
+        },
+        "G": {
+          "n": 12,
+          "S": 0,
+          "R": 5,
+          "I": 6,
+          "A": 1
+        },
+        "Q": {
+          "n": 12,
+          "S": 0,
+          "R": 6,
+          "I": 5,
+          "A": 1
+        },
+        "C": {
+          "n": 12,
+          "S": 0,
+          "R": 7,
+          "I": 5,
+          "A": 0
+        },
+        "L": {
+          "n": 8,
+          "S": 0,
+          "R": 6,
+          "I": 2,
+          "A": 0
+        },
+        "E": {
+          "n": 10,
+          "S": 0,
+          "R": 0,
+          "I": 10,
+          "A": 0
+        },
+        "D": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        }
+      },
+      "numeric": {
+        "n": 8,
+        "S": 0,
+        "R": 5,
+        "I": 3,
+        "A": 0
+      },
+      "by_D": {
+        "SUPPORTED": {
+          "n": 6,
+          "S": 0,
+          "R": 6,
+          "I": 0,
+          "A": 0
+        },
+        "REFUTED": {
+          "n": 39,
+          "S": 0,
+          "R": 20,
+          "I": 18,
+          "A": 1
+        },
+        "NOT_ENOUGH_INFO": {
+          "n": 17,
+          "S": 0,
+          "R": 3,
+          "I": 13,
+          "A": 1
+        }
+      },
+      "by_path": {
+        "direct_t": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "direct_f": {
+          "n": 56,
+          "S": 0,
+          "R": 27,
+          "I": 27,
+          "A": 2
+        },
+        "defer": {
+          "n": 6,
+          "S": 0,
+          "R": 2,
+          "I": 4,
+          "A": 0
+        }
+      }
+    },
+    "loss": {
+      "total": {
+        "n": 122,
+        "S": 21,
+        "R": 3,
+        "I": 87,
+        "A": 11
+      },
+      "earlier_sample": {
+        "n": 22,
+        "S": 3,
+        "R": 1,
+        "I": 17,
+        "A": 1
+      },
+      "new_to_draw": {
+        "n": 100,
+        "S": 18,
+        "R": 2,
+        "I": 70,
+        "A": 10
+      },
+      "by_focus": {
+        "N": {
+          "n": 16,
+          "S": 6,
+          "R": 1,
+          "I": 9,
+          "A": 0
+        },
+        "U": {
+          "n": 7,
+          "S": 0,
+          "R": 0,
+          "I": 6,
+          "A": 1
+        },
+        "Y": {
+          "n": 16,
+          "S": 1,
+          "R": 0,
+          "I": 13,
+          "A": 2
+        },
+        "G": {
+          "n": 27,
+          "S": 2,
+          "R": 1,
+          "I": 20,
+          "A": 4
+        },
+        "Q": {
+          "n": 9,
+          "S": 0,
+          "R": 0,
+          "I": 9,
+          "A": 0
+        },
+        "C": {
+          "n": 17,
+          "S": 6,
+          "R": 1,
+          "I": 9,
+          "A": 1
+        },
+        "L": {
+          "n": 14,
+          "S": 5,
+          "R": 0,
+          "I": 6,
+          "A": 3
+        },
+        "E": {
+          "n": 15,
+          "S": 0,
+          "R": 0,
+          "I": 15,
+          "A": 0
+        },
+        "D": {
+          "n": 1,
+          "S": 1,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        }
+      },
+      "numeric": {
+        "n": 39,
+        "S": 7,
+        "R": 1,
+        "I": 28,
+        "A": 3
+      },
+      "by_D": {
+        "SUPPORTED": {
+          "n": 12,
+          "S": 7,
+          "R": 0,
+          "I": 2,
+          "A": 3
+        },
+        "REFUTED": {
+          "n": 46,
+          "S": 8,
+          "R": 2,
+          "I": 33,
+          "A": 3
+        },
+        "NOT_ENOUGH_INFO": {
+          "n": 64,
+          "S": 6,
+          "R": 1,
+          "I": 52,
+          "A": 5
+        }
+      },
+      "by_path": {
+        "direct_t": {
+          "n": 0,
+          "S": 0,
+          "R": 0,
+          "I": 0,
+          "A": 0
+        },
+        "direct_f": {
+          "n": 83,
+          "S": 18,
+          "R": 3,
+          "I": 55,
+          "A": 7
+        },
+        "defer": {
+          "n": 39,
+          "S": 3,
+          "R": 0,
+          "I": 32,
+          "A": 4
+        }
+      }
+    }
+  },
+  "supported_gap": {
+    "gap": -0.319672131147541,
+    "ci95": [
+      -0.4262295081967213,
+      -0.21311475409836064
+    ],
+    "seed": 12142026,
+    "repeats": 10000,
+    "unit": "case within panel and outcome",
+    "by_panel": {
+      "liar": -0.3684210526315789,
+      "time": -0.29411764705882354,
+      "quantemp": -0.4,
+      "main": -0.09090909090909091
+    }
+  }
+}

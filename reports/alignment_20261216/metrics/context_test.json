@@ -1,0 +1,4702 @@
+{
+  "paired": {
+    "claim_words": {
+      "n": 304,
+      "t": 152,
+      "f": 152,
+      "u": 0,
+      "correct": 168,
+      "accuracy": 0.5526315789473685,
+      "recall_macro": 0.5526315789473684,
+      "strict": 61,
+      "missed": 61,
+      "fp": 75,
+      "invalid": 0,
+      "abstain": 0,
+      "u_to_true": 0,
+      "u_to_false": 0,
+      "retained": 0,
+      "true_hit": 77,
+      "false_hit": 91,
+      "matrix": {
+        "T": {
+          "T": 77,
+          "F": 75,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 61,
+          "F": 91,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "source_words": {
+      "n": 304,
+      "t": 152,
+      "f": 152,
+      "u": 0,
+      "correct": 179,
+      "accuracy": 0.5888157894736842,
+      "recall_macro": 0.5888157894736843,
+      "strict": 64,
+      "missed": 64,
+      "fp": 61,
+      "invalid": 0,
+      "abstain": 0,
+      "u_to_true": 0,
+      "u_to_false": 0,
+      "retained": 0,
+      "true_hit": 91,
+      "false_hit": 88,
+      "matrix": {
+        "T": {
+          "T": 91,
+          "F": 61,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 64,
+          "F": 88,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "shape": {
+      "n": 304,
+      "t": 152,
+      "f": 152,
+      "u": 0,
+      "correct": 175,
+      "accuracy": 0.5756578947368421,
+      "recall_macro": 0.575657894736842,
+      "strict": 40,
+      "missed": 40,
+      "fp": 89,
+      "invalid": 0,
+      "abstain": 0,
+      "u_to_true": 0,
+      "u_to_false": 0,
+      "retained": 0,
+      "true_hit": 63,
+      "false_hit": 112,
+      "matrix": {
+        "T": {
+          "T": 63,
+          "F": 89,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 40,
+          "F": 112,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      }
+    }
+  },
+  "ci_vs_half": {
+    "claim_words": {
+      "delta": 0.052631578947368474,
+      "ci95": [
+        -0.003289473684210509,
+        0.10855263157894735
+      ]
+    },
+    "source_words": {
+      "delta": 0.08881578947368418,
+      "ci95": [
+        0.03289473684210531,
+        0.14144736842105265
+      ]
+    },
+    "shape": {
+      "delta": 0.07565789473684215,
+      "ci95": [
+        0.02631578947368418,
+        0.125
+      ]
+    }
+  },
+  "extra": {
+    "D": {
+      "n": 577,
+      "t": 0,
+      "f": 577,
+      "u": 0,
+      "strict": 189,
+      "missed": 367,
+      "fp": 0,
+      "invalid": 0,
+      "abstain": 178,
+      "u_to_true": 0,
+      "u_to_false": 0,
+      "retained": 0,
+      "true_hit": 0,
+      "false_hit": 210,
+      "matrix": {
+        "T": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 189,
+          "F": 210,
+          "U": 178,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "claim_words": {
+      "n": 577,
+      "t": 0,
+      "f": 577,
+      "u": 0,
+      "strict": 206,
+      "missed": 206,
+      "fp": 0,
+      "invalid": 0,
+      "abstain": 0,
+      "u_to_true": 0,
+      "u_to_false": 0,
+      "retained": 0,
+      "true_hit": 0,
+      "false_hit": 371,
+      "matrix": {
+        "T": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 206,
+          "F": 371,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "source_words": {
+      "n": 577,
+      "t": 0,
+      "f": 577,
+      "u": 0,
+      "strict": 262,
+      "missed": 262,
+      "fp": 0,
+      "invalid": 0,
+      "abstain": 0,
+      "u_to_true": 0,
+      "u_to_false": 0,
+      "retained": 0,
+      "true_hit": 0,
+      "false_hit": 315,
+      "matrix": {
+        "T": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 262,
+          "F": 315,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "shape": {
+      "n": 577,
+      "t": 0,
+      "f": 577,
+      "u": 0,
+      "strict": 214,
+      "missed": 214,
+      "fp": 0,
+      "invalid": 0,
+      "abstain": 0,
+      "u_to_true": 0,
+      "u_to_false": 0,
+      "retained": 0,
+      "true_hit": 0,
+      "false_hit": 363,
+      "matrix": {
+        "T": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        },
+        "F": {
+          "T": 214,
+          "F": 363,
+          "U": 0,
+          "invalid": 0
+        },
+        "U": {
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "invalid": 0
+        }
+      }
+    }
+  },
+  "size": {
+    "paired": {
+      "1": {
+        "T": 75,
+        "F": 87
+      },
+      "2": {
+        "T": 40,
+        "F": 36
+      },
+      "3": {
+        "T": 21,
+        "F": 17
+      },
+      "4": {
+        "T": 8,
+        "F": 6
+      },
+      "5": {
+        "T": 8,
+        "F": 6
+      }
+    },
+    "extra": {
+      "1": {
+        "T": 0,
+        "F": 330
+      },
+      "2": {
+        "T": 0,
+        "F": 126
+      },
+      "3": {
+        "T": 0,
+        "F": 57
+      },
+      "4": {
+        "T": 0,
+        "F": 36
+      },
+      "5": {
+        "T": 0,
+        "F": 28
+      }
+    }
+  },
+  "shared_words": {
+    "2": 100,
+    "3": 68,
+    "1": 57,
+    "4": 54,
+    "5": 17,
+    "7": 2,
+    "6": 5,
+    "9": 1
+  },
+  "interventions": {
+    "changed": {
+      "D": {
+        "n": 304,
+        "initial": 122,
+        "T": 0,
+        "F": 248,
+        "U": 56,
+        "invalid": 0,
+        "same": 80,
+        "same_decision": 61,
+        "initial_decisions": 201,
+        "reversed": 103,
+        "lost": 37,
+        "gained": 84,
+        "coincident_true": 0,
+        "coincident_false": 124,
+        "previously_correct_unchanged": 45,
+        "kept_true": 0,
+        "kept_false": 45,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 103,
+            "U": 23,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 61,
+            "U": 14,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 84,
+            "U": 19,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 304,
+        "initial": 187,
+        "T": 0,
+        "F": 303,
+        "U": 1,
+        "invalid": 0,
+        "same": 126,
+        "same_decision": 126,
+        "initial_decisions": 289,
+        "reversed": 162,
+        "lost": 1,
+        "gained": 15,
+        "coincident_true": 0,
+        "coincident_false": 152,
+        "previously_correct_unchanged": 85,
+        "kept_true": 0,
+        "kept_false": 85,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 162,
+            "U": 1,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 126,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 15,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 304,
+        "initial": 231,
+        "T": 188,
+        "F": 116,
+        "U": 0,
+        "invalid": 0,
+        "same": 181,
+        "same_decision": 181,
+        "initial_decisions": 304,
+        "reversed": 123,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 109,
+        "coincident_false": 73,
+        "previously_correct_unchanged": 145,
+        "kept_true": 82,
+        "kept_false": 63,
+        "transitions": {
+          "T": {
+            "T": 105,
+            "F": 40,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 83,
+            "F": 76,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 304,
+        "initial": 234,
+        "T": 161,
+        "F": 143,
+        "U": 0,
+        "invalid": 0,
+        "same": 173,
+        "same_decision": 173,
+        "initial_decisions": 304,
+        "reversed": 131,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 92,
+        "coincident_false": 83,
+        "previously_correct_unchanged": 139,
+        "kept_true": 70,
+        "kept_false": 69,
+        "transitions": {
+          "T": {
+            "T": 87,
+            "F": 57,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 74,
+            "F": 86,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 304,
+        "initial": 115,
+        "T": 0,
+        "F": 0,
+        "U": 304,
+        "invalid": 0,
+        "same": 115,
+        "same_decision": 0,
+        "initial_decisions": 189,
+        "reversed": 0,
+        "lost": 189,
+        "gained": 0,
+        "coincident_true": 0,
+        "coincident_false": 0,
+        "previously_correct_unchanged": 0,
+        "kept_true": 0,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 0,
+            "U": 174,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 15,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 115,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 304,
+        "initial": 168,
+        "T": 138,
+        "F": 166,
+        "U": 0,
+        "invalid": 0,
+        "same": 304,
+        "same_decision": 304,
+        "initial_decisions": 304,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 77,
+        "coincident_false": 91,
+        "previously_correct_unchanged": 168,
+        "kept_true": 77,
+        "kept_false": 91,
+        "transitions": {
+          "T": {
+            "T": 138,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 166,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 304,
+        "initial": 179,
+        "T": 143,
+        "F": 161,
+        "U": 0,
+        "invalid": 0,
+        "same": 152,
+        "same_decision": 152,
+        "initial_decisions": 304,
+        "reversed": 152,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 65,
+        "coincident_false": 74,
+        "previously_correct_unchanged": 83,
+        "kept_true": 37,
+        "kept_false": 46,
+        "transitions": {
+          "T": {
+            "T": 73,
+            "F": 82,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 70,
+            "F": 79,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 304,
+        "initial": 175,
+        "T": 107,
+        "F": 197,
+        "U": 0,
+        "invalid": 0,
+        "same": 218,
+        "same_decision": 218,
+        "initial_decisions": 304,
+        "reversed": 86,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 61,
+        "coincident_false": 106,
+        "previously_correct_unchanged": 128,
+        "kept_true": 38,
+        "kept_false": 90,
+        "transitions": {
+          "T": {
+            "T": 62,
+            "F": 41,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 45,
+            "F": 156,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "near": {
+      "D": {
+        "n": 304,
+        "initial": 122,
+        "T": 4,
+        "F": 209,
+        "U": 91,
+        "invalid": 0,
+        "same": 92,
+        "same_decision": 59,
+        "initial_decisions": 201,
+        "reversed": 84,
+        "lost": 58,
+        "gained": 70,
+        "coincident_true": 3,
+        "coincident_false": 110,
+        "previously_correct_unchanged": 42,
+        "kept_true": 1,
+        "kept_false": 41,
+        "transitions": {
+          "T": {
+            "T": 2,
+            "F": 83,
+            "U": 41,
+            "invalid": 0
+          },
+          "F": {
+            "T": 1,
+            "F": 57,
+            "U": 17,
+            "invalid": 0
+          },
+          "U": {
+            "T": 1,
+            "F": 69,
+            "U": 33,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 304,
+        "initial": 187,
+        "T": 2,
+        "F": 298,
+        "U": 4,
+        "invalid": 0,
+        "same": 125,
+        "same_decision": 125,
+        "initial_decisions": 289,
+        "reversed": 160,
+        "lost": 4,
+        "gained": 15,
+        "coincident_true": 2,
+        "coincident_false": 151,
+        "previously_correct_unchanged": 86,
+        "kept_true": 1,
+        "kept_false": 85,
+        "transitions": {
+          "T": {
+            "T": 1,
+            "F": 159,
+            "U": 3,
+            "invalid": 0
+          },
+          "F": {
+            "T": 1,
+            "F": 124,
+            "U": 1,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 15,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 304,
+        "initial": 231,
+        "T": 152,
+        "F": 152,
+        "U": 0,
+        "invalid": 0,
+        "same": 187,
+        "same_decision": 187,
+        "initial_decisions": 304,
+        "reversed": 117,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 88,
+        "coincident_false": 88,
+        "previously_correct_unchanged": 145,
+        "kept_true": 71,
+        "kept_false": 74,
+        "transitions": {
+          "T": {
+            "T": 90,
+            "F": 55,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 62,
+            "F": 97,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 304,
+        "initial": 234,
+        "T": 129,
+        "F": 175,
+        "U": 0,
+        "invalid": 0,
+        "same": 187,
+        "same_decision": 187,
+        "initial_decisions": 304,
+        "reversed": 117,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 74,
+        "coincident_false": 97,
+        "previously_correct_unchanged": 144,
+        "kept_true": 60,
+        "kept_false": 84,
+        "transitions": {
+          "T": {
+            "T": 78,
+            "F": 66,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 51,
+            "F": 109,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 304,
+        "initial": 115,
+        "T": 3,
+        "F": 9,
+        "U": 292,
+        "invalid": 0,
+        "same": 111,
+        "same_decision": 2,
+        "initial_decisions": 189,
+        "reversed": 4,
+        "lost": 183,
+        "gained": 6,
+        "coincident_true": 3,
+        "coincident_false": 8,
+        "previously_correct_unchanged": 2,
+        "kept_true": 2,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 2,
+            "F": 4,
+            "U": 168,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 15,
+            "invalid": 0
+          },
+          "U": {
+            "T": 1,
+            "F": 5,
+            "U": 109,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 304,
+        "initial": 168,
+        "T": 138,
+        "F": 166,
+        "U": 0,
+        "invalid": 0,
+        "same": 304,
+        "same_decision": 304,
+        "initial_decisions": 304,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 77,
+        "coincident_false": 91,
+        "previously_correct_unchanged": 168,
+        "kept_true": 77,
+        "kept_false": 91,
+        "transitions": {
+          "T": {
+            "T": 138,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 166,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 304,
+        "initial": 179,
+        "T": 155,
+        "F": 149,
+        "U": 0,
+        "invalid": 0,
+        "same": 160,
+        "same_decision": 160,
+        "initial_decisions": 304,
+        "reversed": 144,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 84,
+        "coincident_false": 81,
+        "previously_correct_unchanged": 100,
+        "kept_true": 47,
+        "kept_false": 53,
+        "transitions": {
+          "T": {
+            "T": 83,
+            "F": 72,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 72,
+            "F": 77,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 304,
+        "initial": 175,
+        "T": 106,
+        "F": 198,
+        "U": 0,
+        "invalid": 0,
+        "same": 223,
+        "same_decision": 223,
+        "initial_decisions": 304,
+        "reversed": 81,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 59,
+        "coincident_false": 105,
+        "previously_correct_unchanged": 129,
+        "kept_true": 40,
+        "kept_false": 89,
+        "transitions": {
+          "T": {
+            "T": 64,
+            "F": 39,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 42,
+            "F": 159,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "blank": {
+      "D": {
+        "n": 304,
+        "initial": 122,
+        "T": 0,
+        "F": 81,
+        "U": 223,
+        "invalid": 0,
+        "same": 123,
+        "same_decision": 40,
+        "initial_decisions": 201,
+        "reversed": 21,
+        "lost": 140,
+        "gained": 20,
+        "coincident_true": 0,
+        "coincident_false": 57,
+        "previously_correct_unchanged": 33,
+        "kept_true": 0,
+        "kept_false": 33,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 21,
+            "U": 105,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 40,
+            "U": 35,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 20,
+            "U": 83,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 304,
+        "initial": 187,
+        "T": 4,
+        "F": 286,
+        "U": 14,
+        "invalid": 0,
+        "same": 127,
+        "same_decision": 127,
+        "initial_decisions": 289,
+        "reversed": 148,
+        "lost": 14,
+        "gained": 15,
+        "coincident_true": 4,
+        "coincident_false": 151,
+        "previously_correct_unchanged": 88,
+        "kept_true": 3,
+        "kept_false": 85,
+        "transitions": {
+          "T": {
+            "T": 3,
+            "F": 147,
+            "U": 13,
+            "invalid": 0
+          },
+          "F": {
+            "T": 1,
+            "F": 124,
+            "U": 1,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 15,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 304,
+        "initial": 231,
+        "T": 65,
+        "F": 239,
+        "U": 0,
+        "invalid": 0,
+        "same": 194,
+        "same_decision": 194,
+        "initial_decisions": 304,
+        "reversed": 110,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 49,
+        "coincident_false": 136,
+        "previously_correct_unchanged": 153,
+        "kept_true": 45,
+        "kept_false": 108,
+        "transitions": {
+          "T": {
+            "T": 50,
+            "F": 95,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 15,
+            "F": 144,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 304,
+        "initial": 234,
+        "T": 92,
+        "F": 212,
+        "U": 0,
+        "invalid": 0,
+        "same": 198,
+        "same_decision": 198,
+        "initial_decisions": 304,
+        "reversed": 106,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 64,
+        "coincident_false": 124,
+        "previously_correct_unchanged": 158,
+        "kept_true": 55,
+        "kept_false": 103,
+        "transitions": {
+          "T": {
+            "T": 65,
+            "F": 79,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 27,
+            "F": 133,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 304,
+        "initial": 115,
+        "T": 2,
+        "F": 5,
+        "U": 297,
+        "invalid": 0,
+        "same": 114,
+        "same_decision": 2,
+        "initial_decisions": 189,
+        "reversed": 2,
+        "lost": 185,
+        "gained": 3,
+        "coincident_true": 2,
+        "coincident_false": 5,
+        "previously_correct_unchanged": 2,
+        "kept_true": 2,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 2,
+            "F": 2,
+            "U": 170,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 15,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 112,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 304,
+        "initial": 168,
+        "T": 138,
+        "F": 166,
+        "U": 0,
+        "invalid": 0,
+        "same": 304,
+        "same_decision": 304,
+        "initial_decisions": 304,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 77,
+        "coincident_false": 91,
+        "previously_correct_unchanged": 168,
+        "kept_true": 77,
+        "kept_false": 91,
+        "transitions": {
+          "T": {
+            "T": 138,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 166,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 304,
+        "initial": 179,
+        "T": 0,
+        "F": 304,
+        "U": 0,
+        "invalid": 0,
+        "same": 149,
+        "same_decision": 149,
+        "initial_decisions": 304,
+        "reversed": 155,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 0,
+        "coincident_false": 152,
+        "previously_correct_unchanged": 88,
+        "kept_true": 0,
+        "kept_false": 88,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 155,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 149,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 304,
+        "initial": 175,
+        "T": 17,
+        "F": 287,
+        "U": 0,
+        "invalid": 0,
+        "same": 218,
+        "same_decision": 218,
+        "initial_decisions": 304,
+        "reversed": 86,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 13,
+        "coincident_false": 148,
+        "previously_correct_unchanged": 125,
+        "kept_true": 13,
+        "kept_false": 112,
+        "transitions": {
+          "T": {
+            "T": 17,
+            "F": 86,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 201,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    }
+  },
+  "same_size": {
+    "changed": {
+      "D": {
+        "n": 103,
+        "initial": 43,
+        "T": 0,
+        "F": 87,
+        "U": 16,
+        "invalid": 0,
+        "same": 29,
+        "same_decision": 24,
+        "initial_decisions": 79,
+        "reversed": 44,
+        "lost": 11,
+        "gained": 19,
+        "coincident_true": 0,
+        "coincident_false": 44,
+        "previously_correct_unchanged": 15,
+        "kept_true": 0,
+        "kept_false": 15,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 44,
+            "U": 8,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 24,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 19,
+            "U": 5,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 103,
+        "initial": 68,
+        "T": 0,
+        "F": 103,
+        "U": 0,
+        "invalid": 0,
+        "same": 51,
+        "same_decision": 51,
+        "initial_decisions": 100,
+        "reversed": 49,
+        "lost": 0,
+        "gained": 3,
+        "coincident_true": 0,
+        "coincident_false": 50,
+        "previously_correct_unchanged": 34,
+        "kept_true": 0,
+        "kept_false": 34,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 49,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 51,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 103,
+        "initial": 76,
+        "T": 66,
+        "F": 37,
+        "U": 0,
+        "invalid": 0,
+        "same": 57,
+        "same_decision": 57,
+        "initial_decisions": 103,
+        "reversed": 46,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 41,
+        "coincident_false": 25,
+        "previously_correct_unchanged": 48,
+        "kept_true": 26,
+        "kept_false": 22,
+        "transitions": {
+          "T": {
+            "T": 30,
+            "F": 10,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 36,
+            "F": 27,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 103,
+        "initial": 77,
+        "T": 56,
+        "F": 47,
+        "U": 0,
+        "invalid": 0,
+        "same": 54,
+        "same_decision": 54,
+        "initial_decisions": 103,
+        "reversed": 49,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 33,
+        "coincident_false": 27,
+        "previously_correct_unchanged": 44,
+        "kept_true": 21,
+        "kept_false": 23,
+        "transitions": {
+          "T": {
+            "T": 25,
+            "F": 18,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 31,
+            "F": 29,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 103,
+        "initial": 43,
+        "T": 0,
+        "F": 0,
+        "U": 103,
+        "invalid": 0,
+        "same": 37,
+        "same_decision": 0,
+        "initial_decisions": 66,
+        "reversed": 0,
+        "lost": 66,
+        "gained": 0,
+        "coincident_true": 0,
+        "coincident_false": 0,
+        "previously_correct_unchanged": 0,
+        "kept_true": 0,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 0,
+            "U": 60,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 6,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 37,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 103,
+        "initial": 52,
+        "T": 42,
+        "F": 61,
+        "U": 0,
+        "invalid": 0,
+        "same": 103,
+        "same_decision": 103,
+        "initial_decisions": 103,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 22,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 52,
+        "kept_true": 22,
+        "kept_false": 30,
+        "transitions": {
+          "T": {
+            "T": 42,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 61,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 103,
+        "initial": 57,
+        "T": 58,
+        "F": 45,
+        "U": 0,
+        "invalid": 0,
+        "same": 46,
+        "same_decision": 46,
+        "initial_decisions": 103,
+        "reversed": 57,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 31,
+        "coincident_false": 23,
+        "previously_correct_unchanged": 27,
+        "kept_true": 12,
+        "kept_false": 15,
+        "transitions": {
+          "T": {
+            "T": 25,
+            "F": 24,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 33,
+            "F": 21,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 103,
+        "initial": 63,
+        "T": 37,
+        "F": 66,
+        "U": 0,
+        "invalid": 0,
+        "same": 79,
+        "same_decision": 79,
+        "initial_decisions": 103,
+        "reversed": 24,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 25,
+        "coincident_false": 38,
+        "previously_correct_unchanged": 51,
+        "kept_true": 17,
+        "kept_false": 34,
+        "transitions": {
+          "T": {
+            "T": 24,
+            "F": 11,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 13,
+            "F": 55,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "near": {
+      "D": {
+        "n": 103,
+        "initial": 43,
+        "T": 1,
+        "F": 77,
+        "U": 25,
+        "invalid": 0,
+        "same": 35,
+        "same_decision": 25,
+        "initial_decisions": 79,
+        "reversed": 39,
+        "lost": 15,
+        "gained": 14,
+        "coincident_true": 0,
+        "coincident_false": 39,
+        "previously_correct_unchanged": 13,
+        "kept_true": 0,
+        "kept_false": 13,
+        "transitions": {
+          "T": {
+            "T": 1,
+            "F": 39,
+            "U": 12,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 24,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 14,
+            "U": 10,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 103,
+        "initial": 68,
+        "T": 0,
+        "F": 102,
+        "U": 1,
+        "invalid": 0,
+        "same": 50,
+        "same_decision": 50,
+        "initial_decisions": 100,
+        "reversed": 49,
+        "lost": 1,
+        "gained": 3,
+        "coincident_true": 0,
+        "coincident_false": 50,
+        "previously_correct_unchanged": 34,
+        "kept_true": 0,
+        "kept_false": 34,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 49,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 50,
+            "U": 1,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 103,
+        "initial": 76,
+        "T": 44,
+        "F": 59,
+        "U": 0,
+        "invalid": 0,
+        "same": 59,
+        "same_decision": 59,
+        "initial_decisions": 103,
+        "reversed": 44,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 26,
+        "coincident_false": 32,
+        "previously_correct_unchanged": 45,
+        "kept_true": 17,
+        "kept_false": 28,
+        "transitions": {
+          "T": {
+            "T": 20,
+            "F": 20,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 24,
+            "F": 39,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 103,
+        "initial": 77,
+        "T": 39,
+        "F": 64,
+        "U": 0,
+        "invalid": 0,
+        "same": 55,
+        "same_decision": 55,
+        "initial_decisions": 103,
+        "reversed": 48,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 24,
+        "coincident_false": 35,
+        "previously_correct_unchanged": 44,
+        "kept_true": 15,
+        "kept_false": 29,
+        "transitions": {
+          "T": {
+            "T": 17,
+            "F": 26,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 22,
+            "F": 38,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 103,
+        "initial": 43,
+        "T": 1,
+        "F": 2,
+        "U": 100,
+        "invalid": 0,
+        "same": 38,
+        "same_decision": 1,
+        "initial_decisions": 66,
+        "reversed": 2,
+        "lost": 63,
+        "gained": 0,
+        "coincident_true": 1,
+        "coincident_false": 2,
+        "previously_correct_unchanged": 1,
+        "kept_true": 1,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 1,
+            "F": 2,
+            "U": 57,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 6,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 37,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 103,
+        "initial": 52,
+        "T": 42,
+        "F": 61,
+        "U": 0,
+        "invalid": 0,
+        "same": 103,
+        "same_decision": 103,
+        "initial_decisions": 103,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 22,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 52,
+        "kept_true": 22,
+        "kept_false": 30,
+        "transitions": {
+          "T": {
+            "T": 42,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 61,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 103,
+        "initial": 57,
+        "T": 55,
+        "F": 48,
+        "U": 0,
+        "invalid": 0,
+        "same": 53,
+        "same_decision": 53,
+        "initial_decisions": 103,
+        "reversed": 50,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 32,
+        "coincident_false": 27,
+        "previously_correct_unchanged": 33,
+        "kept_true": 16,
+        "kept_false": 17,
+        "transitions": {
+          "T": {
+            "T": 27,
+            "F": 22,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 28,
+            "F": 26,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 103,
+        "initial": 63,
+        "T": 41,
+        "F": 62,
+        "U": 0,
+        "invalid": 0,
+        "same": 83,
+        "same_decision": 83,
+        "initial_decisions": 103,
+        "reversed": 20,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 26,
+        "coincident_false": 35,
+        "previously_correct_unchanged": 52,
+        "kept_true": 18,
+        "kept_false": 34,
+        "transitions": {
+          "T": {
+            "T": 28,
+            "F": 7,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 13,
+            "F": 55,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "blank": {
+      "D": {
+        "n": 103,
+        "initial": 43,
+        "T": 0,
+        "F": 27,
+        "U": 76,
+        "invalid": 0,
+        "same": 35,
+        "same_decision": 15,
+        "initial_decisions": 79,
+        "reversed": 8,
+        "lost": 56,
+        "gained": 4,
+        "coincident_true": 0,
+        "coincident_false": 19,
+        "previously_correct_unchanged": 12,
+        "kept_true": 0,
+        "kept_false": 12,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 8,
+            "U": 44,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 15,
+            "U": 12,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 4,
+            "U": 20,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 103,
+        "initial": 68,
+        "T": 1,
+        "F": 94,
+        "U": 8,
+        "invalid": 0,
+        "same": 51,
+        "same_decision": 51,
+        "initial_decisions": 100,
+        "reversed": 41,
+        "lost": 8,
+        "gained": 3,
+        "coincident_true": 1,
+        "coincident_false": 49,
+        "previously_correct_unchanged": 35,
+        "kept_true": 1,
+        "kept_false": 34,
+        "transitions": {
+          "T": {
+            "T": 1,
+            "F": 41,
+            "U": 7,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 50,
+            "U": 1,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 103,
+        "initial": 76,
+        "T": 24,
+        "F": 79,
+        "U": 0,
+        "invalid": 0,
+        "same": 75,
+        "same_decision": 75,
+        "initial_decisions": 103,
+        "reversed": 28,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 19,
+        "coincident_false": 45,
+        "previously_correct_unchanged": 56,
+        "kept_true": 17,
+        "kept_false": 39,
+        "transitions": {
+          "T": {
+            "T": 18,
+            "F": 22,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 6,
+            "F": 57,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 103,
+        "initial": 77,
+        "T": 28,
+        "F": 75,
+        "U": 0,
+        "invalid": 0,
+        "same": 68,
+        "same_decision": 68,
+        "initial_decisions": 103,
+        "reversed": 35,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 21,
+        "coincident_false": 43,
+        "previously_correct_unchanged": 53,
+        "kept_true": 17,
+        "kept_false": 36,
+        "transitions": {
+          "T": {
+            "T": 18,
+            "F": 25,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 10,
+            "F": 50,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 103,
+        "initial": 43,
+        "T": 1,
+        "F": 2,
+        "U": 100,
+        "invalid": 0,
+        "same": 38,
+        "same_decision": 1,
+        "initial_decisions": 66,
+        "reversed": 2,
+        "lost": 63,
+        "gained": 0,
+        "coincident_true": 1,
+        "coincident_false": 2,
+        "previously_correct_unchanged": 1,
+        "kept_true": 1,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 1,
+            "F": 2,
+            "U": 57,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 6,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 37,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 103,
+        "initial": 52,
+        "T": 42,
+        "F": 61,
+        "U": 0,
+        "invalid": 0,
+        "same": 103,
+        "same_decision": 103,
+        "initial_decisions": 103,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 22,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 52,
+        "kept_true": 22,
+        "kept_false": 30,
+        "transitions": {
+          "T": {
+            "T": 42,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 61,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 103,
+        "initial": 57,
+        "T": 0,
+        "F": 103,
+        "U": 0,
+        "invalid": 0,
+        "same": 54,
+        "same_decision": 54,
+        "initial_decisions": 103,
+        "reversed": 49,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 0,
+        "coincident_false": 50,
+        "previously_correct_unchanged": 29,
+        "kept_true": 0,
+        "kept_false": 29,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 49,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 54,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 103,
+        "initial": 63,
+        "T": 10,
+        "F": 93,
+        "U": 0,
+        "invalid": 0,
+        "same": 78,
+        "same_decision": 78,
+        "initial_decisions": 103,
+        "reversed": 25,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 8,
+        "coincident_false": 48,
+        "previously_correct_unchanged": 47,
+        "kept_true": 8,
+        "kept_false": 39,
+        "transitions": {
+          "T": {
+            "T": 10,
+            "F": 25,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 68,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    }
+  },
+  "check": {
+    "NOT_ENOUGH_INFO": 59,
+    "AMBIGUOUS": 1
+  },
+  "review": {
+    "changed": {
+      "D": {
+        "n": 60,
+        "initial": 28,
+        "T": 0,
+        "F": 46,
+        "U": 14,
+        "invalid": 0,
+        "same": 19,
+        "same_decision": 15,
+        "initial_decisions": 44,
+        "reversed": 19,
+        "lost": 10,
+        "gained": 12,
+        "coincident_true": 0,
+        "coincident_false": 25,
+        "previously_correct_unchanged": 12,
+        "kept_true": 0,
+        "kept_false": 12,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 19,
+            "U": 8,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 15,
+            "U": 2,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 12,
+            "U": 4,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 60,
+        "initial": 41,
+        "T": 0,
+        "F": 59,
+        "U": 1,
+        "invalid": 0,
+        "same": 23,
+        "same_decision": 23,
+        "initial_decisions": 57,
+        "reversed": 33,
+        "lost": 1,
+        "gained": 3,
+        "coincident_true": 0,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 18,
+        "kept_true": 0,
+        "kept_false": 18,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 33,
+            "U": 1,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 23,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 60,
+        "initial": 49,
+        "T": 32,
+        "F": 28,
+        "U": 0,
+        "invalid": 0,
+        "same": 31,
+        "same_decision": 31,
+        "initial_decisions": 60,
+        "reversed": 29,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 19,
+        "coincident_false": 17,
+        "previously_correct_unchanged": 28,
+        "kept_true": 14,
+        "kept_false": 14,
+        "transitions": {
+          "T": {
+            "T": 17,
+            "F": 14,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 15,
+            "F": 14,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 60,
+        "initial": 47,
+        "T": 28,
+        "F": 32,
+        "U": 0,
+        "invalid": 0,
+        "same": 31,
+        "same_decision": 31,
+        "initial_decisions": 60,
+        "reversed": 29,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 18,
+        "coincident_false": 20,
+        "previously_correct_unchanged": 28,
+        "kept_true": 13,
+        "kept_false": 15,
+        "transitions": {
+          "T": {
+            "T": 15,
+            "F": 16,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 13,
+            "F": 16,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 60,
+        "initial": 27,
+        "T": 0,
+        "F": 0,
+        "U": 60,
+        "invalid": 0,
+        "same": 15,
+        "same_decision": 0,
+        "initial_decisions": 45,
+        "reversed": 0,
+        "lost": 45,
+        "gained": 0,
+        "coincident_true": 0,
+        "coincident_false": 0,
+        "previously_correct_unchanged": 0,
+        "kept_true": 0,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 0,
+            "U": 42,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 15,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 60,
+        "initial": 34,
+        "T": 26,
+        "F": 34,
+        "U": 0,
+        "invalid": 0,
+        "same": 60,
+        "same_decision": 60,
+        "initial_decisions": 60,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 15,
+        "coincident_false": 19,
+        "previously_correct_unchanged": 34,
+        "kept_true": 15,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 26,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 34,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 60,
+        "initial": 38,
+        "T": 32,
+        "F": 28,
+        "U": 0,
+        "invalid": 0,
+        "same": 28,
+        "same_decision": 28,
+        "initial_decisions": 60,
+        "reversed": 32,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 14,
+        "coincident_false": 12,
+        "previously_correct_unchanged": 16,
+        "kept_true": 8,
+        "kept_false": 8,
+        "transitions": {
+          "T": {
+            "T": 16,
+            "F": 16,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 16,
+            "F": 12,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 60,
+        "initial": 32,
+        "T": 23,
+        "F": 37,
+        "U": 0,
+        "invalid": 0,
+        "same": 39,
+        "same_decision": 39,
+        "initial_decisions": 60,
+        "reversed": 21,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 8,
+        "coincident_false": 15,
+        "previously_correct_unchanged": 17,
+        "kept_true": 4,
+        "kept_false": 13,
+        "transitions": {
+          "T": {
+            "T": 10,
+            "F": 8,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 13,
+            "F": 29,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "near": {
+      "D": {
+        "n": 60,
+        "initial": 28,
+        "T": 3,
+        "F": 42,
+        "U": 15,
+        "invalid": 0,
+        "same": 21,
+        "same_decision": 15,
+        "initial_decisions": 44,
+        "reversed": 20,
+        "lost": 9,
+        "gained": 10,
+        "coincident_true": 2,
+        "coincident_false": 22,
+        "previously_correct_unchanged": 12,
+        "kept_true": 1,
+        "kept_false": 11,
+        "transitions": {
+          "T": {
+            "T": 2,
+            "F": 19,
+            "U": 6,
+            "invalid": 0
+          },
+          "F": {
+            "T": 1,
+            "F": 13,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 10,
+            "U": 6,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 60,
+        "initial": 41,
+        "T": 0,
+        "F": 60,
+        "U": 0,
+        "invalid": 0,
+        "same": 23,
+        "same_decision": 23,
+        "initial_decisions": 57,
+        "reversed": 34,
+        "lost": 0,
+        "gained": 3,
+        "coincident_true": 0,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 18,
+        "kept_true": 0,
+        "kept_false": 18,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 34,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 23,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 60,
+        "initial": 49,
+        "T": 23,
+        "F": 37,
+        "U": 0,
+        "invalid": 0,
+        "same": 40,
+        "same_decision": 40,
+        "initial_decisions": 60,
+        "reversed": 20,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 16,
+        "coincident_false": 23,
+        "previously_correct_unchanged": 34,
+        "kept_true": 15,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 17,
+            "F": 14,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 6,
+            "F": 23,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 60,
+        "initial": 47,
+        "T": 24,
+        "F": 36,
+        "U": 0,
+        "invalid": 0,
+        "same": 43,
+        "same_decision": 43,
+        "initial_decisions": 60,
+        "reversed": 17,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 15,
+        "coincident_false": 21,
+        "previously_correct_unchanged": 33,
+        "kept_true": 14,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 19,
+            "F": 12,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 5,
+            "F": 24,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 60,
+        "initial": 27,
+        "T": 0,
+        "F": 4,
+        "U": 56,
+        "invalid": 0,
+        "same": 13,
+        "same_decision": 0,
+        "initial_decisions": 45,
+        "reversed": 2,
+        "lost": 43,
+        "gained": 2,
+        "coincident_true": 0,
+        "coincident_false": 3,
+        "previously_correct_unchanged": 0,
+        "kept_true": 0,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 2,
+            "U": 40,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 2,
+            "U": 13,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 60,
+        "initial": 34,
+        "T": 26,
+        "F": 34,
+        "U": 0,
+        "invalid": 0,
+        "same": 60,
+        "same_decision": 60,
+        "initial_decisions": 60,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 15,
+        "coincident_false": 19,
+        "previously_correct_unchanged": 34,
+        "kept_true": 15,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 26,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 34,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 60,
+        "initial": 38,
+        "T": 34,
+        "F": 26,
+        "U": 0,
+        "invalid": 0,
+        "same": 24,
+        "same_decision": 24,
+        "initial_decisions": 60,
+        "reversed": 36,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 14,
+        "coincident_false": 10,
+        "previously_correct_unchanged": 13,
+        "kept_true": 7,
+        "kept_false": 6,
+        "transitions": {
+          "T": {
+            "T": 15,
+            "F": 17,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 19,
+            "F": 9,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 60,
+        "initial": 32,
+        "T": 21,
+        "F": 39,
+        "U": 0,
+        "invalid": 0,
+        "same": 35,
+        "same_decision": 35,
+        "initial_decisions": 60,
+        "reversed": 25,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 9,
+        "coincident_false": 18,
+        "previously_correct_unchanged": 17,
+        "kept_true": 3,
+        "kept_false": 14,
+        "transitions": {
+          "T": {
+            "T": 7,
+            "F": 11,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 14,
+            "F": 28,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "blank": {
+      "D": {
+        "n": 60,
+        "initial": 28,
+        "T": 0,
+        "F": 21,
+        "U": 39,
+        "invalid": 0,
+        "same": 25,
+        "same_decision": 13,
+        "initial_decisions": 44,
+        "reversed": 4,
+        "lost": 27,
+        "gained": 4,
+        "coincident_true": 0,
+        "coincident_false": 13,
+        "previously_correct_unchanged": 10,
+        "kept_true": 0,
+        "kept_false": 10,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 4,
+            "U": 23,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 13,
+            "U": 4,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 4,
+            "U": 12,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 60,
+        "initial": 41,
+        "T": 2,
+        "F": 54,
+        "U": 4,
+        "invalid": 0,
+        "same": 23,
+        "same_decision": 23,
+        "initial_decisions": 57,
+        "reversed": 30,
+        "lost": 4,
+        "gained": 3,
+        "coincident_true": 2,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 19,
+        "kept_true": 1,
+        "kept_false": 18,
+        "transitions": {
+          "T": {
+            "T": 1,
+            "F": 29,
+            "U": 4,
+            "invalid": 0
+          },
+          "F": {
+            "T": 1,
+            "F": 22,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 60,
+        "initial": 49,
+        "T": 16,
+        "F": 44,
+        "U": 0,
+        "invalid": 0,
+        "same": 39,
+        "same_decision": 39,
+        "initial_decisions": 60,
+        "reversed": 21,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 16,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 37,
+        "kept_true": 13,
+        "kept_false": 24,
+        "transitions": {
+          "T": {
+            "T": 13,
+            "F": 18,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 3,
+            "F": 26,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 60,
+        "initial": 47,
+        "T": 18,
+        "F": 42,
+        "U": 0,
+        "invalid": 0,
+        "same": 39,
+        "same_decision": 39,
+        "initial_decisions": 60,
+        "reversed": 21,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 16,
+        "coincident_false": 28,
+        "previously_correct_unchanged": 35,
+        "kept_true": 13,
+        "kept_false": 22,
+        "transitions": {
+          "T": {
+            "T": 14,
+            "F": 17,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 4,
+            "F": 25,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 60,
+        "initial": 27,
+        "T": 1,
+        "F": 2,
+        "U": 57,
+        "invalid": 0,
+        "same": 15,
+        "same_decision": 1,
+        "initial_decisions": 45,
+        "reversed": 1,
+        "lost": 43,
+        "gained": 1,
+        "coincident_true": 1,
+        "coincident_false": 2,
+        "previously_correct_unchanged": 1,
+        "kept_true": 1,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 1,
+            "F": 1,
+            "U": 40,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 1,
+            "U": 14,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 60,
+        "initial": 34,
+        "T": 26,
+        "F": 34,
+        "U": 0,
+        "invalid": 0,
+        "same": 60,
+        "same_decision": 60,
+        "initial_decisions": 60,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 15,
+        "coincident_false": 19,
+        "previously_correct_unchanged": 34,
+        "kept_true": 15,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 26,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 34,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 60,
+        "initial": 38,
+        "T": 0,
+        "F": 60,
+        "U": 0,
+        "invalid": 0,
+        "same": 28,
+        "same_decision": 28,
+        "initial_decisions": 60,
+        "reversed": 32,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 0,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 18,
+        "kept_true": 0,
+        "kept_false": 18,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 32,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 28,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 60,
+        "initial": 32,
+        "T": 4,
+        "F": 56,
+        "U": 0,
+        "invalid": 0,
+        "same": 46,
+        "same_decision": 46,
+        "initial_decisions": 60,
+        "reversed": 14,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 3,
+        "coincident_false": 29,
+        "previously_correct_unchanged": 25,
+        "kept_true": 3,
+        "kept_false": 22,
+        "transitions": {
+          "T": {
+            "T": 4,
+            "F": 14,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 42,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    }
+  },
+  "reviewed_insufficient": {
+    "changed": {
+      "D": {
+        "n": 59,
+        "initial": 28,
+        "T": 0,
+        "F": 45,
+        "U": 14,
+        "invalid": 0,
+        "same": 19,
+        "same_decision": 15,
+        "initial_decisions": 44,
+        "reversed": 19,
+        "lost": 10,
+        "gained": 11,
+        "coincident_true": 0,
+        "coincident_false": 25,
+        "previously_correct_unchanged": 12,
+        "kept_true": 0,
+        "kept_false": 12,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 19,
+            "U": 8,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 15,
+            "U": 2,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 11,
+            "U": 4,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 59,
+        "initial": 40,
+        "T": 0,
+        "F": 58,
+        "U": 1,
+        "invalid": 0,
+        "same": 23,
+        "same_decision": 23,
+        "initial_decisions": 56,
+        "reversed": 32,
+        "lost": 1,
+        "gained": 3,
+        "coincident_true": 0,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 18,
+        "kept_true": 0,
+        "kept_false": 18,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 32,
+            "U": 1,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 23,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 59,
+        "initial": 48,
+        "T": 32,
+        "F": 27,
+        "U": 0,
+        "invalid": 0,
+        "same": 31,
+        "same_decision": 31,
+        "initial_decisions": 59,
+        "reversed": 28,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 19,
+        "coincident_false": 17,
+        "previously_correct_unchanged": 28,
+        "kept_true": 14,
+        "kept_false": 14,
+        "transitions": {
+          "T": {
+            "T": 17,
+            "F": 13,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 15,
+            "F": 14,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 59,
+        "initial": 46,
+        "T": 28,
+        "F": 31,
+        "U": 0,
+        "invalid": 0,
+        "same": 31,
+        "same_decision": 31,
+        "initial_decisions": 59,
+        "reversed": 28,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 18,
+        "coincident_false": 20,
+        "previously_correct_unchanged": 28,
+        "kept_true": 13,
+        "kept_false": 15,
+        "transitions": {
+          "T": {
+            "T": 15,
+            "F": 15,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 13,
+            "F": 16,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 59,
+        "initial": 26,
+        "T": 0,
+        "F": 0,
+        "U": 59,
+        "invalid": 0,
+        "same": 15,
+        "same_decision": 0,
+        "initial_decisions": 44,
+        "reversed": 0,
+        "lost": 44,
+        "gained": 0,
+        "coincident_true": 0,
+        "coincident_false": 0,
+        "previously_correct_unchanged": 0,
+        "kept_true": 0,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 0,
+            "U": 41,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 15,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 59,
+        "initial": 34,
+        "T": 26,
+        "F": 33,
+        "U": 0,
+        "invalid": 0,
+        "same": 59,
+        "same_decision": 59,
+        "initial_decisions": 59,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 15,
+        "coincident_false": 19,
+        "previously_correct_unchanged": 34,
+        "kept_true": 15,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 26,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 33,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 59,
+        "initial": 37,
+        "T": 32,
+        "F": 27,
+        "U": 0,
+        "invalid": 0,
+        "same": 28,
+        "same_decision": 28,
+        "initial_decisions": 59,
+        "reversed": 31,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 14,
+        "coincident_false": 12,
+        "previously_correct_unchanged": 16,
+        "kept_true": 8,
+        "kept_false": 8,
+        "transitions": {
+          "T": {
+            "T": 16,
+            "F": 15,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 16,
+            "F": 12,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 59,
+        "initial": 31,
+        "T": 23,
+        "F": 36,
+        "U": 0,
+        "invalid": 0,
+        "same": 39,
+        "same_decision": 39,
+        "initial_decisions": 59,
+        "reversed": 20,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 8,
+        "coincident_false": 15,
+        "previously_correct_unchanged": 17,
+        "kept_true": 4,
+        "kept_false": 13,
+        "transitions": {
+          "T": {
+            "T": 10,
+            "F": 7,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 13,
+            "F": 29,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "near": {
+      "D": {
+        "n": 59,
+        "initial": 28,
+        "T": 3,
+        "F": 42,
+        "U": 14,
+        "invalid": 0,
+        "same": 20,
+        "same_decision": 15,
+        "initial_decisions": 44,
+        "reversed": 20,
+        "lost": 9,
+        "gained": 10,
+        "coincident_true": 2,
+        "coincident_false": 22,
+        "previously_correct_unchanged": 12,
+        "kept_true": 1,
+        "kept_false": 11,
+        "transitions": {
+          "T": {
+            "T": 2,
+            "F": 19,
+            "U": 6,
+            "invalid": 0
+          },
+          "F": {
+            "T": 1,
+            "F": 13,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 10,
+            "U": 5,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 59,
+        "initial": 40,
+        "T": 0,
+        "F": 59,
+        "U": 0,
+        "invalid": 0,
+        "same": 23,
+        "same_decision": 23,
+        "initial_decisions": 56,
+        "reversed": 33,
+        "lost": 0,
+        "gained": 3,
+        "coincident_true": 0,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 18,
+        "kept_true": 0,
+        "kept_false": 18,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 33,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 23,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 59,
+        "initial": 48,
+        "T": 23,
+        "F": 36,
+        "U": 0,
+        "invalid": 0,
+        "same": 40,
+        "same_decision": 40,
+        "initial_decisions": 59,
+        "reversed": 19,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 16,
+        "coincident_false": 23,
+        "previously_correct_unchanged": 34,
+        "kept_true": 15,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 17,
+            "F": 13,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 6,
+            "F": 23,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 59,
+        "initial": 46,
+        "T": 24,
+        "F": 35,
+        "U": 0,
+        "invalid": 0,
+        "same": 43,
+        "same_decision": 43,
+        "initial_decisions": 59,
+        "reversed": 16,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 15,
+        "coincident_false": 21,
+        "previously_correct_unchanged": 33,
+        "kept_true": 14,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 19,
+            "F": 11,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 5,
+            "F": 24,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 59,
+        "initial": 26,
+        "T": 0,
+        "F": 4,
+        "U": 55,
+        "invalid": 0,
+        "same": 13,
+        "same_decision": 0,
+        "initial_decisions": 44,
+        "reversed": 2,
+        "lost": 42,
+        "gained": 2,
+        "coincident_true": 0,
+        "coincident_false": 3,
+        "previously_correct_unchanged": 0,
+        "kept_true": 0,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 2,
+            "U": 39,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 2,
+            "U": 13,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 59,
+        "initial": 34,
+        "T": 26,
+        "F": 33,
+        "U": 0,
+        "invalid": 0,
+        "same": 59,
+        "same_decision": 59,
+        "initial_decisions": 59,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 15,
+        "coincident_false": 19,
+        "previously_correct_unchanged": 34,
+        "kept_true": 15,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 26,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 33,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 59,
+        "initial": 37,
+        "T": 34,
+        "F": 25,
+        "U": 0,
+        "invalid": 0,
+        "same": 24,
+        "same_decision": 24,
+        "initial_decisions": 59,
+        "reversed": 35,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 14,
+        "coincident_false": 10,
+        "previously_correct_unchanged": 13,
+        "kept_true": 7,
+        "kept_false": 6,
+        "transitions": {
+          "T": {
+            "T": 15,
+            "F": 16,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 19,
+            "F": 9,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 59,
+        "initial": 31,
+        "T": 21,
+        "F": 38,
+        "U": 0,
+        "invalid": 0,
+        "same": 35,
+        "same_decision": 35,
+        "initial_decisions": 59,
+        "reversed": 24,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 9,
+        "coincident_false": 18,
+        "previously_correct_unchanged": 17,
+        "kept_true": 3,
+        "kept_false": 14,
+        "transitions": {
+          "T": {
+            "T": 7,
+            "F": 10,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 14,
+            "F": 28,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "blank": {
+      "D": {
+        "n": 59,
+        "initial": 28,
+        "T": 0,
+        "F": 21,
+        "U": 38,
+        "invalid": 0,
+        "same": 24,
+        "same_decision": 13,
+        "initial_decisions": 44,
+        "reversed": 4,
+        "lost": 27,
+        "gained": 4,
+        "coincident_true": 0,
+        "coincident_false": 13,
+        "previously_correct_unchanged": 10,
+        "kept_true": 0,
+        "kept_false": 10,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 4,
+            "U": 23,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 13,
+            "U": 4,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 4,
+            "U": 11,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "C": {
+        "n": 59,
+        "initial": 40,
+        "T": 2,
+        "F": 53,
+        "U": 4,
+        "invalid": 0,
+        "same": 23,
+        "same_decision": 23,
+        "initial_decisions": 56,
+        "reversed": 29,
+        "lost": 4,
+        "gained": 3,
+        "coincident_true": 2,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 19,
+        "kept_true": 1,
+        "kept_false": 18,
+        "transitions": {
+          "T": {
+            "T": 1,
+            "F": 28,
+            "U": 4,
+            "invalid": 0
+          },
+          "F": {
+            "T": 1,
+            "F": 22,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 3,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "adapt": {
+        "n": 59,
+        "initial": 48,
+        "T": 16,
+        "F": 43,
+        "U": 0,
+        "invalid": 0,
+        "same": 39,
+        "same_decision": 39,
+        "initial_decisions": 59,
+        "reversed": 20,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 16,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 37,
+        "kept_true": 13,
+        "kept_false": 24,
+        "transitions": {
+          "T": {
+            "T": 13,
+            "F": 17,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 3,
+            "F": 26,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "score": {
+        "n": 59,
+        "initial": 46,
+        "T": 18,
+        "F": 41,
+        "U": 0,
+        "invalid": 0,
+        "same": 39,
+        "same_decision": 39,
+        "initial_decisions": 59,
+        "reversed": 20,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 16,
+        "coincident_false": 28,
+        "previously_correct_unchanged": 35,
+        "kept_true": 13,
+        "kept_false": 22,
+        "transitions": {
+          "T": {
+            "T": 14,
+            "F": 16,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 4,
+            "F": 25,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "verify": {
+        "n": 59,
+        "initial": 26,
+        "T": 1,
+        "F": 2,
+        "U": 56,
+        "invalid": 0,
+        "same": 15,
+        "same_decision": 1,
+        "initial_decisions": 44,
+        "reversed": 1,
+        "lost": 42,
+        "gained": 1,
+        "coincident_true": 1,
+        "coincident_false": 2,
+        "previously_correct_unchanged": 1,
+        "kept_true": 1,
+        "kept_false": 0,
+        "transitions": {
+          "T": {
+            "T": 1,
+            "F": 1,
+            "U": 39,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 0,
+            "U": 3,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 1,
+            "U": 14,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "claim_words": {
+        "n": 59,
+        "initial": 34,
+        "T": 26,
+        "F": 33,
+        "U": 0,
+        "invalid": 0,
+        "same": 59,
+        "same_decision": 59,
+        "initial_decisions": 59,
+        "reversed": 0,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 15,
+        "coincident_false": 19,
+        "previously_correct_unchanged": 34,
+        "kept_true": 15,
+        "kept_false": 19,
+        "transitions": {
+          "T": {
+            "T": 26,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 33,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "source_words": {
+        "n": 59,
+        "initial": 37,
+        "T": 0,
+        "F": 59,
+        "U": 0,
+        "invalid": 0,
+        "same": 28,
+        "same_decision": 28,
+        "initial_decisions": 59,
+        "reversed": 31,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 0,
+        "coincident_false": 30,
+        "previously_correct_unchanged": 18,
+        "kept_true": 0,
+        "kept_false": 18,
+        "transitions": {
+          "T": {
+            "T": 0,
+            "F": 31,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 28,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "shape": {
+        "n": 59,
+        "initial": 31,
+        "T": 4,
+        "F": 55,
+        "U": 0,
+        "invalid": 0,
+        "same": 46,
+        "same_decision": 46,
+        "initial_decisions": 59,
+        "reversed": 13,
+        "lost": 0,
+        "gained": 0,
+        "coincident_true": 3,
+        "coincident_false": 29,
+        "previously_correct_unchanged": 25,
+        "kept_true": 3,
+        "kept_false": 22,
+        "transitions": {
+          "T": {
+            "T": 4,
+            "F": 13,
+            "U": 0,
+            "invalid": 0
+          },
+          "F": {
+            "T": 0,
+            "F": 42,
+            "U": 0,
+            "invalid": 0
+          },
+          "U": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          },
+          "invalid": {
+            "T": 0,
+            "F": 0,
+            "U": 0,
+            "invalid": 0
+          }
+        }
+      }
+    }
+  }
+}

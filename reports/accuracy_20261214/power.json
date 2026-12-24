@@ -1,0 +1,96 @@
+{
+  "capacity_upper": 20,
+  "observed_discordance": 0.017857142857142856,
+  "planning_discordance": 0.05,
+  "rejection": "Two-sided conditional exact binomial McNemar, alpha=.05, independent pairs",
+  "grid_multiple": 10,
+  "seed": 42,
+  "minimum_gain": 0.05,
+  "power_target": 0.8,
+  "scenarios": [
+    {
+      "discordance": 0.05,
+      "gain": 0.05,
+      "n_grid": 160,
+      "exact_power": 0.8157757042685039,
+      "previous_grid_power": 0.7655644954653611,
+      "power_at_capacity": 0.0003292943245282765,
+      "power_at_200": 0.9376575049576965,
+      "mc_power": 0.81617,
+      "mc_repetitions": 100000,
+      "extra_needed": 140
+    },
+    {
+      "discordance": 0.1,
+      "gain": 0.05,
+      "n_grid": 340,
+      "exact_power": 0.8048698979103516,
+      "previous_grid_power": 0.7908470508581845,
+      "power_at_capacity": 0.00189663442209989,
+      "power_at_200": 0.543296357196555,
+      "mc_power": 0.80627,
+      "mc_repetitions": 100000,
+      "extra_needed": 320
+    },
+    {
+      "discordance": 0.15,
+      "gain": 0.05,
+      "n_grid": 500,
+      "exact_power": 0.8024099035395584,
+      "previous_grid_power": 0.7940844727956087,
+      "power_at_capacity": 0.005351000531240406,
+      "power_at_200": 0.3733274607061197,
+      "mc_power": 0.80339,
+      "mc_repetitions": 100000,
+      "extra_needed": 480
+    },
+    {
+      "discordance": 0.2,
+      "gain": 0.05,
+      "n_grid": 660,
+      "exact_power": 0.8019050728792296,
+      "previous_grid_power": 0.795370792869758,
+      "power_at_capacity": 0.010287827863687586,
+      "power_at_200": 0.29835269876104265,
+      "mc_power": 0.80204,
+      "mc_repetitions": 100000,
+      "extra_needed": 640
+    },
+    {
+      "discordance": 0.25,
+      "gain": 0.05,
+      "n_grid": 820,
+      "exact_power": 0.8017997560990074,
+      "previous_grid_power": 0.7968227849972275,
+      "power_at_capacity": 0.015607551848676782,
+      "power_at_200": 0.24974485084794484,
+      "mc_power": 0.80158,
+      "mc_repetitions": 100000,
+      "extra_needed": 800
+    },
+    {
+      "discordance": 0.3,
+      "gain": 0.05,
+      "n_grid": 980,
+      "exact_power": 0.8023271148969409,
+      "previous_grid_power": 0.798105738448941,
+      "power_at_capacity": 0.02030528273875206,
+      "power_at_200": 0.21472886116685808,
+      "mc_power": 0.8025,
+      "mc_repetitions": 100000,
+      "extra_needed": 960
+    },
+    {
+      "discordance": 0.4,
+      "gain": 0.05,
+      "n_grid": 1300,
+      "exact_power": 0.8029226604019839,
+      "previous_grid_power": 0.7997805813104064,
+      "power_at_capacity": 0.02644504982537467,
+      "power_at_200": 0.16936856107117548,
+      "mc_power": 0.80303,
+      "mc_repetitions": 100000,
+      "extra_needed": 1280
+    }
+  ]
+}

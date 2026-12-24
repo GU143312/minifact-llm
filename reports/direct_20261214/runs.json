@@ -1,0 +1,359 @@
+{
+  "cohort": "06a8c84e4b6b16a62ee2ba8d0ee679832253851a7cca44ef78a81a7b68356900",
+  "stages": {
+    "fit": {
+      "D": {
+        "n": 1100,
+        "book_sha256": "c7ff4bebef83a9de4ca684f3f8c25a0dfe5eac99ddc8596b4884b669b71bfd99",
+        "audit_sha256": "bba8378c05d30cc70b8ccdc050a273dae957166be3dba1452ca47596442889ec",
+        "registration_sha256": "7375962d3dcc025ba44008dfa569080cdf8a7abd07f98dd89d9aa39a2074c37e",
+        "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:03:33.032970+00:00",
+        "sealed": "2026-12-13T19:13:11.836812+00:00",
+        "invalid": 0,
+        "calls": 1100,
+        "seconds": 526.388516797917,
+        "peak_bytes": 5318433792
+      },
+      "NLI": {
+        "n": 1100,
+        "book_sha256": "cf2327a4e2165fa4b2599b624c17e2fccbf0ed71dea2507f45624d599bfcc91f",
+        "audit_sha256": "bb86ed383b8e881497e0e711f042efa3c45538433177680140867c9c508d49ef",
+        "registration_sha256": "1c495e5965f34bbb747ebf371d1707a5f0a2655867f08270e7fdb036a7ea6a08",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "precision": "torch.float32",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:16:47.157660+00:00",
+        "sealed": "2026-12-13T19:18:22.543402+00:00",
+        "calls": 1456,
+        "deferred": 2,
+        "seconds": 63.46003399998881,
+        "peak_bytes": 1899998720
+      },
+      "Q4": {
+        "n": 1100,
+        "book_sha256": "fce81ec0a237ca01df1cfdf34783e6ed2c6efb07fdd72fcc6e08aa49693ed2ad",
+        "audit_sha256": "77b2318409ef007122493fd85e68180187289a726a7842224b080ca8b383d394",
+        "registration_sha256": "fee01be0080255d94bbfdd82059b567a8129493dd1810fa4db9fd89c12fd1dd6",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "5.27.1"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.818208+00:00",
+        "sealed": "2026-12-13T19:34:09.038796+00:00",
+        "calls": 1100,
+        "deferred": 0,
+        "seconds": 860.2182560965884,
+        "peak_bytes": 4875396096
+      },
+      "Q7": {
+        "n": 1100,
+        "book_sha256": "e6d05b95ee594a43da52b3686aa2c230b2f6984e0ba1875a8ade7cf3e9acaa48",
+        "audit_sha256": "b94de3d06d589d0b20e3088d9524287d2977933138b519f83a6d7a541cc3f3b5",
+        "registration_sha256": "6f190a182b915bf8f38dcd6692aa3aab9a30ee669451d0a38b5cf05c0fa97b5e",
+        "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.829284+00:00",
+        "sealed": "2026-12-13T20:52:33.491606+00:00",
+        "calls": 1100,
+        "deferred": 0,
+        "seconds": 3130.657864802517,
+        "peak_bytes": 5018408448
+      },
+      "R4": {
+        "n": 1100,
+        "book_sha256": "b24a38e759541c31bcc6cf0e1a87a9f62315bbebd5202d3c49726037c3db931f",
+        "audit_sha256": "9f225cfd04f1a7221c0ed7c7a7b4cea2baffa909cc35b0da1e872b56adbdad03",
+        "registration_sha256": "58eed2abd20c3fac988a90dd6e584bc18506dc29b261998c4e0b8c776f43f72c",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "5.27.1"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.863372+00:00",
+        "sealed": "2026-12-13T19:53:51.317501+00:00",
+        "calls": 1100,
+        "deferred": 0,
+        "seconds": 850.7729482015129,
+        "peak_bytes": 4866997248
+      }
+    },
+    "dev": {
+      "D": {
+        "n": 376,
+        "book_sha256": "332f1ed159f50a8995060cedef67d5d0212f398340b423e20673464236e3a16b",
+        "audit_sha256": "ce3a447bcebe73987762d72dc82781a51222b645f86ca13c3a5e7405ada066a1",
+        "registration_sha256": "7375962d3dcc025ba44008dfa569080cdf8a7abd07f98dd89d9aa39a2074c37e",
+        "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:03:33.032970+00:00",
+        "sealed": "2026-12-13T19:16:43.139100+00:00",
+        "invalid": 0,
+        "calls": 376,
+        "seconds": 187.39975139987655,
+        "peak_bytes": 5271325184
+      },
+      "NLI": {
+        "n": 376,
+        "book_sha256": "5dbbcfb94cc73c8ef9e9ebbd88bd867f0b8c9bd93dcda34ba82cbe598c98edec",
+        "audit_sha256": "3a4b30b4137b9616ee48e8b8015ad9a26b851fadc2b6464e1abd540d4dd58a74",
+        "registration_sha256": "1c495e5965f34bbb747ebf371d1707a5f0a2655867f08270e7fdb036a7ea6a08",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "precision": "torch.float32",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:16:47.157660+00:00",
+        "sealed": "2026-12-13T19:18:50.161704+00:00",
+        "calls": 457,
+        "deferred": 0,
+        "seconds": 19.621292300522327,
+        "peak_bytes": 1899997696
+      },
+      "Q4": {
+        "n": 376,
+        "book_sha256": "5be12c06475b8ce10355fe1a4184b204e9112204e0e4b8542cb5f3f3748ffca4",
+        "audit_sha256": "5132b46ca62388780955701c65eb04e407b2fbc498ab69ac45c7c2d3b6e2603a",
+        "registration_sha256": "fee01be0080255d94bbfdd82059b567a8129493dd1810fa4db9fd89c12fd1dd6",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "5.27.1"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.818208+00:00",
+        "sealed": "2026-12-13T19:39:15.077003+00:00",
+        "calls": 376,
+        "deferred": 0,
+        "seconds": 295.4235256963875,
+        "peak_bytes": 4838528512
+      },
+      "Q7": {
+        "n": 376,
+        "book_sha256": "d686ecd4c97d9dfe8d4aba432e534d4a87144b899ec7f9a046d2ad63060a7858",
+        "audit_sha256": "7b1ca7a299dd541eee43c5c26dd2a7d9291a585bd816d23040445bcc7cd06dff",
+        "registration_sha256": "6f190a182b915bf8f38dcd6692aa3aab9a30ee669451d0a38b5cf05c0fa97b5e",
+        "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.829284+00:00",
+        "sealed": "2026-12-13T21:10:23.924520+00:00",
+        "calls": 376,
+        "deferred": 0,
+        "seconds": 1053.6204796943348,
+        "peak_bytes": 5017352704
+      },
+      "R4": {
+        "n": 376,
+        "book_sha256": "1552c653dd76a8c1ab0a8b6889eaae1d7827e24b35a0e47ac1c35c7450fabc20",
+        "audit_sha256": "a052e017a9225939b5ec9c4e99e3079d1e9ef1a613eb2061c3b3ff38d7d55de7",
+        "registration_sha256": "58eed2abd20c3fac988a90dd6e584bc18506dc29b261998c4e0b8c776f43f72c",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "5.27.1"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.863372+00:00",
+        "sealed": "2026-12-13T19:58:50.585597+00:00",
+        "calls": 376,
+        "deferred": 0,
+        "seconds": 288.77944790152833,
+        "peak_bytes": 4838622208
+      }
+    },
+    "bridge": {
+      "D": {
+        "n": 200,
+        "book_sha256": "b7788d8b97b04b95c337c2fbf0f372ea365d6e9e26176e98de6543866abbe54c",
+        "audit_sha256": "e5e02c99b4d53c3307f3870593d595a6849580cc199258150d22da3062ceec89",
+        "registration_sha256": "7375962d3dcc025ba44008dfa569080cdf8a7abd07f98dd89d9aa39a2074c37e",
+        "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:03:33.032970+00:00",
+        "sealed": "2026-12-13T21:13:36.697023+00:00",
+        "invalid": 0,
+        "calls": 200,
+        "seconds": 95.56613950384781,
+        "peak_bytes": 5353669120
+      },
+      "NLI": {
+        "n": 200,
+        "book_sha256": "0b4a568895b1d346ece9e5d8f75f5923ca42dcea71e017bbe521c2e1416f5719",
+        "audit_sha256": "6bb93052eadd94a40666400bb90c08193e640b35789d960689d82c98cb876377",
+        "registration_sha256": "1c495e5965f34bbb747ebf371d1707a5f0a2655867f08270e7fdb036a7ea6a08",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "precision": "torch.float32",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:16:47.157660+00:00",
+        "sealed": "2026-12-13T21:20:43.233680+00:00",
+        "calls": 478,
+        "deferred": 2,
+        "seconds": 19.994379099924117,
+        "peak_bytes": 1930020352
+      },
+      "Q4": {
+        "n": 200,
+        "book_sha256": "84ec0320505ca04afe6bf4884b2233a4591bfd3a2c4a94a291bb987882dc3013",
+        "audit_sha256": "e4cb7e599fb5467aaf322dec7734a3555a6149580beed28a57dd3ca2f8bb9930",
+        "registration_sha256": "fee01be0080255d94bbfdd82059b567a8129493dd1810fa4db9fd89c12fd1dd6",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "5.27.1"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.818208+00:00",
+        "sealed": "2026-12-13T21:25:34.312974+00:00",
+        "calls": 200,
+        "deferred": 0,
+        "seconds": 157.20132229709998,
+        "peak_bytes": 4911642112
+      },
+      "R4": {
+        "n": 200,
+        "book_sha256": "f824125bd954a8dc26e49e8194908170682352349584169b27243802f55c3db1",
+        "audit_sha256": "79dc65bb1ac7c8b4e41bbc705c07f39183515c80f3a0fea25b56e263e0c156a2",
+        "registration_sha256": "58eed2abd20c3fac988a90dd6e584bc18506dc29b261998c4e0b8c776f43f72c",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "5.27.1"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.863372+00:00",
+        "sealed": "2026-12-13T21:38:30.681099+00:00",
+        "calls": 200,
+        "deferred": 0,
+        "seconds": 158.62500990414992,
+        "peak_bytes": 4907403264
+      }
+    },
+    "independent": {
+      "D": {
+        "n": 760,
+        "book_sha256": "4b194def68e5d16b4edc3a44c7cc92e6712a229c8e06f324ab87316917533ac0",
+        "audit_sha256": "6bdc1e6041cb3aa5349b4e37fd5df727a8e0034db13b78d36bc8a51f1dfc84e6",
+        "registration_sha256": "7375962d3dcc025ba44008dfa569080cdf8a7abd07f98dd89d9aa39a2074c37e",
+        "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:03:33.032970+00:00",
+        "sealed": "2026-12-13T21:20:07.066229+00:00",
+        "invalid": 0,
+        "calls": 760,
+        "seconds": 356.7629646011628,
+        "peak_bytes": 5277025280
+      },
+      "NLI": {
+        "n": 760,
+        "book_sha256": "ffe39ed58fecab6347299bb29685e0f0c54481d0f4def59d613c77ff129400f4",
+        "audit_sha256": "a8a686cc705339b832c6e0196ba8651e19c8e26fc48e9b14cede56aa21af3132",
+        "registration_sha256": "1c495e5965f34bbb747ebf371d1707a5f0a2655867f08270e7fdb036a7ea6a08",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "precision": "torch.float32",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:16:47.157660+00:00",
+        "sealed": "2026-12-13T21:22:10.137607+00:00",
+        "calls": 1649,
+        "deferred": 0,
+        "seconds": 69.07755749532953,
+        "peak_bytes": 1906656768
+      },
+      "Q4": {
+        "n": 760,
+        "book_sha256": "379023a9138301307e2a91713e17604e3459dc2dad25dae2e47c72a177e90836",
+        "audit_sha256": "5afb331ba8203ae1eb4e8d710adbb638a706b9fc81464166ec9a7e920f312992",
+        "registration_sha256": "fee01be0080255d94bbfdd82059b567a8129493dd1810fa4db9fd89c12fd1dd6",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "5.27.1"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.818208+00:00",
+        "sealed": "2026-12-13T21:35:45.306056+00:00",
+        "calls": 760,
+        "deferred": 0,
+        "seconds": 592.097863602452,
+        "peak_bytes": 4839955456
+      },
+      "R4": {
+        "n": 760,
+        "book_sha256": "f26d259794405bbc298e51a01b80f10cf17fb1659191baf7919ca01b0d5e0c17",
+        "audit_sha256": "4e0d847f1c3d14f5a67b3283014057f81d6cc42e51ad6cf79ac5baf2fcc71e66",
+        "registration_sha256": "58eed2abd20c3fac988a90dd6e584bc18506dc29b261998c4e0b8c776f43f72c",
+        "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "precision": "torch.bfloat16",
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "transformers": "5.27.1"
+        },
+        "controls": 3,
+        "registered": "2026-12-13T19:12:27.863372+00:00",
+        "sealed": "2026-12-13T21:48:42.046776+00:00",
+        "calls": 760,
+        "deferred": 0,
+        "seconds": 592.5590646998025,
+        "peak_bytes": 4838451712
+      }
+    }
+  },
+  "predictions_sha256": "295107c359cb9591d39b02540e3bd4650a77ff96794dfcd945020c4607cb65ff",
+  "predictions_saved": "2026-12-13T21:48:48.059620+00:00",
+  "scored": "2026-12-13T21:53:34.972176+00:00",
+  "comparison_sha256": "00ac2aa8608d45968c22cacd686d7be512229d5a4a098ff16e7ef6cd0b089485"
+}

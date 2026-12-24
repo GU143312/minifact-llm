@@ -1,0 +1,556 @@
+{
+  "source": "TSVer v2",
+  "promoted": false,
+  "independent_news_added": 0,
+  "regression": {
+    "n": 218,
+    "scored": 205,
+    "observations": 177,
+    "references": {
+      "SUPPORTED": 63,
+      "CONFLICTING": 13,
+      "REFUTED": 114,
+      "NOT_ENOUGH_INFO": 28
+    },
+    "counts": {
+      "D": {
+        "n": 205,
+        "truths": 63,
+        "falsehoods": 114,
+        "unknown": 28,
+        "n_binary": 177,
+        "correct": 59,
+        "correct_binary": 38,
+        "true_accepted": 18,
+        "fp": 3,
+        "strict": 14,
+        "missed": 94,
+        "unknown_to_true": 3,
+        "unknown_to_false": 4,
+        "unknown_correct": 21,
+        "invalid": 0
+      },
+      "C": {
+        "n": 205,
+        "truths": 63,
+        "falsehoods": 114,
+        "unknown": 28,
+        "n_binary": 177,
+        "correct": 115,
+        "correct_binary": 112,
+        "true_accepted": 28,
+        "fp": 29,
+        "strict": 16,
+        "missed": 30,
+        "unknown_to_true": 4,
+        "unknown_to_false": 21,
+        "unknown_correct": 3,
+        "invalid": 0
+      },
+      "legacy": {
+        "n": 205,
+        "truths": 63,
+        "falsehoods": 114,
+        "unknown": 28,
+        "n_binary": 177,
+        "correct": 56,
+        "correct_binary": 38,
+        "true_accepted": 17,
+        "fp": 4,
+        "strict": 14,
+        "missed": 93,
+        "unknown_to_true": 3,
+        "unknown_to_false": 7,
+        "unknown_correct": 18,
+        "invalid": 0
+      },
+      "explicit": {
+        "n": 205,
+        "truths": 63,
+        "falsehoods": 114,
+        "unknown": 28,
+        "n_binary": 177,
+        "correct": 60,
+        "correct_binary": 39,
+        "true_accepted": 19,
+        "fp": 4,
+        "strict": 14,
+        "missed": 94,
+        "unknown_to_true": 3,
+        "unknown_to_false": 4,
+        "unknown_correct": 21,
+        "invalid": 0
+      }
+    },
+    "change": {
+      "C": {
+        "changed": 136,
+        "gain": 80,
+        "loss": 24,
+        "gain_binary": 80,
+        "loss_binary": 6,
+        "new_fp": 26,
+        "removed_fp": 0,
+        "new_strict": 11,
+        "removed_strict": 9,
+        "new_missed": 0,
+        "removed_missed": 64
+      },
+      "legacy": {
+        "changed": 5,
+        "gain": 1,
+        "loss": 4,
+        "gain_binary": 1,
+        "loss_binary": 1,
+        "new_fp": 1,
+        "removed_fp": 0,
+        "new_strict": 0,
+        "removed_strict": 0,
+        "new_missed": 0,
+        "removed_missed": 1
+      },
+      "explicit": {
+        "changed": 2,
+        "gain": 1,
+        "loss": 0,
+        "gain_binary": 1,
+        "loss_binary": 0,
+        "new_fp": 1,
+        "removed_fp": 0,
+        "new_strict": 0,
+        "removed_strict": 0,
+        "new_missed": 0,
+        "removed_missed": 0
+      }
+    },
+    "rules": {
+      "legacy": {
+        "routed": 10,
+        "undetermined": 3,
+        "binary": 7,
+        "correct": 3,
+        "by_verdict": {
+          "SUPPORTED": {},
+          "REFUTED": {
+            "REFUTED": 3,
+            "NOT_ENOUGH_INFO": 3,
+            "SUPPORTED": 1
+          }
+        },
+        "reasons": {
+          "several_series": 49,
+          "unbound_change": 3,
+          "several_geographies": 41,
+          "scope_or_qualifier": 46,
+          "ambiguous_or_absent_amount": 20,
+          "no_observations": 28,
+          "dimension_mismatch": 3,
+          "indicator_unclear": 3,
+          "unknown_unit": 4,
+          "contradiction": 7,
+          "unrecognized_operation": 1
+        }
+      },
+      "explicit": {
+        "routed": 3,
+        "undetermined": 0,
+        "binary": 3,
+        "correct": 2,
+        "by_verdict": {
+          "SUPPORTED": {
+            "SUPPORTED": 1
+          },
+          "REFUTED": {
+            "REFUTED": 1,
+            "SUPPORTED": 1
+          }
+        },
+        "reasons": {
+          "unbound_entity_or_scope": 51,
+          "consistent": 1,
+          "unbound_sentence": 18,
+          "unbound_reference": 8,
+          "no_exact_period": 38,
+          "time_span_not_quantity": 21,
+          "unbound_change_or_ranking": 19,
+          "unclear_unit": 8,
+          "missing_endpoint": 12,
+          "no_observations": 25,
+          "unbound_level": 2,
+          "contradiction": 1,
+          "paired_endpoints": 1
+        }
+      }
+    },
+    "deferred": 1
+  },
+  "all_original": {
+    "n": 280,
+    "scored": 266,
+    "observations": 232,
+    "references": {
+      "SUPPORTED": 86,
+      "CONFLICTING": 14,
+      "REFUTED": 147,
+      "NOT_ENOUGH_INFO": 33
+    },
+    "counts": {
+      "D": {
+        "n": 266,
+        "truths": 86,
+        "falsehoods": 147,
+        "unknown": 33,
+        "n_binary": 233,
+        "correct": 70,
+        "correct_binary": 46,
+        "true_accepted": 23,
+        "fp": 4,
+        "strict": 19,
+        "missed": 124,
+        "unknown_to_true": 5,
+        "unknown_to_false": 4,
+        "unknown_correct": 24,
+        "invalid": 0
+      },
+      "C": {
+        "n": 266,
+        "truths": 86,
+        "falsehoods": 147,
+        "unknown": 33,
+        "n_binary": 233,
+        "correct": 155,
+        "correct_binary": 152,
+        "true_accepted": 40,
+        "fp": 37,
+        "strict": 19,
+        "missed": 35,
+        "unknown_to_true": 6,
+        "unknown_to_false": 24,
+        "unknown_correct": 3,
+        "invalid": 0
+      },
+      "legacy": {
+        "n": 266,
+        "truths": 86,
+        "falsehoods": 147,
+        "unknown": 33,
+        "n_binary": 233,
+        "correct": 68,
+        "correct_binary": 47,
+        "true_accepted": 22,
+        "fp": 6,
+        "strict": 19,
+        "missed": 122,
+        "unknown_to_true": 5,
+        "unknown_to_false": 7,
+        "unknown_correct": 21,
+        "invalid": 0
+      },
+      "explicit": {
+        "n": 266,
+        "truths": 86,
+        "falsehoods": 147,
+        "unknown": 33,
+        "n_binary": 233,
+        "correct": 72,
+        "correct_binary": 48,
+        "true_accepted": 24,
+        "fp": 5,
+        "strict": 19,
+        "missed": 123,
+        "unknown_to_true": 5,
+        "unknown_to_false": 4,
+        "unknown_correct": 24,
+        "invalid": 0
+      }
+    },
+    "change": {
+      "C": {
+        "changed": 181,
+        "gain": 113,
+        "loss": 28,
+        "gain_binary": 113,
+        "loss_binary": 7,
+        "new_fp": 33,
+        "removed_fp": 0,
+        "new_strict": 13,
+        "removed_strict": 13,
+        "new_missed": 0,
+        "removed_missed": 89
+      },
+      "legacy": {
+        "changed": 7,
+        "gain": 2,
+        "loss": 4,
+        "gain_binary": 2,
+        "loss_binary": 1,
+        "new_fp": 2,
+        "removed_fp": 0,
+        "new_strict": 0,
+        "removed_strict": 0,
+        "new_missed": 0,
+        "removed_missed": 2
+      },
+      "explicit": {
+        "changed": 3,
+        "gain": 2,
+        "loss": 0,
+        "gain_binary": 2,
+        "loss_binary": 0,
+        "new_fp": 1,
+        "removed_fp": 0,
+        "new_strict": 0,
+        "removed_strict": 0,
+        "new_missed": 0,
+        "removed_missed": 1
+      }
+    },
+    "rules": {
+      "legacy": {
+        "routed": 13,
+        "undetermined": 4,
+        "binary": 9,
+        "correct": 4,
+        "by_verdict": {
+          "SUPPORTED": {},
+          "REFUTED": {
+            "REFUTED": 4,
+            "NOT_ENOUGH_INFO": 3,
+            "SUPPORTED": 2
+          }
+        },
+        "reasons": {
+          "several_series": 58,
+          "unbound_change": 4,
+          "ambiguous_or_absent_amount": 29,
+          "several_geographies": 55,
+          "scope_or_qualifier": 62,
+          "no_observations": 34,
+          "contradiction": 9,
+          "indicator_unclear": 6,
+          "dimension_mismatch": 4,
+          "unknown_unit": 4,
+          "unrecognized_operation": 1
+        }
+      },
+      "explicit": {
+        "routed": 4,
+        "undetermined": 0,
+        "binary": 4,
+        "correct": 3,
+        "by_verdict": {
+          "SUPPORTED": {
+            "SUPPORTED": 1
+          },
+          "REFUTED": {
+            "REFUTED": 2,
+            "SUPPORTED": 1
+          }
+        },
+        "reasons": {
+          "unbound_entity_or_scope": 61,
+          "consistent": 1,
+          "missing_endpoint": 15,
+          "unbound_sentence": 23,
+          "unclear_unit": 17,
+          "unbound_reference": 9,
+          "no_exact_period": 55,
+          "time_span_not_quantity": 24,
+          "unbound_change_or_ranking": 26,
+          "no_observations": 30,
+          "unbound_level": 2,
+          "contradiction": 2,
+          "paired_endpoints": 1
+        }
+      }
+    },
+    "deferred": 1
+  },
+  "transformed": {
+    "n": 300,
+    "scored": 300,
+    "observations": 290,
+    "references": {
+      "SUPPORTED": 118,
+      "NOT_ENOUGH_INFO": 80,
+      "REFUTED": 102
+    },
+    "counts": {
+      "D": {
+        "n": 300,
+        "truths": 118,
+        "falsehoods": 102,
+        "unknown": 80,
+        "n_binary": 220,
+        "correct": 104,
+        "correct_binary": 47,
+        "true_accepted": 35,
+        "fp": 14,
+        "strict": 16,
+        "missed": 90,
+        "unknown_to_true": 9,
+        "unknown_to_false": 14,
+        "unknown_correct": 57,
+        "invalid": 0
+      },
+      "C": {
+        "n": 300,
+        "truths": 118,
+        "falsehoods": 102,
+        "unknown": 80,
+        "n_binary": 220,
+        "correct": 160,
+        "correct_binary": 152,
+        "true_accepted": 79,
+        "fp": 30,
+        "strict": 23,
+        "missed": 29,
+        "unknown_to_true": 12,
+        "unknown_to_false": 60,
+        "unknown_correct": 8,
+        "invalid": 0
+      },
+      "legacy": {
+        "n": 300,
+        "truths": 118,
+        "falsehoods": 102,
+        "unknown": 80,
+        "n_binary": 220,
+        "correct": 108,
+        "correct_binary": 52,
+        "true_accepted": 39,
+        "fp": 14,
+        "strict": 16,
+        "missed": 89,
+        "unknown_to_true": 9,
+        "unknown_to_false": 15,
+        "unknown_correct": 56,
+        "invalid": 0
+      },
+      "explicit": {
+        "n": 300,
+        "truths": 118,
+        "falsehoods": 102,
+        "unknown": 80,
+        "n_binary": 220,
+        "correct": 109,
+        "correct_binary": 52,
+        "true_accepted": 38,
+        "fp": 14,
+        "strict": 16,
+        "missed": 88,
+        "unknown_to_true": 9,
+        "unknown_to_false": 14,
+        "unknown_correct": 57,
+        "invalid": 0
+      }
+    },
+    "change": {
+      "C": {
+        "changed": 195,
+        "gain": 107,
+        "loss": 51,
+        "gain_binary": 107,
+        "loss_binary": 2,
+        "new_fp": 24,
+        "removed_fp": 8,
+        "new_strict": 10,
+        "removed_strict": 3,
+        "new_missed": 1,
+        "removed_missed": 62
+      },
+      "legacy": {
+        "changed": 6,
+        "gain": 5,
+        "loss": 1,
+        "gain_binary": 5,
+        "loss_binary": 0,
+        "new_fp": 0,
+        "removed_fp": 0,
+        "new_strict": 0,
+        "removed_strict": 0,
+        "new_missed": 0,
+        "removed_missed": 1
+      },
+      "explicit": {
+        "changed": 5,
+        "gain": 5,
+        "loss": 0,
+        "gain_binary": 5,
+        "loss_binary": 0,
+        "new_fp": 0,
+        "removed_fp": 0,
+        "new_strict": 0,
+        "removed_strict": 0,
+        "new_missed": 0,
+        "removed_missed": 2
+      }
+    },
+    "rules": {
+      "legacy": {
+        "routed": 19,
+        "undetermined": 9,
+        "binary": 10,
+        "correct": 9,
+        "by_verdict": {
+          "SUPPORTED": {
+            "SUPPORTED": 8
+          },
+          "REFUTED": {
+            "REFUTED": 1,
+            "NOT_ENOUGH_INFO": 1
+          }
+        },
+        "reasons": {
+          "several_series": 21,
+          "ambiguous_or_absent_amount": 71,
+          "several_geographies": 58,
+          "unrecognized_operation": 10,
+          "scope_or_qualifier": 76,
+          "dimension_mismatch": 7,
+          "indicator_unclear": 8,
+          "unbound_change": 11,
+          "consistent": 8,
+          "contradiction": 2,
+          "unknown_unit": 6,
+          "no_observations": 10,
+          "ambiguous_count": 5,
+          "no_eligible_period": 5,
+          "missing_reference": 1,
+          "missing_target": 1
+        }
+      },
+      "explicit": {
+        "routed": 9,
+        "undetermined": 0,
+        "binary": 9,
+        "correct": 9,
+        "by_verdict": {
+          "SUPPORTED": {
+            "SUPPORTED": 6
+          },
+          "REFUTED": {
+            "REFUTED": 3
+          }
+        },
+        "reasons": {
+          "unbound_entity_or_scope": 24,
+          "unclear_unit": 16,
+          "no_exact_period": 78,
+          "time_span_not_quantity": 55,
+          "unbound_reference": 11,
+          "missing_endpoint": 33,
+          "paired_endpoints": 3,
+          "unbound_level": 21,
+          "unbound_change_or_ranking": 26,
+          "unbound_change": 15,
+          "unbound_reference_quantity": 1,
+          "no_observations": 9,
+          "incompatible_dates": 2,
+          "consistent": 6
+        }
+      }
+    },
+    "deferred": 3
+  }
+}

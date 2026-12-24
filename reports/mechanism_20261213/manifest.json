@@ -1,0 +1,113 @@
+{
+  "scope": "Frozen history and mechanism diagnostics only. No new method was selected.",
+  "local_bindings": {
+    "fp16": {
+      "completed_sha256": "79abc019246d695a84ca157c88ff41c6b7217a57d2161c66c67eff204d6eba17",
+      "session_sha256": "0b6f483a0f05468f61d6df980c9ec968cb2d84a6c3dc42fa3f56d50f9779d87a",
+      "registration_sha256": "a6529629e34f79cda0763223a10386e89fdb6a65a0da379eaa089d7243573770",
+      "stats": {
+        "generation_calls": 1827,
+        "generations_without_eos": 0,
+        "tokenizer_replayed_calls": 1827,
+        "decision_traces": 1824
+      },
+      "exact_health_copies": 3
+    },
+    "bf16": {
+      "completed_sha256": "5d3d5dbec4e1e7f2db68c34b25cd27981dc59e17ba098358be7bb85aede0efd5",
+      "session_sha256": "732f62a0002eb4ac43c8ae9512dc371ae742ee43790ba2ec88e6fa249112ace4",
+      "registration_sha256": "a6529629e34f79cda0763223a10386e89fdb6a65a0da379eaa089d7243573770",
+      "stats": {
+        "generation_calls": 996,
+        "generations_without_eos": 0,
+        "tokenizer_replayed_calls": 996,
+        "decision_traces": 789
+      },
+      "exact_health_copies": 3
+    },
+    "status": {
+      "completed_sha256": "7aec9bb8485dc032d6049fe9af47938d24af269715cafcc6532bedcffab8454e",
+      "session_sha256": "dededc447ef5d873d1882be8a62ed81478e71df6819104841165762c6e321c4e",
+      "registration_sha256": "0dc6170e300c70307b13c6c8939d157e86687628e76f76e086a71f55d4ea3e8e",
+      "stats": {
+        "generation_calls": 1095,
+        "generations_without_eos": 0,
+        "tokenizer_replayed_calls": 1095,
+        "decision_traces": 1092
+      },
+      "exact_health_copies": 3
+    }
+  },
+  "recalculated": {
+    "history": 200,
+    "diagnostic": 102,
+    "reviewed_extractions": 302,
+    "aligned_rows": 120,
+    "development": 56,
+    "matched": 200,
+    "stress": 156,
+    "status_items": 156,
+    "calls_including_health": 3918,
+    "official_human_semantics": null
+  },
+  "tests_without_skips": 507,
+  "official_human_metrics": null,
+  "sha256": {
+    "tests/test_mechanism_study.py": "df86824344c2c9ca5f97e2da09a04f3f2a2c367ead8342fbd7d8eb4690daf684",
+    "docs/MECHANISM_STATUS_DIAGNOSTIC.md": "c20e626c3b19168b39e06ec901c2c647d2359d645bd05f9dd69cfaf783406490",
+    "docs/MECHANISM_W1_3_PROTOCOL.md": "9d3adf30f88154558c0495c1588595152aa1cd874bdc2c3b3c56e49b801e0d38",
+    "mechanism_study/__init__.py": "9994214b831655ebfe273070ae5b751cda483b65248ac4cf7f0a74ef6d0bcf8c",
+    "mechanism_study/bundle.py": "25bf6b95f91ee56c5d92b9f8315638b7276dd6ec2a8009fada7d4696365e3890",
+    "mechanism_study/case_notes.py": "83c31bc9901cc96fbda56cbfef12e69cfa7845c604381ee30ca07ed81a3fe635",
+    "mechanism_study/cohort.py": "9be2d3f015dbb870fb87c5604400fc59b536eb2eeecb1457628b3201568038e5",
+    "mechanism_study/design.py": "f34840c70f676235a3fb80ec5bc2eeae1e9ba0a360d683509831bb281e6ebc66",
+    "mechanism_study/dev_feedback.py": "19a957eba591906f4f453dc28ed31a6698c7888c88074c97d1007da95230f2b3",
+    "mechanism_study/explorer.html": "4eac420847d48ca1957ec979a316d219ae50ae45e524fc5fbd1314823dd4119c",
+    "mechanism_study/explorer.py": "5fb187727e54aab26f47184442ba9f0bdc0ecd6845329fb67adcd805ffc4b288",
+    "mechanism_study/history.py": "3bf32170a8ac0e91c148b70fca9141debe9c5009412236f62552caeab0e84eef",
+    "mechanism_study/interventions.py": "04c1951f15740612edeb09d7a3704e41e0101dab9edc293bc358c0279bf82363",
+    "mechanism_study/quality.py": "8f156a9b84f414a1b7ce17ccab685150f6a73cbd61c6d1b477076809b31c792f",
+    "mechanism_study/review.html": "1d9f7c5fc9495f922028b3c8b7a605a7718550cd2ea2ee9af5a023ce67dd41a3",
+    "mechanism_study/review.py": "dbbca7b85667d06f85bf99f4dd8f31027c309f297eae744021c95c1884f6b8e1",
+    "mechanism_study/run.py": "9caf5fcafa981be7b0f0212fe498f0f2d2fed3b4323e45674d14f88d51db11c3",
+    "mechanism_study/score.py": "d58d02c78852d4e80041c5c57f052da48af892bf6dba2c9f3e3fd5402d8f9200",
+    "mechanism_study/status_probe.py": "7cb80fe179a858533f9bf86b0016b17f50907eee946da64930bb6cde73d6eb49",
+    "mechanism_study/status_score.py": "0340c0bfb3dc6e71edc048bd11f6de6f2ba523eebf22bd40b08be2d73238daac",
+    "mechanism_study/uncertainty.py": "28a404a06f840c0c4d126d9a3740173e718ac70d4718c40d2de9b3cc4c668025",
+    "mechanism_study/verify.py": "70d6f75b50842b1c6542fa78599e13c6ed52a5aa41bdbeef4e919213f42ea7c4",
+    "reports/mechanism_20261213/alignment.json": "900c051f8131565eb214f97b915743a568e2e3835dfef149dbe79332cba4c920",
+    "reports/mechanism_20261213/alignment_disputes.csv": "17f6ebaf79ad70b83cdf2ece78b1929b050454826ab83180bf232921ce304729",
+    "reports/mechanism_20261213/alignment_map.csv": "6830ad0fd021a5dc9a4d6a8a2f082e0172ab48d4085611a1cf8d1ffae4e37f39",
+    "reports/mechanism_20261213/bf16_calls.csv": "532099c369e37c998040ec7baf266757360e06aa0fe29b1992d510fffa6fc8c5",
+    "reports/mechanism_20261213/case_notes_62.csv": "dc774964add64c829034ed42ba3da5d37921405996d4fad0ac3a0596b806d6d0",
+    "reports/mechanism_20261213/COVERAGE.md": "e652cd16f48d7721e55dfa5700159b471083e8b36214e5dd8a69b9d3578818eb",
+    "reports/mechanism_20261213/crosswalk.json": "64ecec11bebb9a970e8443966a20fe2aa714296466575f5f0e3b794dc1e9ae0d",
+    "reports/mechanism_20261213/dev_feedback.json": "7abef73c76a0cef75f2ed94363abd86b3a0f7da0246b1d750e55eb57838d4d15",
+    "reports/mechanism_20261213/dev_feedback_56.csv": "e40e36c1a9c0e061da8df28b6475d2bee198579629c0e87809b1332f7dbb546b",
+    "reports/mechanism_20261213/exposure.json": "b5ec3fdefd02f573554ff81aa96bd36b0aa65edb71d68880d38611c51f14b1b5",
+    "reports/mechanism_20261213/extraction_302.csv": "9b1fd8a3e0e52a1a502ee9f9748b1c34a58c63eeaca1595d096a0a832d2da4ef",
+    "reports/mechanism_20261213/extraction_review.json": "351e6e5e6b1fbae21c0fcd450195aeb4620eeac660caa79c4c84e92f7e36c2a5",
+    "reports/mechanism_20261213/feedback_102.csv": "7e87ef7bb19023b3e549a6c238751c016ac8e6a760ab3928b8915f4d49a6c7e2",
+    "reports/mechanism_20261213/four_way_102.csv": "983cd86ba72ea99122ca4041ee4a560cc7d4ae901fd42ef15352696cfb1e7563",
+    "reports/mechanism_20261213/four_way_scored.json": "88bf0aed0d05b3eef6e47ba2d90de8964dbbf6950ca5f0eca7980bdd46ca73d5",
+    "reports/mechanism_20261213/fp16_calls.csv": "01fc8136dd31c9ffe9321052f926ba7167fa8c4b6fb3f582735376e752ea9152",
+    "reports/mechanism_20261213/history.json": "bb87c87682ede2c4d4a8733423539ef477e095b7ca486cb706f10b8d7ec71a9d",
+    "reports/mechanism_20261213/history_reviewed.csv": "4f9ea2dbfdce5de6627790637e1a20f6450511aa33f77d85117f347083a8baab",
+    "reports/mechanism_20261213/history_scored.json": "a97ef1336fc244b00443a675b4ee50788714309b1cd16b3bf29646133a170dc1",
+    "reports/mechanism_20261213/interventions_200.csv": "4b7afeb314ba0fa3e92677d13c3a0971b9ee58567dda0e4de81072c5d3227bb0",
+    "reports/mechanism_20261213/interventions_scored.json": "b92f105a194de8473de89a62f28a465d8868169d1ff7baf4324d138865ba690a",
+    "reports/mechanism_20261213/paired_intervals.json": "71330e2cd53e440be7a0bf4ded6d137a4f07afe4b6ff4ecf5dfdd585190373a6",
+    "reports/mechanism_20261213/pairs_200.csv": "502cd639fc94bc3dc821ee9d7e45d353d591ffed3f26c800896dc758ff7bbc4b",
+    "reports/mechanism_20261213/priority_review.json": "7bafe8982c044a3e7f24dedd45c055a358cd57485157a8e950b5259f71df6a1c",
+    "reports/mechanism_20261213/qa_review.json": "cb747cce0f2989a069667d25c2ea7d83eced6bec7bb8bd22dea1e86bd5fd22d6",
+    "reports/mechanism_20261213/qa_seal.json": "0b8a83c16095e57af6c002efb6a29e7754e84476d2c97ad06bb62621bb305a64",
+    "reports/mechanism_20261213/registration.json": "a6529629e34f79cda0763223a10386e89fdb6a65a0da379eaa089d7243573770",
+    "reports/mechanism_20261213/REPORT.md": "75dc21a6c4b8dd7cc174c40646e87aadc498d1983671b399edbf4194eee29f9d",
+    "reports/mechanism_20261213/REPRODUCE.md": "250bf9a8eaa931f7e0f8279e4f982ab65c757926e917d6f97e030567a8de38d2",
+    "reports/mechanism_20261213/source_edits.json": "065e2093ad6ebb6f975c686e6545b358f31da7b10291e4d33dba8e3f2d50a6d5",
+    "reports/mechanism_20261213/status_156.csv": "12820828f08aad2b12b6691de98d271759f4451e4840b6814e022a173ed16d51",
+    "reports/mechanism_20261213/status_calls.csv": "494b5c984a96ba904862416256decc838d5c5d40dfae6fb66dc4c1cb039b6fd2",
+    "reports/mechanism_20261213/status_registration.json": "0dc6170e300c70307b13c6c8939d157e86687628e76f76e086a71f55d4ea3e8e",
+    "reports/mechanism_20261213/status_scored.json": "eda185a448697eed62431d0e90c92475a2ce786bd00693ce0e20f33bb5288754"
+  }
+}

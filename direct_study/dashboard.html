@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src 'none';base-uri 'none'">
+<title>MiniFact ｜判断与漏检</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183349;background:#f1f5f7;font:16px/1.62 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102b40;color:#fff}main,.banner{margin:auto;width:min(1140px,94%)}.banner{padding:24px 0}
+h1,h2,p{margin:0}h1{font-size:clamp(22px,3vw,32px);margin:4px 0}.day{letter-spacing:1px;font-weight:650;font-size:13px;color:#85dfd4}.banner p{color:#d9e5f3;font-size:15px}
+h2{font-size:19px}button,select{font:inherit;color:inherit;cursor:pointer;border-radius:9px;border:1px solid #c8d3dd;background:#fff;padding:9px 13px}
+button:focus-visible,select:focus-visible{outline:3px solid #ce8200}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:20px 0 12px}nav button{text-align:left;font-weight:650}nav span{display:block;font-size:13px;color:#50687d;font-weight:400}nav button[aria-pressed=true]{border-color:#006c63;background:#006c63;color:white}nav button[aria-pressed=true] span{color:#d9f3eb}
+section{padding:20px 24px;background:white;border:1px solid #dce4ea;border-radius:14px;margin-bottom:14px;min-width:0}.sub,small{font-size:14px;color:#526778}#scope{margin-bottom:12px}
+#metrics{display:grid;grid-template-columns:1fr 1fr 1.28fr;gap:15px;margin:14px 0}.card{border-right:1px solid #dae2ec;min-width:0;padding-right:18px}
+.card:last-child{border:0}.value{font-size:32px;font-weight:720;line-height:1.45}.track{background:#e6edf0;height:8px;border-radius:8px;overflow:hidden;margin:10px 0 6px}
+.fg{height:100%;background:#6c839b}.teal .fg{background:#007468}#summary{background:#f0f5fc;border-left:4px solid #527699;padding:11px 14px;font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.v{color:#00695e}.w{color:#a53c13}.m{color:#455a70}#gate{font-size:14px;font-weight:600;border:1px solid #ccd9e3;padding:3px 10px;border-radius:20px}
+.scroll{overflow:auto;max-width:100%}table{border-collapse:collapse;text-align:right;white-space:nowrap;width:100%;margin:10px 0 9px}th,td{padding:9px 12px;border-bottom:1px solid #e0e7ed}
+th{font-size:14px;color:#435c70;background:#f5f8fa}td:first-child,th:first-child{text-align:left}td{font-size:15px}
+#list{max-height:370px}#list th{position:sticky;top:0}#list table{margin:0}#list tr:nth-child(2n){background:#f7fafb}
+#filter{max-width:100%;font-size:15px}#explain{margin:8px 0 10px}#range,#cost,details{margin-top:9px}footer{padding:0 0 28px;color:#546b80;font-size:14px;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:650}
+@media(max-width:760px){section{padding:15px}.banner{padding:21px 0}nav{grid-template-columns:1fr 1fr;gap:7px}nav button{font-size:15px;padding:8px}nav span{font-size:12px}#metrics{grid-template-columns:1fr 1fr;gap:10px}.card{padding-right:5px}.card:nth-child(2){border:0}.card:last-child{grid-column:span 2;border-top:1px solid #dae2ec;padding-top:8px}.value{font-size:26px}td,th{padding:8px}main{width:96%}.sub,#range{font-size:13px}h2{font-size:18px}}
+</style></head><body>
+<header><div class="banner"><div class="day">MINIFACT　 /　2026.12.14</div><h1>多答对的新闻，有没有换来更多漏检？</h1>
+<p>每一组都用同一批题比较两种方法。不同来源分别判断，弃答和无效都算失分。</p></div></header>
+<main>
+<nav aria-label="选择测试集" id="panels"></nav><p class="sub" id="scope"></p>
+<section><div class="row"><h2 id="heading"></h2><span id="gate"></span></div>
+<div id="metrics"></div><div id="summary"></div><div id="cost" class="sub"></div></section>
+<section><h2>漏检和误报分别看</h2>
+<p class="sub">变化量为候选减去基线，越低越好。新增与挽回可能同时发生。表中差值单位为百分点。</p>
+<div class="scroll"><table><thead><tr><th>风险</th><th>基线 D</th><th>候选</th><th>差值</th><th>新增 / 挽回</th><th>配对 95% 区间</th><th>点估计要求</th></tr></thead><tbody id="risk"></tbody></table></div>
+<div id="range"></div>
+<details><summary>为什么数字相同也不能保证以后不多漏？</summary>
+<p class="sub">严格漏报指假新闻被判真。含弃答未检出还包括假新闻被判为不确定或无效。误报指真新闻被判假。各自使用完整对应类别作分母。</p>
+<p class="sub">“新增”指同一条新闻原来没有这项风险，现在有了。“挽回”含义相反。两数相同只表示净变化为零。样本中没出现的变化，仍可能出现在新题里。净风险上界使用按题独立的保守二项界，配对区间使用 10,000 次重采样。共享证据网址的 AVeriTeC 样本按组处理。</p></details>
+</section>
+<section><div class="row"><h2>查看具体判决变化</h2><select id="filter" aria-label="筛选判决"></select></div>
+<p id="explain" class="sub"></p>
+<div id="list" class="scroll"><table><thead><tr><th>匿名编号</th><th>参考标签</th><th>基线 D</th><th>候选</th><th>正确性变化</th><th>严格漏报</th><th>含弃答</th><th>误报</th></tr></thead><tbody id="cases"></tbody></table></div>
+</section><footer id="foot"></footer></main>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),all=JSON.parse($('data').textContent);
+const meta={liar:['主要外部比较','LIAR-PLUS · 380 条','根据记者核查稿中抽取的片段判断新闻。外部裁决不一定完全由该片段推出。'],
+av:['同题回归','旧 AVeriTeC · 200 条','这些新闻在之前的研究中已见，用来检查变化能否回到历史任务。'],
+av_risk:['同源漏检','新反例 · 180 条','只抽了假新闻，能检查两种漏检。没有真新闻，无法估计误报率和整体准确率。'],
+quantemp:['数字与时间','QuanTemp · 200 条','用检索片段检查数量、时间和比较关系。成绩也受检索质量影响。']};
+const defs={strict:['错误判真',10],missed:['含弃答未检出',15],fp:['真实判假',25]};
+const labels={SUPPORTED:'真',REFUTED:'假',NOT_ENOUGH_INFO:'不确定',INVALID:'无效'};
+const checks={all:['全部',r=>true],changed:['判决变化',r=>r[3]!==r[4]],win:['改对',r=>r[5]>0],loss:['改错',r=>r[5]<0],strict:['新增严格漏报',r=>r[6]>0],missed:['新增含弃答未检出',r=>r[7]>0],fp:['新增误报',r=>r[8]>0],remain:['仍未检出',r=>r[2]==='REFUTED'&&r[3]!=='REFUTED'&&r[4]!=='REFUTED']};
+let panel='liar';
+const fmt=x=>Number(x).toFixed(1),pct=x=>fmt(x*100)+'%',sg=x=>(x>0?'+':'')+fmt(100*x),interval=x=>sg(x[0])+' 至 '+sg(x[1]);
+function node(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
+function metric(label,value,n,style){
+ const card=node('div','card '+style);card.append(node('small','',label),node('div','value',pct(value/n)));
+ const bar=node('div','track'),fill=node('div','fg');fill.style.width=100*value/n+'%';bar.append(fill);
+ card.append(bar,node('div','sub',value+' / '+n+' 条'));return card
+}
+function cells(row,values){for(const x of values)row.append(Array.isArray(x)?node('td',x[1],x[0]):node('td','',x))}
+function dir(n,lower=true){return n===0?'m':(lower?n<0:n>0)?'v':'w'}
+function render(){
+ const result=all.panels[panel],a=result.D,b=result.candidate,p=result.pair,risk=panel==='av_risk',key=risk?'missed':'correct',n=a.n;
+ for(const btn of $('panels').children)btn.setAttribute('aria-pressed',String(btn.dataset.id===panel));
+ $('scope').textContent=meta[panel][2];$('heading').textContent=risk?'含弃答未检出率　越低越好':'全样本准确率　越高越好';
+ const delta=(b[key]-a[key])/n,ci=p.delta_ci95[risk?'missed':'accuracy'];
+ $('gate').textContent=risk?'仅评估两种漏检':b.correct*5>n*4?'准确率超过 80%':'准确率未超过 80%';
+ const third=node('div','card');third.append(node('small','','配对变化'),node('div','value '+dir(delta,risk),sg(delta)+' 个百分点'),node('div','sub','95% 区间　'+interval(ci)));
+ $('metrics').replaceChildren(metric('3B 直判 D',a[key],n,''),metric('锁定候选',b[key],n,'teal'),third);
+ $('summary').textContent=risk?'候选在 '+n+' 条反例中检出 '+(n-b.missed)+' 条，判真 '+b.strict+' 条，弃答或无效 '+(b.missed-b.strict)+' 条。':
+ '改对 '+p.wins+' 条，改错 '+p.losses+' 条，双方都答对 '+p.both_correct+' 条，都失分 '+p.both_incorrect+' 条。超过 80% 至少要答对 '+p.minimum_correct+' 条。'+(p.shortfall?'还差 '+p.shortfall+' 条。':'')+(p.additional_for_5pp?'相对基线多答对 5 个百分点还差 '+p.additional_for_5pp+' 条。':'相对增量已达 5 个百分点。');
+ $('cost').textContent='模型计算用时约 '+(result.costs.D.seconds/n).toFixed(2)+' 秒/条 → '+(result.costs.candidate.seconds/n).toFixed(2)+' 秒/条。明确判决 '+a.decided+' → '+b.decided+' 条。';
+ $('risk').replaceChildren();
+ for(const [k,r] of Object.entries(p.risk_changes)){
+ const def=defs[k],v=r.n,row=node('tr'),ok=b[k]<=a[k]&&100*b[k]<=def[1]*v;
+ cells(row,[def[0],a[k]+'/'+v+' · '+pct(a[k]/v),b[k]+'/'+v+' · '+pct(b[k]/v),[sg(r.net/v),dir(r.net)],r.new+' / '+r.removed,interval(p.delta_ci95[k]),['≤'+def[1]+'% 且不升 '+(ok?'✓':'×'),ok?'v':'w']]);$('risk').append(row)
+ }
+ $('range').textContent='按题独立估算，严格漏报和含弃答未检出的净变化单侧 95% 上界分别为 '+['strict','missed'].map(k=>sg(p.risk_changes[k].net_upper95_iid)).join(' 和 ')+' 个百分点。'+(p.risk_changes.strict.pointwise_guarantee?'该规则还保证逐题不新增漏检。':['strict','missed'].every(k=>p.risk_changes[k].nonincrease_supported)?'两项漏检均有不升的证据。':'仍无法排除漏检风险上升。');
+ $('filter').replaceChildren(...Object.entries(checks).filter(([k])=>!(risk&&k==='fp')).map(([k,v])=>new Option(v[0],k)));
+ $('filter').value='changed';showCases()
+}
+function showCases(){
+ const set=all.rows.filter(r=>r[0]===panel),rows=set.filter(checks[$('filter').value][1]);
+ $('explain').textContent='显示 '+rows.length+' / '+set.length+' 条。下方筛选只影响逐题表，顶部指标始终使用完整样本。';$('cases').replaceChildren();
+ for(const r of rows){
+ const tr=node('tr'),effects=r.slice(6,9).map((x,j)=>r[2]!== (j===2?'SUPPORTED':'REFUTED')?'·':[x===0?'无变化':x>0?'新增':'挽回',dir(x)]);
+ cells(tr,[r[1],...r.slice(2,5).map(k=>labels[k]),[r[5]===0?'无变化':r[5]>0?'改对':'改错',dir(r[5],false)],...effects]);$('cases').append(tr)
+ }
+ if(!rows.length){const td=node('td','','没有符合条件的题目');td.colSpan=8;const tr=node('tr');tr.append(td);$('cases').append(tr)}
+ $('list').scrollTop=0;
+}
+for(const [key,def] of Object.entries(meta)){
+ const b=node('button','',def[0]);b.type='button';b.dataset.id=key;b.append(node('span','',def[1]));b.onclick=()=>{panel=key;render()};$('panels').append(b)
+}
+$('foot').textContent='锁定方案 '+all.winner+'。结果按上游参考标签计算。双人语义核对尚未完成，默认仍使用原文直判。';
+$('filter').onchange=showCases;render();
+</script></body></html>

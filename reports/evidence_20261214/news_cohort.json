@@ -1,0 +1,142 @@
+{
+  "code": {
+    "evidence_study/base.py": "168c582167901a1fafcf9442bfa35d4bb28a4c545af08584d83ca879f17de0e5",
+    "evidence_study/numeric_data.py": "81c10b0f9c1955eb2d0e80fbc326015404618d831ffde222dc591156928104b8",
+    "evidence_study/__init__.py": "9e96ee028dea335a940dbdc7a15a9facba19d1ffbe450eb05dbb844bf7a2e700",
+    "docs/EVIDENCE_NUMBERS_DATA.md": "03d062cf69454b577469335f40db39885546e5697ca6a7b83ef5c378fe84ceb0",
+    "direct_study/overlap.py": "eb1243f9e1f156ed525246c005131c4506dda70e5161f8636c0240f5dbde97f5",
+    "direct_study/external.py": "58d32371aeb19d9b1abf6e85738114cf9649cb613cd02a49f7ae4dd4d68ed853",
+    "direct_study/cohorts.py": "ba24e2f2330af9699383be9793c0ebd6db7ba90ca0a73e02baef8db975196a95",
+    "scripts/select_news_structure_validation.py": "617aa6436640b544a53d89219d31315838a59be601df036dd9a4bb6471c64eab"
+  },
+  "sources": {
+    "train_claims_quantemp.json": "4df1543a25416d85e727f206cf4de2c509b30c7db1eb93a62e0ee3968667d626",
+    "train_claimdecomp_evidence_question_mapping.json": "35e6f252ba5e0a00f2e10fc5509086ef7f40bea2894ca0edf24cac59ec09684b",
+    "val_claims_quantemp.json": "49ad37aea769714a0cf53beacd74f78d18f81b95df9d0d2bf578e2457454ccd3",
+    "val_claimdecomp_evidence_question_mapping.json": "3f75cd545afcbb7746c42b5fbe45124d7a3634224576f8606633589ac5f22d4b"
+  },
+  "prior": "5ca3cdf87e4333bcfb536029a5d369172986570e74b40e18d3fda2fdf72e80d9",
+  "audit": {
+    "val": {
+      "raw": 3084,
+      "misaligned_positions": 164,
+      "not_endpoint": 841,
+      "not_binary": 670,
+      "not_unique": 22,
+      "SUPPORTED": 200,
+      "REFUTED": 902,
+      "same_claim": 141,
+      "unsuitable_claim": 50,
+      "same_article": 76,
+      "no_admissible_evidence": 61,
+      "shared_passage": 58,
+      "similar_claim": 63
+    },
+    "train": {
+      "raw": 9935,
+      "misaligned_positions": 0,
+      "not_endpoint": 2708,
+      "not_binary": 2339,
+      "not_unique": 12,
+      "REFUTED": 2348,
+      "same_article": 276,
+      "same_claim": 396,
+      "SUPPORTED": 529,
+      "similar_claim": 356,
+      "no_admissible_evidence": 318,
+      "shared_passage": 515,
+      "unsuitable_claim": 138
+    }
+  },
+  "plan": {
+    "new": {
+      "n": 700,
+      "strata": {
+        "extra": {
+          "temporal": {
+            "REFUTED": 125
+          },
+          "statistical": {
+            "REFUTED": 129
+          },
+          "interval": {
+            "REFUTED": 42
+          },
+          "comparison": {
+            "REFUTED": 4
+          }
+        },
+        "main": {
+          "comparison": {
+            "REFUTED": 28,
+            "SUPPORTED": 28
+          },
+          "interval": {
+            "REFUTED": 30,
+            "SUPPORTED": 30
+          },
+          "statistical": {
+            "REFUTED": 73,
+            "SUPPORTED": 73
+          },
+          "temporal": {
+            "SUPPORTED": 69,
+            "REFUTED": 69
+          }
+        }
+      },
+      "inputs": "35ec72714e8b60125bfb411ad387e360f9b371e6d64b4faae7da55681f3828d7",
+      "key": "d7227bc8988d1a05134102e88314a58c696e9c396223549db87173e099551f51"
+    },
+    "fit": {
+      "n": 796,
+      "strata": {
+        "fit": {
+          "comparison": {
+            "REFUTED": 44,
+            "SUPPORTED": 44
+          },
+          "statistical": {
+            "REFUTED": 136,
+            "SUPPORTED": 136
+          },
+          "temporal": {
+            "REFUTED": 123,
+            "SUPPORTED": 123
+          },
+          "interval": {
+            "REFUTED": 95,
+            "SUPPORTED": 95
+          }
+        }
+      },
+      "inputs": "3923411385d8611270c9a446a3849936255bfd4ff376f42ba3558f261d001d87",
+      "key": "6054d0faf6ec0cd4b458ddf294a8bc773d4f57863b7f470897549e80e0d7edd9"
+    },
+    "dev": {
+      "n": 262,
+      "strata": {
+        "dev": {
+          "statistical": {
+            "REFUTED": 45,
+            "SUPPORTED": 45
+          },
+          "temporal": {
+            "REFUTED": 41,
+            "SUPPORTED": 41
+          },
+          "comparison": {
+            "SUPPORTED": 14,
+            "REFUTED": 14
+          },
+          "interval": {
+            "SUPPORTED": 31,
+            "REFUTED": 31
+          }
+        }
+      },
+      "inputs": "e39b702aef443e7614705d0581e64091460e3d58e5dcc0bb3e70c2bf336a485c",
+      "key": "d447f89020b3b1462760668accbcdcf4a442f1bc865e7b1208f0cd77883f7dc7"
+    }
+  }
+}

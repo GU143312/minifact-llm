@@ -1,0 +1,176 @@
+{
+  "ledger": "76e89ddea48ca4701a5e9895d6c8e0d7d1f4c05527a456bfa9efcfee4ddbc2ea",
+  "selection": false,
+  "exploratory": true,
+  "groups": {
+    "main": {
+      "n": 134,
+      "methods": {
+        "C": {
+          "direct": {
+            "SUPPORTED": {
+              "n": 15,
+              "correct": 2,
+              "abstain": 6,
+              "answers": {
+                "NOT_ENOUGH_INFO": 6,
+                "REFUTED": 7,
+                "SUPPORTED": 2
+              }
+            },
+            "REFUTED": {
+              "n": 3,
+              "correct": 1,
+              "abstain": 0,
+              "answers": {
+                "SUPPORTED": 2,
+                "REFUTED": 1
+              }
+            }
+          },
+          "classifier": {
+            "SUPPORTED": {
+              "n": 52,
+              "correct": 43,
+              "abstain": 0,
+              "answers": {
+                "SUPPORTED": 43,
+                "REFUTED": 9
+              }
+            },
+            "REFUTED": {
+              "n": 64,
+              "correct": 64,
+              "abstain": 0,
+              "answers": {
+                "REFUTED": 64
+              }
+            }
+          }
+        },
+        "H": {
+          "direct": {
+            "SUPPORTED": {
+              "n": 7,
+              "correct": 2,
+              "abstain": 0,
+              "answers": {
+                "REFUTED": 5,
+                "SUPPORTED": 2
+              }
+            },
+            "REFUTED": {
+              "n": 3,
+              "correct": 2,
+              "abstain": 0,
+              "answers": {
+                "SUPPORTED": 1,
+                "REFUTED": 2
+              }
+            }
+          },
+          "classifier": {
+            "SUPPORTED": {
+              "n": 60,
+              "correct": 49,
+              "abstain": 0,
+              "answers": {
+                "SUPPORTED": 49,
+                "REFUTED": 11
+              }
+            },
+            "REFUTED": {
+              "n": 64,
+              "correct": 62,
+              "abstain": 0,
+              "answers": {
+                "REFUTED": 62,
+                "SUPPORTED": 2
+              }
+            }
+          }
+        }
+      },
+      "new_false_approvals": [
+        {
+          "case": "f547f548e003ec36",
+          "D": "SUPPORTED",
+          "C": "REFUTED",
+          "H": "SUPPORTED",
+          "origin_C": "classifier",
+          "origin_H": "direct"
+        }
+      ],
+      "missed_supported_reading": {
+        "support": 2,
+        "unread": 12,
+        "insufficient": 7,
+        "ambiguous": 1
+      }
+    },
+    "extra": {
+      "n": 145,
+      "methods": {
+        "C": {
+          "direct": {
+            "REFUTED": {
+              "n": 2,
+              "correct": 1,
+              "abstain": 1,
+              "answers": {
+                "NOT_ENOUGH_INFO": 1,
+                "REFUTED": 1
+              }
+            }
+          },
+          "classifier": {
+            "REFUTED": {
+              "n": 143,
+              "correct": 137,
+              "abstain": 0,
+              "answers": {
+                "REFUTED": 137,
+                "SUPPORTED": 6
+              }
+            }
+          }
+        },
+        "H": {
+          "direct": {
+            "REFUTED": {
+              "n": 2,
+              "correct": 0,
+              "abstain": 1,
+              "answers": {
+                "NOT_ENOUGH_INFO": 1,
+                "SUPPORTED": 1
+              }
+            }
+          },
+          "classifier": {
+            "REFUTED": {
+              "n": 143,
+              "correct": 137,
+              "abstain": 0,
+              "answers": {
+                "REFUTED": 137,
+                "SUPPORTED": 6
+              }
+            }
+          }
+        }
+      },
+      "new_false_approvals": [
+        {
+          "case": "6a741ef19c1008e5",
+          "D": "SUPPORTED",
+          "C": "REFUTED",
+          "H": "SUPPORTED",
+          "origin_C": "classifier",
+          "origin_H": "direct"
+        }
+      ],
+      "missed_supported_reading": {}
+    }
+  }
+}

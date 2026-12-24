@@ -1,0 +1,87 @@
+{
+  "reviewer": "Agent",
+  "human_confirmed": false,
+  "scope": "After seeing the historical results, for error analysis only. The extra FP is already in change_review.json. No labels in this file affect scoring.",
+  "cases": {
+    "MFN-1907": {
+      "label": "I",
+      "tag": "location",
+      "reason": "E1 的范围是英国，答案列出建筑或机构，未在问答中给出伦敦的地点关系。"
+    },
+    "MFN-2118": {
+      "label": "I",
+      "tag": "identity",
+      "reason": "E1、E2 评价新闻来源，E3 只笼统肯定报道是否相符，没有列出原句涉及的具体人数、时间和事件细节。"
+    },
+    "MFN-1748": {
+      "label": "I",
+      "tag": "scope",
+      "reason": "E2 只说研究者提到过视觉错觉与压力，没有说明其观点，更未建立原句中的指示关系。"
+    },
+    "MFN-2414": {
+      "label": "I",
+      "tag": "time",
+      "reason": "E1 从就职起算，原句从当选起算，不能用不同起点的数量判定。"
+    },
+    "MFN-0116": {
+      "label": "I",
+      "tag": "event",
+      "reason": "E1、E2 只确认当日出现过报道，没有报道内容，无法确认当日原句所说事件。"
+    },
+    "MFN-0225": {
+      "label": "I",
+      "tag": "scope",
+      "reason": "E1 只描述一般性的作用，未证明原句指定情形下一定会出现所说结果。"
+    },
+    "MFN-2821": {
+      "label": "A",
+      "tag": "scope",
+      "reason": "免费交通可能指无条件个人福利，也可能指合规公务费用报销。E1–E6 仅说明有条件报销及限额。"
+    },
+    "MFN-1770": {
+      "label": "I",
+      "tag": "time",
+      "reason": "E1、E2 都有直接否定线索，但两问没有限定原句所说的特定任期。按严格时间覆盖暂记不足，需复核否定所覆盖的时期。"
+    },
+    "MFN-2844": {
+      "label": "I",
+      "tag": "denominator",
+      "reason": "E1 分别提供缓冲库存累计采购、国内采购和结余。给定题目没有厘清这些口径与原句中采购量的对应关系。"
+    },
+    "MFN-0209": {
+      "label": "I",
+      "tag": "scope",
+      "reason": "E1、E2 只有两年向邻国出口食品的数量，无法推出两段任期内全国农业产出的变化。"
+    },
+    "MFN-0799": {
+      "label": "S",
+      "tag": "comparison",
+      "reason": "E1 直接回答了原句比较的方向。只核对该答案与原句的文字关系，不外推到其他人群或时期。"
+    },
+    "MFN-2103": {
+      "label": "A",
+      "tag": "scope",
+      "reason": "E1–E3 使用外部评价、定罪数和指数等不同标准，原句中显著进步的衡量标准并不唯一。"
+    },
+    "MFN-1872": {
+      "label": "I",
+      "tag": "attribution",
+      "reason": "E1 引文中的法案没有独立指明，发言时间也没有给出，不能确定是否在所称任期说到同一项法案。"
+    },
+    "MFN-2726": {
+      "label": "I",
+      "tag": "denominator",
+      "reason": "E1 给出两个金额，未同时说明欧盟部分、总收入和对应会计年度，无法核对 80% 的分母。"
+    },
+    "MFN-2079": {
+      "label": "S",
+      "tag": "quantity",
+      "reason": "E1 的四人中一人和原句的 25% 等价，分母和所指人群一致。"
+    },
+    "MFN-2804": {
+      "label": "R",
+      "tag": "quantity",
+      "reason": "按 E2 的字面数值，起始年度金额与原句不相容。E3 与终值一致。E2 本身也可能有错，应复核来源，不能据此改写基准标签。"
+    }
+  }
+}

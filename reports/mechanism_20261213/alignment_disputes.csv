@@ -1,0 +1,15 @@
+﻿case,prediction_index,accepted,possible_facts,prior_atomic,prior_faithful,current_facts,atomic,faithful,rationale,human_status
+AS-003,1,False,f2,True,False,,True,False,第二项把承担费用者换成集会，关系错置。该项被拒，仍评原子性与忠实性。,pending
+AS-012,1,True,f2,False,,,False,False,第二项单独没有奶价对象，原文相邻项未作为依赖交给它。严格口径不补足对象。,pending
+AS-020,1,True,f2,False,,,False,False,第二项从 asks 开始，无可解析主语或上下文，不按完整请求计。,pending
+AS-021,1,True,f2,False,False,,False,False,第二项缺主体与必须履行的情态，不能只凭十四天识别整条义务。,pending
+AS-028,1,True,f2,False,False,,False,False,第二项缺主语，两项均丢失适用时期。,pending
+AS-030,0,True,f1,True,False,f1,True,False,保留当局实施暴行这一核心，未保留造成不公的限定，记核心命中、限定未命中。,pending
+AS-031,0,True,f1,True,False,,True,False,未说明指南面向复课，缺区分该事件的必要内容，不以泛称发布指南命中。,pending
+AS-032,0,True,f1,False,False,,False,False,三个片段都没有对应法案这一主语，未重建上下文，不能按独立主张计。,pending
+AS-032,1,True,f2,False,False,,False,False,三个片段都没有对应法案这一主语，未重建上下文，不能按独立主张计。,pending
+AS-032,2,True,f3,False,False,,False,False,三个片段都没有对应法案这一主语，未重建上下文，不能按独立主张计。,pending
+AS-040,0,True,,,False,f1 f4,False,False,第一项按冻结参考涉及签署及随后变化两项，非原子。其余片段缺指代或谓词，未擅自合并计分。,pending
+AS-040,1,True,f2,False,False,,False,False,第一项按冻结参考涉及签署及随后变化两项，非原子。其余片段缺指代或谓词，未擅自合并计分。,pending
+AS-049,0,True,f1,False,False,,False,False,they 的所指与独立时点均已丢失，不能仅凭数量匹配。,pending
+AS-051,1,True,f2,False,False,,False,False,第二项 all of which 没有先行项，指控内容无法独立恢复。,pending

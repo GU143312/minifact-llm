@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MiniFact · 准确率与漏检</title>
+<style>
+:root{--teal:#01685d;--red:#a13b25;--ink:#132e37;--muted:#526873;--line:#d4dfdf;--soft:#e6f3f0}
+*{box-sizing:border-box}body{margin:0;background:#f5f6f3;color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1170px;padding:28px 32px 40px;margin:auto}header{display:flex;align-items:start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+small,.note,footer{color:var(--muted);font-size:13px}h1{font-size:clamp(25px,4vw,36px);line-height:1.35;letter-spacing:-.03em;margin:9px 0}h2{font-size:19px;margin:0 0 9px}p{margin:6px 0}b{font-weight:650}
+.eyebrow{color:var(--teal);font-size:13px;letter-spacing:.09em;font-weight:700}section{background:white;border:1px solid var(--line);padding:20px;margin:16px 0;border-radius:12px}
+button,select,input{font:inherit;color:inherit;border:1px solid #a8b9bd;border-radius:7px;padding:7px 12px;background:white;max-width:100%}button,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e0962a;outline-offset:1px}
+button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}button:hover{box-shadow:0 0 0 2px #97cdc3}label{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.wrap{overflow-x:auto;margin-top:12px}table{width:100%;border-spacing:0;text-align:right;white-space:nowrap;font-size:14px}th,td{padding:8px 10px;border-top:1px solid #e3e9e9}th{font-weight:600;font-size:13px;background:#f2f6f5;color:var(--muted)}th:first-child,td:first-child{text-align:left}tr.active{background:var(--soft)}td button{padding:3px 8px;font-size:14px;font-weight:650}td span{display:block;font-size:12px;color:var(--muted)}.good{color:var(--teal);font-weight:650}.bad{color:var(--red);font-weight:650}
+#decision{background:#153c46;color:white;padding:15px 20px;border-radius:10px;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
+#focus{margin-top:14px}#focus strong{font-size:21px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.metric{border-top:2px solid #abc9c4;padding-top:7px}.metric b{font-size:21px;display:block}
+svg{width:100%;max-height:236px;display:block;margin-top:10px}svg text{font-size:12px;fill:var(--muted)}details{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600}
+blockquote{padding:10px 14px;border-left:3px solid var(--teal);background:#f4f8f8;margin:12px 0}details p{padding:4px 12px}footer{padding:8px 2px 0}
+nav{display:flex;gap:7px;flex-wrap:wrap}.mobile{display:none}
+@media(max-width:800px){.mobile{display:block}.grid{grid-template-columns:1fr;gap:18px}main{padding:18px 12px}section{padding:14px}td,th{padding:7px}td:first-child,th:first-child{position:sticky;left:0;background:white}tr.active td:first-child{background:var(--soft)}body{font-size:14px}}
+@media print{button,select,input{border:0}.wrap{overflow:visible}section{break-inside:avoid}main{padding:0}.grid{display:block}details:not([open]){display:none}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="eyebrow">MINIFACT　 /　研究记录　 2026.12.14</div><h1>准确率提高时，漏检变了吗？</h1>
+<p>目标为整条新闻准确率严格超过 80%，并同时守住两种漏检风险和误报。</p></div>
+<div><small>旧基线　FP16 · 200 条历史新闻</small><div style="font-size:27px;font-weight:650">72.0% <small>144 / 200</small></div></div></header>
+<div id="decision"></div>
+<section>
+<div class="row"><h2>同一批新闻，逐项与直判比较</h2><nav id="tabs"></nav></div>
+<p class="note" id="scope"></p>
+<small class="mobile">左右滑动表格可查看全部指标。</small>
+<div class="wrap"><table><thead><tr><th>选方法看详情</th><th>准确率</th><th>严格漏报</th><th>含弃答未检出</th><th>误报</th><th>明确判决</th><th>秒 / 条</th><th>相对直判</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">严格漏报是把错误判真。含弃答未检出还包括未判定的反例。误报是把真实判假。绿字表示该项改善，红字表示该项变差。E、B 仅供诊断。</p>
+</section>
+<section class="grid">
+<div><h2 id="which"></h2><p id="desc"></p><div class="metrics" id="metrics"></div><p id="focus"></p><p id="changes" class="note"></p></div>
+<div><h2>少答一些题，留下的判决更准吗？</h2>
+<div id="plot"></div>
+<div class="row"><label>开发分位 <select id="cut"><option value="all">不筛选</option><option value="0">最低分</option><option value="10">第 10 百分位</option><option value="20">第 20 百分位</option></select></label><span class="note" id="kind"></span></div>
+<p id="point" aria-live="polite"></p><p class="note">横轴为全样本覆盖率，纵轴为保留判决的错误率。筛掉的题视为弃答。曲线只用于诊断，不能替代上表的全分母成绩。</p></div>
+</section>
+<section id="bounds">
+<h2>为什么保守纠错只能改动部分答案？</h2>
+<p id="bottleneck"></p>
+<div class="wrap"><table><thead><tr><th>条件</th><th>判对真新闻</th><th>判对错误新闻</th><th>全体正确数</th><th>占比</th></tr></thead><tbody id="ceilings"></tbody></table></div>
+<p class="note">后面三行是看过答案后为每题假设最有利情形的上限。只修格式时，保留首位置分数和其他合法答案。只放宽分数时，保留投票和回退规则。各上限不能相加，也不能用于宣称实际准确率。</p>
+</section>
+<section>
+<div class="row"><h2>逐题查看变化</h2><span id="total" aria-live="polite"></span></div>
+<p class="note" id="reviewNote">10 条变化都来自原先的弃答。9 条命中基准标签，其中 8 条有先前的 Agent 评审。按所给问答，5 条证据不足，2 条有歧义，1 条在特定口径下能反驳。展开可看具体理由。没有改动标签。</p>
+<div class="filters"><select aria-label="按变化筛选" id="filter"><option value="change">判断发生变化</option><option value="win">改对</option><option value="loss">改错</option><option value="strict">新增严格漏报</option><option value="missed">新增未检出</option><option value="fp">新增误报</option><option value="invalid">涉及格式失败</option><option value="both_incorrect">双方均失分</option><option value="all">全部</option></select>
+<input type="search" id="query" aria-label="搜索编号或原句" placeholder="输入编号或原句片段"></div>
+<div id="cases"></div>
+</section>
+<footer>历史与开发新闻均已曝光。原始标签继承自 AVeriTeC，证据为固定问答。没有进行新的独立验证。直接判断仍为默认方案。<br>
+原始新闻由 Michael Sejr Schlichtkrull、Zhijiang Guo、Andreas Vlachos 提供，沿用 CC BY-NC 4.0。已筛选参考问答并添加模型判决。此页面离线使用，不发送数据。</footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {stats:s,pairs,cases,curves,bounds,reasons,notes,remaining}=JSON.parse($('data').textContent);
+const gaps={unresolved:'保守纠错仍失分的 45 条',strict_miss:'严格漏报 12 条',refuted_abstain:'弃答的反例 8 条',false_alarm:'全部误报 15 条',supported_abstain:'弃答的正例 10 条'};
+for(const [value,text] of Object.entries(gaps))$('filter').add(new Option(text,value));
+const names={D:'直接判断',E:'证据前置',B:'强制二选一',Q:'连读问答',L:'六个示例',PAIR:'双向提问',VOTE:'五票合议',CAL:'分数校准',SAFE:'只允许改为反驳',RESCUE:'保守纠错和补答'};
+const expl={D:'原句、背景和全部固定问答直接交给模型。',E:'只改变原始输入中各字段的位置。',B:'要求从真假中选择更可能的一项，检查猜答的代价。',Q:'结合问题解释答案，保留无法确定的选项。',L:'在连读问答的基础上增加六个虚构示例。',PAIR:'分别问证据能否支持原句、能否指出实质错误。只接受唯一肯定的方向。',VOTE:'五种读法至少三票一致才作明确判断。',CAL:'在已曝光的 80 条上拟合逻辑回归，用固定阈值判断或弃答。',SAFE:'只有在双向提问反驳且其他三票至少两票反驳时，才把原判改为假。',RESCUE:'保留已经判假的题，其他题用分数与投票共同决定能否改判。'};
+const words={SUPPORTED:'支持',REFUTED:'反驳',NOT_ENOUGH_INFO:'弃答',INVALID:'无效'};
+const kind={mean_generated_verdict_logprob:'生成判决词平均 logprob',fitted_score_for_returned_class:'回归分数',vote_fraction_for_returned_class:'票数比例',not_defined:'无统一分数'};
+const pct=x=>(x*100).toFixed(1)+'%';
+const num=(v,n)=>pct(v/n)+'<span>'+v+' / '+n+'</span>';
+const delta=n=>(n>0?'+':'')+n;
+const selected=s.selected_on_dev;
+let stage=s.history?'history':'dev', method=selected||'D';
+const baseline=s.history.summary.D,chosen=s.history.summary[selected];
+const head='旧 '+baseline.n+' 条上，准确率从 '+pct(baseline.correct/baseline.n)+' 升到 '+pct(chosen.correct/chosen.n)+'。含弃答未检出减少 '+(baseline.missed-chosen.missed)+' 条，误报增加 '+(chosen.fp-baseline.fp)+' 条。距离超过 80% 还差 '+(s.history.bounds.required_for_over_80-chosen.correct)+' 条。';
+$('decision').textContent=head+'　默认保留直判。';
+function element(tag,parent,text,css=''){
+ const node=document.createElement(tag);node.textContent=text;node.className=css;parent.append(node);return node;
+}
+function paint(){
+ const group=s[stage],summary=group.summary,d=summary.D,n=d.n;
+ $('tabs').replaceChildren();
+ for(const k of Object.keys(cases)){
+  const b=element('button',$('tabs'),k==='dev'?'开发筛选 · 56':'历史回归 · 200');
+  b.setAttribute('aria-pressed',k===stage);
+  b.onclick=()=>{stage=k;method=selected||'D';$('query').value='';$('cut').value='all';paint()};
+ }
+ $('scope').textContent='Qwen2.5-3B-Instruct · BF16　支持和反驳各 '+d.supported+' 条。严格超过 80% 需答对 '+group.bounds.required_for_over_80+' 条。弃答和无效均计为失分。';
+ $('rows').replaceChildren();
+ for(const [m,a] of Object.entries(summary)){
+  const tr=element('tr',$('rows'),'',m===method?'active':'');
+  const btn=element('button',element('td',tr,''),m+'　'+names[m]);btn.setAttribute('aria-pressed',method===m);
+  btn.onclick=()=>{method=m;$('cut').value='all';paint()};
+  for(const [key,den] of [['correct',n],['strict',d.refuted],['missed',d.refuted],['fp',d.supported],['decided',n]]){
+   const signed=(a[key]-d[key])*(key==='correct'?1:-1);
+   const td=element('td',tr,'',key==='decided'||!signed?'':signed>0?'good':'bad');td.innerHTML=num(a[key],den)
+  }
+  element('td',tr,(a.seconds/n).toFixed(2));
+  element('td',tr,m==='D'?'基线':['B','E'].includes(m)?'诊断':group.methods[m].relative_gate?'通过相对筛选':'未通过');
+ }
+ const a=summary[method],z=group.methods[method],p=z.paired;
+ $('which').textContent=method+'　'+names[method];
+ $('desc').textContent=expl[method];
+ $('metrics').replaceChildren();
+ for(const [name,v] of [['改对 / 改错',p?p.wins+' / '+p.losses:'基线'],['净增正确',delta(a.correct-d.correct)+' 条'],['弃答 / 无效',a.abstain+' / '+a.invalid],['距超过 80% 还差',Math.max(0,group.bounds.required_for_over_80-a.correct)+' 条']]){
+  const e=element('div',$('metrics'),name,'metric');element('b',e,v)
+ }
+ $('focus').textContent=p?'准确率差的配对 95% 区间为 '+p.delta_ci95.accuracy.map(x=>(100*x).toFixed(1)).join(' 至 ')+' 个百分点。':'所有差值都与同一批上的直判比较。';
+ $('changes').textContent=(p?'新增 / 挽回　'+['strict','missed','fp'].map((k,i)=>['严格漏报','含弃答未检出','误报'][i]+' '+p.risk_changes[k].new+' / '+p.risk_changes[k].removed).join('，')+'。':'')+'共 '+z.affected_by_invalid+' 条涉及无效输出，回退 '+z.fallbacks+' 条。';
+ const full=stage==='history'&&method==='RESCUE';
+ for(const o of $('filter').options)if(o.value in gaps)o.hidden=o.disabled=!full;
+ if(!full&&$('filter').value in gaps)$('filter').value='change';
+ if(method==='D')$('filter').value='both_incorrect';else if($('filter').value==='both_incorrect')$('filter').value='change';
+ ceilings();plot();showCases()
+}
+function ceilings(){
+ $('bounds').hidden=method!=='RESCUE';
+ if($('bounds').hidden)return;
+ const a=bounds[stage].classes,r=a.all.reasons;
+ $('bottleneck').textContent='直判失分的 '+(a.all.n-a.all.baseline_correct)+' 条中，'+(r.invalid_dependency||0)+' 条因输出无效回退，'+(r.protected_negative||0)+' 条因保留原判假而无法修正，'+(r.vote_gate||0)+' 条票数不满足，'+(r.score_gate||0)+' 条分数未过门槛，实际改对 '+(r.corrected||0)+' 条。原本答对的新闻另有 '+(r.lost||0)+' 条被改错。';
+ $('ceilings').replaceChildren();
+ for(const [k,label] of [['chosen_correct','实测结果'],['flexible_format','只修格式的上限'],['flexible_scores','只放宽分数的上限'],['flexible_both','两者同时放宽的上限']]){
+  const r=element('tr',$('ceilings'),'');element('td',r,label);
+  for(const y of ['SUPPORTED','REFUTED','all'])element('td',r,a[y][k]+' / '+a[y].n);
+  element('td',r,pct(a.all[k]/a.all.n))
+ }
+}
+function plot(){
+ const z=s[stage].methods[method],p=z.selective;
+ const points=curves[stage+method]||[];
+ const entry=$('cut').value==='all'?p.unfiltered:p.policy[$('cut').value];
+ $('cut').disabled=!points.length;$('kind').textContent=kind[z.score_type];
+ $('plot').replaceChildren();
+ if(points.length){
+  const x=u=>40+360*u,y=v=>176-158*v;
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 424 204');svg.setAttribute('aria-label','覆盖率与保留错误率');
+  for(const v of [0,.25,.5,.75,1]){
+   svg.innerHTML+='<line x1="40" x2="400" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#d8e1e2"/><text x="34" y="'+(y(v)+4)+'" text-anchor="end">'+100*v+'%</text><text x="'+x(v)+'" y="197" text-anchor="middle">'+100*v+'%</text>'
+  }
+  svg.innerHTML+='<polyline fill="none" stroke="#01685d" stroke-width="2.2" points="'+points.map(([u,v])=>x(u)+','+y(v)).join(' ')+'"/>';
+  if(entry&&entry.kept)svg.innerHTML+='<circle cx="'+x(entry.coverage)+'" cy="'+y(entry.retained_error)+'" r="5.5" fill="#b0472c" stroke="white"/>';
+  $('plot').append(svg)
+ }else element('p',$('plot'),'该组合没有统一的判决分数，仅显示原始覆盖。');
+ const v=entry||p.unfiltered;
+ const unscored=p.unfiltered.kept-p.n_scored_binary;
+ $('point').textContent='保留 '+v.kept+' 条，覆盖 '+pct(v.coverage)+'，保留错误率 '+(v.kept?pct(v.retained_error):'无分母')+'。全体反例中未检出 '+v.missed+' 条。'+(unscored&&points.length?'有 '+unscored+' 条明确判决缺少组合分数，使用任一阈值都会排除。':'')
+}
+function showCases(){
+ $('reviewNote').hidden=stage!=='history'||method!=='RESCUE';
+ const filter=$('filter').value,q=$('query').value.toLowerCase().trim();
+ const selectedRows=pairs.filter(r=>r.method===method&&r.stage===stage&&
+ (filter==='all'||filter===r.transition||filter==='change'&&r.direct!==r.predicted||filter==='invalid'&&r.invalid_readings||r['delta_'+filter]==='1'||
+ stage==='history'&&method==='RESCUE'&&remaining[r.id]&&(filter==='unresolved'||remaining[r.id].kind===filter))&&
+ (r.id+' '+cases[stage][r.id][0]).toLowerCase().includes(q));
+ $('total').textContent=selectedRows.length+' 条';$('cases').replaceChildren();
+ if(!selectedRows.length)element('p',$('cases'),'本筛选条件下没有记录。','note');
+ for(const r of selectedRows){
+  const d=element('details',$('cases'),'');
+  const [source,qa]=cases[stage][r.id];
+  element('summary',d,r.id+'　基准 '+words[r.benchmark]+'　直判 '+words[r.direct]+' → '+method+' '+words[r.predicted],r.transition==='win'?'good':r.transition==='loss'?'bad':'');
+  if(method==='RESCUE'){
+   const why={retained:'保持正确',lost:'原先正确，改判后失分',corrected:'已改对',protected_negative:'保留原判假，无法纠正误报',invalid_dependency:'因无效输出回退',vote_gate:'未达到需要的票数或反驳条件',score_gate:'分数未达到修正门槛'};
+   element('p',d,why[reasons[stage+r.id]],'note')
+  }
+  element('blockquote',d,source);
+  const note=stage==='history'&&method==='RESCUE'&&notes[r.id];
+  if(note){
+   const label={A:'有歧义',I:'证据不足',R:'可反驳',S:'可支持'}[note.review.label];
+   element('p',d,(note.old_id?'先前 Agent 评审 '+note.old_id:'本轮看到结果后由 Agent 复核')+'　'+label+'　'+note.review.reason);
+  }else if(stage==='history'&&method==='RESCUE'&&remaining[r.id]){
+   const e=remaining[r.id],label={A:'有歧义',I:'证据不足',R:'可反驳',S:'可支持'}[e.qa];
+   element('p',d,(e.prior_id?'先前 Agent 评审 '+e.prior_id:'本轮看到结果后由 Agent 复核')+'　'+label+'　'+e.reason)
+  }
+  if(r.invalid_readings)element('p',d,'无效调用　'+r.invalid_readings,'bad');
+  qa.forEach(([q,a],i)=>{element('p',d,'Q'+(i+1)+'　'+q,'note');element('p',d,a)})
+ }
+}
+$('cut').onchange=plot;$('query').oninput=showCases;$('filter').onchange=showCases;paint()
+</script>
+</body>
+</html>

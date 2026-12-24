@@ -1,0 +1,83 @@
+{
+  "benchmark_n": 200,
+  "recorded_unique_event_keys": 200,
+  "strata": [
+    100,
+    100
+  ],
+  "intervals": {
+    "net": {
+      "percentage_points": -13.0,
+      "ci95": [
+        -19.5,
+        -6.5
+      ]
+    },
+    "empty_vs_direct": {
+      "percentage_points": -4.5,
+      "ci95": [
+        -9.5,
+        0.5
+      ]
+    },
+    "extraction_average": {
+      "percentage_points": -9.5,
+      "ci95": [
+        -13.75,
+        -5.25
+      ]
+    },
+    "checks_average": {
+      "percentage_points": 1.0,
+      "ci95": [
+        -2.25,
+        4.5
+      ]
+    },
+    "interaction": {
+      "percentage_points": 5.0,
+      "ci95": [
+        -1.0,
+        11.0
+      ]
+    },
+    "full_vs_length": {
+      "percentage_points": -7.5,
+      "ci95": [
+        -13.0,
+        -1.5
+      ]
+    },
+    "full_vs_extract": {
+      "percentage_points": 3.5,
+      "ci95": [
+        -1.5,
+        8.5
+      ]
+    },
+    "full_vs_checks": {
+      "percentage_points": -7.0,
+      "ci95": [
+        -12.0,
+        -2.5
+      ]
+    },
+    "support_difference": {
+      "percentage_points": -41,
+      "ci95": [
+        -51,
+        -31
+      ]
+    },
+    "refute_difference": {
+      "percentage_points": 15,
+      "ci95": [
+        7,
+        23
+      ]
+    }
+  },
+  "seed": 42,
+  "replicates": 10000,
+  "scope": "Paired percentile, unadjusted exploratory contrasts. No new events. Event keys are historical annotations and not proof of independence."
+}

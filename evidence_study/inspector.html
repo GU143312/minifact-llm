@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>MiniFact ｜ 同一条新闻，换一份证据</title>
+<style>
+__SKIN__
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 34 31" width="32" height="29" aria-hidden="true"><path fill="#96dfc5" d="M1 4h8v23H1zm12 11h8v12h-8zM25 0h8v27h-8z"/><path d="M12 4l3 3 6-6" fill="none" stroke="#fbca83" stroke-width="2"/></svg>
+      <b lang="en">MiniFact</b><span>实验报告</span><time datetime="2026-12-15">2026.12.14–15</time>
+    </div>
+    <h1>同一条新闻，换一份证据</h1>
+    <p>材料由同一 Agent 核读，双人复核待回收。参与复核请先独立交回再看本页。</p>
+    <nav aria-label="查看实验">
+      <a href="#audit">真例误判</a><a href="#lab">换证据试验</a><a href="#news">数字新闻</a><a href="#series">真实年表</a><a href="#reference">参照检查</a><a href="#revisions">修订对照</a><a href="#tool">动手复算</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<section id="audit">
+  <div class="intro">
+    <div><div class="eyebrow">01 &nbsp; 从旧四组到新数字新闻</div><h2>为什么把真新闻判成了假？</h2></div>
+    <label>切换 C 的抽样组<select id="panel">
+      <option value="false_alarm">真例被判假 · 101 条</option>
+      <option value="undecided">真例被弃答 · 21 条</option>
+      <option value="loss">两类真例失分 · 122 条</option>
+      <option value="control">同来源答对真例抽样 · 122 条</option>
+      <option value="false_accepted">反例被判真 · 60 条</option>
+    </select></label>
+  </div>
+  <p class="soft">真假沿用基准标签。混合分类器 C 在 547 条真新闻里答对了 425 条，判假 101 条，弃答 21 条。下面按当时给出的材料重新看一遍。</p>
+  <article id="relation" aria-live="polite"></article>
+  <div class="two rail">
+    <article>
+      <h3>哪些内容最需要核对</h3><p class="small">每条只计一个主要问题。合计包含下面三项，点选可看分布。</p>
+      <div id="focusText" aria-live="polite"></div><div id="focus"></div>
+    </article>
+    <article class="why">
+      <h3>回看判假的 101 条真新闻</h3>
+      <h4>材料足够，模型仍然判错</h4>
+      <p>先检查模型有没有算错、弄反方向或读漏条件。19 条已有支持却判假的新闻里，18 条由 C 直接判假，1 条沿用 3B 原判。</p>
+      <h4>材料不足，只能核实一部分</h4>
+      <p>例如只给了接种人数，却要核实用了多少剂。此时缺的是人数与剂数的关系。把缺口当成矛盾，会误伤真新闻。</p>
+      <div class="note">如果一律禁止 C 把原本判真的新闻改成假，能挽回 12 条真例，同时会多放过 42 条反例。</div>
+    </article>
+  </div>
+  <article id="defaultBlock">
+    <div class="intro">
+      <h3>两种方法错在同一批新闻上吗？</h3>
+      <div class="filters">
+        <label>新闻来源<select id="basePanel"><option value="history">旧四组</option><option value="main">新数字新闻</option></select></label>
+        <label>失分方式<select id="baseDirection"><option value="rejected">真新闻判假</option><option value="undecided">真新闻弃答</option><option value="approved">假新闻判真</option></select></label>
+      </div>
+    </div>
+    <div id="baseTable" aria-live="polite"></div>
+    <p class="foot">第三行已经计入前两行。支持、反驳均相对于原句。材料由一名 Agent 核读，未评的记录保留在总数中，尚待双人复核。</p>
+  </article>
+  <article id="ratesBlock">
+    <div class="intro">
+      <h3>材料不足时，判错的比例更高吗？</h3>
+      <div class="filters">
+        <label>新数字新闻<select id="rateLabel"><option value="true">全部真例</option><option value="false">全部反例</option></select></label>
+        <label>哪些算错<select id="rateKind"><option value="wrong">明确错判</option><option value="lost">错判加弃答</option></select></label>
+      </div>
+    </div>
+    <div id="rateTable" aria-live="polite"></div>
+    <p class="foot">同一网站和核验点内比较时，每层两侧以较少一侧的样本量为共同权重。仅作描述，两组仍可能有难度差异，补齐材料能带来的收益需要另测。</p>
+  </article>
+  <article id="numericBlock" hidden>
+    <div class="intro">
+      <h3>看到数字时，是哪一步没对上？</h3>
+      <div class="filters">
+        <label>新闻来源<select id="numbersGroup"><option value="old">旧四组</option><option value="new">新数字新闻</option></select></label>
+        <label>原 C 的错误方向<select id="numbersDirection"><option value="rejected">真新闻判假</option><option value="approved">假新闻判真</option></select></label>
+      </div>
+    </div>
+    <div id="numbersTable" aria-live="polite"></div>
+    <p class="foot">三项各按最关键的核验点计数。带数字的新闻也可能缺少动作、归属或因果等其他依据。同一条被换材料多次，仍只算一条新闻。</p>
+  </article>
+  <article class="rail" id="pieceBlock" hidden>
+    <div class="intro">
+      <h3>换掉材料，判决怎么变？</h3>
+      <div class="filters">
+        <label>原 C 的判断与材料<select id="editGroup">
+          <option value="rejected_supported">旧组有支持仍判假</option>
+          <option value="approved_refuted">旧组有反驳仍判真</option>
+          <option value="multi">两段以上、可核验</option>
+          <option value="combination">单段不能核实整句</option>
+          <option value="proper_subset">引用只用到部分段落</option>
+          <option value="old_rejected">旧组全部误报</option>
+          <option value="old_rejected_insufficient">旧组材料不足的误报</option>
+          <option value="old_approved">旧组全部假判真</option>
+          <option value="new_rejected">新数字新闻误报</option>
+          <option value="new_approved">新数字新闻假判真</option>
+        </select></label>
+        <label>判断器<select id="editModel"><option>C</option><option>D</option></select></label>
+      </div>
+    </div>
+    <div id="pieceSummary" aria-live="polite"></div>
+    <p class="foot">错配用同来源其他新闻的材料。留空给统一的无材料提示。选中的引文由同一 Agent 提供，移去所有引用后可能变成空输入。这里看判决的去向，无法从维持原判推断模型没看证据。</p>
+  </article>
+  <article class="rail">
+    <h3>三路读数一致，就该直接采纳吗？</h3>
+    <p class="small">旧组两种 4B 阅读顺序与整段文本推断同时首选真，C 却直接判假的有 37 条。若强制听从这 37 次一致意见，能挽回 6 条真新闻，也会放过 31 条假新闻。</p>
+    <div id="three"></div>
+    <p class="foot">表中第二行同时调整相反方向的 3 次分歧。只改这一步也会多漏掉事实错误。</p>
+  </article>
+  <p class="foot">由单个 Agent 在隐藏逐题结果后核读。支持与否是对材料的诊断，不能证明模型内部原因。配对来源比例的对照样本也可能缺材料。暂未收到本轮双人复核。</p>
+</section>
+<section id="lab" hidden>
+  <div class="intro">
+    <div><div class="eyebrow">02 &nbsp; 120 组虚构条件题</div><h2>只换证据，判断会跟着变吗？</h2></div>
+    <div class="filters">
+      <label>问题类型<select id="kind"></select></label>
+      <label>组内样例<select id="example"></select></label>
+    </div>
+  </div>
+  <div id="experiment">
+    <article class="claim">
+      <div class="split"><b>保持这句话不变</b><span id="asof"></span></div>
+      <p lang="en" id="statement"></p><p id="plain"></p><div id="task"></div>
+    </article>
+    <div class="switch" id="evidence"><button data-y="T">证据 A · 支持</button><button data-y="F">证据 B · 反驳</button><button data-y="U">证据 C · 缺依据</button></div>
+    <div class="two rows">
+      <article><h3>给出的年度数据</h3><div id="records"></div><div id="equation" aria-live="polite"></div></article>
+      <article><h3>模型看完算式后怎么判</h3><div id="answers"></div><p class="small">对号表示与该份证据对应的答案一致。算式来自表中观测，包括缺项提示。没有把最终判断给模型看。</p></article>
+    </div>
+  </div>
+  <article class="rail"><h3>全体 120 组的结果</h3><div id="controls"></div>
+    <p class="foot">每组含支持、反驳和缺依据各一道。解析并核算在固定句型上全对。覆盖 3B 时，程序将缺依据题交回模型，所以这两行分数不同。虚构地点、模板句和完整表头不能代表真实新闻。</p>
+  </article>
+</section>
+<section id="news" hidden>
+  <div class="intro"><div><div class="eyebrow">03 &nbsp; QuanTemp · 项目内留出</div><h2>把新闻答对，同时少漏掉错误</h2></div>
+    <label>切换新闻组<select id="cohort"><option value="main">真假各 200 条</option><option value="extra">另 300 条反例</option></select></label>
+  </div>
+  <article id="coverageStory">
+    <div class="intro"><h3>第一次核查时，缺的是哪一步？</h3>
+      <label>核对对象<select id="coverageGroup"><option value="rejected">误报的真新闻</option><option value="approved">放过的假新闻</option><option value="main">全部主组</option></select></label></div>
+    <div id="sourcePool" aria-live="polite"></div>
+    <div id="comparison"></div>
+    <details id="prospect">
+      <summary>加上弃答，C 的 142 条失分中还有多少值得回查？</summary>
+      <p class="small">只在 400 条主组上回看核查原稿。同一核查对象，且有材料支持真例或反驳假例，才算一条同向线索。数量三类指原核验点为数值、单位或时间。</p>
+      <div id="opportunity"></div>
+      <label>已知答案后做的假设<select id="fixScope">
+        <option value="raw">不改判，保留原始实测</option>
+        <option value="quantity">数量三类全改对</option>
+        <option value="same_target">有同向线索的全部改对</option>
+        <option value="union">两者合计，扣除重复</option>
+      </select></label>
+      <div id="prospectScore" aria-live="polite"></div>
+      <p class="foot">单个 Agent 事后回查。核查稿含答案提示。假设只修正选中题目，其他判决全部不变。没有验证独立采证、额外反例和区间，不能把上限当成实际准确率。</p>
+    </details>
+  </article>
+  <article><h3>只给原有检索段</h3><p id="newsIntro" class="small"></p><div id="newsTable"></div><div class="note" id="decision"></div></article>
+  <article id="limitBlock">
+    <div class="intro">
+      <h3>只修好这三类题，够到目标吗？</h3>
+      <label>起点方法<select id="limitMethod"></select></label>
+    </div>
+    <p class="small">假设勾选的题目全部拿到参考答案，其余题的判断完全不动。点击核验点，查看乐观上限。</p>
+    <div class="switch" id="toggles" aria-label="假设全部答对的题目"></div>
+    <div id="upperBound" aria-live="polite"></div>
+    <p class="foot">每条按原材料核读时的一个首要核验点分组。这里使用已知答案推导上限，包含判错与弃答。实际方法也可能影响组外题目。即使点值够到目标，仍要检验区间、额外反例和人工复核。</p>
+  </article>
+  <article id="taskBlock">
+    <div class="intro">
+      <h3>原 C 失分的 36 条，分别应该再查什么？</h3>
+      <div class="filters">
+        <label>核验点<select id="taskGroup"><option value="*">全部</option><option value="N">数值</option><option value="U">计量</option><option value="Y">时间</option></select></label>
+        <label>失分方式<select id="taskDirection"><option value="*">全部</option><option value="TF">真判假</option><option value="TU">真例弃答</option><option value="FT">假判真</option><option value="FU">反例弃答</option></select></label>
+      </div>
+    </div>
+    <div id="taskBox">
+      <div class="caseSwitch">
+        <button type="button" id="taskBack" aria-label="上一条">‹</button>
+        <label>选择案例<select id="taskItem"></select></label>
+        <button type="button" id="taskNext" aria-label="下一条">›</button>
+      </div>
+      <div id="taskView" aria-live="polite"></div>
+    </div>
+    <p class="foot">这里用同一 Agent 已经封存的记录，列出继续核查的建议。只看检索材料能证明什么，再和参考标签比较。没有另做现实事件裁决。</p>
+  </article>
+  <article class="rail"><div class="intro"><h3>补充核查稿中的数字句</h3>
+    <label>切换判断器<select id="newsModel"><option>C</option><option>D</option></select></label></div>
+    <p class="small" id="coverage"></p><div id="ablation"></div>
+    <div class="note" id="riskNote"></div>
+    <div id="provenance"></div>
+    <p class="foot">这些补充句来自已知相关的核查文章。即使过滤了显式裁决，作者措辞仍可能带有答案线索。这是同一批题上的事后诊断，不能当成新测试成绩。遮挡只作用于程序在补充句里识别出的成分。</p>
+  </article>
+  <article id="queryBlock" hidden>
+    <div class="intro">
+      <h3>证据不动，只换检索词</h3>
+      <div class="filters">
+        <label>切换主组子集<select id="indexGroup">
+          <option value="main">全部 400 条</option>
+          <option value="rejected">原 C 真判假</option>
+          <option value="approved">原 C 假判真</option>
+          <option value="insufficient">原材料不够</option>
+          <option value="no_drop">全程未超长</option>
+        </select></label>
+        <label>查看判断器<select id="indexModel"><option>C</option><option>D</option></select></label>
+      </div>
+    </div>
+    <p class="small">原句、背景和全部检索材料保持不变。另加一行仅含未核实检索词的索引，不提供新事实。对照词和原句实词的个数、字母长度一致。</p>
+    <div id="indexResult" aria-live="polite"></div>
+    <p class="foot">本表面向已测过的题，考察输入的影响。判真多既能挽回真新闻，也可能放过假新闻。字段未识别到时维持原索引。不能由此推出每一条误报都因词汇不匹配。</p>
+  </article>
+</section>
+<section id="series" hidden>
+  <div class="intro"><div><div class="eyebrow">04 &nbsp; TSVer v2 · 年度记录</div><h2>真实新闻里有多少能直接算？</h2></div></div>
+  <article id="real"></article>
+  <article class="rail"><div class="intro"><h3>添加不同信息后的变化</h3>
+    <label>切换判断器<select id="seriesModel"><option>D</option><option>C</option></select></label></div>
+    <div id="factorial"></div>
+    <p class="foot">同一批题反复测量，没有增加独立样本数。作者标出的相关序列名称已给定，本实验不衡量检索。按定义不能合并的第四类单列排除，二类分母再去掉证据不足。表格由项目从原数据整理。数据来自 Marek Strong、Andreas Vlachos 发布的 TSVer v2，沿用 CC BY-SA 4.0。</p>
+  </article>
+  <article>
+    <h3>添加材料以后，原来的整体信息还在吗？</h3>
+    <p class="small">52 条材料超过联合推断的输入长度上限。只改联合推断能否保留，假判真和真判假往不同方向变化。下列数字来自 C，与上面的判断器切换无关。</p>
+    <div id="limits"></div>
+  </article>
+  <article id="boundBlock" hidden>
+    <div class="intro"><h3>同年、同对象、同口径才允许核算</h3>
+      <label>切换样本<select id="sourceSeries"><option value="regression">原题回归</option><option value="transformed">作者人工改写</option></select></label>
+    </div>
+    <div id="newResult" aria-live="polite"></div>
+    <p class="foot">只有程序能确定真假时才将结果交给 D 使用。作者改写题由旧测试题衍生，未给指标名，单独检索可能拿错指标。两组不能合成一个准确率。</p>
+  </article>
+</section>
+<section id="reference" hidden>
+  <div class="intro">
+    <div><div class="eyebrow">05 &nbsp; 15 组对照 · 可复算</div><h2>同一个数字，到底在比什么？</h2></div>
+    <label>切换比较条件<select id="pair"></select></label>
+  </div>
+  <article class="claim">
+    <div class="split"><b>原句和发言时间固定</b><span id="refDate"></span></div>
+    <p lang="en" id="refClaim"></p><p id="translation"></p>
+  </article>
+  <div class="switch" id="variants" aria-label="更换观测数据">
+    <button data-v="T">年表 A · 支持</button><button data-v="F">年表 B · 反驳</button><button data-v="U">年表 C · 缺依据</button>
+  </div>
+  <div class="two rows">
+    <article><h3>按地点与年份查表</h3><div id="refData"></div><p class="small">Linford 为甲地，Whitmere 为乙地。表内只有一个指标。</p></article>
+    <article><h3>按原句条件核对</h3><div id="checkData" aria-live="polite"></div><div class="note" id="howTo"></div></article>
+  </div>
+  <p class="foot">本页仅用虚构年表检查程序。核对时用精确分数，展示时可能四舍五入。三种答案都来自表内观测。这些题只验证已覆盖的比较条件，不加入新闻成绩。</p>
+</section>
+<section id="revisions" hidden>
+  <div class="intro">
+    <div><div class="eyebrow">06 &nbsp; VitaminC · 成对编辑</div><h2>数字不一样，足以反驳原句吗？</h2></div>
+    <label>切换演示<select id="checkChoice"></select></label>
+  </div>
+  <article class="claim">
+    <div class="split"><b>虚构的检查示例</b><span class="small">高亮为程序实际比较的片段</span></div>
+    <div id="pairedText" aria-live="polite"></div>
+  </article>
+  <article id="revisionBlock" hidden>
+    <div class="intro"><h3>固定原句，分别读两个真实版本</h3>
+      <label>切换样本<select id="editTopic">
+        <option value="main">两类数字合并</option><option value="year">疑似年份</option>
+        <option value="number">其他数字</option><option value="context">其他文字改变</option>
+        <option value="missing">支持变不足</option><option value="development">曾经读过的开发题</option>
+      </select></label>
+    </div>
+    <div id="editResult" aria-live="polite"></div>
+    <p class="foot">上面采用 Schuster、Fisch 和 Barzilay 发布的 VitaminC 中真实的百科修订。每对标题和原句相同，分两次单独判断。检查程序只会把支持改成反驳。原来就是误报的真例不会被救回。不能把配对成绩添加到新闻准确率中。</p>
+  </article>
+  <article id="carryBlock" hidden>
+    <h3>把同一规则放回原新闻</h3>
+    <p class="small">下表只列 C 因数值或事件时间冲突被改成假的条数。没有修改模型和原有判卷。</p>
+    <div id="carry"></div>
+    <p class="foot">共有 19 条能在至少一段中做比较。5 条存在局部冲突，均有多段。假设看到任一冲突就改判，C 会多抓住 1 条反例，也会多误报 2 条真新闻。</p>
+  </article>
+  <article id="guardDemo">
+    <div class="intro"><h3>什么情况下应该撤回拦截？</h3>
+      <label>切换虚构例子<select id="safeChoice"></select></label>
+    </div>
+    <p class="small">第一批的新增误报涉及日期边界、比较词和纪年。另有一次把子集换成总数。第二版只允许撤回不稳妥的拦截，新发现的冲突只提示复核。</p>
+    <div id="safeText" aria-live="polite"></div>
+  </article>
+  <article id="guardReport" hidden>
+    <div class="intro"><h3>换一批修订，能否少错拦？</h3>
+      <div class="filters">
+        <label>第二批样本<select id="guardSet">
+          <option value="main">数字改动合并</option><option value="year">疑似年份</option>
+          <option value="number">其他数字</option><option value="context">其他文字</option>
+          <option value="missing">支持变不足</option>
+        </select></label>
+        <label>判断器<select id="guardModel"><option>C</option><option>D</option></select></label>
+      </div>
+    </div>
+    <div id="guardTable" aria-live="polite"></div>
+    <p class="foot">同一来源的另一份文件。671 个页面及修订号均与先前抽样分开。第一版 K 只会拦截，第二版 J 只能取消部分拦截。改动导致的漏检和误报应同时看，不改变正式判决。</p>
+  </article>
+  <article id="fragmentExample">
+    <h3>新增误报是怎样发生的？</h3>
+    <p class="small">两版都截断了同一个带小数逗号的金额，遗漏后半段和百万量级。同一主张对着两个不同数字，都收到了拦截建议。查出截断后若只是撤回，会救回一条真例，也会放过一条反例。</p>
+    <div class="note">用虚构例子试一试。某地收入低于 18,75 百万美元，已核实逗号是小数点。材料给 18.7 百万时成立，换成 18.8 百万就冲突。打开<a href="#tool">动手复算</a>，选第 13 例，改写第一行记录。</div>
+    <p class="foot">这项检查在看到第二批结果后补做，保留两批实验的原始成绩。</p>
+  </article>
+</section>
+__CALCULATOR__
+<aside>
+  <strong>读表提示</strong>
+  <p>D 是 Qwen2.5-3B-Instruct 直判。C 是原来的混合分类器，结合 4B 模型和文本推断结果，低把握时回到 D。假判真已经算在未检出中，两列不可相加。二类任务把弃答计错，三类任务仅在原答案就是证据不足时给分。</p>
+</aside>
+</main>
+<footer class="wrap">MiniFact &nbsp; / &nbsp; 本地离线查看 &nbsp; · &nbsp; 不含真实核查原文或个人填写内容</footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+__SCRIPT__
+</script>
+<script>
+__MATH__
+</script>
+</body>
+</html>

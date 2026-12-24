@@ -1,0 +1,70 @@
+<section id="tool" hidden>
+  <div class="intro">
+    <div><div class="eyebrow">07 &nbsp; 自己填数 · 本机计算</div><h2>用自己的数据核对一条数量条件</h2></div>
+    <label>从例子开始<select id="preset"></select></label>
+  </div>
+  <p class="soft">先确认同一对象、同一动作、同一统计方法，再按原句填写。修改后立即复算。页面不联网，也不会主动保存你输入的数字。</p>
+  <button type="button" id="liveOutcome" title="查看计算过程"></button>
+  <article>
+    <div class="intro"><h3>原句要求什么</h3>
+      <div class="filters">
+        <label>年份怎么确定<select id="yearSource">
+          <option value="manual">直接填公历年</option>
+          <option value="relative">由发言年推算</option>
+          <option value="unknown">不确定或跨期</option>
+        </select></label>
+        <label>对象、动作和统计方法<select id="comparable"><option value="unknown">还没确认</option><option value="yes">已核实一致</option><option value="no">不一致</option></select></label>
+      </div>
+    </div>
+    <div id="yearGuide" hidden>
+      <p class="small">只按原句的发言年推算公历年。转载日、查阅日不能代替发言日。财年、过去十二个月或事件起点尚未确定时，选“不确定或跨期”。</p>
+      <div class="workGrid">
+        <label>发言年<input id="spoken" type="text" inputmode="numeric" maxlength="4" placeholder="如 2022"></label>
+        <label>目标年指<select id="targetLag">
+          <option value="">请选择</option><option value="0">当年</option><option value="1">去年</option><option value="2">前年</option>
+        </select></label>
+        <label>基年从哪里算<select id="baseAnchor">
+          <option value="">还没确认</option>
+          <option value="target">从目标年往前</option>
+          <option value="spoken">从发言年往前</option>
+          <option value="explicit">直接填起点年</option>
+        </select></label>
+        <label>往前几年<input id="baseLag" type="text" inputmode="numeric" maxlength="4" placeholder="如 3"></label>
+      </div>
+    </div>
+    <p class="small" id="calendarText" role="status" hidden></p>
+    <div class="workGrid">
+      <label>要比较什么<select id="operation">
+        <option value="level">单年数值</option><option value="relative">相对增幅</option><option value="points">百分点差</option>
+        <option value="delta">增加量</option><option value="multiple">期末是起点的几倍</option>
+        <option value="-relative">相对降幅</option><option value="-points">下降的百分点</option><option value="-delta">减少量</option>
+      </select></label>
+      <label id="baseLabel">起点年<input id="baseYear" type="text" inputmode="numeric" maxlength="4"></label>
+      <label id="targetLabel">目标年<input id="targetYear" type="text" inputmode="numeric" maxlength="4"></label>
+      <label>统计口径<select id="qScope"></select></label>
+      <label>比较条件<select id="compareOp"><option value="eq">等于</option><option value="gt">超过</option><option value="ge">至少</option><option value="lt">少于</option><option value="le">至多</option></select></label>
+      <label>原句数值<input id="expect" type="text" inputmode="decimal" maxlength="64"></label>
+      <label>原句单位<select id="qUnit"></select></label>
+      <label>等值容差（±）<input id="tolerance" type="text" inputmode="decimal" maxlength="64"></label>
+    </div>
+    <p class="small">容差按原句单位计算，精确比较填 0。百分数直接填 40 表示 40%。数值可用小数或分数，例如 0.25 或 1/4。默认不接受逗号，其他写法请在下方选择。</p>
+    <details id="notations">
+      <summary>小数点与千位分隔符</summary>
+      <p class="small">先核对原始写法。1,250 按千位逗号是 1250，按小数逗号是 1.25。这里仅处理数字，原句及各行的“百万”等数量级请在单位栏选择。</p>
+      <div class="workGrid">
+        <label>原句和容差<select id="queryNotation"></select></label>
+        <label>记录 1<select id="row0notation"></select></label>
+        <label>记录 2<select id="row1notation"></select></label>
+        <label>记录 3<select id="row2notation"></select></label>
+      </div>
+      <p class="small" id="notationHint" role="status"></p>
+    </details>
+  </article>
+  <article>
+    <div class="intro"><h3>材料实际给出的记录</h3><div class="filters"><button id="resetTool" type="button">重置本例</button><button id="clearRows" type="button">清空记录</button></div></div>
+    <p class="small">按实际年份填，可有重复年份。行序不限。未使用的行，年份和数值都留空。不同来源的记录须事先核实统计口径。</p>
+    <div id="entryRows"></div>
+  </article>
+  <article id="calculation" aria-live="polite" aria-atomic="true"></article>
+  <p class="foot">结论仅针对填入的比较条件。这里不读取整篇新闻、不判断来源是否可靠，也不能用两个端点证明期间每一年都在增长。金额不做汇率换算。相对变化以正的起点为分母，百分点差用两个百分数相减。</p>
+</section>

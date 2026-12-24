@@ -1,0 +1,2278 @@
+{
+  "scope": "post_hoc_joint_absence",
+  "promoted": false,
+  "independent": {
+    "all": {
+      "all": {
+        "n": 205,
+        "reference": {
+          "SUPPORTED": 63,
+          "REFUTED": 114,
+          "NOT_ENOUGH_INFO": 28
+        },
+        "counts": {
+          "00": {
+            "tri": 115,
+            "binary": 112,
+            "strict": 16,
+            "missed": 30,
+            "fp": 29
+          },
+          "01": {
+            "tri": 111,
+            "binary": 107,
+            "strict": 29,
+            "missed": 38,
+            "fp": 26
+          },
+          "10": {
+            "tri": 116,
+            "binary": 115,
+            "strict": 11,
+            "missed": 23,
+            "fp": 33
+          },
+          "11": {
+            "tri": 110,
+            "binary": 108,
+            "strict": 23,
+            "missed": 33,
+            "fp": 30
+          }
+        },
+        "net": {
+          "tri": -5,
+          "binary": -4,
+          "strict": 7,
+          "missed": 3,
+          "fp": 1
+        },
+        "missing": {
+          "tri": -5.0,
+          "binary": -6.0,
+          "strict": 12.5,
+          "missed": 9.0,
+          "fp": -3.0
+        },
+        "other": {
+          "tri": 0.0,
+          "binary": 2.0,
+          "strict": -5.5,
+          "missed": -6.0,
+          "fp": 4.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 10,
+            "binary": 10,
+            "strict": 0,
+            "missed": 0,
+            "fp": 3
+          },
+          "decreased": {
+            "tri": 4,
+            "binary": 3,
+            "strict": 12,
+            "missed": 10,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 52,
+        "reference": {
+          "SUPPORTED": 8,
+          "REFUTED": 35,
+          "NOT_ENOUGH_INFO": 9
+        },
+        "counts": {
+          "00": {
+            "tri": 23,
+            "binary": 22,
+            "strict": 10,
+            "missed": 17,
+            "fp": 3
+          },
+          "01": {
+            "tri": 19,
+            "binary": 17,
+            "strict": 23,
+            "missed": 25,
+            "fp": 0
+          },
+          "10": {
+            "tri": 24,
+            "binary": 24,
+            "strict": 8,
+            "missed": 15,
+            "fp": 3
+          },
+          "11": {
+            "tri": 18,
+            "binary": 17,
+            "strict": 20,
+            "missed": 25,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -5,
+          "binary": -5,
+          "strict": 10,
+          "missed": 8,
+          "fp": -3
+        },
+        "missing": {
+          "tri": -5.0,
+          "binary": -6.0,
+          "strict": 12.5,
+          "missed": 9.0,
+          "fp": -3.0
+        },
+        "other": {
+          "tri": 0.0,
+          "binary": 1.0,
+          "strict": -2.5,
+          "missed": -1.0,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 10,
+            "binary": 10,
+            "strict": 0,
+            "missed": 0,
+            "fp": 3
+          },
+          "decreased": {
+            "tri": 4,
+            "binary": 3,
+            "strict": 12,
+            "missed": 10,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 153,
+        "reference": {
+          "SUPPORTED": 55,
+          "REFUTED": 79,
+          "NOT_ENOUGH_INFO": 19
+        },
+        "counts": {
+          "00": {
+            "tri": 92,
+            "binary": 90,
+            "strict": 6,
+            "missed": 13,
+            "fp": 26
+          },
+          "01": {
+            "tri": 92,
+            "binary": 90,
+            "strict": 6,
+            "missed": 13,
+            "fp": 26
+          },
+          "10": {
+            "tri": 92,
+            "binary": 91,
+            "strict": 3,
+            "missed": 8,
+            "fp": 30
+          },
+          "11": {
+            "tri": 92,
+            "binary": 91,
+            "strict": 3,
+            "missed": 8,
+            "fp": 30
+          }
+        },
+        "net": {
+          "tri": 0,
+          "binary": 1,
+          "strict": -3,
+          "missed": -5,
+          "fp": 4
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 0.0,
+          "binary": 1.0,
+          "strict": -3.0,
+          "missed": -5.0,
+          "fp": 4.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    },
+    "N": {
+      "all": {
+        "n": 205,
+        "reference": {
+          "SUPPORTED": 63,
+          "REFUTED": 114,
+          "NOT_ENOUGH_INFO": 28
+        },
+        "counts": {
+          "00": {
+            "tri": 115,
+            "binary": 112,
+            "strict": 16,
+            "missed": 30,
+            "fp": 29
+          },
+          "01": {
+            "tri": 112,
+            "binary": 110,
+            "strict": 23,
+            "missed": 34,
+            "fp": 27
+          },
+          "10": {
+            "tri": 115,
+            "binary": 113,
+            "strict": 13,
+            "missed": 27,
+            "fp": 27
+          },
+          "11": {
+            "tri": 115,
+            "binary": 112,
+            "strict": 19,
+            "missed": 29,
+            "fp": 25
+          }
+        },
+        "net": {
+          "tri": 0,
+          "binary": 0,
+          "strict": 3,
+          "missed": -1,
+          "fp": -4
+        },
+        "missing": {
+          "tri": -1.5,
+          "binary": -1.5,
+          "strict": 6.5,
+          "missed": 3.0,
+          "fp": -2.0
+        },
+        "other": {
+          "tri": 1.5,
+          "binary": 1.5,
+          "strict": -3.5,
+          "missed": -4.0,
+          "fp": -2.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 2,
+            "binary": 2,
+            "strict": 0,
+            "missed": 0,
+            "fp": 2
+          },
+          "decreased": {
+            "tri": 2,
+            "binary": 1,
+            "strict": 6,
+            "missed": 2,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 30,
+        "reference": {
+          "REFUTED": 21,
+          "SUPPORTED": 6,
+          "NOT_ENOUGH_INFO": 3
+        },
+        "counts": {
+          "00": {
+            "tri": 15,
+            "binary": 14,
+            "strict": 7,
+            "missed": 10,
+            "fp": 2
+          },
+          "01": {
+            "tri": 12,
+            "binary": 12,
+            "strict": 14,
+            "missed": 14,
+            "fp": 0
+          },
+          "10": {
+            "tri": 14,
+            "binary": 14,
+            "strict": 7,
+            "missed": 11,
+            "fp": 2
+          },
+          "11": {
+            "tri": 14,
+            "binary": 13,
+            "strict": 13,
+            "missed": 13,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -1,
+          "binary": -1,
+          "strict": 6,
+          "missed": 3,
+          "fp": -2
+        },
+        "missing": {
+          "tri": -1.5,
+          "binary": -1.5,
+          "strict": 6.5,
+          "missed": 3.0,
+          "fp": -2.0
+        },
+        "other": {
+          "tri": 0.5,
+          "binary": 0.5,
+          "strict": -0.5,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 2,
+            "binary": 2,
+            "strict": 0,
+            "missed": 0,
+            "fp": 2
+          },
+          "decreased": {
+            "tri": 2,
+            "binary": 1,
+            "strict": 6,
+            "missed": 2,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 175,
+        "reference": {
+          "SUPPORTED": 57,
+          "REFUTED": 93,
+          "NOT_ENOUGH_INFO": 25
+        },
+        "counts": {
+          "00": {
+            "tri": 100,
+            "binary": 98,
+            "strict": 9,
+            "missed": 20,
+            "fp": 27
+          },
+          "01": {
+            "tri": 100,
+            "binary": 98,
+            "strict": 9,
+            "missed": 20,
+            "fp": 27
+          },
+          "10": {
+            "tri": 101,
+            "binary": 99,
+            "strict": 6,
+            "missed": 16,
+            "fp": 25
+          },
+          "11": {
+            "tri": 101,
+            "binary": 99,
+            "strict": 6,
+            "missed": 16,
+            "fp": 25
+          }
+        },
+        "net": {
+          "tri": 1,
+          "binary": 1,
+          "strict": -3,
+          "missed": -4,
+          "fp": -2
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 1.0,
+          "binary": 1.0,
+          "strict": -3.0,
+          "missed": -4.0,
+          "fp": -2.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    },
+    "YN": {
+      "all": {
+        "n": 205,
+        "reference": {
+          "SUPPORTED": 63,
+          "REFUTED": 114,
+          "NOT_ENOUGH_INFO": 28
+        },
+        "counts": {
+          "00": {
+            "tri": 117,
+            "binary": 113,
+            "strict": 13,
+            "missed": 23,
+            "fp": 32
+          },
+          "01": {
+            "tri": 109,
+            "binary": 106,
+            "strict": 20,
+            "missed": 30,
+            "fp": 32
+          },
+          "10": {
+            "tri": 115,
+            "binary": 113,
+            "strict": 16,
+            "missed": 25,
+            "fp": 31
+          },
+          "11": {
+            "tri": 110,
+            "binary": 108,
+            "strict": 21,
+            "missed": 30,
+            "fp": 31
+          }
+        },
+        "net": {
+          "tri": -7,
+          "binary": -5,
+          "strict": 8,
+          "missed": 7,
+          "fp": -1
+        },
+        "missing": {
+          "tri": -6.5,
+          "binary": -6.0,
+          "strict": 6.0,
+          "missed": 6.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": -0.5,
+          "binary": 1.0,
+          "strict": 2.0,
+          "missed": 1.0,
+          "fp": -1.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 6,
+            "binary": 5,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 1,
+            "binary": 0,
+            "strict": 5,
+            "missed": 5,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 33,
+        "reference": {
+          "REFUTED": 24,
+          "SUPPORTED": 1,
+          "NOT_ENOUGH_INFO": 8
+        },
+        "counts": {
+          "00": {
+            "tri": 19,
+            "binary": 17,
+            "strict": 5,
+            "missed": 8,
+            "fp": 0
+          },
+          "01": {
+            "tri": 11,
+            "binary": 10,
+            "strict": 12,
+            "missed": 15,
+            "fp": 0
+          },
+          "10": {
+            "tri": 16,
+            "binary": 15,
+            "strict": 9,
+            "missed": 10,
+            "fp": 0
+          },
+          "11": {
+            "tri": 11,
+            "binary": 10,
+            "strict": 14,
+            "missed": 15,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -8,
+          "binary": -7,
+          "strict": 9,
+          "missed": 7,
+          "fp": 0
+        },
+        "missing": {
+          "tri": -6.5,
+          "binary": -6.0,
+          "strict": 6.0,
+          "missed": 6.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": -1.5,
+          "binary": -1.0,
+          "strict": 3.0,
+          "missed": 1.0,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 6,
+            "binary": 5,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 1,
+            "binary": 0,
+            "strict": 5,
+            "missed": 5,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 172,
+        "reference": {
+          "SUPPORTED": 62,
+          "REFUTED": 90,
+          "NOT_ENOUGH_INFO": 20
+        },
+        "counts": {
+          "00": {
+            "tri": 98,
+            "binary": 96,
+            "strict": 8,
+            "missed": 15,
+            "fp": 32
+          },
+          "01": {
+            "tri": 98,
+            "binary": 96,
+            "strict": 8,
+            "missed": 15,
+            "fp": 32
+          },
+          "10": {
+            "tri": 99,
+            "binary": 98,
+            "strict": 7,
+            "missed": 15,
+            "fp": 31
+          },
+          "11": {
+            "tri": 99,
+            "binary": 98,
+            "strict": 7,
+            "missed": 15,
+            "fp": 31
+          }
+        },
+        "net": {
+          "tri": 1,
+          "binary": 2,
+          "strict": -1,
+          "missed": 0,
+          "fp": -1
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 1.0,
+          "binary": 2.0,
+          "strict": -1.0,
+          "missed": 0.0,
+          "fp": -1.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    },
+    "UN": {
+      "all": {
+        "n": 205,
+        "reference": {
+          "SUPPORTED": 63,
+          "REFUTED": 114,
+          "NOT_ENOUGH_INFO": 28
+        },
+        "counts": {
+          "00": {
+            "tri": 115,
+            "binary": 112,
+            "strict": 16,
+            "missed": 30,
+            "fp": 28
+          },
+          "01": {
+            "tri": 108,
+            "binary": 106,
+            "strict": 23,
+            "missed": 36,
+            "fp": 28
+          },
+          "10": {
+            "tri": 120,
+            "binary": 118,
+            "strict": 12,
+            "missed": 22,
+            "fp": 29
+          },
+          "11": {
+            "tri": 119,
+            "binary": 115,
+            "strict": 18,
+            "missed": 25,
+            "fp": 29
+          }
+        },
+        "net": {
+          "tri": 4,
+          "binary": 3,
+          "strict": 2,
+          "missed": -5,
+          "fp": 1
+        },
+        "missing": {
+          "tri": -4.0,
+          "binary": -4.5,
+          "strict": 6.5,
+          "missed": 4.5,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 8.0,
+          "binary": 7.5,
+          "strict": -4.5,
+          "missed": -9.5,
+          "fp": 1.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 4,
+            "binary": 3,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 3,
+            "binary": 0,
+            "strict": 6,
+            "missed": 3,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 28,
+        "reference": {
+          "REFUTED": 19,
+          "SUPPORTED": 2,
+          "NOT_ENOUGH_INFO": 7
+        },
+        "counts": {
+          "00": {
+            "tri": 15,
+            "binary": 13,
+            "strict": 5,
+            "missed": 8,
+            "fp": 0
+          },
+          "01": {
+            "tri": 8,
+            "binary": 7,
+            "strict": 12,
+            "missed": 14,
+            "fp": 0
+          },
+          "10": {
+            "tri": 13,
+            "binary": 12,
+            "strict": 6,
+            "missed": 9,
+            "fp": 0
+          },
+          "11": {
+            "tri": 12,
+            "binary": 9,
+            "strict": 12,
+            "missed": 12,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -3,
+          "binary": -4,
+          "strict": 7,
+          "missed": 4,
+          "fp": 0
+        },
+        "missing": {
+          "tri": -4.0,
+          "binary": -4.5,
+          "strict": 6.5,
+          "missed": 4.5,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 1.0,
+          "binary": 0.5,
+          "strict": 0.5,
+          "missed": -0.5,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 4,
+            "binary": 3,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 3,
+            "binary": 0,
+            "strict": 6,
+            "missed": 3,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 177,
+        "reference": {
+          "SUPPORTED": 61,
+          "REFUTED": 95,
+          "NOT_ENOUGH_INFO": 21
+        },
+        "counts": {
+          "00": {
+            "tri": 100,
+            "binary": 99,
+            "strict": 11,
+            "missed": 22,
+            "fp": 28
+          },
+          "01": {
+            "tri": 100,
+            "binary": 99,
+            "strict": 11,
+            "missed": 22,
+            "fp": 28
+          },
+          "10": {
+            "tri": 107,
+            "binary": 106,
+            "strict": 6,
+            "missed": 13,
+            "fp": 29
+          },
+          "11": {
+            "tri": 107,
+            "binary": 106,
+            "strict": 6,
+            "missed": 13,
+            "fp": 29
+          }
+        },
+        "net": {
+          "tri": 7,
+          "binary": 7,
+          "strict": -5,
+          "missed": -9,
+          "fp": 1
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 7.0,
+          "binary": 7.0,
+          "strict": -5.0,
+          "missed": -9.0,
+          "fp": 1.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    },
+    "YUN": {
+      "all": {
+        "n": 205,
+        "reference": {
+          "SUPPORTED": 63,
+          "REFUTED": 114,
+          "NOT_ENOUGH_INFO": 28
+        },
+        "counts": {
+          "00": {
+            "tri": 120,
+            "binary": 117,
+            "strict": 15,
+            "missed": 24,
+            "fp": 31
+          },
+          "01": {
+            "tri": 109,
+            "binary": 106,
+            "strict": 24,
+            "missed": 36,
+            "fp": 30
+          },
+          "10": {
+            "tri": 119,
+            "binary": 117,
+            "strict": 12,
+            "missed": 23,
+            "fp": 31
+          },
+          "11": {
+            "tri": 110,
+            "binary": 108,
+            "strict": 23,
+            "missed": 33,
+            "fp": 30
+          }
+        },
+        "net": {
+          "tri": -10,
+          "binary": -9,
+          "strict": 8,
+          "missed": 9,
+          "fp": -1
+        },
+        "missing": {
+          "tri": -10.0,
+          "binary": -10.0,
+          "strict": 10.0,
+          "missed": 11.0,
+          "fp": -1.0
+        },
+        "other": {
+          "tri": 0.0,
+          "binary": 1.0,
+          "strict": -2.0,
+          "missed": -2.0,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 10,
+            "binary": 10,
+            "strict": 0,
+            "missed": 0,
+            "fp": 1
+          },
+          "decreased": {
+            "tri": 1,
+            "binary": 1,
+            "strict": 11,
+            "missed": 10,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 37,
+        "reference": {
+          "SUPPORTED": 3,
+          "REFUTED": 28,
+          "NOT_ENOUGH_INFO": 6
+        },
+        "counts": {
+          "00": {
+            "tri": 23,
+            "binary": 22,
+            "strict": 5,
+            "missed": 8,
+            "fp": 1
+          },
+          "01": {
+            "tri": 12,
+            "binary": 11,
+            "strict": 14,
+            "missed": 20,
+            "fp": 0
+          },
+          "10": {
+            "tri": 20,
+            "binary": 20,
+            "strict": 4,
+            "missed": 10,
+            "fp": 1
+          },
+          "11": {
+            "tri": 11,
+            "binary": 11,
+            "strict": 15,
+            "missed": 20,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -12,
+          "binary": -11,
+          "strict": 10,
+          "missed": 12,
+          "fp": -1
+        },
+        "missing": {
+          "tri": -10.0,
+          "binary": -10.0,
+          "strict": 10.0,
+          "missed": 11.0,
+          "fp": -1.0
+        },
+        "other": {
+          "tri": -2.0,
+          "binary": -1.0,
+          "strict": 0.0,
+          "missed": 1.0,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 10,
+            "binary": 10,
+            "strict": 0,
+            "missed": 0,
+            "fp": 1
+          },
+          "decreased": {
+            "tri": 1,
+            "binary": 1,
+            "strict": 11,
+            "missed": 10,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 168,
+        "reference": {
+          "SUPPORTED": 60,
+          "REFUTED": 86,
+          "NOT_ENOUGH_INFO": 22
+        },
+        "counts": {
+          "00": {
+            "tri": 97,
+            "binary": 95,
+            "strict": 10,
+            "missed": 16,
+            "fp": 30
+          },
+          "01": {
+            "tri": 97,
+            "binary": 95,
+            "strict": 10,
+            "missed": 16,
+            "fp": 30
+          },
+          "10": {
+            "tri": 99,
+            "binary": 97,
+            "strict": 8,
+            "missed": 13,
+            "fp": 30
+          },
+          "11": {
+            "tri": 99,
+            "binary": 97,
+            "strict": 8,
+            "missed": 13,
+            "fp": 30
+          }
+        },
+        "net": {
+          "tri": 2,
+          "binary": 2,
+          "strict": -2,
+          "missed": -3,
+          "fp": 0
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 2.0,
+          "binary": 2.0,
+          "strict": -2.0,
+          "missed": -3.0,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    }
+  },
+  "full": {
+    "all": {
+      "all": {
+        "n": 266,
+        "reference": {
+          "SUPPORTED": 86,
+          "REFUTED": 147,
+          "NOT_ENOUGH_INFO": 33
+        },
+        "counts": {
+          "00": {
+            "tri": 155,
+            "binary": 152,
+            "strict": 19,
+            "missed": 35,
+            "fp": 37
+          },
+          "01": {
+            "tri": 151,
+            "binary": 147,
+            "strict": 33,
+            "missed": 43,
+            "fp": 34
+          },
+          "10": {
+            "tri": 154,
+            "binary": 153,
+            "strict": 14,
+            "missed": 28,
+            "fp": 43
+          },
+          "11": {
+            "tri": 148,
+            "binary": 146,
+            "strict": 26,
+            "missed": 38,
+            "fp": 40
+          }
+        },
+        "net": {
+          "tri": -7,
+          "binary": -6,
+          "strict": 7,
+          "missed": 3,
+          "fp": 3
+        },
+        "missing": {
+          "tri": -5.0,
+          "binary": -6.0,
+          "strict": 13.0,
+          "missed": 9.0,
+          "fp": -3.0
+        },
+        "other": {
+          "tri": -2.0,
+          "binary": 0.0,
+          "strict": -6.0,
+          "missed": -6.0,
+          "fp": 6.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 10,
+            "binary": 10,
+            "strict": 0,
+            "missed": 0,
+            "fp": 3
+          },
+          "decreased": {
+            "tri": 4,
+            "binary": 3,
+            "strict": 12,
+            "missed": 10,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 64,
+        "reference": {
+          "SUPPORTED": 13,
+          "REFUTED": 41,
+          "NOT_ENOUGH_INFO": 10
+        },
+        "counts": {
+          "00": {
+            "tri": 31,
+            "binary": 30,
+            "strict": 12,
+            "missed": 20,
+            "fp": 3
+          },
+          "01": {
+            "tri": 27,
+            "binary": 25,
+            "strict": 26,
+            "missed": 28,
+            "fp": 0
+          },
+          "10": {
+            "tri": 32,
+            "binary": 32,
+            "strict": 11,
+            "missed": 18,
+            "fp": 3
+          },
+          "11": {
+            "tri": 26,
+            "binary": 25,
+            "strict": 23,
+            "missed": 28,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -5,
+          "binary": -5,
+          "strict": 11,
+          "missed": 8,
+          "fp": -3
+        },
+        "missing": {
+          "tri": -5.0,
+          "binary": -6.0,
+          "strict": 13.0,
+          "missed": 9.0,
+          "fp": -3.0
+        },
+        "other": {
+          "tri": 0.0,
+          "binary": 1.0,
+          "strict": -2.0,
+          "missed": -1.0,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 10,
+            "binary": 10,
+            "strict": 0,
+            "missed": 0,
+            "fp": 3
+          },
+          "decreased": {
+            "tri": 4,
+            "binary": 3,
+            "strict": 12,
+            "missed": 10,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 202,
+        "reference": {
+          "SUPPORTED": 73,
+          "REFUTED": 106,
+          "NOT_ENOUGH_INFO": 23
+        },
+        "counts": {
+          "00": {
+            "tri": 124,
+            "binary": 122,
+            "strict": 7,
+            "missed": 15,
+            "fp": 34
+          },
+          "01": {
+            "tri": 124,
+            "binary": 122,
+            "strict": 7,
+            "missed": 15,
+            "fp": 34
+          },
+          "10": {
+            "tri": 122,
+            "binary": 121,
+            "strict": 3,
+            "missed": 10,
+            "fp": 40
+          },
+          "11": {
+            "tri": 122,
+            "binary": 121,
+            "strict": 3,
+            "missed": 10,
+            "fp": 40
+          }
+        },
+        "net": {
+          "tri": -2,
+          "binary": -1,
+          "strict": -4,
+          "missed": -5,
+          "fp": 6
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": -2.0,
+          "binary": -1.0,
+          "strict": -4.0,
+          "missed": -5.0,
+          "fp": 6.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    },
+    "N": {
+      "all": {
+        "n": 266,
+        "reference": {
+          "SUPPORTED": 86,
+          "REFUTED": 147,
+          "NOT_ENOUGH_INFO": 33
+        },
+        "counts": {
+          "00": {
+            "tri": 155,
+            "binary": 152,
+            "strict": 19,
+            "missed": 35,
+            "fp": 37
+          },
+          "01": {
+            "tri": 152,
+            "binary": 150,
+            "strict": 27,
+            "missed": 39,
+            "fp": 35
+          },
+          "10": {
+            "tri": 156,
+            "binary": 153,
+            "strict": 14,
+            "missed": 32,
+            "fp": 35
+          },
+          "11": {
+            "tri": 156,
+            "binary": 152,
+            "strict": 21,
+            "missed": 34,
+            "fp": 33
+          }
+        },
+        "net": {
+          "tri": 1,
+          "binary": 0,
+          "strict": 2,
+          "missed": -1,
+          "fp": -4
+        },
+        "missing": {
+          "tri": -1.5,
+          "binary": -1.5,
+          "strict": 7.5,
+          "missed": 3.0,
+          "fp": -2.0
+        },
+        "other": {
+          "tri": 2.5,
+          "binary": 1.5,
+          "strict": -5.5,
+          "missed": -4.0,
+          "fp": -2.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 2,
+            "binary": 2,
+            "strict": 0,
+            "missed": 0,
+            "fp": 2
+          },
+          "decreased": {
+            "tri": 2,
+            "binary": 1,
+            "strict": 7,
+            "missed": 2,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 35,
+        "reference": {
+          "SUPPORTED": 8,
+          "REFUTED": 23,
+          "NOT_ENOUGH_INFO": 4
+        },
+        "counts": {
+          "00": {
+            "tri": 17,
+            "binary": 16,
+            "strict": 8,
+            "missed": 12,
+            "fp": 2
+          },
+          "01": {
+            "tri": 14,
+            "binary": 14,
+            "strict": 16,
+            "missed": 16,
+            "fp": 0
+          },
+          "10": {
+            "tri": 16,
+            "binary": 16,
+            "strict": 8,
+            "missed": 13,
+            "fp": 2
+          },
+          "11": {
+            "tri": 16,
+            "binary": 15,
+            "strict": 15,
+            "missed": 15,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -1,
+          "binary": -1,
+          "strict": 7,
+          "missed": 3,
+          "fp": -2
+        },
+        "missing": {
+          "tri": -1.5,
+          "binary": -1.5,
+          "strict": 7.5,
+          "missed": 3.0,
+          "fp": -2.0
+        },
+        "other": {
+          "tri": 0.5,
+          "binary": 0.5,
+          "strict": -0.5,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 2,
+            "binary": 2,
+            "strict": 0,
+            "missed": 0,
+            "fp": 2
+          },
+          "decreased": {
+            "tri": 2,
+            "binary": 1,
+            "strict": 7,
+            "missed": 2,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 231,
+        "reference": {
+          "SUPPORTED": 78,
+          "REFUTED": 124,
+          "NOT_ENOUGH_INFO": 29
+        },
+        "counts": {
+          "00": {
+            "tri": 138,
+            "binary": 136,
+            "strict": 11,
+            "missed": 23,
+            "fp": 35
+          },
+          "01": {
+            "tri": 138,
+            "binary": 136,
+            "strict": 11,
+            "missed": 23,
+            "fp": 35
+          },
+          "10": {
+            "tri": 140,
+            "binary": 137,
+            "strict": 6,
+            "missed": 19,
+            "fp": 33
+          },
+          "11": {
+            "tri": 140,
+            "binary": 137,
+            "strict": 6,
+            "missed": 19,
+            "fp": 33
+          }
+        },
+        "net": {
+          "tri": 2,
+          "binary": 1,
+          "strict": -5,
+          "missed": -4,
+          "fp": -2
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 2.0,
+          "binary": 1.0,
+          "strict": -5.0,
+          "missed": -4.0,
+          "fp": -2.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    },
+    "YN": {
+      "all": {
+        "n": 266,
+        "reference": {
+          "SUPPORTED": 86,
+          "REFUTED": 147,
+          "NOT_ENOUGH_INFO": 33
+        },
+        "counts": {
+          "00": {
+            "tri": 155,
+            "binary": 151,
+            "strict": 16,
+            "missed": 29,
+            "fp": 41
+          },
+          "01": {
+            "tri": 147,
+            "binary": 144,
+            "strict": 24,
+            "missed": 36,
+            "fp": 41
+          },
+          "10": {
+            "tri": 155,
+            "binary": 153,
+            "strict": 17,
+            "missed": 29,
+            "fp": 40
+          },
+          "11": {
+            "tri": 149,
+            "binary": 147,
+            "strict": 23,
+            "missed": 35,
+            "fp": 40
+          }
+        },
+        "net": {
+          "tri": -6,
+          "binary": -4,
+          "strict": 7,
+          "missed": 6,
+          "fp": -1
+        },
+        "missing": {
+          "tri": -7.0,
+          "binary": -6.5,
+          "strict": 7.0,
+          "missed": 6.5,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 1.0,
+          "binary": 2.5,
+          "strict": 0.0,
+          "missed": -0.5,
+          "fp": -1.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 7,
+            "binary": 6,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 1,
+            "binary": 0,
+            "strict": 6,
+            "missed": 6,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 37,
+        "reference": {
+          "SUPPORTED": 3,
+          "REFUTED": 25,
+          "NOT_ENOUGH_INFO": 9
+        },
+        "counts": {
+          "00": {
+            "tri": 21,
+            "binary": 19,
+            "strict": 5,
+            "missed": 9,
+            "fp": 0
+          },
+          "01": {
+            "tri": 13,
+            "binary": 12,
+            "strict": 13,
+            "missed": 16,
+            "fp": 0
+          },
+          "10": {
+            "tri": 19,
+            "binary": 18,
+            "strict": 9,
+            "missed": 10,
+            "fp": 0
+          },
+          "11": {
+            "tri": 13,
+            "binary": 12,
+            "strict": 15,
+            "missed": 16,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -8,
+          "binary": -7,
+          "strict": 10,
+          "missed": 7,
+          "fp": 0
+        },
+        "missing": {
+          "tri": -7.0,
+          "binary": -6.5,
+          "strict": 7.0,
+          "missed": 6.5,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": -1.0,
+          "binary": -0.5,
+          "strict": 3.0,
+          "missed": 0.5,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 7,
+            "binary": 6,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 1,
+            "binary": 0,
+            "strict": 6,
+            "missed": 6,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 229,
+        "reference": {
+          "SUPPORTED": 83,
+          "REFUTED": 122,
+          "NOT_ENOUGH_INFO": 24
+        },
+        "counts": {
+          "00": {
+            "tri": 134,
+            "binary": 132,
+            "strict": 11,
+            "missed": 20,
+            "fp": 41
+          },
+          "01": {
+            "tri": 134,
+            "binary": 132,
+            "strict": 11,
+            "missed": 20,
+            "fp": 41
+          },
+          "10": {
+            "tri": 136,
+            "binary": 135,
+            "strict": 8,
+            "missed": 19,
+            "fp": 40
+          },
+          "11": {
+            "tri": 136,
+            "binary": 135,
+            "strict": 8,
+            "missed": 19,
+            "fp": 40
+          }
+        },
+        "net": {
+          "tri": 2,
+          "binary": 3,
+          "strict": -3,
+          "missed": -1,
+          "fp": -1
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 2.0,
+          "binary": 3.0,
+          "strict": -3.0,
+          "missed": -1.0,
+          "fp": -1.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    },
+    "UN": {
+      "all": {
+        "n": 266,
+        "reference": {
+          "SUPPORTED": 86,
+          "REFUTED": 147,
+          "NOT_ENOUGH_INFO": 33
+        },
+        "counts": {
+          "00": {
+            "tri": 154,
+            "binary": 151,
+            "strict": 20,
+            "missed": 36,
+            "fp": 37
+          },
+          "01": {
+            "tri": 147,
+            "binary": 145,
+            "strict": 28,
+            "missed": 42,
+            "fp": 37
+          },
+          "10": {
+            "tri": 161,
+            "binary": 159,
+            "strict": 13,
+            "missed": 24,
+            "fp": 39
+          },
+          "11": {
+            "tri": 158,
+            "binary": 154,
+            "strict": 21,
+            "missed": 29,
+            "fp": 39
+          }
+        },
+        "net": {
+          "tri": 4,
+          "binary": 3,
+          "strict": 1,
+          "missed": -7,
+          "fp": 2
+        },
+        "missing": {
+          "tri": -5.0,
+          "binary": -5.5,
+          "strict": 8.0,
+          "missed": 5.5,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 9.0,
+          "binary": 8.5,
+          "strict": -7.0,
+          "missed": -12.5,
+          "fp": 2.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 6,
+            "binary": 5,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 3,
+            "binary": 0,
+            "strict": 8,
+            "missed": 5,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 33,
+        "reference": {
+          "SUPPORTED": 4,
+          "REFUTED": 21,
+          "NOT_ENOUGH_INFO": 8
+        },
+        "counts": {
+          "00": {
+            "tri": 17,
+            "binary": 15,
+            "strict": 6,
+            "missed": 10,
+            "fp": 0
+          },
+          "01": {
+            "tri": 10,
+            "binary": 9,
+            "strict": 14,
+            "missed": 16,
+            "fp": 0
+          },
+          "10": {
+            "tri": 17,
+            "binary": 16,
+            "strict": 6,
+            "missed": 9,
+            "fp": 0
+          },
+          "11": {
+            "tri": 14,
+            "binary": 11,
+            "strict": 14,
+            "missed": 14,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -3,
+          "binary": -4,
+          "strict": 8,
+          "missed": 4,
+          "fp": 0
+        },
+        "missing": {
+          "tri": -5.0,
+          "binary": -5.5,
+          "strict": 8.0,
+          "missed": 5.5,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 2.0,
+          "binary": 1.5,
+          "strict": 0.0,
+          "missed": -1.5,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 6,
+            "binary": 5,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 3,
+            "binary": 0,
+            "strict": 8,
+            "missed": 5,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 233,
+        "reference": {
+          "SUPPORTED": 82,
+          "REFUTED": 126,
+          "NOT_ENOUGH_INFO": 25
+        },
+        "counts": {
+          "00": {
+            "tri": 137,
+            "binary": 136,
+            "strict": 14,
+            "missed": 26,
+            "fp": 37
+          },
+          "01": {
+            "tri": 137,
+            "binary": 136,
+            "strict": 14,
+            "missed": 26,
+            "fp": 37
+          },
+          "10": {
+            "tri": 144,
+            "binary": 143,
+            "strict": 7,
+            "missed": 15,
+            "fp": 39
+          },
+          "11": {
+            "tri": 144,
+            "binary": 143,
+            "strict": 7,
+            "missed": 15,
+            "fp": 39
+          }
+        },
+        "net": {
+          "tri": 7,
+          "binary": 7,
+          "strict": -7,
+          "missed": -11,
+          "fp": 2
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 7.0,
+          "binary": 7.0,
+          "strict": -7.0,
+          "missed": -11.0,
+          "fp": 2.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    },
+    "YUN": {
+      "all": {
+        "n": 266,
+        "reference": {
+          "SUPPORTED": 86,
+          "REFUTED": 147,
+          "NOT_ENOUGH_INFO": 33
+        },
+        "counts": {
+          "00": {
+            "tri": 159,
+            "binary": 156,
+            "strict": 20,
+            "missed": 30,
+            "fp": 40
+          },
+          "01": {
+            "tri": 148,
+            "binary": 145,
+            "strict": 29,
+            "missed": 42,
+            "fp": 39
+          },
+          "10": {
+            "tri": 158,
+            "binary": 156,
+            "strict": 14,
+            "missed": 27,
+            "fp": 41
+          },
+          "11": {
+            "tri": 148,
+            "binary": 146,
+            "strict": 26,
+            "missed": 38,
+            "fp": 40
+          }
+        },
+        "net": {
+          "tri": -11,
+          "binary": -10,
+          "strict": 6,
+          "missed": 8,
+          "fp": 0
+        },
+        "missing": {
+          "tri": -10.5,
+          "binary": -10.5,
+          "strict": 10.5,
+          "missed": 11.5,
+          "fp": -1.0
+        },
+        "other": {
+          "tri": -0.5,
+          "binary": 0.5,
+          "strict": -4.5,
+          "missed": -3.5,
+          "fp": 1.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 11,
+            "binary": 11,
+            "strict": 0,
+            "missed": 0,
+            "fp": 1
+          },
+          "decreased": {
+            "tri": 1,
+            "binary": 1,
+            "strict": 12,
+            "missed": 11,
+            "fp": 0
+          }
+        }
+      },
+      "crossed": {
+        "n": 47,
+        "reference": {
+          "SUPPORTED": 8,
+          "REFUTED": 32,
+          "NOT_ENOUGH_INFO": 7
+        },
+        "counts": {
+          "00": {
+            "tri": 31,
+            "binary": 30,
+            "strict": 6,
+            "missed": 9,
+            "fp": 1
+          },
+          "01": {
+            "tri": 20,
+            "binary": 19,
+            "strict": 15,
+            "missed": 21,
+            "fp": 0
+          },
+          "10": {
+            "tri": 29,
+            "binary": 29,
+            "strict": 4,
+            "missed": 10,
+            "fp": 1
+          },
+          "11": {
+            "tri": 19,
+            "binary": 19,
+            "strict": 16,
+            "missed": 21,
+            "fp": 0
+          }
+        },
+        "net": {
+          "tri": -12,
+          "binary": -11,
+          "strict": 10,
+          "missed": 12,
+          "fp": -1
+        },
+        "missing": {
+          "tri": -10.5,
+          "binary": -10.5,
+          "strict": 10.5,
+          "missed": 11.5,
+          "fp": -1.0
+        },
+        "other": {
+          "tri": -1.5,
+          "binary": -0.5,
+          "strict": -0.5,
+          "missed": 0.5,
+          "fp": 0.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 11,
+            "binary": 11,
+            "strict": 0,
+            "missed": 0,
+            "fp": 1
+          },
+          "decreased": {
+            "tri": 1,
+            "binary": 1,
+            "strict": 12,
+            "missed": 11,
+            "fp": 0
+          }
+        }
+      },
+      "unaffected": {
+        "n": 219,
+        "reference": {
+          "SUPPORTED": 78,
+          "REFUTED": 115,
+          "NOT_ENOUGH_INFO": 26
+        },
+        "counts": {
+          "00": {
+            "tri": 128,
+            "binary": 126,
+            "strict": 14,
+            "missed": 21,
+            "fp": 39
+          },
+          "01": {
+            "tri": 128,
+            "binary": 126,
+            "strict": 14,
+            "missed": 21,
+            "fp": 39
+          },
+          "10": {
+            "tri": 129,
+            "binary": 127,
+            "strict": 10,
+            "missed": 17,
+            "fp": 40
+          },
+          "11": {
+            "tri": 129,
+            "binary": 127,
+            "strict": 10,
+            "missed": 17,
+            "fp": 40
+          }
+        },
+        "net": {
+          "tri": 1,
+          "binary": 1,
+          "strict": -4,
+          "missed": -4,
+          "fp": 1
+        },
+        "missing": {
+          "tri": 0.0,
+          "binary": 0.0,
+          "strict": 0.0,
+          "missed": 0.0,
+          "fp": 0.0
+        },
+        "other": {
+          "tri": 1.0,
+          "binary": 1.0,
+          "strict": -4.0,
+          "missed": -4.0,
+          "fp": 1.0
+        },
+        "restore_minus_augmented": {
+          "increased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          },
+          "decreased": {
+            "tri": 0,
+            "binary": 0,
+            "strict": 0,
+            "missed": 0,
+            "fp": 0
+          }
+        }
+      }
+    }
+  }
+}

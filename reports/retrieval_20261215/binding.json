@@ -1,0 +1,878 @@
+{
+  "all": {
+    "groups": 19,
+    "known": 76,
+    "uncovered": 38,
+    "X": {
+      "rank": {
+        "per_key": {
+          "up": 38
+        },
+        "interaction": {
+          "up": 19
+        },
+        "both": 19,
+        "separated": 19
+      },
+      "D": {
+        "s": 20,
+        "r": 18,
+        "strict": 10,
+        "missed": 20,
+        "fp": 6,
+        "no_info": 18,
+        "missing_support": 9,
+        "missing_reject": 11,
+        "abstain_known": 22,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 9,
+        "whole_four": 1,
+        "whole_six": 1
+      },
+      "C": {
+        "s": 38,
+        "r": 32,
+        "strict": 4,
+        "missed": 6,
+        "fp": 0,
+        "no_info": 4,
+        "missing_support": 11,
+        "missing_reject": 23,
+        "abstain_known": 2,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 32,
+        "whole_four": 14,
+        "whole_six": 0
+      }
+    },
+    "AB": {
+      "rank": {
+        "per_key": {
+          "up": 38
+        },
+        "interaction": {
+          "up": 19
+        },
+        "both": 19,
+        "separated": 19
+      },
+      "D": {
+        "s": 29,
+        "r": 27,
+        "strict": 7,
+        "missed": 11,
+        "fp": 7,
+        "no_info": 9,
+        "missing_support": 15,
+        "missing_reject": 14,
+        "abstain_known": 6,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 21,
+        "whole_four": 6,
+        "whole_six": 1
+      },
+      "C": {
+        "s": 38,
+        "r": 37,
+        "strict": 0,
+        "missed": 1,
+        "fp": 0,
+        "no_info": 4,
+        "missing_support": 11,
+        "missing_reject": 23,
+        "abstain_known": 1,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 37,
+        "whole_four": 18,
+        "whole_six": 0
+      }
+    },
+    "BA": {
+      "rank": {
+        "per_key": {
+          "up": 38
+        },
+        "interaction": {
+          "up": 19
+        },
+        "both": 19,
+        "separated": 19
+      },
+      "D": {
+        "s": 24,
+        "r": 26,
+        "strict": 7,
+        "missed": 12,
+        "fp": 9,
+        "no_info": 9,
+        "missing_support": 13,
+        "missing_reject": 16,
+        "abstain_known": 10,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 14,
+        "whole_four": 1,
+        "whole_six": 0
+      },
+      "C": {
+        "s": 37,
+        "r": 36,
+        "strict": 1,
+        "missed": 2,
+        "fp": 1,
+        "no_info": 5,
+        "missing_support": 4,
+        "missing_reject": 29,
+        "abstain_known": 1,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 35,
+        "whole_four": 16,
+        "whole_six": 1
+      }
+    },
+    "transitions": {
+      "X-AB": {
+        "D": {
+          "known": {
+            "n": 76,
+            "both": 31,
+            "lost": 7,
+            "gained": 25,
+            "neither": 13,
+            "changed": 39
+          },
+          "uncovered": {
+            "n": 38,
+            "both": 4,
+            "lost": 14,
+            "gained": 5,
+            "neither": 15,
+            "changed": 25
+          }
+        },
+        "C": {
+          "known": {
+            "n": 76,
+            "both": 69,
+            "lost": 1,
+            "gained": 6,
+            "neither": 0,
+            "changed": 7,
+            "score_changed_same_output": 69
+          },
+          "uncovered": {
+            "n": 38,
+            "both": 1,
+            "lost": 3,
+            "gained": 3,
+            "neither": 31,
+            "changed": 13,
+            "score_changed_same_output": 25
+          }
+        }
+      },
+      "AB-BA": {
+        "D": {
+          "known": {
+            "n": 76,
+            "both": 39,
+            "lost": 17,
+            "gained": 11,
+            "neither": 9,
+            "changed": 30
+          },
+          "uncovered": {
+            "n": 38,
+            "both": 4,
+            "lost": 5,
+            "gained": 5,
+            "neither": 24,
+            "changed": 17
+          }
+        },
+        "C": {
+          "known": {
+            "n": 76,
+            "both": 73,
+            "lost": 2,
+            "gained": 0,
+            "neither": 1,
+            "changed": 3,
+            "score_changed_same_output": 73
+          },
+          "uncovered": {
+            "n": 38,
+            "both": 0,
+            "lost": 4,
+            "gained": 5,
+            "neither": 29,
+            "changed": 18,
+            "score_changed_same_output": 20
+          }
+        }
+      }
+    }
+  },
+  "time": {
+    "groups": 5,
+    "known": 20,
+    "uncovered": 10,
+    "X": {
+      "rank": {
+        "per_key": {
+          "up": 10
+        },
+        "interaction": {
+          "up": 5
+        },
+        "both": 5,
+        "separated": 5
+      },
+      "D": {
+        "s": 5,
+        "r": 6,
+        "strict": 0,
+        "missed": 4,
+        "fp": 2,
+        "no_info": 6,
+        "missing_support": 1,
+        "missing_reject": 3,
+        "abstain_known": 7,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 4,
+        "whole_four": 0,
+        "whole_six": 0
+      },
+      "C": {
+        "s": 10,
+        "r": 9,
+        "strict": 0,
+        "missed": 1,
+        "fp": 0,
+        "no_info": 1,
+        "missing_support": 3,
+        "missing_reject": 6,
+        "abstain_known": 1,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 9,
+        "whole_four": 4,
+        "whole_six": 0
+      }
+    },
+    "AB": {
+      "rank": {
+        "per_key": {
+          "up": 10
+        },
+        "interaction": {
+          "up": 5
+        },
+        "both": 5,
+        "separated": 5
+      },
+      "D": {
+        "s": 9,
+        "r": 8,
+        "strict": 2,
+        "missed": 2,
+        "fp": 0,
+        "no_info": 4,
+        "missing_support": 5,
+        "missing_reject": 1,
+        "abstain_known": 1,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 8,
+        "whole_four": 3,
+        "whole_six": 1
+      },
+      "C": {
+        "s": 10,
+        "r": 10,
+        "strict": 0,
+        "missed": 0,
+        "fp": 0,
+        "no_info": 2,
+        "missing_support": 3,
+        "missing_reject": 5,
+        "abstain_known": 0,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 10,
+        "whole_four": 5,
+        "whole_six": 0
+      }
+    },
+    "BA": {
+      "rank": {
+        "per_key": {
+          "up": 10
+        },
+        "interaction": {
+          "up": 5
+        },
+        "both": 5,
+        "separated": 5
+      },
+      "D": {
+        "s": 7,
+        "r": 6,
+        "strict": 3,
+        "missed": 4,
+        "fp": 0,
+        "no_info": 2,
+        "missing_support": 7,
+        "missing_reject": 1,
+        "abstain_known": 4,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 3,
+        "whole_four": 0,
+        "whole_six": 0
+      },
+      "C": {
+        "s": 10,
+        "r": 10,
+        "strict": 0,
+        "missed": 0,
+        "fp": 0,
+        "no_info": 1,
+        "missing_support": 2,
+        "missing_reject": 7,
+        "abstain_known": 0,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 10,
+        "whole_four": 5,
+        "whole_six": 0
+      }
+    },
+    "transitions": {
+      "X-AB": {
+        "D": {
+          "known": {
+            "n": 20,
+            "both": 10,
+            "lost": 1,
+            "gained": 7,
+            "neither": 2,
+            "changed": 9
+          },
+          "uncovered": {
+            "n": 10,
+            "both": 3,
+            "lost": 3,
+            "gained": 1,
+            "neither": 3,
+            "changed": 5
+          }
+        },
+        "C": {
+          "known": {
+            "n": 20,
+            "both": 19,
+            "lost": 0,
+            "gained": 1,
+            "neither": 0,
+            "changed": 1,
+            "score_changed_same_output": 19
+          },
+          "uncovered": {
+            "n": 10,
+            "both": 1,
+            "lost": 0,
+            "gained": 1,
+            "neither": 8,
+            "changed": 3,
+            "score_changed_same_output": 7
+          }
+        }
+      },
+      "AB-BA": {
+        "D": {
+          "known": {
+            "n": 20,
+            "both": 11,
+            "lost": 6,
+            "gained": 2,
+            "neither": 1,
+            "changed": 8
+          },
+          "uncovered": {
+            "n": 10,
+            "both": 1,
+            "lost": 3,
+            "gained": 1,
+            "neither": 5,
+            "changed": 5
+          }
+        },
+        "C": {
+          "known": {
+            "n": 20,
+            "both": 20,
+            "lost": 0,
+            "gained": 0,
+            "neither": 0,
+            "changed": 0,
+            "score_changed_same_output": 20
+          },
+          "uncovered": {
+            "n": 10,
+            "both": 0,
+            "lost": 2,
+            "gained": 1,
+            "neither": 7,
+            "changed": 5,
+            "score_changed_same_output": 5
+          }
+        }
+      }
+    }
+  },
+  "metric": {
+    "groups": 7,
+    "known": 28,
+    "uncovered": 14,
+    "X": {
+      "rank": {
+        "per_key": {
+          "up": 14
+        },
+        "interaction": {
+          "up": 7
+        },
+        "both": 7,
+        "separated": 7
+      },
+      "D": {
+        "s": 7,
+        "r": 7,
+        "strict": 4,
+        "missed": 7,
+        "fp": 3,
+        "no_info": 6,
+        "missing_support": 4,
+        "missing_reject": 4,
+        "abstain_known": 7,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 3,
+        "whole_four": 0,
+        "whole_six": 0
+      },
+      "C": {
+        "s": 14,
+        "r": 10,
+        "strict": 3,
+        "missed": 4,
+        "fp": 0,
+        "no_info": 3,
+        "missing_support": 5,
+        "missing_reject": 6,
+        "abstain_known": 1,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 10,
+        "whole_four": 4,
+        "whole_six": 0
+      }
+    },
+    "AB": {
+      "rank": {
+        "per_key": {
+          "up": 14
+        },
+        "interaction": {
+          "up": 7
+        },
+        "both": 7,
+        "separated": 7
+      },
+      "D": {
+        "s": 9,
+        "r": 11,
+        "strict": 3,
+        "missed": 3,
+        "fp": 5,
+        "no_info": 2,
+        "missing_support": 2,
+        "missing_reject": 10,
+        "abstain_known": 0,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 7,
+        "whole_four": 2,
+        "whole_six": 0
+      },
+      "C": {
+        "s": 14,
+        "r": 14,
+        "strict": 0,
+        "missed": 0,
+        "fp": 0,
+        "no_info": 1,
+        "missing_support": 6,
+        "missing_reject": 7,
+        "abstain_known": 0,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 14,
+        "whole_four": 7,
+        "whole_six": 0
+      }
+    },
+    "BA": {
+      "rank": {
+        "per_key": {
+          "up": 14
+        },
+        "interaction": {
+          "up": 7
+        },
+        "both": 7,
+        "separated": 7
+      },
+      "D": {
+        "s": 6,
+        "r": 12,
+        "strict": 1,
+        "missed": 2,
+        "fp": 7,
+        "no_info": 1,
+        "missing_support": 3,
+        "missing_reject": 10,
+        "abstain_known": 2,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 5,
+        "whole_four": 1,
+        "whole_six": 0
+      },
+      "C": {
+        "s": 13,
+        "r": 13,
+        "strict": 0,
+        "missed": 1,
+        "fp": 1,
+        "no_info": 0,
+        "missing_support": 1,
+        "missing_reject": 13,
+        "abstain_known": 1,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 12,
+        "whole_four": 5,
+        "whole_six": 0
+      }
+    },
+    "transitions": {
+      "X-AB": {
+        "D": {
+          "known": {
+            "n": 28,
+            "both": 11,
+            "lost": 3,
+            "gained": 9,
+            "neither": 5,
+            "changed": 13
+          },
+          "uncovered": {
+            "n": 14,
+            "both": 1,
+            "lost": 5,
+            "gained": 1,
+            "neither": 7,
+            "changed": 8
+          }
+        },
+        "C": {
+          "known": {
+            "n": 28,
+            "both": 24,
+            "lost": 0,
+            "gained": 4,
+            "neither": 0,
+            "changed": 4,
+            "score_changed_same_output": 24
+          },
+          "uncovered": {
+            "n": 14,
+            "both": 0,
+            "lost": 3,
+            "gained": 1,
+            "neither": 10,
+            "changed": 8,
+            "score_changed_same_output": 6
+          }
+        }
+      },
+      "AB-BA": {
+        "D": {
+          "known": {
+            "n": 28,
+            "both": 15,
+            "lost": 5,
+            "gained": 3,
+            "neither": 5,
+            "changed": 9
+          },
+          "uncovered": {
+            "n": 14,
+            "both": 1,
+            "lost": 1,
+            "gained": 0,
+            "neither": 12,
+            "changed": 4
+          }
+        },
+        "C": {
+          "known": {
+            "n": 28,
+            "both": 26,
+            "lost": 2,
+            "gained": 0,
+            "neither": 0,
+            "changed": 2,
+            "score_changed_same_output": 26
+          },
+          "uncovered": {
+            "n": 14,
+            "both": 0,
+            "lost": 1,
+            "gained": 0,
+            "neither": 13,
+            "changed": 7,
+            "score_changed_same_output": 7
+          }
+        }
+      }
+    }
+  },
+  "subject": {
+    "groups": 7,
+    "known": 28,
+    "uncovered": 14,
+    "X": {
+      "rank": {
+        "per_key": {
+          "up": 14
+        },
+        "interaction": {
+          "up": 7
+        },
+        "both": 7,
+        "separated": 7
+      },
+      "D": {
+        "s": 8,
+        "r": 5,
+        "strict": 6,
+        "missed": 9,
+        "fp": 1,
+        "no_info": 6,
+        "missing_support": 4,
+        "missing_reject": 4,
+        "abstain_known": 8,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 2,
+        "whole_four": 1,
+        "whole_six": 1
+      },
+      "C": {
+        "s": 14,
+        "r": 13,
+        "strict": 1,
+        "missed": 1,
+        "fp": 0,
+        "no_info": 0,
+        "missing_support": 3,
+        "missing_reject": 11,
+        "abstain_known": 0,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 13,
+        "whole_four": 6,
+        "whole_six": 0
+      }
+    },
+    "AB": {
+      "rank": {
+        "per_key": {
+          "up": 14
+        },
+        "interaction": {
+          "up": 7
+        },
+        "both": 7,
+        "separated": 7
+      },
+      "D": {
+        "s": 11,
+        "r": 8,
+        "strict": 2,
+        "missed": 6,
+        "fp": 2,
+        "no_info": 3,
+        "missing_support": 8,
+        "missing_reject": 3,
+        "abstain_known": 5,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 6,
+        "whole_four": 1,
+        "whole_six": 0
+      },
+      "C": {
+        "s": 14,
+        "r": 13,
+        "strict": 0,
+        "missed": 1,
+        "fp": 0,
+        "no_info": 1,
+        "missing_support": 2,
+        "missing_reject": 11,
+        "abstain_known": 1,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 13,
+        "whole_four": 6,
+        "whole_six": 0
+      }
+    },
+    "BA": {
+      "rank": {
+        "per_key": {
+          "up": 14
+        },
+        "interaction": {
+          "up": 7
+        },
+        "both": 7,
+        "separated": 7
+      },
+      "D": {
+        "s": 11,
+        "r": 8,
+        "strict": 3,
+        "missed": 6,
+        "fp": 2,
+        "no_info": 6,
+        "missing_support": 3,
+        "missing_reject": 5,
+        "abstain_known": 4,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 6,
+        "whole_four": 0,
+        "whole_six": 0
+      },
+      "C": {
+        "s": 14,
+        "r": 13,
+        "strict": 1,
+        "missed": 1,
+        "fp": 0,
+        "no_info": 4,
+        "missing_support": 1,
+        "missing_reject": 9,
+        "abstain_known": 0,
+        "invalid_known": 0,
+        "invalid_nei": 0,
+        "same_key": 13,
+        "whole_four": 6,
+        "whole_six": 1
+      }
+    },
+    "transitions": {
+      "X-AB": {
+        "D": {
+          "known": {
+            "n": 28,
+            "both": 10,
+            "lost": 3,
+            "gained": 9,
+            "neither": 6,
+            "changed": 17
+          },
+          "uncovered": {
+            "n": 14,
+            "both": 0,
+            "lost": 6,
+            "gained": 3,
+            "neither": 5,
+            "changed": 12
+          }
+        },
+        "C": {
+          "known": {
+            "n": 28,
+            "both": 26,
+            "lost": 1,
+            "gained": 1,
+            "neither": 0,
+            "changed": 2,
+            "score_changed_same_output": 26
+          },
+          "uncovered": {
+            "n": 14,
+            "both": 0,
+            "lost": 0,
+            "gained": 1,
+            "neither": 13,
+            "changed": 2,
+            "score_changed_same_output": 12
+          }
+        }
+      },
+      "AB-BA": {
+        "D": {
+          "known": {
+            "n": 28,
+            "both": 13,
+            "lost": 6,
+            "gained": 6,
+            "neither": 3,
+            "changed": 13
+          },
+          "uncovered": {
+            "n": 14,
+            "both": 2,
+            "lost": 1,
+            "gained": 4,
+            "neither": 7,
+            "changed": 8
+          }
+        },
+        "C": {
+          "known": {
+            "n": 28,
+            "both": 27,
+            "lost": 0,
+            "gained": 0,
+            "neither": 1,
+            "changed": 1,
+            "score_changed_same_output": 27
+          },
+          "uncovered": {
+            "n": 14,
+            "both": 0,
+            "lost": 1,
+            "gained": 4,
+            "neither": 9,
+            "changed": 6,
+            "score_changed_same_output": 8
+          }
+        }
+      }
+    }
+  }
+}

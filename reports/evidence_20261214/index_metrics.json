@@ -1,0 +1,5435 @@
+{
+  "kind": "index_sensitivity",
+  "new_claims": 0,
+  "human": 0,
+  "models": {
+    "C": {
+      "groups": {
+        "main": {
+          "n": 400,
+          "counts": {
+            "R": {
+              "n": 400,
+              "yes": 133,
+              "no": 234,
+              "abstain": 33,
+              "invalid": 0,
+              "strict": 30,
+              "missed": 45,
+              "truths": 200,
+              "fp": 79,
+              "true_ok": 103,
+              "correct": 258
+            },
+            "H": {
+              "n": 400,
+              "yes": 83,
+              "no": 292,
+              "abstain": 25,
+              "invalid": 0,
+              "strict": 10,
+              "missed": 22,
+              "truths": 200,
+              "fp": 114,
+              "true_ok": 73,
+              "correct": 251
+            },
+            "O": {
+              "n": 400,
+              "yes": 79,
+              "no": 295,
+              "abstain": 26,
+              "invalid": 0,
+              "strict": 9,
+              "missed": 20,
+              "truths": 200,
+              "fp": 115,
+              "true_ok": 70,
+              "correct": 250
+            },
+            "W": {
+              "n": 400,
+              "yes": 105,
+              "no": 258,
+              "abstain": 37,
+              "invalid": 0,
+              "strict": 20,
+              "missed": 35,
+              "truths": 200,
+              "fp": 93,
+              "true_ok": 85,
+              "correct": 250
+            },
+            "N": {
+              "n": 400,
+              "yes": 118,
+              "no": 247,
+              "abstain": 35,
+              "invalid": 0,
+              "strict": 24,
+              "missed": 39,
+              "truths": 200,
+              "fp": 86,
+              "true_ok": 94,
+              "correct": 255
+            },
+            "U": {
+              "n": 400,
+              "yes": 108,
+              "no": 258,
+              "abstain": 34,
+              "invalid": 0,
+              "strict": 20,
+              "missed": 36,
+              "truths": 200,
+              "fp": 94,
+              "true_ok": 88,
+              "correct": 252
+            },
+            "Y": {
+              "n": 400,
+              "yes": 111,
+              "no": 253,
+              "abstain": 36,
+              "invalid": 0,
+              "strict": 23,
+              "missed": 37,
+              "truths": 200,
+              "fp": 90,
+              "true_ok": 88,
+              "correct": 251
+            },
+            "A": {
+              "n": 400,
+              "yes": 123,
+              "no": 241,
+              "abstain": 36,
+              "invalid": 0,
+              "strict": 28,
+              "missed": 44,
+              "truths": 200,
+              "fp": 85,
+              "true_ok": 95,
+              "correct": 251
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 400,
+              "changed": 54,
+              "into_true": 27,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 39,
+              "new_fp": 0,
+              "removed_fp": 22,
+              "new_strict": 12,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.065,
+              "ci95": [
+                0.025974025974025976,
+                0.08775510204081632
+              ]
+            },
+            "HO": {
+              "n": 400,
+              "changed": 24,
+              "into_true": 2,
+              "out_of_true": 6,
+              "into_false": 12,
+              "out_of_false": 9,
+              "new_fp": 5,
+              "removed_fp": 4,
+              "new_strict": 1,
+              "removed_strict": 2,
+              "groups": 27,
+              "yes_change": -0.01,
+              "ci95": [
+                -0.019672131147540985,
+                0.005128205128205128
+              ]
+            },
+            "HW": {
+              "n": 400,
+              "changed": 49,
+              "into_true": 23,
+              "out_of_true": 1,
+              "into_false": 1,
+              "out_of_false": 35,
+              "new_fp": 0,
+              "removed_fp": 21,
+              "new_strict": 10,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.055,
+              "ci95": [
+                0.023622047244094488,
+                0.07459207459207459
+              ]
+            },
+            "WN": {
+              "n": 400,
+              "changed": 34,
+              "into_true": 17,
+              "out_of_true": 4,
+              "into_false": 5,
+              "out_of_false": 16,
+              "new_fp": 3,
+              "removed_fp": 10,
+              "new_strict": 5,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.0325,
+              "ci95": [
+                0.006920415224913495,
+                0.05732484076433121
+              ]
+            },
+            "WU": {
+              "n": 400,
+              "changed": 13,
+              "into_true": 6,
+              "out_of_true": 3,
+              "into_false": 3,
+              "out_of_false": 3,
+              "new_fp": 2,
+              "removed_fp": 1,
+              "new_strict": 3,
+              "removed_strict": 3,
+              "groups": 27,
+              "yes_change": 0.0075,
+              "ci95": [
+                0.0,
+                0.023809523809523808
+              ]
+            },
+            "WY": {
+              "n": 400,
+              "changed": 18,
+              "into_true": 9,
+              "out_of_true": 3,
+              "into_false": 3,
+              "out_of_false": 8,
+              "new_fp": 1,
+              "removed_fp": 4,
+              "new_strict": 4,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.015,
+              "ci95": [
+                0.0040650406504065045,
+                0.025490196078431372
+              ]
+            },
+            "WA": {
+              "n": 400,
+              "changed": 50,
+              "into_true": 24,
+              "out_of_true": 6,
+              "into_false": 8,
+              "out_of_false": 25,
+              "new_fp": 3,
+              "removed_fp": 11,
+              "new_strict": 10,
+              "removed_strict": 2,
+              "groups": 27,
+              "yes_change": 0.045,
+              "ci95": [
+                0.012455516014234875,
+                0.08191126279863481
+              ]
+            },
+            "RA": {
+              "n": 400,
+              "changed": 64,
+              "into_true": 15,
+              "out_of_true": 25,
+              "into_false": 26,
+              "out_of_false": 19,
+              "new_fp": 15,
+              "removed_fp": 9,
+              "new_strict": 7,
+              "removed_strict": 9,
+              "groups": 27,
+              "yes_change": -0.025,
+              "ci95": [
+                -0.06923076923076923,
+                -0.008645533141210375
+              ]
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 258,
+              "both_changed": 24,
+              "same_new_answer": 14,
+              "index_to_true": 7,
+              "added_to_true": 33,
+              "both_to_true": 3,
+              "both_to_false": 5
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 6,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 22,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "extra": {
+          "n": 300,
+          "counts": {
+            "R": {
+              "n": 300,
+              "yes": 56,
+              "no": 212,
+              "abstain": 32,
+              "invalid": 0,
+              "strict": 56,
+              "missed": 88
+            },
+            "H": {
+              "n": 300,
+              "yes": 32,
+              "no": 260,
+              "abstain": 8,
+              "invalid": 0,
+              "strict": 32,
+              "missed": 40
+            },
+            "O": {
+              "n": 300,
+              "yes": 29,
+              "no": 262,
+              "abstain": 9,
+              "invalid": 0,
+              "strict": 29,
+              "missed": 38
+            },
+            "W": {
+              "n": 300,
+              "yes": 41,
+              "no": 240,
+              "abstain": 19,
+              "invalid": 0,
+              "strict": 41,
+              "missed": 60
+            },
+            "N": {
+              "n": 300,
+              "yes": 48,
+              "no": 228,
+              "abstain": 24,
+              "invalid": 0,
+              "strict": 48,
+              "missed": 72
+            },
+            "U": {
+              "n": 300,
+              "yes": 42,
+              "no": 236,
+              "abstain": 22,
+              "invalid": 0,
+              "strict": 42,
+              "missed": 64
+            },
+            "Y": {
+              "n": 300,
+              "yes": 43,
+              "no": 235,
+              "abstain": 22,
+              "invalid": 0,
+              "strict": 43,
+              "missed": 65
+            },
+            "A": {
+              "n": 300,
+              "yes": 47,
+              "no": 224,
+              "abstain": 29,
+              "invalid": 0,
+              "strict": 47,
+              "missed": 76
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 300,
+              "changed": 27,
+              "into_true": 13,
+              "out_of_true": 1,
+              "into_false": 0,
+              "out_of_false": 22,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 13,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.04,
+              "ci95": [
+                0.022813688212927757,
+                0.06280193236714976
+              ]
+            },
+            "HO": {
+              "n": 300,
+              "changed": 16,
+              "into_true": 4,
+              "out_of_true": 7,
+              "into_false": 7,
+              "out_of_false": 5,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 4,
+              "removed_strict": 7,
+              "groups": 27,
+              "yes_change": -0.01,
+              "ci95": [
+                -0.0311284046692607,
+                0.004830917874396135
+              ]
+            },
+            "HW": {
+              "n": 300,
+              "changed": 23,
+              "into_true": 9,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 20,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 9,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.03,
+              "ci95": [
+                0.01485148514851485,
+                0.04524886877828054
+              ]
+            },
+            "WN": {
+              "n": 300,
+              "changed": 21,
+              "into_true": 9,
+              "out_of_true": 2,
+              "into_false": 2,
+              "out_of_false": 14,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 9,
+              "removed_strict": 2,
+              "groups": 27,
+              "yes_change": 0.023333333333333334,
+              "ci95": [
+                0.0,
+                0.039711191335740074
+              ]
+            },
+            "WU": {
+              "n": 300,
+              "changed": 5,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 4,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 1,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.0033333333333333335,
+              "ci95": [
+                0.0,
+                0.008771929824561403
+              ]
+            },
+            "WY": {
+              "n": 300,
+              "changed": 11,
+              "into_true": 3,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 7,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 3,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.006666666666666667,
+              "ci95": [
+                -0.00684931506849315,
+                0.01834862385321101
+              ]
+            },
+            "WA": {
+              "n": 300,
+              "changed": 34,
+              "into_true": 11,
+              "out_of_true": 5,
+              "into_false": 6,
+              "out_of_false": 22,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 11,
+              "removed_strict": 5,
+              "groups": 27,
+              "yes_change": 0.02,
+              "ci95": [
+                -0.009569377990430622,
+                0.04363636363636364
+              ]
+            },
+            "RA": {
+              "n": 300,
+              "changed": 53,
+              "into_true": 10,
+              "out_of_true": 19,
+              "into_false": 27,
+              "out_of_false": 15,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 10,
+              "removed_strict": 19,
+              "groups": 27,
+              "yes_change": -0.03,
+              "ci95": [
+                -0.06788511749347259,
+                0.0029498525073746312
+              ]
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 178,
+              "both_changed": 19,
+              "same_new_answer": 7,
+              "index_to_true": 6,
+              "added_to_true": 18,
+              "both_to_true": 0,
+              "both_to_false": 6
+            },
+            "previously_rejected": {
+              "n": 0,
+              "both_changed": 0,
+              "same_new_answer": 0,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "no_drop": {
+          "n": 400,
+          "counts": {
+            "R": {
+              "n": 400,
+              "yes": 133,
+              "no": 234,
+              "abstain": 33,
+              "invalid": 0,
+              "strict": 30,
+              "missed": 45,
+              "truths": 200,
+              "fp": 79,
+              "true_ok": 103,
+              "correct": 258
+            },
+            "H": {
+              "n": 400,
+              "yes": 83,
+              "no": 292,
+              "abstain": 25,
+              "invalid": 0,
+              "strict": 10,
+              "missed": 22,
+              "truths": 200,
+              "fp": 114,
+              "true_ok": 73,
+              "correct": 251
+            },
+            "O": {
+              "n": 400,
+              "yes": 79,
+              "no": 295,
+              "abstain": 26,
+              "invalid": 0,
+              "strict": 9,
+              "missed": 20,
+              "truths": 200,
+              "fp": 115,
+              "true_ok": 70,
+              "correct": 250
+            },
+            "W": {
+              "n": 400,
+              "yes": 105,
+              "no": 258,
+              "abstain": 37,
+              "invalid": 0,
+              "strict": 20,
+              "missed": 35,
+              "truths": 200,
+              "fp": 93,
+              "true_ok": 85,
+              "correct": 250
+            },
+            "N": {
+              "n": 400,
+              "yes": 118,
+              "no": 247,
+              "abstain": 35,
+              "invalid": 0,
+              "strict": 24,
+              "missed": 39,
+              "truths": 200,
+              "fp": 86,
+              "true_ok": 94,
+              "correct": 255
+            },
+            "U": {
+              "n": 400,
+              "yes": 108,
+              "no": 258,
+              "abstain": 34,
+              "invalid": 0,
+              "strict": 20,
+              "missed": 36,
+              "truths": 200,
+              "fp": 94,
+              "true_ok": 88,
+              "correct": 252
+            },
+            "Y": {
+              "n": 400,
+              "yes": 111,
+              "no": 253,
+              "abstain": 36,
+              "invalid": 0,
+              "strict": 23,
+              "missed": 37,
+              "truths": 200,
+              "fp": 90,
+              "true_ok": 88,
+              "correct": 251
+            },
+            "A": {
+              "n": 400,
+              "yes": 123,
+              "no": 241,
+              "abstain": 36,
+              "invalid": 0,
+              "strict": 28,
+              "missed": 44,
+              "truths": 200,
+              "fp": 85,
+              "true_ok": 95,
+              "correct": 251
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 400,
+              "changed": 54,
+              "into_true": 27,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 39,
+              "new_fp": 0,
+              "removed_fp": 22,
+              "new_strict": 12,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.065,
+              "ci95": [
+                0.025974025974025976,
+                0.08775510204081632
+              ]
+            },
+            "HO": {
+              "n": 400,
+              "changed": 24,
+              "into_true": 2,
+              "out_of_true": 6,
+              "into_false": 12,
+              "out_of_false": 9,
+              "new_fp": 5,
+              "removed_fp": 4,
+              "new_strict": 1,
+              "removed_strict": 2,
+              "groups": 27,
+              "yes_change": -0.01,
+              "ci95": [
+                -0.019672131147540985,
+                0.005128205128205128
+              ]
+            },
+            "HW": {
+              "n": 400,
+              "changed": 49,
+              "into_true": 23,
+              "out_of_true": 1,
+              "into_false": 1,
+              "out_of_false": 35,
+              "new_fp": 0,
+              "removed_fp": 21,
+              "new_strict": 10,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.055,
+              "ci95": [
+                0.023622047244094488,
+                0.07459207459207459
+              ]
+            },
+            "WN": {
+              "n": 400,
+              "changed": 34,
+              "into_true": 17,
+              "out_of_true": 4,
+              "into_false": 5,
+              "out_of_false": 16,
+              "new_fp": 3,
+              "removed_fp": 10,
+              "new_strict": 5,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.0325,
+              "ci95": [
+                0.006920415224913495,
+                0.05732484076433121
+              ]
+            },
+            "WU": {
+              "n": 400,
+              "changed": 13,
+              "into_true": 6,
+              "out_of_true": 3,
+              "into_false": 3,
+              "out_of_false": 3,
+              "new_fp": 2,
+              "removed_fp": 1,
+              "new_strict": 3,
+              "removed_strict": 3,
+              "groups": 27,
+              "yes_change": 0.0075,
+              "ci95": [
+                0.0,
+                0.023809523809523808
+              ]
+            },
+            "WY": {
+              "n": 400,
+              "changed": 18,
+              "into_true": 9,
+              "out_of_true": 3,
+              "into_false": 3,
+              "out_of_false": 8,
+              "new_fp": 1,
+              "removed_fp": 4,
+              "new_strict": 4,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.015,
+              "ci95": [
+                0.0040650406504065045,
+                0.025490196078431372
+              ]
+            },
+            "WA": {
+              "n": 400,
+              "changed": 50,
+              "into_true": 24,
+              "out_of_true": 6,
+              "into_false": 8,
+              "out_of_false": 25,
+              "new_fp": 3,
+              "removed_fp": 11,
+              "new_strict": 10,
+              "removed_strict": 2,
+              "groups": 27,
+              "yes_change": 0.045,
+              "ci95": [
+                0.012455516014234875,
+                0.08191126279863481
+              ]
+            },
+            "RA": {
+              "n": 400,
+              "changed": 64,
+              "into_true": 15,
+              "out_of_true": 25,
+              "into_false": 26,
+              "out_of_false": 19,
+              "new_fp": 15,
+              "removed_fp": 9,
+              "new_strict": 7,
+              "removed_strict": 9,
+              "groups": 27,
+              "yes_change": -0.025,
+              "ci95": [
+                -0.06923076923076923,
+                -0.008645533141210375
+              ]
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 258,
+              "both_changed": 24,
+              "same_new_answer": 14,
+              "index_to_true": 7,
+              "added_to_true": 33,
+              "both_to_true": 3,
+              "both_to_false": 5
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 6,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 22,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "supported": {
+          "n": 200,
+          "counts": {
+            "R": {
+              "n": 200,
+              "yes": 103,
+              "no": 79,
+              "abstain": 18,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 79,
+              "true_ok": 103,
+              "correct": 103
+            },
+            "H": {
+              "n": 200,
+              "yes": 73,
+              "no": 114,
+              "abstain": 13,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 114,
+              "true_ok": 73,
+              "correct": 73
+            },
+            "O": {
+              "n": 200,
+              "yes": 70,
+              "no": 115,
+              "abstain": 15,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 115,
+              "true_ok": 70,
+              "correct": 70
+            },
+            "W": {
+              "n": 200,
+              "yes": 85,
+              "no": 93,
+              "abstain": 22,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 93,
+              "true_ok": 85,
+              "correct": 85
+            },
+            "N": {
+              "n": 200,
+              "yes": 94,
+              "no": 86,
+              "abstain": 20,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 86,
+              "true_ok": 94,
+              "correct": 94
+            },
+            "U": {
+              "n": 200,
+              "yes": 88,
+              "no": 94,
+              "abstain": 18,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 94,
+              "true_ok": 88,
+              "correct": 88
+            },
+            "Y": {
+              "n": 200,
+              "yes": 88,
+              "no": 90,
+              "abstain": 22,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 90,
+              "true_ok": 88,
+              "correct": 88
+            },
+            "A": {
+              "n": 200,
+              "yes": 95,
+              "no": 85,
+              "abstain": 20,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 85,
+              "true_ok": 95,
+              "correct": 95
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 200,
+              "changed": 30,
+              "into_true": 15,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 22,
+              "new_fp": 0,
+              "removed_fp": 22,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 200,
+              "changed": 11,
+              "into_true": 1,
+              "out_of_true": 4,
+              "into_false": 5,
+              "out_of_false": 4,
+              "new_fp": 5,
+              "removed_fp": 4,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HW": {
+              "n": 200,
+              "changed": 29,
+              "into_true": 13,
+              "out_of_true": 1,
+              "into_false": 0,
+              "out_of_false": 21,
+              "new_fp": 0,
+              "removed_fp": 21,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 200,
+              "changed": 22,
+              "into_true": 12,
+              "out_of_true": 3,
+              "into_false": 3,
+              "out_of_false": 10,
+              "new_fp": 3,
+              "removed_fp": 10,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 200,
+              "changed": 6,
+              "into_true": 3,
+              "out_of_true": 0,
+              "into_false": 2,
+              "out_of_false": 1,
+              "new_fp": 2,
+              "removed_fp": 1,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 200,
+              "changed": 9,
+              "into_true": 5,
+              "out_of_true": 2,
+              "into_false": 1,
+              "out_of_false": 4,
+              "new_fp": 1,
+              "removed_fp": 4,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 200,
+              "changed": 25,
+              "into_true": 14,
+              "out_of_true": 4,
+              "into_false": 3,
+              "out_of_false": 11,
+              "new_fp": 3,
+              "removed_fp": 11,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 200,
+              "changed": 38,
+              "into_true": 8,
+              "out_of_true": 16,
+              "into_false": 15,
+              "out_of_false": 9,
+              "new_fp": 15,
+              "removed_fp": 9,
+              "new_strict": 0,
+              "removed_strict": 0
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 148,
+              "both_changed": 15,
+              "same_new_answer": 7,
+              "index_to_true": 5,
+              "added_to_true": 29,
+              "both_to_true": 2,
+              "both_to_false": 1
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 6,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 22,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "refuted": {
+          "n": 200,
+          "counts": {
+            "R": {
+              "n": 200,
+              "yes": 30,
+              "no": 155,
+              "abstain": 15,
+              "invalid": 0,
+              "strict": 30,
+              "missed": 45
+            },
+            "H": {
+              "n": 200,
+              "yes": 10,
+              "no": 178,
+              "abstain": 12,
+              "invalid": 0,
+              "strict": 10,
+              "missed": 22
+            },
+            "O": {
+              "n": 200,
+              "yes": 9,
+              "no": 180,
+              "abstain": 11,
+              "invalid": 0,
+              "strict": 9,
+              "missed": 20
+            },
+            "W": {
+              "n": 200,
+              "yes": 20,
+              "no": 165,
+              "abstain": 15,
+              "invalid": 0,
+              "strict": 20,
+              "missed": 35
+            },
+            "N": {
+              "n": 200,
+              "yes": 24,
+              "no": 161,
+              "abstain": 15,
+              "invalid": 0,
+              "strict": 24,
+              "missed": 39
+            },
+            "U": {
+              "n": 200,
+              "yes": 20,
+              "no": 164,
+              "abstain": 16,
+              "invalid": 0,
+              "strict": 20,
+              "missed": 36
+            },
+            "Y": {
+              "n": 200,
+              "yes": 23,
+              "no": 163,
+              "abstain": 14,
+              "invalid": 0,
+              "strict": 23,
+              "missed": 37
+            },
+            "A": {
+              "n": 200,
+              "yes": 28,
+              "no": 156,
+              "abstain": 16,
+              "invalid": 0,
+              "strict": 28,
+              "missed": 44
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 200,
+              "changed": 24,
+              "into_true": 12,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 17,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 12,
+              "removed_strict": 1
+            },
+            "HO": {
+              "n": 200,
+              "changed": 13,
+              "into_true": 1,
+              "out_of_true": 2,
+              "into_false": 7,
+              "out_of_false": 5,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 1,
+              "removed_strict": 2
+            },
+            "HW": {
+              "n": 200,
+              "changed": 20,
+              "into_true": 10,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 14,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 10,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 200,
+              "changed": 12,
+              "into_true": 5,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 6,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 5,
+              "removed_strict": 1
+            },
+            "WU": {
+              "n": 200,
+              "changed": 7,
+              "into_true": 3,
+              "out_of_true": 3,
+              "into_false": 1,
+              "out_of_false": 2,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 3,
+              "removed_strict": 3
+            },
+            "WY": {
+              "n": 200,
+              "changed": 9,
+              "into_true": 4,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 4,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 4,
+              "removed_strict": 1
+            },
+            "WA": {
+              "n": 200,
+              "changed": 25,
+              "into_true": 10,
+              "out_of_true": 2,
+              "into_false": 5,
+              "out_of_false": 14,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 10,
+              "removed_strict": 2
+            },
+            "RA": {
+              "n": 200,
+              "changed": 26,
+              "into_true": 7,
+              "out_of_true": 9,
+              "into_false": 11,
+              "out_of_false": 10,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 7,
+              "removed_strict": 9
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 110,
+              "both_changed": 9,
+              "same_new_answer": 7,
+              "index_to_true": 2,
+              "added_to_true": 4,
+              "both_to_true": 1,
+              "both_to_false": 4
+            },
+            "previously_rejected": {
+              "n": 0,
+              "both_changed": 0,
+              "same_new_answer": 0,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "insufficient": {
+          "n": 357,
+          "counts": {
+            "R": {
+              "n": 357,
+              "yes": 108,
+              "no": 218,
+              "abstain": 31,
+              "invalid": 0,
+              "strict": 28,
+              "missed": 41,
+              "truths": 172,
+              "fp": 74,
+              "true_ok": 80,
+              "correct": 224
+            },
+            "H": {
+              "n": 357,
+              "yes": 62,
+              "no": 272,
+              "abstain": 23,
+              "invalid": 0,
+              "strict": 10,
+              "missed": 21,
+              "truths": 172,
+              "fp": 108,
+              "true_ok": 52,
+              "correct": 216
+            },
+            "O": {
+              "n": 357,
+              "yes": 58,
+              "no": 276,
+              "abstain": 23,
+              "invalid": 0,
+              "strict": 9,
+              "missed": 18,
+              "truths": 172,
+              "fp": 109,
+              "true_ok": 49,
+              "correct": 216
+            },
+            "W": {
+              "n": 357,
+              "yes": 82,
+              "no": 241,
+              "abstain": 34,
+              "invalid": 0,
+              "strict": 20,
+              "missed": 32,
+              "truths": 172,
+              "fp": 88,
+              "true_ok": 62,
+              "correct": 215
+            },
+            "N": {
+              "n": 357,
+              "yes": 95,
+              "no": 230,
+              "abstain": 32,
+              "invalid": 0,
+              "strict": 23,
+              "missed": 35,
+              "truths": 172,
+              "fp": 80,
+              "true_ok": 72,
+              "correct": 222
+            },
+            "U": {
+              "n": 357,
+              "yes": 84,
+              "no": 241,
+              "abstain": 32,
+              "invalid": 0,
+              "strict": 19,
+              "missed": 33,
+              "truths": 172,
+              "fp": 89,
+              "true_ok": 65,
+              "correct": 217
+            },
+            "Y": {
+              "n": 357,
+              "yes": 87,
+              "no": 236,
+              "abstain": 34,
+              "invalid": 0,
+              "strict": 22,
+              "missed": 34,
+              "truths": 172,
+              "fp": 85,
+              "true_ok": 65,
+              "correct": 216
+            },
+            "A": {
+              "n": 357,
+              "yes": 99,
+              "no": 225,
+              "abstain": 33,
+              "invalid": 0,
+              "strict": 26,
+              "missed": 39,
+              "truths": 172,
+              "fp": 79,
+              "true_ok": 73,
+              "correct": 219
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 357,
+              "changed": 49,
+              "into_true": 25,
+              "out_of_true": 1,
+              "into_false": 1,
+              "out_of_false": 36,
+              "new_fp": 0,
+              "removed_fp": 21,
+              "new_strict": 12,
+              "removed_strict": 1
+            },
+            "HO": {
+              "n": 357,
+              "changed": 23,
+              "into_true": 2,
+              "out_of_true": 6,
+              "into_false": 12,
+              "out_of_false": 8,
+              "new_fp": 5,
+              "removed_fp": 4,
+              "new_strict": 1,
+              "removed_strict": 2
+            },
+            "HW": {
+              "n": 357,
+              "changed": 45,
+              "into_true": 21,
+              "out_of_true": 1,
+              "into_false": 1,
+              "out_of_false": 32,
+              "new_fp": 0,
+              "removed_fp": 20,
+              "new_strict": 10,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 357,
+              "changed": 31,
+              "into_true": 16,
+              "out_of_true": 3,
+              "into_false": 4,
+              "out_of_false": 15,
+              "new_fp": 2,
+              "removed_fp": 10,
+              "new_strict": 4,
+              "removed_strict": 1
+            },
+            "WU": {
+              "n": 357,
+              "changed": 12,
+              "into_true": 5,
+              "out_of_true": 3,
+              "into_false": 3,
+              "out_of_false": 3,
+              "new_fp": 2,
+              "removed_fp": 1,
+              "new_strict": 2,
+              "removed_strict": 3
+            },
+            "WY": {
+              "n": 357,
+              "changed": 16,
+              "into_true": 8,
+              "out_of_true": 3,
+              "into_false": 2,
+              "out_of_false": 7,
+              "new_fp": 1,
+              "removed_fp": 4,
+              "new_strict": 3,
+              "removed_strict": 1
+            },
+            "WA": {
+              "n": 357,
+              "changed": 44,
+              "into_true": 22,
+              "out_of_true": 5,
+              "into_false": 6,
+              "out_of_false": 22,
+              "new_fp": 2,
+              "removed_fp": 11,
+              "new_strict": 8,
+              "removed_strict": 2
+            },
+            "RA": {
+              "n": 357,
+              "changed": 60,
+              "into_true": 14,
+              "out_of_true": 23,
+              "into_false": 25,
+              "out_of_false": 18,
+              "new_fp": 14,
+              "removed_fp": 9,
+              "new_strict": 6,
+              "removed_strict": 8
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 224,
+              "both_changed": 23,
+              "same_new_answer": 13,
+              "index_to_true": 7,
+              "added_to_true": 32,
+              "both_to_true": 3,
+              "both_to_false": 5
+            },
+            "previously_rejected": {
+              "n": 47,
+              "both_changed": 6,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 21,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "article": {
+          "n": 258,
+          "counts": {
+            "R": {
+              "n": 258,
+              "yes": 106,
+              "no": 132,
+              "abstain": 20,
+              "invalid": 0,
+              "strict": 21,
+              "missed": 28,
+              "truths": 148,
+              "fp": 50,
+              "true_ok": 85,
+              "correct": 167
+            },
+            "H": {
+              "n": 258,
+              "yes": 67,
+              "no": 170,
+              "abstain": 21,
+              "invalid": 0,
+              "strict": 6,
+              "missed": 16,
+              "truths": 148,
+              "fp": 76,
+              "true_ok": 61,
+              "correct": 155
+            },
+            "O": {
+              "n": 258,
+              "yes": 63,
+              "no": 176,
+              "abstain": 19,
+              "invalid": 0,
+              "strict": 5,
+              "missed": 12,
+              "truths": 148,
+              "fp": 78,
+              "true_ok": 58,
+              "correct": 156
+            },
+            "W": {
+              "n": 258,
+              "yes": 83,
+              "no": 150,
+              "abstain": 25,
+              "invalid": 0,
+              "strict": 14,
+              "missed": 23,
+              "truths": 148,
+              "fp": 63,
+              "true_ok": 69,
+              "correct": 156
+            },
+            "N": {
+              "n": 258,
+              "yes": 94,
+              "no": 141,
+              "abstain": 23,
+              "invalid": 0,
+              "strict": 17,
+              "missed": 25,
+              "truths": 148,
+              "fp": 56,
+              "true_ok": 77,
+              "correct": 162
+            },
+            "U": {
+              "n": 258,
+              "yes": 84,
+              "no": 151,
+              "abstain": 23,
+              "invalid": 0,
+              "strict": 12,
+              "missed": 23,
+              "truths": 148,
+              "fp": 64,
+              "true_ok": 72,
+              "correct": 159
+            },
+            "Y": {
+              "n": 258,
+              "yes": 85,
+              "no": 148,
+              "abstain": 25,
+              "invalid": 0,
+              "strict": 15,
+              "missed": 23,
+              "truths": 148,
+              "fp": 61,
+              "true_ok": 70,
+              "correct": 157
+            },
+            "A": {
+              "n": 258,
+              "yes": 93,
+              "no": 142,
+              "abstain": 23,
+              "invalid": 0,
+              "strict": 16,
+              "missed": 24,
+              "truths": 148,
+              "fp": 56,
+              "true_ok": 77,
+              "correct": 163
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 258,
+              "changed": 38,
+              "into_true": 20,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 27,
+              "new_fp": 0,
+              "removed_fp": 15,
+              "new_strict": 9,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 258,
+              "changed": 17,
+              "into_true": 1,
+              "out_of_true": 5,
+              "into_false": 10,
+              "out_of_false": 4,
+              "new_fp": 4,
+              "removed_fp": 2,
+              "new_strict": 0,
+              "removed_strict": 1
+            },
+            "HW": {
+              "n": 258,
+              "changed": 32,
+              "into_true": 17,
+              "out_of_true": 1,
+              "into_false": 1,
+              "out_of_false": 21,
+              "new_fp": 0,
+              "removed_fp": 13,
+              "new_strict": 8,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 258,
+              "changed": 28,
+              "into_true": 15,
+              "out_of_true": 4,
+              "into_false": 3,
+              "out_of_false": 12,
+              "new_fp": 2,
+              "removed_fp": 9,
+              "new_strict": 4,
+              "removed_strict": 1
+            },
+            "WU": {
+              "n": 258,
+              "changed": 11,
+              "into_true": 4,
+              "out_of_true": 3,
+              "into_false": 3,
+              "out_of_false": 2,
+              "new_fp": 2,
+              "removed_fp": 1,
+              "new_strict": 1,
+              "removed_strict": 3
+            },
+            "WY": {
+              "n": 258,
+              "changed": 12,
+              "into_true": 5,
+              "out_of_true": 3,
+              "into_false": 2,
+              "out_of_false": 4,
+              "new_fp": 1,
+              "removed_fp": 3,
+              "new_strict": 2,
+              "removed_strict": 1
+            },
+            "WA": {
+              "n": 258,
+              "changed": 34,
+              "into_true": 16,
+              "out_of_true": 6,
+              "into_false": 5,
+              "out_of_false": 13,
+              "new_fp": 2,
+              "removed_fp": 9,
+              "new_strict": 4,
+              "removed_strict": 2
+            },
+            "RA": {
+              "n": 258,
+              "changed": 44,
+              "into_true": 7,
+              "out_of_true": 20,
+              "into_false": 20,
+              "out_of_false": 10,
+              "new_fp": 12,
+              "removed_fp": 6,
+              "new_strict": 2,
+              "removed_strict": 7
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 258,
+              "both_changed": 24,
+              "same_new_answer": 14,
+              "index_to_true": 7,
+              "added_to_true": 33,
+              "both_to_true": 3,
+              "both_to_false": 5
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 6,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 22,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "rejected": {
+          "n": 79,
+          "counts": {
+            "R": {
+              "n": 79,
+              "yes": 0,
+              "no": 79,
+              "abstain": 0,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 79,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "H": {
+              "n": 79,
+              "yes": 0,
+              "no": 79,
+              "abstain": 0,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 79,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "O": {
+              "n": 79,
+              "yes": 0,
+              "no": 79,
+              "abstain": 0,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 79,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "W": {
+              "n": 79,
+              "yes": 1,
+              "no": 73,
+              "abstain": 5,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 73,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "N": {
+              "n": 79,
+              "yes": 5,
+              "no": 69,
+              "abstain": 5,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 69,
+              "true_ok": 5,
+              "correct": 5
+            },
+            "U": {
+              "n": 79,
+              "yes": 1,
+              "no": 74,
+              "abstain": 4,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 74,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "Y": {
+              "n": 79,
+              "yes": 1,
+              "no": 72,
+              "abstain": 6,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 72,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "A": {
+              "n": 79,
+              "yes": 2,
+              "no": 70,
+              "abstain": 7,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 70,
+              "true_ok": 2,
+              "correct": 2
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 79,
+              "changed": 6,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 6,
+              "new_fp": 0,
+              "removed_fp": 6,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 79,
+              "changed": 0,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HW": {
+              "n": 79,
+              "changed": 6,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 6,
+              "new_fp": 0,
+              "removed_fp": 6,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 79,
+              "changed": 5,
+              "into_true": 4,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 4,
+              "new_fp": 0,
+              "removed_fp": 4,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 79,
+              "changed": 1,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 0,
+              "new_fp": 1,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 79,
+              "changed": 1,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 1,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 79,
+              "changed": 3,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 3,
+              "new_fp": 0,
+              "removed_fp": 3,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 79,
+              "changed": 9,
+              "into_true": 2,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 9,
+              "new_fp": 0,
+              "removed_fp": 9,
+              "new_strict": 0,
+              "removed_strict": 0
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 50,
+              "both_changed": 6,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 22,
+              "both_to_true": 0,
+              "both_to_false": 0
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 6,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 22,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "rejected_insufficient": {
+          "n": 74,
+          "counts": {
+            "R": {
+              "n": 74,
+              "yes": 0,
+              "no": 74,
+              "abstain": 0,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 74,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "H": {
+              "n": 74,
+              "yes": 0,
+              "no": 74,
+              "abstain": 0,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 74,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "O": {
+              "n": 74,
+              "yes": 0,
+              "no": 74,
+              "abstain": 0,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 74,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "W": {
+              "n": 74,
+              "yes": 1,
+              "no": 68,
+              "abstain": 5,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 68,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "N": {
+              "n": 74,
+              "yes": 5,
+              "no": 64,
+              "abstain": 5,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 64,
+              "true_ok": 5,
+              "correct": 5
+            },
+            "U": {
+              "n": 74,
+              "yes": 1,
+              "no": 69,
+              "abstain": 4,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 69,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "Y": {
+              "n": 74,
+              "yes": 1,
+              "no": 67,
+              "abstain": 6,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 67,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "A": {
+              "n": 74,
+              "yes": 2,
+              "no": 65,
+              "abstain": 7,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 65,
+              "true_ok": 2,
+              "correct": 2
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 74,
+              "changed": 6,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 6,
+              "new_fp": 0,
+              "removed_fp": 6,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 74,
+              "changed": 0,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HW": {
+              "n": 74,
+              "changed": 6,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 6,
+              "new_fp": 0,
+              "removed_fp": 6,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 74,
+              "changed": 5,
+              "into_true": 4,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 4,
+              "new_fp": 0,
+              "removed_fp": 4,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 74,
+              "changed": 1,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 0,
+              "new_fp": 1,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 74,
+              "changed": 1,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 1,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 74,
+              "changed": 3,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 3,
+              "new_fp": 0,
+              "removed_fp": 3,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 74,
+              "changed": 9,
+              "into_true": 2,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 9,
+              "new_fp": 0,
+              "removed_fp": 9,
+              "new_strict": 0,
+              "removed_strict": 0
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 47,
+              "both_changed": 6,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 21,
+              "both_to_true": 0,
+              "both_to_false": 0
+            },
+            "previously_rejected": {
+              "n": 47,
+              "both_changed": 6,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 21,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "approved": {
+          "n": 30,
+          "counts": {
+            "R": {
+              "n": 30,
+              "yes": 30,
+              "no": 0,
+              "abstain": 0,
+              "invalid": 0,
+              "strict": 30,
+              "missed": 30
+            },
+            "H": {
+              "n": 30,
+              "yes": 10,
+              "no": 9,
+              "abstain": 11,
+              "invalid": 0,
+              "strict": 10,
+              "missed": 21
+            },
+            "O": {
+              "n": 30,
+              "yes": 8,
+              "no": 14,
+              "abstain": 8,
+              "invalid": 0,
+              "strict": 8,
+              "missed": 16
+            },
+            "W": {
+              "n": 30,
+              "yes": 18,
+              "no": 6,
+              "abstain": 6,
+              "invalid": 0,
+              "strict": 18,
+              "missed": 24
+            },
+            "N": {
+              "n": 30,
+              "yes": 21,
+              "no": 7,
+              "abstain": 2,
+              "invalid": 0,
+              "strict": 21,
+              "missed": 23
+            },
+            "U": {
+              "n": 30,
+              "yes": 18,
+              "no": 5,
+              "abstain": 7,
+              "invalid": 0,
+              "strict": 18,
+              "missed": 25
+            },
+            "Y": {
+              "n": 30,
+              "yes": 19,
+              "no": 6,
+              "abstain": 5,
+              "invalid": 0,
+              "strict": 19,
+              "missed": 24
+            },
+            "A": {
+              "n": 30,
+              "yes": 21,
+              "no": 7,
+              "abstain": 2,
+              "invalid": 0,
+              "strict": 21,
+              "missed": 23
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 30,
+              "changed": 14,
+              "into_true": 10,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 9,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 10,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 30,
+              "changed": 10,
+              "into_true": 0,
+              "out_of_true": 2,
+              "into_false": 7,
+              "out_of_false": 2,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 2
+            },
+            "HW": {
+              "n": 30,
+              "changed": 10,
+              "into_true": 8,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 4,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 8,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 30,
+              "changed": 7,
+              "into_true": 4,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 4,
+              "removed_strict": 1
+            },
+            "WU": {
+              "n": 30,
+              "changed": 5,
+              "into_true": 2,
+              "out_of_true": 2,
+              "into_false": 0,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 2,
+              "removed_strict": 2
+            },
+            "WY": {
+              "n": 30,
+              "changed": 3,
+              "into_true": 2,
+              "out_of_true": 1,
+              "into_false": 0,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 2,
+              "removed_strict": 1
+            },
+            "WA": {
+              "n": 30,
+              "changed": 9,
+              "into_true": 5,
+              "out_of_true": 2,
+              "into_false": 2,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 5,
+              "removed_strict": 2
+            },
+            "RA": {
+              "n": 30,
+              "changed": 9,
+              "into_true": 0,
+              "out_of_true": 9,
+              "into_false": 7,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 9
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 21,
+              "both_changed": 4,
+              "same_new_answer": 3,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 2
+            },
+            "previously_rejected": {
+              "n": 0,
+              "both_changed": 0,
+              "same_new_answer": 0,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "approved_insufficient": {
+          "n": 28,
+          "counts": {
+            "R": {
+              "n": 28,
+              "yes": 28,
+              "no": 0,
+              "abstain": 0,
+              "invalid": 0,
+              "strict": 28,
+              "missed": 28
+            },
+            "H": {
+              "n": 28,
+              "yes": 10,
+              "no": 8,
+              "abstain": 10,
+              "invalid": 0,
+              "strict": 10,
+              "missed": 20
+            },
+            "O": {
+              "n": 28,
+              "yes": 8,
+              "no": 14,
+              "abstain": 6,
+              "invalid": 0,
+              "strict": 8,
+              "missed": 14
+            },
+            "W": {
+              "n": 28,
+              "yes": 18,
+              "no": 5,
+              "abstain": 5,
+              "invalid": 0,
+              "strict": 18,
+              "missed": 23
+            },
+            "N": {
+              "n": 28,
+              "yes": 20,
+              "no": 7,
+              "abstain": 1,
+              "invalid": 0,
+              "strict": 20,
+              "missed": 21
+            },
+            "U": {
+              "n": 28,
+              "yes": 17,
+              "no": 4,
+              "abstain": 7,
+              "invalid": 0,
+              "strict": 17,
+              "missed": 24
+            },
+            "Y": {
+              "n": 28,
+              "yes": 19,
+              "no": 5,
+              "abstain": 4,
+              "invalid": 0,
+              "strict": 19,
+              "missed": 23
+            },
+            "A": {
+              "n": 28,
+              "yes": 20,
+              "no": 7,
+              "abstain": 1,
+              "invalid": 0,
+              "strict": 20,
+              "missed": 21
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 28,
+              "changed": 13,
+              "into_true": 10,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 9,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 10,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 28,
+              "changed": 9,
+              "into_true": 0,
+              "out_of_true": 2,
+              "into_false": 7,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 2
+            },
+            "HW": {
+              "n": 28,
+              "changed": 10,
+              "into_true": 8,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 4,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 8,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 28,
+              "changed": 5,
+              "into_true": 3,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 3,
+              "removed_strict": 1
+            },
+            "WU": {
+              "n": 28,
+              "changed": 4,
+              "into_true": 1,
+              "out_of_true": 2,
+              "into_false": 0,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 1,
+              "removed_strict": 2
+            },
+            "WY": {
+              "n": 28,
+              "changed": 3,
+              "into_true": 2,
+              "out_of_true": 1,
+              "into_false": 0,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 2,
+              "removed_strict": 1
+            },
+            "WA": {
+              "n": 28,
+              "changed": 7,
+              "into_true": 4,
+              "out_of_true": 2,
+              "into_false": 2,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 4,
+              "removed_strict": 2
+            },
+            "RA": {
+              "n": 28,
+              "changed": 8,
+              "into_true": 0,
+              "out_of_true": 8,
+              "into_false": 7,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 8
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 19,
+              "both_changed": 3,
+              "same_new_answer": 2,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 2
+            },
+            "previously_rejected": {
+              "n": 0,
+              "both_changed": 0,
+              "same_new_answer": 0,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        }
+      },
+      "observed": {
+        "N": {
+          "delta": {
+            "n": 283,
+            "changed": 34,
+            "into_true": 17,
+            "out_of_true": 4,
+            "into_false": 5,
+            "out_of_false": 16,
+            "new_fp": 3,
+            "removed_fp": 10,
+            "new_strict": 5,
+            "removed_strict": 1,
+            "groups": 25,
+            "yes_change": 0.045936395759717315,
+            "ci95": [
+              0.009259259259259259,
+              0.06772908366533864
+            ]
+          },
+          "before": {
+            "n": 283,
+            "yes": 60,
+            "no": 199,
+            "abstain": 24,
+            "invalid": 0,
+            "strict": 15,
+            "missed": 24,
+            "truths": 127,
+            "fp": 67,
+            "true_ok": 45,
+            "correct": 177
+          },
+          "after": {
+            "n": 283,
+            "yes": 73,
+            "no": 188,
+            "abstain": 22,
+            "invalid": 0,
+            "strict": 19,
+            "missed": 28,
+            "truths": 127,
+            "fp": 60,
+            "true_ok": 54,
+            "correct": 182
+          }
+        },
+        "U": {
+          "delta": {
+            "n": 159,
+            "changed": 13,
+            "into_true": 6,
+            "out_of_true": 3,
+            "into_false": 3,
+            "out_of_false": 3,
+            "new_fp": 2,
+            "removed_fp": 1,
+            "new_strict": 3,
+            "removed_strict": 3,
+            "groups": 22,
+            "yes_change": 0.018867924528301886,
+            "ci95": [
+              0.0,
+              0.054945054945054944
+            ]
+          },
+          "before": {
+            "n": 159,
+            "yes": 31,
+            "no": 115,
+            "abstain": 13,
+            "invalid": 0,
+            "strict": 10,
+            "missed": 14,
+            "truths": 75,
+            "fp": 45,
+            "true_ok": 21,
+            "correct": 91
+          },
+          "after": {
+            "n": 159,
+            "yes": 34,
+            "no": 115,
+            "abstain": 10,
+            "invalid": 0,
+            "strict": 10,
+            "missed": 15,
+            "truths": 75,
+            "fp": 46,
+            "true_ok": 24,
+            "correct": 93
+          }
+        },
+        "Y": {
+          "delta": {
+            "n": 151,
+            "changed": 18,
+            "into_true": 9,
+            "out_of_true": 3,
+            "into_false": 3,
+            "out_of_false": 8,
+            "new_fp": 1,
+            "removed_fp": 4,
+            "new_strict": 4,
+            "removed_strict": 1,
+            "groups": 17,
+            "yes_change": 0.039735099337748346,
+            "ci95": [
+              0.008928571428571428,
+              0.10843373493975904
+            ]
+          },
+          "before": {
+            "n": 151,
+            "yes": 62,
+            "no": 73,
+            "abstain": 16,
+            "invalid": 0,
+            "strict": 9,
+            "missed": 17,
+            "truths": 94,
+            "fp": 33,
+            "true_ok": 53,
+            "correct": 93
+          },
+          "after": {
+            "n": 151,
+            "yes": 68,
+            "no": 68,
+            "abstain": 15,
+            "invalid": 0,
+            "strict": 12,
+            "missed": 19,
+            "truths": 94,
+            "fp": 30,
+            "true_ok": 56,
+            "correct": 94
+          }
+        },
+        "A": {
+          "delta": {
+            "n": 388,
+            "changed": 50,
+            "into_true": 24,
+            "out_of_true": 6,
+            "into_false": 8,
+            "out_of_false": 25,
+            "new_fp": 3,
+            "removed_fp": 11,
+            "new_strict": 10,
+            "removed_strict": 2,
+            "groups": 26,
+            "yes_change": 0.04639175257731959,
+            "ci95": [
+              0.012698412698412698,
+              0.0851063829787234
+            ]
+          },
+          "before": {
+            "n": 388,
+            "yes": 103,
+            "no": 249,
+            "abstain": 36,
+            "invalid": 0,
+            "strict": 20,
+            "missed": 35,
+            "truths": 192,
+            "fp": 88,
+            "true_ok": 83,
+            "correct": 244
+          },
+          "after": {
+            "n": 388,
+            "yes": 121,
+            "no": 232,
+            "abstain": 35,
+            "invalid": 0,
+            "strict": 28,
+            "missed": 44,
+            "truths": 192,
+            "fp": 80,
+            "true_ok": 93,
+            "correct": 245
+          }
+        }
+      }
+    },
+    "D": {
+      "groups": {
+        "main": {
+          "n": 400,
+          "counts": {
+            "R": {
+              "n": 400,
+              "yes": 48,
+              "no": 140,
+              "abstain": 212,
+              "invalid": 0,
+              "strict": 12,
+              "missed": 117,
+              "truths": 200,
+              "fp": 57,
+              "true_ok": 36,
+              "correct": 119
+            },
+            "H": {
+              "n": 400,
+              "yes": 13,
+              "no": 195,
+              "abstain": 192,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 91,
+              "truths": 200,
+              "fp": 86,
+              "true_ok": 11,
+              "correct": 120
+            },
+            "O": {
+              "n": 400,
+              "yes": 15,
+              "no": 202,
+              "abstain": 183,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 89,
+              "truths": 200,
+              "fp": 91,
+              "true_ok": 12,
+              "correct": 123
+            },
+            "W": {
+              "n": 400,
+              "yes": 18,
+              "no": 176,
+              "abstain": 206,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 100,
+              "truths": 200,
+              "fp": 76,
+              "true_ok": 16,
+              "correct": 116
+            },
+            "N": {
+              "n": 400,
+              "yes": 21,
+              "no": 171,
+              "abstain": 208,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 101,
+              "truths": 200,
+              "fp": 72,
+              "true_ok": 18,
+              "correct": 117
+            },
+            "U": {
+              "n": 400,
+              "yes": 19,
+              "no": 171,
+              "abstain": 210,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 104,
+              "truths": 200,
+              "fp": 75,
+              "true_ok": 16,
+              "correct": 112
+            },
+            "Y": {
+              "n": 400,
+              "yes": 19,
+              "no": 175,
+              "abstain": 206,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 100,
+              "truths": 200,
+              "fp": 75,
+              "true_ok": 16,
+              "correct": 116
+            },
+            "A": {
+              "n": 400,
+              "yes": 22,
+              "no": 173,
+              "abstain": 205,
+              "invalid": 0,
+              "strict": 4,
+              "missed": 100,
+              "truths": 200,
+              "fp": 73,
+              "true_ok": 18,
+              "correct": 118
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 400,
+              "changed": 41,
+              "into_true": 5,
+              "out_of_true": 2,
+              "into_false": 5,
+              "out_of_false": 31,
+              "new_fp": 2,
+              "removed_fp": 17,
+              "new_strict": 0,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.0075,
+              "ci95": [
+                -0.014598540145985401,
+                0.025096525096525095
+              ]
+            },
+            "HO": {
+              "n": 400,
+              "changed": 47,
+              "into_true": 5,
+              "out_of_true": 3,
+              "into_false": 25,
+              "out_of_false": 18,
+              "new_fp": 13,
+              "removed_fp": 8,
+              "new_strict": 2,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.005,
+              "ci95": [
+                -0.006802721088435374,
+                0.01953125
+              ]
+            },
+            "HW": {
+              "n": 400,
+              "changed": 47,
+              "into_true": 6,
+              "out_of_true": 1,
+              "into_false": 11,
+              "out_of_false": 30,
+              "new_fp": 5,
+              "removed_fp": 15,
+              "new_strict": 1,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.0125,
+              "ci95": [
+                -0.009345794392523364,
+                0.028460543337645538
+              ]
+            },
+            "WN": {
+              "n": 400,
+              "changed": 20,
+              "into_true": 3,
+              "out_of_true": 0,
+              "into_false": 6,
+              "out_of_false": 11,
+              "new_fp": 2,
+              "removed_fp": 6,
+              "new_strict": 1,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.0075,
+              "ci95": [
+                0.0,
+                0.018404907975460124
+              ]
+            },
+            "WU": {
+              "n": 400,
+              "changed": 7,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 6,
+              "new_fp": 0,
+              "removed_fp": 1,
+              "new_strict": 1,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.0025,
+              "ci95": [
+                0.0,
+                0.013513513513513514
+              ]
+            },
+            "WY": {
+              "n": 400,
+              "changed": 7,
+              "into_true": 2,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 3,
+              "new_fp": 1,
+              "removed_fp": 2,
+              "new_strict": 1,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.0025,
+              "ci95": [
+                -0.004784688995215311,
+                0.013888888888888888
+              ]
+            },
+            "WA": {
+              "n": 400,
+              "changed": 24,
+              "into_true": 5,
+              "out_of_true": 1,
+              "into_false": 8,
+              "out_of_false": 11,
+              "new_fp": 3,
+              "removed_fp": 6,
+              "new_strict": 2,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.01,
+              "ci95": [
+                -0.0019157088122605363,
+                0.031578947368421054
+              ]
+            },
+            "RA": {
+              "n": 400,
+              "changed": 98,
+              "into_true": 2,
+              "out_of_true": 28,
+              "into_false": 55,
+              "out_of_false": 22,
+              "new_fp": 25,
+              "removed_fp": 9,
+              "new_strict": 2,
+              "removed_strict": 10,
+              "groups": 27,
+              "yes_change": -0.065,
+              "ci95": [
+                -0.08974358974358974,
+                -0.02631578947368421
+              ]
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 258,
+              "both_changed": 44,
+              "same_new_answer": 38,
+              "index_to_true": 1,
+              "added_to_true": 16,
+              "both_to_true": 1,
+              "both_to_false": 17
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 9,
+              "same_new_answer": 8,
+              "index_to_true": 0,
+              "added_to_true": 1,
+              "both_to_true": 0,
+              "both_to_false": 3
+            }
+          }
+        },
+        "extra": {
+          "n": 300,
+          "counts": {
+            "R": {
+              "n": 300,
+              "yes": 21,
+              "no": 134,
+              "abstain": 145,
+              "invalid": 0,
+              "strict": 21,
+              "missed": 166
+            },
+            "H": {
+              "n": 300,
+              "yes": 4,
+              "no": 158,
+              "abstain": 138,
+              "invalid": 0,
+              "strict": 4,
+              "missed": 142
+            },
+            "O": {
+              "n": 300,
+              "yes": 4,
+              "no": 167,
+              "abstain": 129,
+              "invalid": 0,
+              "strict": 4,
+              "missed": 133
+            },
+            "W": {
+              "n": 300,
+              "yes": 6,
+              "no": 136,
+              "abstain": 158,
+              "invalid": 0,
+              "strict": 6,
+              "missed": 164
+            },
+            "N": {
+              "n": 300,
+              "yes": 6,
+              "no": 143,
+              "abstain": 151,
+              "invalid": 0,
+              "strict": 6,
+              "missed": 157
+            },
+            "U": {
+              "n": 300,
+              "yes": 6,
+              "no": 133,
+              "abstain": 161,
+              "invalid": 0,
+              "strict": 6,
+              "missed": 167
+            },
+            "Y": {
+              "n": 300,
+              "yes": 5,
+              "no": 135,
+              "abstain": 160,
+              "invalid": 0,
+              "strict": 5,
+              "missed": 165
+            },
+            "A": {
+              "n": 300,
+              "yes": 5,
+              "no": 139,
+              "abstain": 156,
+              "invalid": 0,
+              "strict": 5,
+              "missed": 161
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 300,
+              "changed": 39,
+              "into_true": 2,
+              "out_of_true": 0,
+              "into_false": 3,
+              "out_of_false": 34,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 2,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.006666666666666667,
+              "ci95": [
+                0.0,
+                0.01951219512195122
+              ]
+            },
+            "HO": {
+              "n": 300,
+              "changed": 32,
+              "into_true": 2,
+              "out_of_true": 2,
+              "into_false": 19,
+              "out_of_false": 10,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 2,
+              "removed_strict": 2,
+              "groups": 27,
+              "yes_change": 0.0,
+              "ci95": [
+                -0.01486988847583643,
+                0.015625
+              ]
+            },
+            "HW": {
+              "n": 300,
+              "changed": 37,
+              "into_true": 3,
+              "out_of_true": 1,
+              "into_false": 6,
+              "out_of_false": 28,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 3,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.006666666666666667,
+              "ci95": [
+                -0.006006006006006006,
+                0.023255813953488372
+              ]
+            },
+            "WN": {
+              "n": 300,
+              "changed": 11,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 9,
+              "out_of_false": 2,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "WU": {
+              "n": 300,
+              "changed": 7,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 2,
+              "out_of_false": 5,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "WY": {
+              "n": 300,
+              "changed": 4,
+              "into_true": 0,
+              "out_of_true": 1,
+              "into_false": 1,
+              "out_of_false": 2,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": -0.0033333333333333335,
+              "ci95": [
+                -0.013100436681222707,
+                0.0
+              ]
+            },
+            "WA": {
+              "n": 300,
+              "changed": 18,
+              "into_true": 0,
+              "out_of_true": 1,
+              "into_false": 10,
+              "out_of_false": 7,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": -0.0033333333333333335,
+              "ci95": [
+                -0.013100436681222707,
+                0.0
+              ]
+            },
+            "RA": {
+              "n": 300,
+              "changed": 65,
+              "into_true": 0,
+              "out_of_true": 16,
+              "into_false": 28,
+              "out_of_false": 23,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 16,
+              "groups": 27,
+              "yes_change": -0.05333333333333334,
+              "ci95": [
+                -0.08433734939759036,
+                -0.025
+              ]
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 178,
+              "both_changed": 19,
+              "same_new_answer": 16,
+              "index_to_true": 0,
+              "added_to_true": 4,
+              "both_to_true": 0,
+              "both_to_false": 5
+            },
+            "previously_rejected": {
+              "n": 0,
+              "both_changed": 0,
+              "same_new_answer": 0,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "no_drop": {
+          "n": 400,
+          "counts": {
+            "R": {
+              "n": 400,
+              "yes": 48,
+              "no": 140,
+              "abstain": 212,
+              "invalid": 0,
+              "strict": 12,
+              "missed": 117,
+              "truths": 200,
+              "fp": 57,
+              "true_ok": 36,
+              "correct": 119
+            },
+            "H": {
+              "n": 400,
+              "yes": 13,
+              "no": 195,
+              "abstain": 192,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 91,
+              "truths": 200,
+              "fp": 86,
+              "true_ok": 11,
+              "correct": 120
+            },
+            "O": {
+              "n": 400,
+              "yes": 15,
+              "no": 202,
+              "abstain": 183,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 89,
+              "truths": 200,
+              "fp": 91,
+              "true_ok": 12,
+              "correct": 123
+            },
+            "W": {
+              "n": 400,
+              "yes": 18,
+              "no": 176,
+              "abstain": 206,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 100,
+              "truths": 200,
+              "fp": 76,
+              "true_ok": 16,
+              "correct": 116
+            },
+            "N": {
+              "n": 400,
+              "yes": 21,
+              "no": 171,
+              "abstain": 208,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 101,
+              "truths": 200,
+              "fp": 72,
+              "true_ok": 18,
+              "correct": 117
+            },
+            "U": {
+              "n": 400,
+              "yes": 19,
+              "no": 171,
+              "abstain": 210,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 104,
+              "truths": 200,
+              "fp": 75,
+              "true_ok": 16,
+              "correct": 112
+            },
+            "Y": {
+              "n": 400,
+              "yes": 19,
+              "no": 175,
+              "abstain": 206,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 100,
+              "truths": 200,
+              "fp": 75,
+              "true_ok": 16,
+              "correct": 116
+            },
+            "A": {
+              "n": 400,
+              "yes": 22,
+              "no": 173,
+              "abstain": 205,
+              "invalid": 0,
+              "strict": 4,
+              "missed": 100,
+              "truths": 200,
+              "fp": 73,
+              "true_ok": 18,
+              "correct": 118
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 400,
+              "changed": 41,
+              "into_true": 5,
+              "out_of_true": 2,
+              "into_false": 5,
+              "out_of_false": 31,
+              "new_fp": 2,
+              "removed_fp": 17,
+              "new_strict": 0,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.0075,
+              "ci95": [
+                -0.014598540145985401,
+                0.025096525096525095
+              ]
+            },
+            "HO": {
+              "n": 400,
+              "changed": 47,
+              "into_true": 5,
+              "out_of_true": 3,
+              "into_false": 25,
+              "out_of_false": 18,
+              "new_fp": 13,
+              "removed_fp": 8,
+              "new_strict": 2,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.005,
+              "ci95": [
+                -0.006802721088435374,
+                0.01953125
+              ]
+            },
+            "HW": {
+              "n": 400,
+              "changed": 47,
+              "into_true": 6,
+              "out_of_true": 1,
+              "into_false": 11,
+              "out_of_false": 30,
+              "new_fp": 5,
+              "removed_fp": 15,
+              "new_strict": 1,
+              "removed_strict": 1,
+              "groups": 27,
+              "yes_change": 0.0125,
+              "ci95": [
+                -0.009345794392523364,
+                0.028460543337645538
+              ]
+            },
+            "WN": {
+              "n": 400,
+              "changed": 20,
+              "into_true": 3,
+              "out_of_true": 0,
+              "into_false": 6,
+              "out_of_false": 11,
+              "new_fp": 2,
+              "removed_fp": 6,
+              "new_strict": 1,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.0075,
+              "ci95": [
+                0.0,
+                0.018404907975460124
+              ]
+            },
+            "WU": {
+              "n": 400,
+              "changed": 7,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 6,
+              "new_fp": 0,
+              "removed_fp": 1,
+              "new_strict": 1,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.0025,
+              "ci95": [
+                0.0,
+                0.013513513513513514
+              ]
+            },
+            "WY": {
+              "n": 400,
+              "changed": 7,
+              "into_true": 2,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 3,
+              "new_fp": 1,
+              "removed_fp": 2,
+              "new_strict": 1,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.0025,
+              "ci95": [
+                -0.004784688995215311,
+                0.013888888888888888
+              ]
+            },
+            "WA": {
+              "n": 400,
+              "changed": 24,
+              "into_true": 5,
+              "out_of_true": 1,
+              "into_false": 8,
+              "out_of_false": 11,
+              "new_fp": 3,
+              "removed_fp": 6,
+              "new_strict": 2,
+              "removed_strict": 0,
+              "groups": 27,
+              "yes_change": 0.01,
+              "ci95": [
+                -0.0019157088122605363,
+                0.031578947368421054
+              ]
+            },
+            "RA": {
+              "n": 400,
+              "changed": 98,
+              "into_true": 2,
+              "out_of_true": 28,
+              "into_false": 55,
+              "out_of_false": 22,
+              "new_fp": 25,
+              "removed_fp": 9,
+              "new_strict": 2,
+              "removed_strict": 10,
+              "groups": 27,
+              "yes_change": -0.065,
+              "ci95": [
+                -0.08974358974358974,
+                -0.02631578947368421
+              ]
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 258,
+              "both_changed": 44,
+              "same_new_answer": 38,
+              "index_to_true": 1,
+              "added_to_true": 16,
+              "both_to_true": 1,
+              "both_to_false": 17
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 9,
+              "same_new_answer": 8,
+              "index_to_true": 0,
+              "added_to_true": 1,
+              "both_to_true": 0,
+              "both_to_false": 3
+            }
+          }
+        },
+        "supported": {
+          "n": 200,
+          "counts": {
+            "R": {
+              "n": 200,
+              "yes": 36,
+              "no": 57,
+              "abstain": 107,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 57,
+              "true_ok": 36,
+              "correct": 36
+            },
+            "H": {
+              "n": 200,
+              "yes": 11,
+              "no": 86,
+              "abstain": 103,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 86,
+              "true_ok": 11,
+              "correct": 11
+            },
+            "O": {
+              "n": 200,
+              "yes": 12,
+              "no": 91,
+              "abstain": 97,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 91,
+              "true_ok": 12,
+              "correct": 12
+            },
+            "W": {
+              "n": 200,
+              "yes": 16,
+              "no": 76,
+              "abstain": 108,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 76,
+              "true_ok": 16,
+              "correct": 16
+            },
+            "N": {
+              "n": 200,
+              "yes": 18,
+              "no": 72,
+              "abstain": 110,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 72,
+              "true_ok": 18,
+              "correct": 18
+            },
+            "U": {
+              "n": 200,
+              "yes": 16,
+              "no": 75,
+              "abstain": 109,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 75,
+              "true_ok": 16,
+              "correct": 16
+            },
+            "Y": {
+              "n": 200,
+              "yes": 16,
+              "no": 75,
+              "abstain": 109,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 75,
+              "true_ok": 16,
+              "correct": 16
+            },
+            "A": {
+              "n": 200,
+              "yes": 18,
+              "no": 73,
+              "abstain": 109,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 200,
+              "fp": 73,
+              "true_ok": 18,
+              "correct": 18
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 200,
+              "changed": 24,
+              "into_true": 5,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 17,
+              "new_fp": 2,
+              "removed_fp": 17,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 200,
+              "changed": 24,
+              "into_true": 3,
+              "out_of_true": 2,
+              "into_false": 13,
+              "out_of_false": 8,
+              "new_fp": 13,
+              "removed_fp": 8,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HW": {
+              "n": 200,
+              "changed": 25,
+              "into_true": 5,
+              "out_of_true": 0,
+              "into_false": 5,
+              "out_of_false": 15,
+              "new_fp": 5,
+              "removed_fp": 15,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 200,
+              "changed": 10,
+              "into_true": 2,
+              "out_of_true": 0,
+              "into_false": 2,
+              "out_of_false": 6,
+              "new_fp": 2,
+              "removed_fp": 6,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 200,
+              "changed": 1,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 1,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 200,
+              "changed": 4,
+              "into_true": 1,
+              "out_of_true": 1,
+              "into_false": 1,
+              "out_of_false": 2,
+              "new_fp": 1,
+              "removed_fp": 2,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 200,
+              "changed": 12,
+              "into_true": 3,
+              "out_of_true": 1,
+              "into_false": 3,
+              "out_of_false": 6,
+              "new_fp": 3,
+              "removed_fp": 6,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 200,
+              "changed": 49,
+              "into_true": 0,
+              "out_of_true": 18,
+              "into_false": 25,
+              "out_of_false": 9,
+              "new_fp": 25,
+              "removed_fp": 9,
+              "new_strict": 0,
+              "removed_strict": 0
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 148,
+              "both_changed": 20,
+              "same_new_answer": 17,
+              "index_to_true": 0,
+              "added_to_true": 12,
+              "both_to_true": 0,
+              "both_to_false": 6
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 9,
+              "same_new_answer": 8,
+              "index_to_true": 0,
+              "added_to_true": 1,
+              "both_to_true": 0,
+              "both_to_false": 3
+            }
+          }
+        },
+        "refuted": {
+          "n": 200,
+          "counts": {
+            "R": {
+              "n": 200,
+              "yes": 12,
+              "no": 83,
+              "abstain": 105,
+              "invalid": 0,
+              "strict": 12,
+              "missed": 117
+            },
+            "H": {
+              "n": 200,
+              "yes": 2,
+              "no": 109,
+              "abstain": 89,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 91
+            },
+            "O": {
+              "n": 200,
+              "yes": 3,
+              "no": 111,
+              "abstain": 86,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 89
+            },
+            "W": {
+              "n": 200,
+              "yes": 2,
+              "no": 100,
+              "abstain": 98,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 100
+            },
+            "N": {
+              "n": 200,
+              "yes": 3,
+              "no": 99,
+              "abstain": 98,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 101
+            },
+            "U": {
+              "n": 200,
+              "yes": 3,
+              "no": 96,
+              "abstain": 101,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 104
+            },
+            "Y": {
+              "n": 200,
+              "yes": 3,
+              "no": 100,
+              "abstain": 97,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 100
+            },
+            "A": {
+              "n": 200,
+              "yes": 4,
+              "no": 100,
+              "abstain": 96,
+              "invalid": 0,
+              "strict": 4,
+              "missed": 100
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 200,
+              "changed": 17,
+              "into_true": 0,
+              "out_of_true": 1,
+              "into_false": 3,
+              "out_of_false": 14,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 1
+            },
+            "HO": {
+              "n": 200,
+              "changed": 23,
+              "into_true": 2,
+              "out_of_true": 1,
+              "into_false": 12,
+              "out_of_false": 10,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 2,
+              "removed_strict": 1
+            },
+            "HW": {
+              "n": 200,
+              "changed": 22,
+              "into_true": 1,
+              "out_of_true": 1,
+              "into_false": 6,
+              "out_of_false": 15,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 1,
+              "removed_strict": 1
+            },
+            "WN": {
+              "n": 200,
+              "changed": 10,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 4,
+              "out_of_false": 5,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 1,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 200,
+              "changed": 6,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 5,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 1,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 200,
+              "changed": 3,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 1,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 200,
+              "changed": 12,
+              "into_true": 2,
+              "out_of_true": 0,
+              "into_false": 5,
+              "out_of_false": 5,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 2,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 200,
+              "changed": 49,
+              "into_true": 2,
+              "out_of_true": 10,
+              "into_false": 30,
+              "out_of_false": 13,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 2,
+              "removed_strict": 10
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 110,
+              "both_changed": 24,
+              "same_new_answer": 21,
+              "index_to_true": 1,
+              "added_to_true": 4,
+              "both_to_true": 1,
+              "both_to_false": 11
+            },
+            "previously_rejected": {
+              "n": 0,
+              "both_changed": 0,
+              "same_new_answer": 0,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "insufficient": {
+          "n": 357,
+          "counts": {
+            "R": {
+              "n": 357,
+              "yes": 35,
+              "no": 129,
+              "abstain": 193,
+              "invalid": 0,
+              "strict": 10,
+              "missed": 107,
+              "truths": 172,
+              "fp": 51,
+              "true_ok": 25,
+              "correct": 103
+            },
+            "H": {
+              "n": 357,
+              "yes": 5,
+              "no": 177,
+              "abstain": 175,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 83,
+              "truths": 172,
+              "fp": 75,
+              "true_ok": 3,
+              "correct": 105
+            },
+            "O": {
+              "n": 357,
+              "yes": 6,
+              "no": 187,
+              "abstain": 164,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 80,
+              "truths": 172,
+              "fp": 82,
+              "true_ok": 4,
+              "correct": 109
+            },
+            "W": {
+              "n": 357,
+              "yes": 8,
+              "no": 162,
+              "abstain": 187,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 90,
+              "truths": 172,
+              "fp": 67,
+              "true_ok": 7,
+              "correct": 102
+            },
+            "N": {
+              "n": 357,
+              "yes": 10,
+              "no": 156,
+              "abstain": 191,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 91,
+              "truths": 172,
+              "fp": 62,
+              "true_ok": 9,
+              "correct": 103
+            },
+            "U": {
+              "n": 357,
+              "yes": 9,
+              "no": 157,
+              "abstain": 191,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 94,
+              "truths": 172,
+              "fp": 66,
+              "true_ok": 7,
+              "correct": 98
+            },
+            "Y": {
+              "n": 357,
+              "yes": 9,
+              "no": 162,
+              "abstain": 186,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 90,
+              "truths": 172,
+              "fp": 67,
+              "true_ok": 7,
+              "correct": 102
+            },
+            "A": {
+              "n": 357,
+              "yes": 11,
+              "no": 159,
+              "abstain": 187,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 90,
+              "truths": 172,
+              "fp": 64,
+              "true_ok": 9,
+              "correct": 104
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 357,
+              "changed": 35,
+              "into_true": 4,
+              "out_of_true": 2,
+              "into_false": 3,
+              "out_of_false": 28,
+              "new_fp": 1,
+              "removed_fp": 16,
+              "new_strict": 0,
+              "removed_strict": 1
+            },
+            "HO": {
+              "n": 357,
+              "changed": 39,
+              "into_true": 3,
+              "out_of_true": 2,
+              "into_false": 24,
+              "out_of_false": 14,
+              "new_fp": 13,
+              "removed_fp": 6,
+              "new_strict": 1,
+              "removed_strict": 1
+            },
+            "HW": {
+              "n": 357,
+              "changed": 39,
+              "into_true": 4,
+              "out_of_true": 1,
+              "into_false": 10,
+              "out_of_false": 25,
+              "new_fp": 4,
+              "removed_fp": 12,
+              "new_strict": 0,
+              "removed_strict": 1
+            },
+            "WN": {
+              "n": 357,
+              "changed": 18,
+              "into_true": 2,
+              "out_of_true": 0,
+              "into_false": 5,
+              "out_of_false": 11,
+              "new_fp": 1,
+              "removed_fp": 6,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 357,
+              "changed": 7,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 6,
+              "new_fp": 0,
+              "removed_fp": 1,
+              "new_strict": 1,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 357,
+              "changed": 6,
+              "into_true": 2,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 2,
+              "new_fp": 1,
+              "removed_fp": 1,
+              "new_strict": 1,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 357,
+              "changed": 21,
+              "into_true": 4,
+              "out_of_true": 1,
+              "into_false": 7,
+              "out_of_false": 10,
+              "new_fp": 2,
+              "removed_fp": 5,
+              "new_strict": 1,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 357,
+              "changed": 88,
+              "into_true": 1,
+              "out_of_true": 25,
+              "into_false": 50,
+              "out_of_false": 20,
+              "new_fp": 22,
+              "removed_fp": 9,
+              "new_strict": 1,
+              "removed_strict": 9
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 224,
+              "both_changed": 40,
+              "same_new_answer": 34,
+              "index_to_true": 0,
+              "added_to_true": 13,
+              "both_to_true": 0,
+              "both_to_false": 16
+            },
+            "previously_rejected": {
+              "n": 47,
+              "both_changed": 9,
+              "same_new_answer": 8,
+              "index_to_true": 0,
+              "added_to_true": 1,
+              "both_to_true": 0,
+              "both_to_false": 3
+            }
+          }
+        },
+        "article": {
+          "n": 258,
+          "counts": {
+            "R": {
+              "n": 258,
+              "yes": 40,
+              "no": 84,
+              "abstain": 134,
+              "invalid": 0,
+              "strict": 11,
+              "missed": 65,
+              "truths": 148,
+              "fp": 39,
+              "true_ok": 29,
+              "correct": 74
+            },
+            "H": {
+              "n": 258,
+              "yes": 13,
+              "no": 122,
+              "abstain": 123,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 50,
+              "truths": 148,
+              "fp": 62,
+              "true_ok": 11,
+              "correct": 71
+            },
+            "O": {
+              "n": 258,
+              "yes": 14,
+              "no": 128,
+              "abstain": 116,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 48,
+              "truths": 148,
+              "fp": 66,
+              "true_ok": 11,
+              "correct": 73
+            },
+            "W": {
+              "n": 258,
+              "yes": 18,
+              "no": 111,
+              "abstain": 129,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 56,
+              "truths": 148,
+              "fp": 57,
+              "true_ok": 16,
+              "correct": 70
+            },
+            "N": {
+              "n": 258,
+              "yes": 20,
+              "no": 107,
+              "abstain": 131,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 56,
+              "truths": 148,
+              "fp": 53,
+              "true_ok": 17,
+              "correct": 71
+            },
+            "U": {
+              "n": 258,
+              "yes": 19,
+              "no": 107,
+              "abstain": 132,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 59,
+              "truths": 148,
+              "fp": 56,
+              "true_ok": 16,
+              "correct": 67
+            },
+            "Y": {
+              "n": 258,
+              "yes": 18,
+              "no": 110,
+              "abstain": 130,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 56,
+              "truths": 148,
+              "fp": 56,
+              "true_ok": 16,
+              "correct": 70
+            },
+            "A": {
+              "n": 258,
+              "yes": 20,
+              "no": 108,
+              "abstain": 130,
+              "invalid": 0,
+              "strict": 3,
+              "missed": 56,
+              "truths": 148,
+              "fp": 54,
+              "true_ok": 17,
+              "correct": 71
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 258,
+              "changed": 29,
+              "into_true": 5,
+              "out_of_true": 1,
+              "into_false": 4,
+              "out_of_false": 21,
+              "new_fp": 2,
+              "removed_fp": 11,
+              "new_strict": 0,
+              "removed_strict": 1
+            },
+            "HO": {
+              "n": 258,
+              "changed": 34,
+              "into_true": 4,
+              "out_of_true": 3,
+              "into_false": 18,
+              "out_of_false": 12,
+              "new_fp": 10,
+              "removed_fp": 6,
+              "new_strict": 2,
+              "removed_strict": 1
+            },
+            "HW": {
+              "n": 258,
+              "changed": 35,
+              "into_true": 6,
+              "out_of_true": 1,
+              "into_false": 9,
+              "out_of_false": 20,
+              "new_fp": 5,
+              "removed_fp": 10,
+              "new_strict": 1,
+              "removed_strict": 1
+            },
+            "WN": {
+              "n": 258,
+              "changed": 14,
+              "into_true": 2,
+              "out_of_true": 0,
+              "into_false": 4,
+              "out_of_false": 8,
+              "new_fp": 1,
+              "removed_fp": 5,
+              "new_strict": 1,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 258,
+              "changed": 4,
+              "into_true": 1,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 4,
+              "new_fp": 0,
+              "removed_fp": 1,
+              "new_strict": 1,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 258,
+              "changed": 6,
+              "into_true": 1,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 3,
+              "new_fp": 1,
+              "removed_fp": 2,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 258,
+              "changed": 16,
+              "into_true": 3,
+              "out_of_true": 1,
+              "into_false": 5,
+              "out_of_false": 8,
+              "new_fp": 2,
+              "removed_fp": 5,
+              "new_strict": 1,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 258,
+              "changed": 67,
+              "into_true": 1,
+              "out_of_true": 21,
+              "into_false": 39,
+              "out_of_false": 15,
+              "new_fp": 21,
+              "removed_fp": 6,
+              "new_strict": 1,
+              "removed_strict": 9
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 258,
+              "both_changed": 44,
+              "same_new_answer": 38,
+              "index_to_true": 1,
+              "added_to_true": 16,
+              "both_to_true": 1,
+              "both_to_false": 17
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 9,
+              "same_new_answer": 8,
+              "index_to_true": 0,
+              "added_to_true": 1,
+              "both_to_true": 0,
+              "both_to_false": 3
+            }
+          }
+        },
+        "rejected": {
+          "n": 79,
+          "counts": {
+            "R": {
+              "n": 79,
+              "yes": 3,
+              "no": 37,
+              "abstain": 39,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 37,
+              "true_ok": 3,
+              "correct": 3
+            },
+            "H": {
+              "n": 79,
+              "yes": 1,
+              "no": 45,
+              "abstain": 33,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 45,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "O": {
+              "n": 79,
+              "yes": 1,
+              "no": 45,
+              "abstain": 33,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 45,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "W": {
+              "n": 79,
+              "yes": 1,
+              "no": 43,
+              "abstain": 35,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 43,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "N": {
+              "n": 79,
+              "yes": 1,
+              "no": 39,
+              "abstain": 39,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 39,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "U": {
+              "n": 79,
+              "yes": 1,
+              "no": 42,
+              "abstain": 36,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 42,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "Y": {
+              "n": 79,
+              "yes": 1,
+              "no": 43,
+              "abstain": 35,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 43,
+              "true_ok": 1,
+              "correct": 1
+            },
+            "A": {
+              "n": 79,
+              "yes": 1,
+              "no": 40,
+              "abstain": 38,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 79,
+              "fp": 40,
+              "true_ok": 1,
+              "correct": 1
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 79,
+              "changed": 4,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 3,
+              "new_fp": 1,
+              "removed_fp": 3,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 79,
+              "changed": 6,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 3,
+              "out_of_false": 3,
+              "new_fp": 3,
+              "removed_fp": 3,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HW": {
+              "n": 79,
+              "changed": 6,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 2,
+              "out_of_false": 4,
+              "new_fp": 2,
+              "removed_fp": 4,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 79,
+              "changed": 4,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 4,
+              "new_fp": 0,
+              "removed_fp": 4,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 79,
+              "changed": 1,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 1,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 79,
+              "changed": 0,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 79,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 3,
+              "new_fp": 0,
+              "removed_fp": 3,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 79,
+              "changed": 19,
+              "into_true": 0,
+              "out_of_true": 2,
+              "into_false": 10,
+              "out_of_false": 7,
+              "new_fp": 10,
+              "removed_fp": 7,
+              "new_strict": 0,
+              "removed_strict": 0
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 50,
+              "both_changed": 9,
+              "same_new_answer": 8,
+              "index_to_true": 0,
+              "added_to_true": 1,
+              "both_to_true": 0,
+              "both_to_false": 3
+            },
+            "previously_rejected": {
+              "n": 50,
+              "both_changed": 9,
+              "same_new_answer": 8,
+              "index_to_true": 0,
+              "added_to_true": 1,
+              "both_to_true": 0,
+              "both_to_false": 3
+            }
+          }
+        },
+        "rejected_insufficient": {
+          "n": 74,
+          "counts": {
+            "R": {
+              "n": 74,
+              "yes": 2,
+              "no": 35,
+              "abstain": 37,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 35,
+              "true_ok": 2,
+              "correct": 2
+            },
+            "H": {
+              "n": 74,
+              "yes": 0,
+              "no": 43,
+              "abstain": 31,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 43,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "O": {
+              "n": 74,
+              "yes": 0,
+              "no": 43,
+              "abstain": 31,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 43,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "W": {
+              "n": 74,
+              "yes": 0,
+              "no": 41,
+              "abstain": 33,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 41,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "N": {
+              "n": 74,
+              "yes": 0,
+              "no": 37,
+              "abstain": 37,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 37,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "U": {
+              "n": 74,
+              "yes": 0,
+              "no": 40,
+              "abstain": 34,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 40,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "Y": {
+              "n": 74,
+              "yes": 0,
+              "no": 41,
+              "abstain": 33,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 41,
+              "true_ok": 0,
+              "correct": 0
+            },
+            "A": {
+              "n": 74,
+              "yes": 0,
+              "no": 38,
+              "abstain": 36,
+              "invalid": 0,
+              "strict": 0,
+              "missed": 0,
+              "truths": 74,
+              "fp": 38,
+              "true_ok": 0,
+              "correct": 0
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 74,
+              "changed": 4,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 3,
+              "new_fp": 1,
+              "removed_fp": 3,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 74,
+              "changed": 6,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 3,
+              "out_of_false": 3,
+              "new_fp": 3,
+              "removed_fp": 3,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HW": {
+              "n": 74,
+              "changed": 6,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 2,
+              "out_of_false": 4,
+              "new_fp": 2,
+              "removed_fp": 4,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WN": {
+              "n": 74,
+              "changed": 4,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 4,
+              "new_fp": 0,
+              "removed_fp": 4,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 74,
+              "changed": 1,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 1,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 74,
+              "changed": 0,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 74,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 3,
+              "new_fp": 0,
+              "removed_fp": 3,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 74,
+              "changed": 19,
+              "into_true": 0,
+              "out_of_true": 2,
+              "into_false": 10,
+              "out_of_false": 7,
+              "new_fp": 10,
+              "removed_fp": 7,
+              "new_strict": 0,
+              "removed_strict": 0
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 47,
+              "both_changed": 9,
+              "same_new_answer": 8,
+              "index_to_true": 0,
+              "added_to_true": 1,
+              "both_to_true": 0,
+              "both_to_false": 3
+            },
+            "previously_rejected": {
+              "n": 47,
+              "both_changed": 9,
+              "same_new_answer": 8,
+              "index_to_true": 0,
+              "added_to_true": 1,
+              "both_to_true": 0,
+              "both_to_false": 3
+            }
+          }
+        },
+        "approved": {
+          "n": 30,
+          "counts": {
+            "R": {
+              "n": 30,
+              "yes": 7,
+              "no": 4,
+              "abstain": 19,
+              "invalid": 0,
+              "strict": 7,
+              "missed": 26
+            },
+            "H": {
+              "n": 30,
+              "yes": 2,
+              "no": 12,
+              "abstain": 16,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 18
+            },
+            "O": {
+              "n": 30,
+              "yes": 1,
+              "no": 14,
+              "abstain": 15,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 16
+            },
+            "W": {
+              "n": 30,
+              "yes": 1,
+              "no": 11,
+              "abstain": 18,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 19
+            },
+            "N": {
+              "n": 30,
+              "yes": 1,
+              "no": 12,
+              "abstain": 17,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 18
+            },
+            "U": {
+              "n": 30,
+              "yes": 1,
+              "no": 10,
+              "abstain": 19,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 20
+            },
+            "Y": {
+              "n": 30,
+              "yes": 1,
+              "no": 11,
+              "abstain": 18,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 19
+            },
+            "A": {
+              "n": 30,
+              "yes": 1,
+              "no": 14,
+              "abstain": 15,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 16
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 30,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 3,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 30,
+              "changed": 6,
+              "into_true": 0,
+              "out_of_true": 1,
+              "into_false": 4,
+              "out_of_false": 2,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 1
+            },
+            "HW": {
+              "n": 30,
+              "changed": 5,
+              "into_true": 0,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 3,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 1
+            },
+            "WN": {
+              "n": 30,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 2,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 30,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 2,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 30,
+              "changed": 0,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 30,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 3,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 30,
+              "changed": 13,
+              "into_true": 0,
+              "out_of_true": 6,
+              "into_false": 10,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 6
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 21,
+              "both_changed": 8,
+              "same_new_answer": 7,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 4
+            },
+            "previously_rejected": {
+              "n": 0,
+              "both_changed": 0,
+              "same_new_answer": 0,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        },
+        "approved_insufficient": {
+          "n": 28,
+          "counts": {
+            "R": {
+              "n": 28,
+              "yes": 6,
+              "no": 4,
+              "abstain": 18,
+              "invalid": 0,
+              "strict": 6,
+              "missed": 24
+            },
+            "H": {
+              "n": 28,
+              "yes": 2,
+              "no": 12,
+              "abstain": 14,
+              "invalid": 0,
+              "strict": 2,
+              "missed": 16
+            },
+            "O": {
+              "n": 28,
+              "yes": 1,
+              "no": 14,
+              "abstain": 13,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 14
+            },
+            "W": {
+              "n": 28,
+              "yes": 1,
+              "no": 11,
+              "abstain": 16,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 17
+            },
+            "N": {
+              "n": 28,
+              "yes": 1,
+              "no": 12,
+              "abstain": 15,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 16
+            },
+            "U": {
+              "n": 28,
+              "yes": 1,
+              "no": 10,
+              "abstain": 17,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 18
+            },
+            "Y": {
+              "n": 28,
+              "yes": 1,
+              "no": 11,
+              "abstain": 16,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 17
+            },
+            "A": {
+              "n": 28,
+              "yes": 1,
+              "no": 14,
+              "abstain": 13,
+              "invalid": 0,
+              "strict": 1,
+              "missed": 14
+            }
+          },
+          "differences": {
+            "OW": {
+              "n": 28,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 3,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "HO": {
+              "n": 28,
+              "changed": 6,
+              "into_true": 0,
+              "out_of_true": 1,
+              "into_false": 4,
+              "out_of_false": 2,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 1
+            },
+            "HW": {
+              "n": 28,
+              "changed": 5,
+              "into_true": 0,
+              "out_of_true": 1,
+              "into_false": 2,
+              "out_of_false": 3,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 1
+            },
+            "WN": {
+              "n": 28,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 2,
+              "out_of_false": 1,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WU": {
+              "n": 28,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 1,
+              "out_of_false": 2,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WY": {
+              "n": 28,
+              "changed": 0,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 0,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "WA": {
+              "n": 28,
+              "changed": 3,
+              "into_true": 0,
+              "out_of_true": 0,
+              "into_false": 3,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 0
+            },
+            "RA": {
+              "n": 28,
+              "changed": 12,
+              "into_true": 0,
+              "out_of_true": 5,
+              "into_false": 10,
+              "out_of_false": 0,
+              "new_fp": 0,
+              "removed_fp": 0,
+              "new_strict": 0,
+              "removed_strict": 5
+            }
+          },
+          "overlap": {
+            "supplied": {
+              "n": 19,
+              "both_changed": 7,
+              "same_new_answer": 6,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 4
+            },
+            "previously_rejected": {
+              "n": 0,
+              "both_changed": 0,
+              "same_new_answer": 0,
+              "index_to_true": 0,
+              "added_to_true": 0,
+              "both_to_true": 0,
+              "both_to_false": 0
+            }
+          }
+        }
+      },
+      "observed": {
+        "N": {
+          "delta": {
+            "n": 283,
+            "changed": 20,
+            "into_true": 3,
+            "out_of_true": 0,
+            "into_false": 6,
+            "out_of_false": 11,
+            "new_fp": 2,
+            "removed_fp": 6,
+            "new_strict": 1,
+            "removed_strict": 0,
+            "groups": 25,
+            "yes_change": 0.01060070671378092,
+            "ci95": [
+              0.0,
+              0.022292993630573247
+            ]
+          },
+          "before": {
+            "n": 283,
+            "yes": 9,
+            "no": 126,
+            "abstain": 148,
+            "invalid": 0,
+            "strict": 2,
+            "missed": 74,
+            "truths": 127,
+            "fp": 44,
+            "true_ok": 7,
+            "correct": 89
+          },
+          "after": {
+            "n": 283,
+            "yes": 12,
+            "no": 121,
+            "abstain": 150,
+            "invalid": 0,
+            "strict": 3,
+            "missed": 75,
+            "truths": 127,
+            "fp": 40,
+            "true_ok": 9,
+            "correct": 90
+          }
+        },
+        "U": {
+          "delta": {
+            "n": 159,
+            "changed": 7,
+            "into_true": 1,
+            "out_of_true": 0,
+            "into_false": 1,
+            "out_of_false": 6,
+            "new_fp": 0,
+            "removed_fp": 1,
+            "new_strict": 1,
+            "removed_strict": 0,
+            "groups": 22,
+            "yes_change": 0.006289308176100629,
+            "ci95": [
+              0.0,
+              0.031578947368421054
+            ]
+          },
+          "before": {
+            "n": 159,
+            "yes": 5,
+            "no": 67,
+            "abstain": 87,
+            "invalid": 0,
+            "strict": 2,
+            "missed": 39,
+            "truths": 75,
+            "fp": 22,
+            "true_ok": 3,
+            "correct": 48
+          },
+          "after": {
+            "n": 159,
+            "yes": 6,
+            "no": 62,
+            "abstain": 91,
+            "invalid": 0,
+            "strict": 3,
+            "missed": 43,
+            "truths": 75,
+            "fp": 21,
+            "true_ok": 3,
+            "correct": 44
+          }
+        },
+        "Y": {
+          "delta": {
+            "n": 151,
+            "changed": 7,
+            "into_true": 2,
+            "out_of_true": 1,
+            "into_false": 2,
+            "out_of_false": 3,
+            "new_fp": 1,
+            "removed_fp": 2,
+            "new_strict": 1,
+            "removed_strict": 0,
+            "groups": 17,
+            "yes_change": 0.006622516556291391,
+            "ci95": [
+              -0.009569377990430622,
+              0.04918032786885246
+            ]
+          },
+          "before": {
+            "n": 151,
+            "yes": 9,
+            "no": 68,
+            "abstain": 74,
+            "invalid": 0,
+            "strict": 0,
+            "missed": 29,
+            "truths": 94,
+            "fp": 40,
+            "true_ok": 9,
+            "correct": 37
+          },
+          "after": {
+            "n": 151,
+            "yes": 10,
+            "no": 67,
+            "abstain": 74,
+            "invalid": 0,
+            "strict": 1,
+            "missed": 29,
+            "truths": 94,
+            "fp": 39,
+            "true_ok": 9,
+            "correct": 37
+          }
+        },
+        "A": {
+          "delta": {
+            "n": 388,
+            "changed": 24,
+            "into_true": 5,
+            "out_of_true": 1,
+            "into_false": 8,
+            "out_of_false": 11,
+            "new_fp": 3,
+            "removed_fp": 6,
+            "new_strict": 2,
+            "removed_strict": 0,
+            "groups": 26,
+            "yes_change": 0.010309278350515464,
+            "ci95": [
+              -0.002320185614849188,
+              0.03208556149732621
+            ]
+          },
+          "before": {
+            "n": 388,
+            "yes": 16,
+            "no": 172,
+            "abstain": 200,
+            "invalid": 0,
+            "strict": 2,
+            "missed": 97,
+            "truths": 192,
+            "fp": 73,
+            "true_ok": 14,
+            "correct": 113
+          },
+          "after": {
+            "n": 388,
+            "yes": 20,
+            "no": 169,
+            "abstain": 199,
+            "invalid": 0,
+            "strict": 4,
+            "missed": 97,
+            "truths": 192,
+            "fp": 70,
+            "true_ok": 16,
+            "correct": 115
+          }
+        }
+      }
+    }
+  },
+  "deferred": {
+    "main": {
+      "R": 0,
+      "H": 0,
+      "O": 0,
+      "W": 0,
+      "N": 0,
+      "U": 0,
+      "Y": 0,
+      "A": 0
+    },
+    "extra": {
+      "R": 0,
+      "H": 0,
+      "O": 0,
+      "W": 0,
+      "N": 0,
+      "U": 0,
+      "Y": 0,
+      "A": 0
+    }
+  }
+}

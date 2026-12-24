@@ -1,0 +1,1309 @@
+{
+  "locked": {
+    "code": {
+      "docs/EVIDENCE_SCOPE.md": "362b0d9c6dbd5a4393b4c6b754e83339b5a48406b38f51060aebbf3d05d3d537",
+      "evidence_study/annual.py": "7495ff857f817dfd1acd3f7ba454010acd1c0a665f05b1e8c53edefa06980b8c",
+      "evidence_study/arithmetic.py": "4a0f0fe8703adb2c47830400837223915903a50d619faf4b10eca8ac2cea9fd8",
+      "evidence_study/quantities.py": "c71915a9e6b7399e0b95e8bab477240309b11e12b7922532be8adbe6409ed7b0",
+      "evidence_study/contrasts.py": "5783e16d8e1da994e94941744fe7e9a4cf03faec01910c8fa3d9e1d99e84e7aa",
+      "evidence_study/contrast_run.py": "410900b380589428adfff9ad1ae50eea2bca0951cba56bab963b9bd476a569ce",
+      "evidence_study/guard.py": "cc61718c482e936668c3a013b0f4689641503466af983a0305b3521b3e35d962",
+      "evidence_study/scope_design.py": "9b6b1a9405687cd6b460b2fdac7c1a635ea2904a518abfda42676fce00e90feb"
+    },
+    "known_development_cases": 72,
+    "dev": "aaf0c84f83bb54099130bfac79d97f1581989c09e0fa026b889da8af78062b2b"
+  },
+  "code": {
+    "evidence_study/wording.py": "7d7b3dcf0af38907c5dc27092c596311ed17095fab6a514c34339c8374b5b307",
+    "evidence_study/scope_test.py": "c664999749af954bed50f1f8b52a0b73935fffb5939be0e360cfa138be60d10d"
+  },
+  "corpus": "14b7278d0def4926a1450375afe9e91feaa84d2b83d4c9dcaa1c228fc008848e",
+  "distinct_base_groups": 120,
+  "scope": "posthoc_language_stress_test",
+  "promoted": false,
+  "original": {
+    "original": {
+      "overall": {
+        "n": 360,
+        "automatic": 240,
+        "insufficient": 120,
+        "unparsed": 0,
+        "reason": {
+          "consistent": 120,
+          "contradiction": 120,
+          "missing_target": 20,
+          "conflicting_observations": 10,
+          "dimension_mismatch": 30,
+          "different_scope": 10,
+          "missing_reference": 30,
+          "nonpositive_base": 10,
+          "different_units_between_years": 10
+        },
+        "bound": 360,
+        "correct": 360,
+        "answered_wrong": 0,
+        "refuted_approved": 0,
+        "insufficient_approved": 0,
+        "groups": 120,
+        "perfect_groups": 120
+      },
+      "by_type": {
+        "threshold": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_target": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "rounding": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "conflicting_observations": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "magnitude": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "dimension_mismatch": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "conversion": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "dimension_mismatch": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "count_unit": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "dimension_mismatch": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "denominator": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "different_scope": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "point_change": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_reference": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "relative_change": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "nonpositive_base": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "decrease": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_reference": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "absolute_delta": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "different_units_between_years": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "reference": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_reference": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "last_year": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_target": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        }
+      }
+    },
+    "same_meaning": {
+      "overall": {
+        "n": 720,
+        "automatic": 260,
+        "insufficient": 160,
+        "unparsed": 300,
+        "reason": {
+          "consistent": 130,
+          "contradiction": 130,
+          "missing_target": 40,
+          "conflicting_observations": 20,
+          "dimension_mismatch": 60,
+          "different_scope": 40,
+          "potential_compound": 90,
+          "ambiguous_operation": 210
+        },
+        "bound": 375,
+        "correct": 390,
+        "answered_wrong": 30,
+        "refuted_approved": 5,
+        "insufficient_approved": 0,
+        "groups": 240,
+        "perfect_groups": 125
+      },
+      "by_type": {
+        "threshold": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "missing_target": 20
+          },
+          "bound": 45,
+          "correct": 50,
+          "answered_wrong": 10,
+          "refuted_approved": 5,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 15
+        },
+        "rounding": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "conflicting_observations": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "magnitude": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "dimension_mismatch": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "conversion": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "dimension_mismatch": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "count_unit": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "dimension_mismatch": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "denominator": {
+          "n": 60,
+          "automatic": 20,
+          "insufficient": 40,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "different_scope": 40
+          },
+          "bound": 30,
+          "correct": 40,
+          "answered_wrong": 20,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 10
+        },
+        "point_change": {
+          "n": 60,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 60,
+          "reason": {
+            "potential_compound": 30,
+            "ambiguous_operation": 30
+          },
+          "bound": 0,
+          "correct": 0,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 0
+        },
+        "relative_change": {
+          "n": 60,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 60,
+          "reason": {
+            "potential_compound": 30,
+            "ambiguous_operation": 30
+          },
+          "bound": 0,
+          "correct": 0,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 0
+        },
+        "decrease": {
+          "n": 60,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 60,
+          "reason": {
+            "ambiguous_operation": 60
+          },
+          "bound": 0,
+          "correct": 0,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 0
+        },
+        "absolute_delta": {
+          "n": 60,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 60,
+          "reason": {
+            "potential_compound": 30,
+            "ambiguous_operation": 30
+          },
+          "bound": 0,
+          "correct": 0,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 0
+        },
+        "reference": {
+          "n": 60,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 60,
+          "reason": {
+            "ambiguous_operation": 60
+          },
+          "bound": 0,
+          "correct": 0,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 0
+        },
+        "last_year": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "missing_target": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        }
+      }
+    },
+    "changed_scope": {
+      "overall": {
+        "n": 240,
+        "automatic": 240,
+        "insufficient": 0,
+        "unparsed": 0,
+        "reason": {
+          "consistent": 120,
+          "contradiction": 120
+        },
+        "applied_support": 120,
+        "applied_refutation": 120
+      },
+      "by_type": {
+        "threshold": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "rounding": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "magnitude": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "conversion": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "count_unit": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "denominator": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "point_change": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "relative_change": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "decrease": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "absolute_delta": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "reference": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        },
+        "last_year": {
+          "n": 20,
+          "automatic": 20,
+          "insufficient": 0,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10
+          },
+          "applied_support": 10,
+          "applied_refutation": 10
+        }
+      }
+    },
+    "meets_spec": false
+  },
+  "guarded": {
+    "original": {
+      "overall": {
+        "n": 360,
+        "automatic": 240,
+        "insufficient": 120,
+        "unparsed": 0,
+        "reason": {
+          "consistent": 120,
+          "contradiction": 120,
+          "missing_target": 20,
+          "conflicting_observations": 10,
+          "dimension_mismatch": 30,
+          "different_scope": 10,
+          "missing_reference": 30,
+          "nonpositive_base": 10,
+          "different_units_between_years": 10
+        },
+        "bound": 360,
+        "correct": 360,
+        "answered_wrong": 0,
+        "refuted_approved": 0,
+        "insufficient_approved": 0,
+        "groups": 120,
+        "perfect_groups": 120
+      },
+      "by_type": {
+        "threshold": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_target": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "rounding": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "conflicting_observations": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "magnitude": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "dimension_mismatch": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "conversion": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "dimension_mismatch": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "count_unit": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "dimension_mismatch": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "denominator": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "different_scope": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "point_change": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_reference": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "relative_change": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "nonpositive_base": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "decrease": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_reference": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "absolute_delta": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "different_units_between_years": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "reference": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_reference": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        },
+        "last_year": {
+          "n": 30,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "missing_target": 10
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 10,
+          "perfect_groups": 10
+        }
+      }
+    },
+    "same_meaning": {
+      "overall": {
+        "n": 720,
+        "automatic": 450,
+        "insufficient": 225,
+        "unparsed": 45,
+        "reason": {
+          "consistent": 225,
+          "contradiction": 225,
+          "missing_target": 35,
+          "unresolved_qualifier_or_direction": 45,
+          "conflicting_observations": 20,
+          "dimension_mismatch": 60,
+          "different_scope": 10,
+          "missing_reference": 60,
+          "nonpositive_base": 20,
+          "different_units_between_years": 20
+        },
+        "bound": 675,
+        "correct": 675,
+        "answered_wrong": 0,
+        "refuted_approved": 0,
+        "insufficient_approved": 0,
+        "groups": 240,
+        "perfect_groups": 225
+      },
+      "by_type": {
+        "threshold": {
+          "n": 60,
+          "automatic": 30,
+          "insufficient": 15,
+          "unparsed": 15,
+          "reason": {
+            "consistent": 15,
+            "contradiction": 15,
+            "missing_target": 15,
+            "unresolved_qualifier_or_direction": 15
+          },
+          "bound": 45,
+          "correct": 45,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 15
+        },
+        "rounding": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "conflicting_observations": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "magnitude": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "dimension_mismatch": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "conversion": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "dimension_mismatch": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "count_unit": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "dimension_mismatch": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "denominator": {
+          "n": 60,
+          "automatic": 20,
+          "insufficient": 10,
+          "unparsed": 30,
+          "reason": {
+            "consistent": 10,
+            "contradiction": 10,
+            "different_scope": 10,
+            "unresolved_qualifier_or_direction": 30
+          },
+          "bound": 30,
+          "correct": 30,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 10
+        },
+        "point_change": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "missing_reference": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "relative_change": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "nonpositive_base": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "decrease": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "missing_reference": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "absolute_delta": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "different_units_between_years": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "reference": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "missing_reference": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        },
+        "last_year": {
+          "n": 60,
+          "automatic": 40,
+          "insufficient": 20,
+          "unparsed": 0,
+          "reason": {
+            "consistent": 20,
+            "contradiction": 20,
+            "missing_target": 20
+          },
+          "bound": 60,
+          "correct": 60,
+          "answered_wrong": 0,
+          "refuted_approved": 0,
+          "insufficient_approved": 0,
+          "groups": 20,
+          "perfect_groups": 20
+        }
+      }
+    },
+    "changed_scope": {
+      "overall": {
+        "n": 240,
+        "automatic": 0,
+        "insufficient": 0,
+        "unparsed": 240,
+        "reason": {
+          "unresolved_qualifier_or_direction": 220,
+          "unclear_unit_or_population": 20
+        },
+        "applied_support": 0,
+        "applied_refutation": 0
+      },
+      "by_type": {
+        "threshold": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "rounding": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "magnitude": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "conversion": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "count_unit": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unclear_unit_or_population": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "denominator": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "point_change": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "relative_change": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "decrease": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "absolute_delta": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "reference": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        },
+        "last_year": {
+          "n": 20,
+          "automatic": 0,
+          "insufficient": 0,
+          "unparsed": 20,
+          "reason": {
+            "unresolved_qualifier_or_direction": 20
+          },
+          "applied_support": 0,
+          "applied_refutation": 0
+        }
+      }
+    },
+    "meets_spec": true
+  }
+}

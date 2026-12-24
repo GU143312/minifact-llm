@@ -1,0 +1,50 @@
+{
+  "data_scope": "old dev only, different P1/P2 controllers, no independent human review",
+  "run_sha256": "2dbffb1e2a1e9a915eca814c5024d1e9603a5eb17a0cb903c50502b8ddd8591a",
+  "review_sha256": "0beef6c2ad01216e8bd162882cdc40a1b57b2f7b1030c77a28771ab4ac4a344c",
+  "n": 56,
+  "identical_first_extractions": 56,
+  "triggers": 45,
+  "format_retries": 9,
+  "changed_usable": 12,
+  "changed_raw": 14,
+  "changed_final_input": 13,
+  "fallbacks": 0,
+  "categories": {
+    "ambiguous": 1,
+    "grounded": 15,
+    "redundant": 11,
+    "stylistic_or_malformed": 5,
+    "unsupported_addition": 13
+  },
+  "effects": {
+    "improved": 2,
+    "partial_improvement": 8,
+    "unchanged": 32,
+    "worse": 3
+  },
+  "all_pair": {
+    "n": 56,
+    "both_correct": 33,
+    "regressed": 1,
+    "repaired": 0,
+    "both_incorrect": 22,
+    "net": -1,
+    "delta": -0.017857142857142856,
+    "changed_verdict": 2
+  },
+  "triggered_pair": {
+    "n": 45,
+    "both_correct": 25,
+    "regressed": 1,
+    "repaired": 0,
+    "both_incorrect": 19,
+    "net": -1,
+    "delta": -0.022222222222222223,
+    "changed_verdict": 2
+  },
+  "costs": {
+    "P1": 817.3993343998445,
+    "P2": 2019.7025040999288
+  }
+}

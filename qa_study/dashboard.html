@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>MiniFact · 准确率与漏检</title>
+<style>
+:root{color-scheme:light;--ink:#132d3b;--text:#48606a;--teal:#056657;--green:#d8f4e7;--red:#9b371d;--peach:#ffeadb;--line:#d7e2df;--quiet:#eff5f2;--paper:#fff;--accent:#ea9650}
+*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,.mast{max-width:1160px;margin:auto;padding:0 30px}.top{background:#113543;color:#f5fbf9}.mast{padding-top:21px;padding-bottom:31px}.row,.brand{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}.brand{font-size:13px;color:#c3ddd8;letter-spacing:.03em}.word{color:white;font-size:18px;font-weight:650;letter-spacing:.01em}.mark{display:inline-block;vertical-align:middle;height:16px;width:19px;border-left:5px solid #66debc;border-right:5px solid #66debc;border-radius:2px;transform:skew(-16deg);margin:0 11px 3px 3px}.minor{color:#bdd8d5}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3.2vw,35px);margin-top:21px;letter-spacing:-.03em;line-height:1.35}.lead{max-width:850px;margin-top:10px;color:#d8eeea}.strip{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:18px}.strip b{color:#a6efd7}.strip span{font-size:14px}.strip strong{font-weight:600;padding:4px 10px;color:#f7dfb2;background:#30494e;border-radius:5px}
+main{padding-top:22px;padding-bottom:48px}.paper{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 25px;margin-bottom:18px}h2{font-size:20px;line-height:1.5}h3{font-size:15px}small,.sub{font-size:13px;color:var(--text)}.sub{margin-top:4px}.foot{font-size:13px;color:var(--text);margin:16px 0 0}.note{padding:11px 15px;background:var(--quiet);border-radius:7px;color:#2a4f4c;margin-top:12px;font-size:14px}
+button,select,input{font:inherit;color:inherit;min-height:40px;border:1px solid #bdcfcc;background:white;border-radius:7px;padding:6px 11px;max-width:100%}button,select{cursor:pointer}button:hover,select:hover{border-color:var(--teal);background:#eef9f4}button:disabled{opacity:.45;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #efa663;outline-offset:2px}
+.over{display:grid;grid-template-columns:minmax(160px,1.2fr) 1.5fr minmax(148px,1fr) minmax(116px,.85fr) minmax(105px,.75fr);align-items:center;gap:15px}
+.head{font-size:13px;margin-top:13px;padding:6px 10px;color:var(--text)}.over.opt{width:100%;border:none;border-top:1px solid #e1e9e6;text-align:left;border-radius:0;padding:11px 10px;line-height:1.45}.over.opt.active{background:#edf7f3;box-shadow:inset 4px 0 var(--teal)}.opt span{display:block}.opt small{display:block}.graph{position:relative;height:27px}.graph i{display:block;height:8px;border-radius:3px;background:#a7bdc7;margin:3px 0 5px}.graph i+i{background:#117869}.graph:after{content:"";display:block;width:1px;position:absolute;left:80%;top:-1px;bottom:-1px;background:#965222}.opt b{font-size:16px}.good{color:var(--teal)}.bad{color:var(--red)}.key{display:flex;flex-wrap:wrap;gap:13px;font-size:13px;color:var(--text)}.key span:before{content:"";display:inline-block;background:#a7bdc7;width:16px;height:8px;border-radius:2px;margin-right:6px}.key span+span:before{background:#117869}.key span:last-child:before{width:1px;height:10px;background:#965222}.mobile{display:none!important}
+.filters{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0 8px}.filters label{display:grid;gap:4px;color:var(--text);font-size:13px}.filters select{color:var(--ink);font-size:15px}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.tiles.two{grid-template-columns:repeat(2,1fr)}.tile{border:1px solid var(--line);border-radius:10px;padding:15px;min-width:0}.tile h3{color:var(--text);font-weight:550}.tile strong{display:block;line-height:1.35;font-size:clamp(19px,2.2vw,25px);margin:6px 0 0;letter-spacing:-.04em}.tile p{margin-top:7px}.tile div{margin-top:10px;font-size:14px}.pill{display:inline-block;border-radius:5px;font-size:13px;padding:2px 7px;background:var(--green);color:var(--teal)}.pill.alert{background:var(--peach);color:var(--red)}.tile .flag{font-size:12px;margin:6px 0 0;color:var(--red)}.mini{font-size:12px;color:var(--text);margin-top:6px;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin-top:12px;text-align:left}th,td{padding:9px 8px;border-bottom:1px solid #e1e9e6}th{font-weight:500;font-size:13px;color:var(--text);background:#f3f7f6}td{font-size:14px}td:first-child{font-weight:600}.mono{font:13px/1.7 Consolas,monospace;word-break:break-all}.paging{margin-top:15px}.paging button{font-size:14px}.group{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#summary{font-weight:600;line-height:1.65}#filters{margin-top:13px}#filters button{font-size:14px;min-height:34px;padding:4px 12px}#filters button.sel{background:var(--ink);color:white;border-color:var(--ink)}.letters{font-weight:600}details{padding-top:13px;margin-top:13px;border-top:1px solid var(--line);font-size:14px;color:var(--text)}summary{cursor:pointer;color:var(--teal);font-weight:600}details p{margin-top:7px}footer{color:var(--text);font-size:13px}
+@media(max-width:900px){.tiles{grid-template-columns:repeat(2,1fr)}.over{grid-template-columns:1.15fr 1fr 1.15fr .86fr}.graph,.charthead{display:none!important}.key{display:none}.over{gap:10px;font-size:14px}}
+@media(max-width:670px){main,.mast{padding-left:13px;padding-right:13px}.mast{padding-bottom:22px}.paper{padding:16px 13px}.brand{gap:4px}.word{font-size:16px}.brand span:last-child{font-size:11px}.lead{font-size:14px}.strip{gap:7px 13px}.strip strong{font-size:13px}.over{grid-template-columns:1.12fr 1fr;gap:6px}.over.opt{padding:11px 9px}.head{display:none}.over.opt:first-child{margin-top:12px}.opt b{font-size:14px}.mobile{display:inline!important;color:var(--text);font-size:12px}.tiles{gap:7px}.tile{padding:12px 9px}.tile small{font-size:12px}.tile h3,.tile p,.tile div{font-size:13px}.tile strong{font-size:18px}.filters{display:grid;grid-template-columns:1fr}.filters label{min-width:0}.filters select{width:100%}.wide{display:none}.row{gap:8px}.mono{max-width:77px;line-height:1.3}th,td{padding:8px 3px;font-size:13px}.pagerText{font-size:12px}h2{font-size:18px}.note{font-size:13px}#filters{gap:6px}#filters button{font-size:13px;padding:4px 8px}#summary{font-size:14px}.paging{gap:6px}}
+@media print{.paper{break-inside:avoid}body{background:white}.top{color:var(--ink);background:white}.brand,.lead,.word,.strip b{color:var(--ink)}}
+</style></head>
+<body>
+<div class="top"><div class="mast">
+<div class="brand"><span class="word"><span class="mark"></span>MiniFact</span><span>研究记录　/　2026 年 12 月 14 日</span></div>
+<h1>多答对了多少条，有没有漏掉更多错误？</h1>
+<p class="lead">在同一组新闻上，比较不同方法看到相同材料后的判断。新闻来源和证据形式不同，各组分别计分。弃答和无效都计入失分。</p>
+<div class="strip"><span><b>1,819</b> 条本次新增样本</span><span><b>200</b> 条历史回归</span><span>另有 <b>300</b> 对证据变化对照</span><strong>当前保留 3B 直判</strong></div>
+</div></div>
+<main>
+<section class="paper">
+<div class="row"><h2>五组新闻，用同一套方法比较</h2><div class="key"><span>原 3B 直判 D</span><span>混合训练 C</span><span>80%</span></div></div>
+<p class="sub">每组真、假各一半。选择行查看下方的风险和逐题结果。只有反例的组请从下方下拉框选择。</p>
+<div class="over head"><span>样本组</span><span class="charthead">准确率</span><span>准确率 D → C</span><span>多答对</span><span>假判真</span></div>
+<div id="overview"></div>
+<p class="foot">“假判真”指把错误新闻判为真，越少越好。准确率严格超过 80% 只是第一项要求。</p>
+</section>
+<section class="paper" id="compare">
+<h2>同题比较</h2>
+<div id="focus" class="group" style="margin-top:10px" aria-label="重点比较"></div>
+<div class="filters"><label>样本组<select id="set"></select></label><label>方案<select id="method"></select></label></div>
+<p id="description" class="sub"></p>
+<div id="tiles" class="tiles"></div>
+<div id="summary" role="status"></div>
+<div id="detail" class="note"></div>
+<table><thead><tr><th>风险</th><th>新增</th><th>挽回</th><th>净变化</th><th>单侧 95% 上界</th></tr></thead><tbody id="risk"></tbody></table>
+<p class="foot">上界按相应真、假类别逐题计算，单位为百分点。上界高于零时，样本中的下降仍无法排除总体风险上升。净变化区间和单侧上界采用不同算法。</p>
+<details><summary>怎样理解这些数字和方案</summary>
+<p>准确率是全部新闻中与作者裁决相同的比例。假判真、含弃答未检出分别用反例数作分母。误报是真新闻判假，只用真例数作分母。未检出包含假判真，两项不要相加。</p>
+<p>相对 D 的目标还要求准确率增加至少 5 个百分点，配对 95% 区间下界为正，三项风险均不升并分别不高于 10%、15%、25%。两类漏检另看单侧上界和分组敏感性。表中净变化以条数表示，正数表示新增多于挽回。</p>
+<p id="legend"></p>
+<p>逐题表只含匿名编号、上游标签和模型判决。单个 Agent 阅读和小样本统计不足以证明所有材料都能推出上游标签。另有 100 对将支持证据改为材料不足的对照，D / C / S 只有 20 / 7 / 12 对两边都答对。证据对不计入新闻准确率。</p></details>
+</section>
+<section class="paper"><div class="row"><h2>逐题核对</h2><span id="count" class="sub"></span></div>
+<div id="filters" class="group"></div>
+<table><thead><tr><th>匿名编号</th><th>参考</th><th id="before"></th><th id="after"></th><th>变化</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="row paging"><div class="group"><button id="prev">上一页</button><button id="next">下一页</button><span class="pagerText" id="page"></span></div><button id="download">导出筛选表</button></div>
+</section>
+<footer>离线页面 · 所有统计均来自已锁定的匿名记录。二轮质检全部反例与主组有交集，其他分组也不要相加计分。新样本只在项目已知记录和去重规则范围内独立。</footer>
+</main>
+<script>
+'use strict';
+const data=__SCORES__,groups=data.groups,$=id=>document.getElementById(id);
+const labels={D:'3B 直判',C:'混合训练',S:'增加两问',H:'问答专用'},answers={T:'真',F:'假',U:'弃答',I:'无效'};
+const pct=x=>(100*x).toFixed(1)+'%',signed=(x,n=0)=>(x>0?'+':x<0?'−':'')+Math.abs(x).toFixed(n);
+const pp=x=>signed(100*x,x!==0&&Math.abs(x)<.0005?4:1),col=x=>x<0?'bad':x>0?'good':'',summary=['qa','liar','time','quantemp','av'];
+const titles={strict:'假判真',missed:'含弃答未检出',fp:'真判假',correct:'准确率'};
+let code='qa',chosen='C_vs_D',filter='all',num=0,list=[],start=0,end=0;
+const lengthPage=10;
+function overview(){
+ const content=$('overview');content.replaceChildren();
+ for(const k of summary){
+  const gr=groups[k],v=gr.comparisons.C_vs_D,a=v.old,b=v.new,inc=b.correct-a.correct;
+  const btn=document.createElement('button');
+  btn.className='over opt'+(k===code?' active':'');btn.dataset.name=k;btn.setAttribute('aria-pressed',String(code===k));
+  btn.innerHTML='<span><b>'+gr.title+'</b><small>'+a.n+' 条</small></span><span class="graph"><i style="width:'+pct(a.correct/a.n)+'"></i><i style="width:'+pct(b.correct/b.n)+'"></i></span>'+
+   '<span><small class="mobile">准确率 </small>'+pct(a.correct/a.n)+' → <b>'+pct(b.correct/b.n)+'</b></span>'+
+   '<span class="'+col(inc)+'"><small class="mobile">答对 </small>'+signed(inc)+' 条</span>'+
+   '<span class="'+col(a.strict-b.strict)+'"><small class="mobile">假判真 </small>'+a.strict+' → '+b.strict+'</span>';
+  btn.onclick=()=>{select(k);$('compare').scrollIntoView({block:'start'})};content.appendChild(btn)
+ }
+}
+function select(key){
+ code=key;$('set').value=code;
+ $('method').replaceChildren(...Object.keys(groups[code].comparisons).map(id=>{
+  const [b,a]=id.split('_vs_');return new Option(a+' '+labels[a]+' → '+b+' '+labels[b],id)
+ }));
+ $('method').value='C_vs_D';overview();update()
+}
+function tile(v,k){
+ const a=v.old,b=v.new,den=k==='correct'?a.n:k==='fp'?a.supported:a.refuted;
+ const gain=(b[k]-a[k])/den,check=k==='correct'?5*b[k]>4*den:k==='strict'?10*b[k]<=den:k==='missed'?20*b[k]<=3*den:4*b[k]<=den;
+ const limit={correct:'> 80%',strict:'≤ 10%',missed:'≤ 15%',fp:'≤ 25%'}[k],ci=v.intervals[k==='correct'?'accuracy':k];
+ return '<div class="tile"><h3>'+titles[k]+'</h3><strong>'+pct(b[k]/den)+'</strong><small>'+a[k]+' → '+b[k]+' / '+den+' 条</small><p><span class="pill '+(check&&(k==='correct'||gain<=0)?'':'alert')+'">'+(check?'符合 ':'未达 ')+limit+'</span></p>'+
+ ((k!=='correct'&&gain>0)?'<p class="flag">相对原方法上升</p>':'')+
+ '<div class="'+col(k==='correct'?gain:-gain)+'">'+pp(gain)+' 个百分点</div><small>95% 区间 ['+pp(ci[0])+', '+pp(ci[1])+']</small></div>'
+}
+function update(){
+ chosen=$('method').value;
+ const gr=groups[code],v=gr.comparisons[chosen],a=v.old,b=v.new,[right,left]=chosen.split('_vs_'),binary='correct' in a;
+ start=gr.labels.indexOf(left)+2;end=gr.labels.indexOf(right)+2;
+ $('description').textContent=gr.note+' 本组 '+a.n+' 条。'+(binary?'':'只有反例，不估计准确率和误报。');
+ $('before').textContent=left;$('after').textContent=right;
+ $('tiles').className='tiles'+(binary?'':' two');
+ $('tiles').innerHTML=(binary?['correct','strict','missed','fp']:['strict','missed']).map(k=>tile(v,k)).join('');
+ const target=4*a.n/5,need=Math.floor(target)+1;
+ const short=[];
+ if(binary){
+  if(b.correct<need)short.push('超过 80% 还差 '+(need-b.correct)+' 条');
+  if(left==='D'&&(b.correct-a.correct)*20<a.n)short.push('提高 5 个百分点还差 '+(Math.ceil(a.n/20)-b.correct+a.correct)+' 条');
+  if(v.intervals.accuracy[0]<=0)short.push('差值区间没有完全高于零')
+ }
+ const risk=v.risk,upper=Object.keys(v.robust).filter(k=>!v.robust[k]).map(k=>titles[k]);
+ for(const k of Object.keys(risk)){
+  const limit=k==='strict'?Math.floor(a.refuted/10):k==='missed'?Math.floor(a.refuted*3/20):Math.floor(a.supported/4);
+  if(b[k]>limit)short.push(titles[k]+'超出上限 '+(b[k]-limit)+' 条');
+  else if(b[k]>a[k])short.push(titles[k]+'增加 '+(b[k]-a[k])+' 条')
+ }
+ $('summary').textContent=(binary?'改对 '+v.wins+' 条，改错 '+v.losses+' 条。':'')+'弃答 '+a.abstain+' → '+b.abstain+' 条，无效 '+a.invalid+' → '+b.invalid+' 条。'+(short.length?short.join('，')+'。':'');
+ $('detail').textContent='新出现 '+risk.strict.new+' 条假判真，同时挽回 '+risk.strict.removed+' 条。'+(upper.length?'还不能排除“'+upper.join('”或“')+'”的总体风险上升。':'两类漏检的变化上界和预定区间都未高于零，仍须考虑抽样和标签质量。');
+ if((code==='qa'||code==='all_negative')&&right==='H'){
+  $('detail').textContent+=' 问答专用方案 H 在单列的 145 条额外反例上未通过假判真的统计要求。'
+ }
+ $('risk').innerHTML=Object.entries(risk).map(([k,r])=>'<tr><td>'+titles[k]+'</td><td>'+r.new+'</td><td>'+r.removed+
+ '</td><td class="'+col(r.removed-r.new)+'">'+signed(r.new-r.removed)+'</td><td class="'+col(-r.upper)+'">'+pp(r.upper)+'</td></tr>').join('');
+ const filters=[['all','全部'],['new','新增假判真'],['save','挽回假判真'],['more','新增未检出'],['defer','弃答转判真']];
+ if(binary)filters.push(['win','改对'],['lose','改错'],['fp','新增误报']);
+ $('filters').replaceChildren(...filters.map(([id,title])=>{
+  const btn=document.createElement('button');btn.textContent=title;btn.dataset.id=id;btn.onclick=()=>refresh(id);return btn
+ }));
+ refresh('all')
+}
+function flags(r){
+ const t=r[1],a=r[start],b=r[end];
+ return {all:true,new:t==='F'&&a!=='T'&&b==='T',save:t==='F'&&a==='T'&&b!=='T',more:t==='F'&&a==='F'&&b!=='F',
+ defer:a==='U'&&b==='T',win:a!==t&&b===t,lose:a===t&&b!==t,fp:t==='T'&&a!=='F'&&b==='F'}
+}
+function refresh(id){
+ filter=id;num=0;
+ for(const b of $('filters').children){const active=b.dataset.id===id;b.className=active?'sel':'';b.setAttribute('aria-pressed',String(active))}
+ list=groups[code].cases.filter(r=>flags(r)[id]);draw()
+}
+function draw(){
+ const total=Math.max(1,Math.ceil(list.length/lengthPage));num=Math.max(0,Math.min(num,total-1));
+ $('count').textContent='符合筛选 '+list.length+' / '+groups[code].cases.length+' 条';
+ $('page').textContent=(num+1)+' / '+total;$('prev').disabled=num===0;$('next').disabled=num+1===total;$('download').disabled=!list.length;
+ $('rows').innerHTML=list.slice(num*lengthPage,(num+1)*lengthPage).map(r=>{
+  const f=flags(r),text=f.new?'新增假判真':f.save?'挽回假判真':f.fp?'新增误报':f.win?'改对':f.lose?'改错':r[start]===r[end]?'不变':'仍失分';
+  return '<tr><td class="mono">'+r[0]+'</td><td>'+answers[r[1]]+'</td><td>'+answers[r[start]]+'</td><td>'+answers[r[end]]+'</td><td class="'+(f.new||f.fp||f.lose?'bad':f.save||f.win?'good':'')+'">'+text+'</td></tr>'
+ }).join('')||'<tr><td colspan="5">这一项没有记录。</td></tr>'
+}
+$('set').replaceChildren(...Object.entries(groups).map(([k,g])=>new Option(g.title+'　'+g.cases.length+' 条',k)));
+$('set').onchange=()=>select($('set').value);$('method').onchange=update;
+for(const [panel,pair,text] of [
+ ['qa','C_vs_D','新问答 · 主比较'],
+ ['qa','H_vs_C','改用问答专用方案'],
+ ['extra','H_vs_D','核对额外反例'],
+ ['time','S_vs_D','较晚新闻 · 加两问'],
+ ['quantemp','C_vs_D','数字与时间的漏检']
+]){
+ if(!groups[panel]?.comparisons[pair])continue;
+ const btn=document.createElement('button');btn.textContent=text;btn.style.fontSize='14px';
+ btn.dataset.target=panel+'-'+pair;
+ btn.onclick=()=>{select(panel);$('method').value=pair;update()};
+ $('focus').appendChild(btn)
+}
+$('prev').onclick=()=>{num--;draw()};$('next').onclick=()=>{num++;draw()};
+$('legend').textContent='D 用 3B 模型直接读材料。C 用两次 4B 阅读和文本推断提取特征，在 1,100 条问答及新闻片段上训练外部分类器。语言模型权重保持不变。S 增加充分支持与明确冲突两问。'+(data.winner?'H 为问答组入选方法 '+data.winner+'，'+({W:'只用旧问答训练外部分类器',E:'用有无证据的读数差训练分类器',CE:'合并混合训练分数与有无证据的读数差模型',WE:'合并旧问答分数与有无证据的读数差模型'}[data.winner])+'。':'本组没有额外入选的问答方案。')+'各方法只在实际跑过的组别出现。';
+$('download').onclick=()=>{
+ const [b,a]=chosen.split('_vs_'),lines=[['case','参考',a,b,'新增假判真','挽回假判真'],...list.map(r=>[r[0],answers[r[1]],answers[r[start]],answers[r[end]],+flags(r).new,+flags(r).save])];
+ const target=URL.createObjectURL(new Blob(['\ufeff'+lines.map(row=>row.join(',')).join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}));
+ const link=document.createElement('a');link.href=target;link.download='MiniFact_'+code+'_'+chosen+'_'+filter+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(target),1200)
+};
+select('qa');
+</script></body></html>

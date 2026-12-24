@@ -1,0 +1,209 @@
+{
+  "n": 304,
+  "errors": {
+    "SUPPORTED": {
+      "scope": 20,
+      "medium": 3,
+      "missing": 2,
+      "quotation": 5,
+      "ambiguous": 1,
+      "assertion": 1,
+      "aligned": 6,
+      "opposite": 1
+    },
+    "REFUTED": {
+      "assertion": 2,
+      "scope": 11,
+      "missing": 3,
+      "medium": 5,
+      "aligned": 3,
+      "ambiguous": 4,
+      "quotation": 2,
+      "opposite": 1
+    }
+  },
+  "scenarios": {
+    "observed": {
+      "eligible": 0,
+      "fixed": 0,
+      "correct": 234,
+      "strict": 31,
+      "missed": 31,
+      "fp": 39,
+      "remaining": {
+        "limits": {
+          "strict": 15,
+          "missed": 22,
+          "fp": 23
+        },
+        "excess": {
+          "strict": 16,
+          "missed": 9,
+          "fp": 16
+        },
+        "fix_false": 16,
+        "fix_true": 16,
+        "accuracy_target": 244,
+        "accuracy_shortfall": 10,
+        "attainable": true,
+        "minimum_changes": 32
+      }
+    },
+    "aligned": {
+      "eligible": 49,
+      "fixed": 9,
+      "correct": 243,
+      "strict": 28,
+      "missed": 28,
+      "fp": 33,
+      "remaining": {
+        "limits": {
+          "strict": 15,
+          "missed": 22,
+          "fp": 23
+        },
+        "excess": {
+          "strict": 13,
+          "missed": 6,
+          "fp": 10
+        },
+        "fix_false": 13,
+        "fix_true": 10,
+        "accuracy_target": 244,
+        "accuracy_shortfall": 1,
+        "attainable": true,
+        "minimum_changes": 23
+      }
+    },
+    "numeric": {
+      "eligible": 58,
+      "fixed": 13,
+      "correct": 247,
+      "strict": 24,
+      "missed": 24,
+      "fp": 33,
+      "remaining": {
+        "limits": {
+          "strict": 15,
+          "missed": 22,
+          "fp": 23
+        },
+        "excess": {
+          "strict": 9,
+          "missed": 2,
+          "fp": 10
+        },
+        "fix_false": 9,
+        "fix_true": 10,
+        "accuracy_target": 244,
+        "accuracy_shortfall": 0,
+        "attainable": true,
+        "minimum_changes": 19
+      }
+    },
+    "scope": {
+      "eligible": 130,
+      "fixed": 31,
+      "correct": 265,
+      "strict": 20,
+      "missed": 20,
+      "fp": 19,
+      "remaining": {
+        "limits": {
+          "strict": 15,
+          "missed": 22,
+          "fp": 23
+        },
+        "excess": {
+          "strict": 5,
+          "missed": 0,
+          "fp": 0
+        },
+        "fix_false": 5,
+        "fix_true": 0,
+        "accuracy_target": 244,
+        "accuracy_shortfall": 0,
+        "attainable": true,
+        "minimum_changes": 5
+      }
+    },
+    "not_missing": {
+      "eligible": 64,
+      "fixed": 16,
+      "correct": 250,
+      "strict": 23,
+      "missed": 23,
+      "fp": 31,
+      "remaining": {
+        "limits": {
+          "strict": 15,
+          "missed": 22,
+          "fp": 23
+        },
+        "excess": {
+          "strict": 8,
+          "missed": 1,
+          "fp": 8
+        },
+        "fix_false": 8,
+        "fix_true": 8,
+        "accuracy_target": 244,
+        "accuracy_shortfall": 0,
+        "attainable": true,
+        "minimum_changes": 16
+      }
+    },
+    "numeric_or_aligned": {
+      "eligible": 99,
+      "fixed": 20,
+      "correct": 254,
+      "strict": 21,
+      "missed": 21,
+      "fp": 29,
+      "remaining": {
+        "limits": {
+          "strict": 15,
+          "missed": 22,
+          "fp": 23
+        },
+        "excess": {
+          "strict": 6,
+          "missed": 0,
+          "fp": 6
+        },
+        "fix_false": 6,
+        "fix_true": 6,
+        "accuracy_target": 244,
+        "accuracy_shortfall": 0,
+        "attainable": true,
+        "minimum_changes": 12
+      }
+    },
+    "scope_or_aligned": {
+      "eligible": 179,
+      "fixed": 40,
+      "correct": 274,
+      "strict": 17,
+      "missed": 17,
+      "fp": 13,
+      "remaining": {
+        "limits": {
+          "strict": 15,
+          "missed": 22,
+          "fp": 23
+        },
+        "excess": {
+          "strict": 2,
+          "missed": 0,
+          "fp": 0
+        },
+        "fix_false": 2,
+        "fix_true": 0,
+        "accuracy_target": 244,
+        "accuracy_shortfall": 0,
+        "attainable": true,
+        "minimum_changes": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "exposure_sha256": "b5ec3fdefd02f573554ff81aa96bd36b0aa65edb71d68880d38611c51f14b1b5",
+  "by_split": {
+    "dev": {
+      "binary_outside_pools": {
+        "Refuted": 119,
+        "Supported": 21
+      },
+      "exclusion_counts": {
+        "length": 8,
+        "visual_text": 7,
+        "requires_reannotation": 47,
+        "non_text_evidence": 16,
+        "no_text_evidence": 4,
+        "editorial_claim_cue": 1
+      },
+      "eligible_counts": {
+        "Refuted": 49,
+        "Supported": 8
+      },
+      "by_class_upper": {
+        "Supported": 8,
+        "Refuted": 48
+      },
+      "balanced_upper": 16
+    },
+    "train": {
+      "binary_outside_pools": {
+        "Supported": 166,
+        "Refuted": 779
+      },
+      "exclusion_counts": {
+        "non_text_evidence": 68,
+        "length": 84,
+        "requires_reannotation": 421,
+        "no_text_evidence": 33,
+        "visual_text": 19,
+        "no_filtered_evidence": 9,
+        "unresolved_opening": 6,
+        "editorial_claim_cue": 1,
+        "invalid_date": 50
+      },
+      "eligible_counts": {
+        "Supported": 3,
+        "Refuted": 251
+      },
+      "by_class_upper": {
+        "Supported": 2,
+        "Refuted": 242
+      },
+      "balanced_upper": 4
+    }
+  },
+  "strict": {
+    "by_class_upper": {
+      "Supported": 10,
+      "Refuted": 290
+    },
+    "balanced_upper": 20
+  },
+  "if_ranked_pools_not_excluded": {
+    "by_class_upper": {
+      "Supported": 13,
+      "Refuted": 410
+    },
+    "balanced_upper": 26
+  },
+  "confirmed_independent_events": null,
+  "records_drawn": 0,
+  "predictions": 0,
+  "scope": "Automated aggregate counts only. Same inclusion rules as historical news. Upper bounds precede event and human review. No IDs or new claims exported."
+}
