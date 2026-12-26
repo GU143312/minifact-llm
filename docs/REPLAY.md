@@ -18,6 +18,8 @@ python scripts/verify_research_archive.py
 
 使用新的 Python 3.11 环境和 Node.js 24。以下安装命令与 CPU 测试工作流一致。
 
+**逐字节复算请使用 Windows x64、Python 3.11.9 和 NumPy 2.4.6。** [原实验说明](../reports/accuracy_20261214/REPRODUCE.md)记录了数值环境。重新拟合校准器时，其他平台的浮点输出可能造成 `pairs.csv` 不同。严格复算保留原始比较规则。Windows 任务使用 Haswell 内核和单线程 OpenBLAS。Ubuntu 另用[同机对照](../tests/layout/compare_accuracy.py)在迁移前、后各重新拟合一次，逐字节比较四个输出文件，并单独核对原表的全部判决及改对、改错记录。
+
 ```bash
 python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.10.0
 python -m pip install -r requirements/data.txt -r requirements/source-isolation.txt transformers==4.57.6 numpy==2.4.6

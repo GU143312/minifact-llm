@@ -3,7 +3,28 @@ on: [push, pull_request]
 permissions:
   contents: read
 jobs:
+  frozen-replay:
+    # The release compares fitted probabilities byte for byte with the Windows build.
+    runs-on: windows-2022
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: '1'
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.9'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python -m pip install -r requirements/data.txt numpy==2.4.6
+      - name: Recompute the published stage results from the new entry point
+        run: python scripts/replay.py verify
   unit-tests:
+    needs: frozen-replay
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -35,5 +56,14 @@ jobs:
           python scripts/next_eval.py check --bundle data/next_eval_v2
           python scripts/pipeline_adjustments.py check-data --bundle data/pipeline_repair_v1
           python scripts/verify_research_archive.py
-      - name: Recompute the published stage results from the new entry point
-        run: python scripts/replay.py verify
+      - name: Check out the original calibration code for a same-host comparison
+        uses: actions/checkout@v4
+        with:
+          ref: 1ffc2f3e11a626a0de00b9d36424fcbe880265bf
+          path: work/original
+          persist-credentials: false
+      - name: Compare all four rebuilt calibration artifacts on Linux
+        run: python tests/layout/compare_accuracy.py work/original work/replay
+      - name: Require the complete frozen replay
+        if: needs.frozen-replay.result != 'success'
+        run: exit 1
