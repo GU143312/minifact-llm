@@ -6,7 +6,7 @@
 
 MiniFact-LLM 研究大语言模型如何核验包含多项事实的复杂主张。拆开核验便于逐项查证。但当几项事实受同一个条件约束时，模型还能判断它们能否**同时成立**吗？
 
-[研究设计](docs/RESEARCH_PLAN.md) · [当前进展](reports/STATUS.md) · [新闻核验实验](reports/NEWS_VERIFICATION_20261223.md) · [复现索引](reports/NEWS_VERIFICATION_20261223.md#阅读与复现入口)
+[研究设计](docs/RESEARCH_PLAN.md) · [当前进展](reports/STATUS.md) · [新闻核验实验](reports/NEWS_VERIFICATION_20261223.md) · [复算指南](docs/REPLAY.md)
 
 ## 为什么逐项判断正确，整句仍可能判错？
 
@@ -37,15 +37,27 @@ MiniFact-LLM 研究大语言模型如何核验包含多项事实的复杂主张�
 
 “准确率超过 80% 且不增加漏检风险”仍用于[新闻系统验收](reports/repair_20261223/GOALS.md)。论文研究关注分解的效果如何随依赖关系变化。上述实验尚未直接验证这一点。
 
+## 从哪里开始
+
+| 想做什么 | 入口 |
+| --- | --- |
+| 理解研究设计和评估条件 | [研究计划](docs/RESEARCH_PLAN.md) · [新闻实验记录](reports/NEWS_VERIFICATION_20261223.md) |
+| 阅读核验流程 | [主张与跨度](src/minifact/claims/) · [核验流程](src/minifact/pipeline/) · [运行与置信度](src/minifact/runtime/) · [评估](src/minifact/evaluation/) |
+| 查看诊断和关系分析 | [流程诊断](src/minifact/diagnostics/) · [关系](src/minifact/relations/) · [语义](src/minifact/semantics/) |
+| 核对实验和原始输入 | [分阶段研究](experiments/) · [数据](data/) · [配置](configs/) · [历史报告](reports/) |
+| 复算历史版本 | [分阶段命令与环境](docs/REPLAY.md) · [附加依赖](requirements/) · [测试](tests/) · [受控比较 Notebook](notebooks/controlled_comparison.ipynb) |
+
 ## 复算历史结果
 
-在仓库根目录使用 Python 3.11 或更高版本，无需显卡或模型权重。
+在仓库根目录使用 Python 3.11。下面的检查无需显卡或模型权重。
 
 ```bash
-python -m pip install -r requirements-data.txt
+python -m pip install -r requirements/data.txt
 python scripts/verify_research_archive.py
 ```
 
-脚本校验[早期归档](reports/research_archive_20261212/README.md)，复算 200 条新闻的逐题变化并重建两份复核材料。输出中 `paired_news.all.repaired` 应为 18，`paired_news.all.regressed` 应为 44。补证实验有[独立复算步骤](reports/repair_20261223/REPLAY.md)。公开记录不含模型权重、私人标注或完整推理轨迹。
+脚本核对[早期归档](reports/research_archive_20261212/README.md)，复算 200 条新闻的逐题变化并重建两份复核材料。输出中的 `paired_news.all.repaired` 应为 18，`paired_news.all.regressed` 应为 44。
+
+历史协议依赖固定的源码路径和文件摘要。要运行旧脚本或复用旧版导入，先执行 `python scripts/replay.py prepare work/replay`，再进入 `work/replay`。该命令只复制通过校验的公开文件，拒绝覆盖现有目录。完整 CPU 环境和各阶段的复算命令见[复算指南](docs/REPLAY.md)。
 
 [数据来源与筛选](data/next_eval_v2/README.md) · [AVeriTeC 派生数据许可](data/improvement/NOTICE.md) · [Qwen2.5-3B 模型卡](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) · [贡献与合入流程](docs/REPOSITORY_SETTINGS.md)
